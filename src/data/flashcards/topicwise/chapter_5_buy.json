@@ -5,7 +5,7 @@
   "level": "B1",
   "category": "chapters",
   "icon": "🛒",
-  "description": "Chapter 5 — what we buy, full A1→C2: shopping & paying, advertising & brands, borrowing, swapping & the sharing economy, complaints & returns, and the language of consumption (Nachhaltigkeit, Wegwerfgesellschaft, Kreislaufwirtschaft…). Each card has gender/plural or verb tenses, pronunciation and a translated example.",
+  "description": "Chapter 5 — what we buy, full A1→C2. The everyday shop, first: the trolley, the aisles, asking for help and being offered it, trying things on, the till, and every way of paying. Then buying online end to end — Warenkorb, Versandkosten, Sendungsverfolgung, Retoure — offers and bargains, complaints, exchanges and refunds, buying second-hand and haggling for it. And on top, the language of consumption itself: Werbung, Nachhaltigkeit, Wegwerfgesellschaft, Kreislaufwirtschaft, Obsoleszenz. Each card has gender/plural or verb tenses, pronunciation and a translated example.",
   "flashcards": [
     {
       "id": "ch5-001",
@@ -3808,11 +3808,3049 @@
         "redemittel",
         "reklamation"
       ]
+    },
+    {
+      "id": "ch5-162",
+      "german": "der Einkaufswagen",
+      "english": "the trolley",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-kaufs-vah-gen",
+      "examples": [
+        {
+          "german": "Für den Einkaufswagen braucht man einen Euro.",
+          "english": "You need a euro for the trolley."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einkaufswagen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-163",
+      "german": "der Einkaufskorb",
+      "english": "the basket",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-kaufs-korp",
+      "examples": [
+        {
+          "german": "Ein Korb reicht, ich kaufe nur wenig.",
+          "english": "A basket is enough, I am only buying a little."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einkaufskörbe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-164",
+      "german": "die Tüte",
+      "english": "the bag",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "TUE-te",
+      "examples": [
+        {
+          "german": "Brauchen Sie eine Tüte?",
+          "english": "Do you need a bag?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Tüten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-165",
+      "german": "die Einkaufsliste",
+      "english": "the shopping list",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-kaufs-lis-te",
+      "examples": [
+        {
+          "german": "Ich habe die Einkaufsliste zu Hause vergessen.",
+          "english": "I left the shopping list at home."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einkaufslisten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-166",
+      "german": "das Regal",
+      "english": "the shelf",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-GAHL",
+      "examples": [
+        {
+          "german": "Der Reis steht im Regal ganz oben.",
+          "english": "The rice is on the top shelf."
+        }
+      ],
+      "gender": "das",
+      "plural": "Regale",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-167",
+      "german": "die Abteilung",
+      "english": "the department",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ap-TAI-loong",
+      "examples": [
+        {
+          "german": "Die Abteilung für Elektronik ist im zweiten Stock.",
+          "english": "The electronics department is on the second floor."
+        }
+      ],
+      "gender": "die",
+      "plural": "Abteilungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-168",
+      "german": "der Gang",
+      "english": "the aisle",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GANG",
+      "examples": [
+        {
+          "german": "Mehl finden Sie im dritten Gang links.",
+          "english": "You will find flour in the third aisle on the left."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gänge",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-169",
+      "german": "die Verkäuferin",
+      "english": "the shop assistant",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-KOY-fe-rin",
+      "examples": [
+        {
+          "german": "Fragen Sie am besten die Verkäuferin.",
+          "english": "It is best to ask the shop assistant."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verkäuferinnen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-170",
+      "german": "die Bäckerei",
+      "english": "the bakery",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ke-RAI",
+      "examples": [
+        {
+          "german": "Die Bäckerei öffnet schon um sechs.",
+          "english": "The bakery opens as early as six."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bäckereien",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-171",
+      "german": "die Metzgerei",
+      "english": "the butcher’s",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "mets-ge-RAI",
+      "examples": [
+        {
+          "german": "In der Metzgerei gibt es auch warmen Mittagstisch.",
+          "english": "The butcher’s also does a hot lunch."
+        }
+      ],
+      "gender": "die",
+      "plural": "Metzgereien",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-172",
+      "german": "die Drogerie",
+      "english": "the drugstore",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "dro-ge-REE",
+      "examples": [
+        {
+          "german": "Shampoo bekommst du günstiger in der Drogerie.",
+          "english": "You get shampoo more cheaply at the drugstore."
+        }
+      ],
+      "gender": "die",
+      "plural": "Drogerien",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-173",
+      "german": "der Wochenmarkt",
+      "english": "the weekly market",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VO-khen-markt",
+      "examples": [
+        {
+          "german": "Samstags ist Wochenmarkt auf dem Rathausplatz.",
+          "english": "There is a market on the town hall square on Saturdays."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wochenmärkte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-174",
+      "german": "die Öffnungszeiten",
+      "english": "the opening hours",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ERF-noongs-tsai-ten",
+      "examples": [
+        {
+          "german": "Die Öffnungszeiten stehen an der Tür.",
+          "english": "The opening hours are on the door."
+        }
+      ],
+      "gender": "die",
+      "plural": "Öffnungszeiten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "ch5-175",
+      "german": "geöffnet",
+      "english": "open",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-ERF-net",
+      "examples": [
+        {
+          "german": "Sonntags ist nicht geöffnet.",
+          "english": "It is not open on Sundays."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-176",
+      "german": "geschlossen",
+      "english": "closed",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-SHLO-sen",
+      "examples": [
+        {
+          "german": "Am Feiertag bleibt alles geschlossen.",
+          "english": "Everything stays closed on the public holiday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-177",
+      "german": "das Pfand",
+      "english": "the deposit (on bottles)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFANT",
+      "examples": [
+        {
+          "german": "Auf die Flasche sind 25 Cent Pfand.",
+          "english": "There is a 25-cent deposit on the bottle."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-178",
+      "german": "der Pfandautomat",
+      "english": "the bottle-return machine",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PFANT-au-to-maht",
+      "examples": [
+        {
+          "german": "Der Pfandautomat ist gleich am Eingang.",
+          "english": "The bottle-return machine is right by the entrance."
+        }
+      ],
+      "gender": "der",
+      "plural": "Pfandautomaten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-179",
+      "german": "das Haltbarkeitsdatum",
+      "english": "the best-before date",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HALT-bahr-kaits-dah-toom",
+      "examples": [
+        {
+          "german": "Schau mal aufs Haltbarkeitsdatum.",
+          "english": "Have a look at the best-before date."
+        }
+      ],
+      "gender": "das",
+      "plural": "Haltbarkeitsdaten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-180",
+      "german": "das Preisschild",
+      "english": "the price tag",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRAIS-shilt",
+      "examples": [
+        {
+          "german": "Am Preisschild steht ein anderer Preis.",
+          "english": "The price tag says a different price."
+        }
+      ],
+      "gender": "das",
+      "plural": "Preisschilder",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-181",
+      "german": "die Selbstbedienung",
+      "english": "self-service",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZELPST-be-dee-noong",
+      "examples": [
+        {
+          "german": "Hier ist Selbstbedienung.",
+          "english": "This is self-service."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "im-laden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-182",
+      "german": "Können Sie mir helfen?",
+      "english": "Can you help me?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HEL-fen",
+      "examples": [
+        {
+          "german": "Entschuldigung, können Sie mir kurz helfen?",
+          "english": "Excuse me, can you help me a moment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "kunde",
+        "redemittel",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-183",
+      "german": "Ich suche …",
+      "english": "I'm looking for …",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh ZOO-khe",
+      "examples": [
+        {
+          "german": "Ich suche eine Jacke für den Winter.",
+          "english": "I am looking for a winter jacket."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-184",
+      "german": "Wo finde ich …?",
+      "english": "Where do I find …?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo FIN-de ikh",
+      "examples": [
+        {
+          "german": "Wo finde ich die Milch?",
+          "english": "Where do I find the milk?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-185",
+      "german": "Haben Sie so etwas?",
+      "english": "Do you have something like that?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zoh ET-vas",
+      "examples": [
+        {
+          "german": "Haben Sie so etwas auch in Blau?",
+          "english": "Do you have something like that in blue too?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-186",
+      "german": "Ich schaue mich nur um.",
+      "english": "I'm just looking.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHAU-e mikh noor oom",
+      "examples": [
+        {
+          "german": "Danke, ich schaue mich erst mal nur um.",
+          "english": "Thanks, I am just looking for now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "kunde",
+        "redemittel",
+        "reflexive",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch5-187",
+      "german": "Können Sie mir das zeigen?",
+      "english": "Can you show me that?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSAI-gen",
+      "examples": [
+        {
+          "german": "Können Sie mir das bitte kurz zeigen?",
+          "english": "Could you show me that briefly, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "kunde",
+        "redemittel",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-188",
+      "german": "Was würden Sie empfehlen?",
+      "english": "What would you recommend?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "emp-FAY-len",
+      "examples": [
+        {
+          "german": "Was würden Sie mir da empfehlen?",
+          "english": "What would you recommend to me there?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "kunde",
+        "redemittel",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "ch5-189",
+      "german": "Ich überlege es mir noch.",
+      "english": "I'm still thinking about it.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ue-ber-LAY-ge",
+      "examples": [
+        {
+          "german": "Danke, ich überlege es mir noch.",
+          "english": "Thank you, I am still thinking about it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "kunde",
+        "redemittel",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch5-190",
+      "german": "Kann ich Ihnen helfen?",
+      "english": "Can I help you?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kan ikh EE-nen",
+      "examples": [
+        {
+          "german": "Guten Tag, kann ich Ihnen helfen?",
+          "english": "Hello, can I help you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "verkaeufer",
+        "redemittel",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-191",
+      "german": "Suchen Sie etwas Bestimmtes?",
+      "english": "Are you looking for anything particular?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-SHTIM-tes",
+      "examples": [
+        {
+          "german": "Suchen Sie etwas Bestimmtes?",
+          "english": "Are you looking for anything in particular?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-192",
+      "german": "Das haben wir leider nicht.",
+      "english": "I'm afraid we don't have that.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAI-der nikht",
+      "examples": [
+        {
+          "german": "In Ihrer Größe haben wir das leider nicht.",
+          "english": "Unfortunately we do not have that in your size."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-193",
+      "german": "Ich schaue mal im Lager nach.",
+      "english": "I'll check in the stockroom.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAH-ger",
+      "examples": [
+        {
+          "german": "Einen Moment, ich schaue mal im Lager nach.",
+          "english": "One moment, I will check in the stockroom."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "verkaeufer",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch5-194",
+      "german": "Wir können es bestellen.",
+      "english": "We can order it in.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-SHTE-len",
+      "examples": [
+        {
+          "german": "Wir können es für Sie bestellen, das dauert drei Tage.",
+          "english": "We can order it in for you, it takes three days."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-195",
+      "german": "Das ist gerade ausverkauft.",
+      "english": "That's sold out at the moment.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-fer-kauft",
+      "examples": [
+        {
+          "german": "Die Größe ist gerade ausverkauft.",
+          "english": "That size is sold out at the moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "hilfe",
+        "verkaeufer",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-196",
+      "german": "anprobieren",
+      "english": "to try on",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-pro-bee-ren",
+      "examples": [
+        {
+          "german": "Darf ich das anprobieren?",
+          "english": "May I try this on?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "probiert an",
+        "preterite": "probierte an",
+        "perfect": "hat anprobiert"
+      }
+    },
+    {
+      "id": "ch5-197",
+      "german": "die Umkleidekabine",
+      "english": "the changing room",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-klai-de-ka-bee-ne",
+      "examples": [
+        {
+          "german": "Die Umkleidekabine ist da hinten rechts.",
+          "english": "The changing room is at the back on the right."
+        }
+      ],
+      "gender": "die",
+      "plural": "Umkleidekabinen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-198",
+      "german": "die Größe",
+      "english": "the size",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "GRER-se",
+      "examples": [
+        {
+          "german": "Welche Größe haben Sie?",
+          "english": "What size are you?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Größen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-199",
+      "german": "Haben Sie das in Größe M?",
+      "english": "Do you have this in size M?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "in GRER-se",
+      "examples": [
+        {
+          "german": "Haben Sie das auch in Größe M?",
+          "english": "Do you have this in size M as well?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-200",
+      "german": "eine Nummer größer",
+      "english": "a size up",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "NOO-mer GRER-ser",
+      "examples": [
+        {
+          "german": "Könnten Sie mir eine Nummer größer bringen?",
+          "english": "Could you bring me a size up?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "komparativ"
+      ]
+    },
+    {
+      "id": "ch5-201",
+      "german": "Das ist mir zu eng.",
+      "english": "That's too tight for me.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo ENG",
+      "examples": [
+        {
+          "german": "Die Hose ist mir leider zu eng.",
+          "english": "The trousers are unfortunately too tight for me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "dative",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-202",
+      "german": "Das passt gut.",
+      "english": "That fits well.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "das PAST goot",
+      "examples": [
+        {
+          "german": "Die Jacke passt gut, die nehme ich.",
+          "english": "The jacket fits well, I will take it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-203",
+      "german": "Das steht Ihnen gut.",
+      "english": "That suits you.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "shtayt EE-nen goot",
+      "examples": [
+        {
+          "german": "Die Farbe steht Ihnen wirklich gut.",
+          "english": "The colour really suits you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "dative",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch5-204",
+      "german": "passen",
+      "english": "to fit",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "PA-sen",
+      "examples": [
+        {
+          "german": "Die Schuhe passen nicht richtig.",
+          "english": "The shoes do not fit properly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "passt",
+        "preterite": "passte",
+        "perfect": "hat gepasst"
+      }
+    },
+    {
+      "id": "ch5-205",
+      "german": "stehen (jemandem)",
+      "english": "to suit (somebody)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTAY-en",
+      "examples": [
+        {
+          "german": "Rot steht dir besser als Grün.",
+          "english": "Red suits you better than green."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "steht",
+        "preterite": "stand",
+        "perfect": "hat gestanden"
+      }
+    },
+    {
+      "id": "ch5-206",
+      "german": "der Stoff",
+      "english": "the fabric",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOF",
+      "examples": [
+        {
+          "german": "Der Stoff fühlt sich angenehm an.",
+          "english": "The fabric feels pleasant."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stoffe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-207",
+      "german": "kratzen",
+      "english": "to itch, to be scratchy",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KRAT-sen",
+      "examples": [
+        {
+          "german": "Der Pullover kratzt am Hals.",
+          "english": "The jumper is scratchy at the neck."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "kratzt",
+        "preterite": "kratzte",
+        "perfect": "hat gekratzt"
+      }
+    },
+    {
+      "id": "ch5-208",
+      "german": "Ich nehme es.",
+      "english": "I'll take it.",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh NAY-me es",
+      "examples": [
+        {
+          "german": "Gut, ich nehme es.",
+          "english": "Right, I will take it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-209",
+      "german": "Ich lasse es doch.",
+      "english": "I'll leave it after all.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "LA-se es dokh",
+      "examples": [
+        {
+          "german": "Danke, ich lasse es doch.",
+          "english": "Thanks, I will leave it after all."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "anprobieren",
+        "beide",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "ch5-210",
+      "german": "Der Nächste, bitte!",
+      "english": "Next, please!",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "dayr NAYKS-te",
+      "examples": [
+        {
+          "german": "Der Nächste, bitte!",
+          "english": "Next, please!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-211",
+      "german": "Zahlen Sie bar oder mit Karte?",
+      "english": "Cash or card?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BAHR OH-der",
+      "examples": [
+        {
+          "german": "Zahlen Sie bar oder mit Karte?",
+          "english": "Are you paying cash or by card?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-212",
+      "german": "Haben Sie es passend?",
+      "english": "Do you have the exact money?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "PA-sent",
+      "examples": [
+        {
+          "german": "Haben Sie es vielleicht passend?",
+          "english": "Do you have the exact money by any chance?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "verkaeufer",
+        "redemittel",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch5-213",
+      "german": "Brauchen Sie eine Tüte?",
+      "english": "Do you need a bag?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BRAU-khen zee",
+      "examples": [
+        {
+          "german": "Brauchen Sie eine Tüte dazu?",
+          "english": "Do you need a bag with that?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-214",
+      "german": "Haben Sie eine Kundenkarte?",
+      "english": "Do you have a loyalty card?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KOON-den-kar-te",
+      "examples": [
+        {
+          "german": "Haben Sie eine Kundenkarte, oder sammeln Sie Punkte?",
+          "english": "Do you have a loyalty card, or do you collect points?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-215",
+      "german": "Möchten Sie den Bon?",
+      "english": "Would you like the receipt?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "dayn BONG",
+      "examples": [
+        {
+          "german": "Möchten Sie den Bon mitnehmen?",
+          "english": "Would you like to take the receipt?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-216",
+      "german": "Bitte an der Kasse anstellen.",
+      "english": "Please queue at the till.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-shte-len",
+      "examples": [
+        {
+          "german": "Bitte hier an der Kasse anstellen.",
+          "english": "Please queue here at the till."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "verkaeufer",
+        "separable",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch5-217",
+      "german": "Es geht leider nur bar.",
+      "english": "I'm afraid it's cash only.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "noor BAHR",
+      "examples": [
+        {
+          "german": "Unter zehn Euro geht es leider nur bar.",
+          "english": "Under ten euros it is cash only, I am afraid."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-218",
+      "german": "Bitte Karte einstecken.",
+      "english": "Please insert your card.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-shte-ken",
+      "examples": [
+        {
+          "german": "Bitte Karte einstecken und PIN eingeben.",
+          "english": "Please insert card and enter PIN."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "verkaeufer",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch5-219",
+      "german": "die Schlange",
+      "english": "the queue",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLANG-e",
+      "examples": [
+        {
+          "german": "An Kasse zwei ist die Schlange kürzer.",
+          "english": "The queue is shorter at till two."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schlangen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "kunde",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-220",
+      "german": "anstehen",
+      "english": "to queue",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-shtay-en",
+      "examples": [
+        {
+          "german": "Wir haben zwanzig Minuten angestanden.",
+          "english": "We queued for twenty minutes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "kunde",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "steht an",
+        "preterite": "stand an",
+        "perfect": "hat angestanden"
+      }
+    },
+    {
+      "id": "ch5-221",
+      "german": "Ich habe es passend.",
+      "english": "I have the exact money.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "PA-sent",
+      "examples": [
+        {
+          "german": "Warten Sie, ich habe es passend.",
+          "english": "Wait, I have the exact money."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-222",
+      "german": "Stimmt der Preis?",
+      "english": "Is that the right price?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTIMT dayr prais",
+      "examples": [
+        {
+          "german": "Entschuldigung, stimmt der Preis so?",
+          "english": "Excuse me, is that price right?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-223",
+      "german": "Das war im Angebot.",
+      "english": "That was on offer.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "im AN-ge-boht",
+      "examples": [
+        {
+          "german": "Das war im Angebot für 2,99.",
+          "english": "That was on offer for 2.99."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-224",
+      "german": "Kann ich den Bon behalten?",
+      "english": "Can I keep the receipt?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-HAL-ten",
+      "examples": [
+        {
+          "german": "Kann ich den Bon behalten? Ich brauche ihn vielleicht.",
+          "english": "Can I keep the receipt? I might need it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "an-der-kasse",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-225",
+      "german": "bar bezahlen",
+      "english": "to pay cash",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BAHR be-TSAH-len",
+      "examples": [
+        {
+          "german": "Ich bezahle lieber bar.",
+          "english": "I prefer to pay cash."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-226",
+      "german": "das Bargeld",
+      "english": "the cash",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAHR-gelt",
+      "examples": [
+        {
+          "german": "Ich habe kein Bargeld dabei.",
+          "english": "I have no cash on me."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-227",
+      "german": "die EC-Karte",
+      "english": "the debit card",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ay-TSAY-kar-te",
+      "examples": [
+        {
+          "german": "Mit EC-Karte geht es überall.",
+          "english": "A debit card works everywhere."
+        }
+      ],
+      "gender": "die",
+      "plural": "EC-Karten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-228",
+      "german": "kontaktlos",
+      "english": "contactless",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "kon-TAKT-lohs",
+      "examples": [
+        {
+          "german": "Bis 50 Euro kann man kontaktlos zahlen.",
+          "english": "Up to 50 euros you can pay contactless."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-229",
+      "german": "die PIN eingeben",
+      "english": "to enter the PIN",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "PIN AIN-gay-ben",
+      "examples": [
+        {
+          "german": "Bitte geben Sie Ihre PIN ein.",
+          "english": "Please enter your PIN."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch5-230",
+      "german": "überweisen",
+      "english": "to transfer (money)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ue-ber-VAI-zen",
+      "examples": [
+        {
+          "german": "Den Betrag überweise ich Ihnen morgen.",
+          "english": "I will transfer the amount to you tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "überweist",
+        "preterite": "überwies",
+        "perfect": "hat überwiesen"
+      }
+    },
+    {
+      "id": "ch5-231",
+      "german": "die Überweisung",
+      "english": "the bank transfer",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ue-ber-VAI-zoong",
+      "examples": [
+        {
+          "german": "Die Überweisung dauert einen Werktag.",
+          "english": "The transfer takes one working day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Überweisungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-232",
+      "german": "die Lastschrift",
+      "english": "the direct debit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAST-shrift",
+      "examples": [
+        {
+          "german": "Die Miete läuft per Lastschrift ab.",
+          "english": "The rent goes out by direct debit."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lastschriften",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-233",
+      "german": "abbuchen",
+      "english": "to debit",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-boo-khen",
+      "examples": [
+        {
+          "german": "Der Betrag wird am Monatsende abgebucht.",
+          "english": "The amount is debited at the end of the month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "bucht ab",
+        "preterite": "buchte ab",
+        "perfect": "hat abgebucht"
+      }
+    },
+    {
+      "id": "ch5-234",
+      "german": "die Anzahlung",
+      "english": "the deposit, the down payment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-tsah-loong",
+      "examples": [
+        {
+          "german": "Wir bitten um eine Anzahlung von 20 Prozent.",
+          "english": "We ask for a 20 per cent deposit."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anzahlungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-235",
+      "german": "aufrunden",
+      "english": "to round up",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AUF-roon-den",
+      "examples": [
+        {
+          "german": "Möchten Sie für den guten Zweck aufrunden?",
+          "english": "Would you like to round up for charity?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "rundet auf",
+        "preterite": "rundete auf",
+        "perfect": "hat aufgerundet"
+      }
+    },
+    {
+      "id": "ch5-236",
+      "german": "der Mindestbetrag",
+      "english": "the minimum amount",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIN-dest-be-trahk",
+      "examples": [
+        {
+          "german": "Der Mindestbetrag für Kartenzahlung liegt bei zehn Euro.",
+          "english": "The minimum for card payment is ten euros."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mindestbeträge",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "bezahlen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-237",
+      "german": "reduziert",
+      "english": "reduced",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "re-doo-TSEERT",
+      "examples": [
+        {
+          "german": "Alles im Regal ist um 30 Prozent reduziert.",
+          "english": "Everything on the shelf is reduced by 30 per cent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-238",
+      "german": "der Ausverkauf",
+      "english": "the clearance sale",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AUS-fer-kauf",
+      "examples": [
+        {
+          "german": "Im Ausverkauf ist alles halb so teuer.",
+          "english": "In the clearance sale everything is half the price."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ausverkäufe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-239",
+      "german": "der Schlussverkauf",
+      "english": "the end-of-season sale",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLOOS-fer-kauf",
+      "examples": [
+        {
+          "german": "Der Winterschlussverkauf beginnt im Januar.",
+          "english": "The winter sale starts in January."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schlussverkäufe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-240",
+      "german": "das Schnäppchen",
+      "english": "the bargain",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHNEP-khen",
+      "examples": [
+        {
+          "german": "Für 15 Euro war das ein echtes Schnäppchen.",
+          "english": "At 15 euros that was a real bargain."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schnäppchen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-241",
+      "german": "der Gutschein",
+      "english": "the voucher",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GOOT-shain",
+      "examples": [
+        {
+          "german": "Ich habe noch einen Gutschein über 20 Euro.",
+          "english": "I still have a 20-euro voucher."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gutscheine",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-242",
+      "german": "die Ermäßigung",
+      "english": "the discount, the concession",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-MAY-si-goong",
+      "examples": [
+        {
+          "german": "Studierende bekommen eine Ermäßigung.",
+          "english": "Students get a concession."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ermäßigungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-243",
+      "german": "der Preisvergleich",
+      "english": "the price comparison",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRAIS-fer-glaikh",
+      "examples": [
+        {
+          "german": "Ein kurzer Preisvergleich lohnt sich fast immer.",
+          "english": "A quick price comparison almost always pays off."
+        }
+      ],
+      "gender": "der",
+      "plural": "Preisvergleiche",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-244",
+      "german": "sich lohnen",
+      "english": "to be worth it",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LOH-nen",
+      "examples": [
+        {
+          "german": "Bei dem Preis lohnt sich das nicht.",
+          "english": "At that price it is not worth it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "lohnt sich",
+        "preterite": "lohnte sich",
+        "perfect": "hat sich gelohnt"
+      }
+    },
+    {
+      "id": "ch5-245",
+      "german": "Das ist ein guter Preis.",
+      "english": "That's a good price.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "GOO-ter prais",
+      "examples": [
+        {
+          "german": "Für die Qualität ist das ein guter Preis.",
+          "english": "For the quality that is a good price."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-246",
+      "german": "Das ist mir zu teuer.",
+      "english": "That's too expensive for me.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo TOY-er",
+      "examples": [
+        {
+          "german": "Ehrlich gesagt ist mir das zu teuer.",
+          "english": "Honestly, that is too expensive for me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "dative",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-247",
+      "german": "Gibt es einen Rabatt?",
+      "english": "Is there a discount?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ra-BAT",
+      "examples": [
+        {
+          "german": "Gibt es einen Rabatt, wenn ich zwei nehme?",
+          "english": "Is there a discount if I take two?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-248",
+      "german": "im Sonderangebot",
+      "english": "on special offer",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZON-der-an-ge-boht",
+      "examples": [
+        {
+          "german": "Der Kaffee ist diese Woche im Sonderangebot.",
+          "english": "The coffee is on special offer this week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "angebote",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-249",
+      "german": "der Warenkorb",
+      "english": "the shopping cart (online)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAH-ren-korp",
+      "examples": [
+        {
+          "german": "Im Warenkorb liegen schon vier Artikel.",
+          "english": "There are already four items in the cart."
+        }
+      ],
+      "gender": "der",
+      "plural": "Warenkörbe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "noun",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-250",
+      "german": "in den Warenkorb legen",
+      "english": "to add to the cart",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "in dayn VAH-ren-korp",
+      "examples": [
+        {
+          "german": "Leg es einfach in den Warenkorb.",
+          "english": "Just add it to the cart."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "online",
+        "akkusativ"
+      ]
+    },
+    {
+      "id": "ch5-251",
+      "german": "zur Kasse gehen",
+      "english": "to go to checkout",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoor KA-se",
+      "examples": [
+        {
+          "german": "Ich gehe jetzt zur Kasse.",
+          "english": "I am going to checkout now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-252",
+      "german": "die Versandkosten",
+      "english": "the shipping costs",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ZANT-kos-ten",
+      "examples": [
+        {
+          "german": "Ab 40 Euro entfallen die Versandkosten.",
+          "english": "Shipping is free from 40 euros."
+        }
+      ],
+      "gender": "die",
+      "plural": "Versandkosten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "noun",
+        "plural-only",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-253",
+      "german": "versandkostenfrei",
+      "english": "free shipping",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-ZANT-kos-ten-frai",
+      "examples": [
+        {
+          "german": "Die Lieferung ist versandkostenfrei.",
+          "english": "Delivery is free of shipping costs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "adjective",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-254",
+      "german": "das Paket",
+      "english": "the parcel",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pa-KAYT",
+      "examples": [
+        {
+          "german": "Das Paket kommt morgen zwischen 9 und 12.",
+          "english": "The parcel is coming tomorrow between 9 and 12."
+        }
+      ],
+      "gender": "das",
+      "plural": "Pakete",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "noun",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-255",
+      "german": "die Sendungsverfolgung",
+      "english": "the tracking",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZEN-doongs-fer-fol-goong",
+      "examples": [
+        {
+          "german": "Laut Sendungsverfolgung ist es schon unterwegs.",
+          "english": "According to the tracking it is already on its way."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sendungsverfolgungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "noun",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-256",
+      "german": "die Packstation",
+      "english": "the parcel locker",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PAK-shta-tsyohn",
+      "examples": [
+        {
+          "german": "Schick es bitte an die Packstation.",
+          "english": "Please send it to the parcel locker."
+        }
+      ],
+      "gender": "die",
+      "plural": "Packstationen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "noun",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-257",
+      "german": "der Lieferant",
+      "english": "the delivery driver",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "lee-fe-RANT",
+      "examples": [
+        {
+          "german": "Der Lieferant hat es beim Nachbarn abgegeben.",
+          "english": "The delivery driver left it with the neighbour."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lieferanten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "noun",
+        "n-declension",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-258",
+      "german": "die Lieferzeit",
+      "english": "the delivery time",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LEE-fer-tsait",
+      "examples": [
+        {
+          "german": "Die Lieferzeit beträgt zwei bis vier Werktage.",
+          "english": "The delivery time is two to four working days."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lieferzeiten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "noun",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-259",
+      "german": "vergriffen",
+      "english": "out of stock",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-GRI-fen",
+      "examples": [
+        {
+          "german": "Der Artikel ist derzeit vergriffen.",
+          "english": "The item is currently out of stock."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "adjective",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-260",
+      "german": "die Bewertung",
+      "english": "the review, the rating",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VAYR-toong",
+      "examples": [
+        {
+          "german": "Die Bewertungen sind durchweg gut.",
+          "english": "The reviews are consistently good."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bewertungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "noun",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-261",
+      "german": "das Kleingedruckte",
+      "english": "the small print",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAIN-ge-drook-te",
+      "examples": [
+        {
+          "german": "Lies vorher das Kleingedruckte.",
+          "english": "Read the small print first."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "noun",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch5-262",
+      "german": "das Abo kündigen",
+      "english": "to cancel the subscription",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "KUEN-di-gen",
+      "examples": [
+        {
+          "german": "Ich habe das Abo rechtzeitig gekündigt.",
+          "english": "I cancelled the subscription in time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "online",
+        "kunde",
+        "online",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-263",
+      "german": "die Retoure",
+      "english": "the return",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-TOO-re",
+      "examples": [
+        {
+          "german": "Die Retoure ist bei uns kostenlos.",
+          "english": "Returns are free with us."
+        }
+      ],
+      "gender": "die",
+      "plural": "Retouren",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "kunde",
+        "noun",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-264",
+      "german": "zurückschicken",
+      "english": "to send back",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsoo-RUEK-shi-ken",
+      "examples": [
+        {
+          "german": "Ich schicke die Schuhe zurück.",
+          "english": "I am sending the shoes back."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "kunde",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schickt zurück",
+        "preterite": "schickte zurück",
+        "perfect": "hat zurückgeschickt"
+      }
+    },
+    {
+      "id": "ch5-265",
+      "german": "das Retourenlabel",
+      "english": "the returns label",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-TOO-ren-lay-bel",
+      "examples": [
+        {
+          "german": "Das Retourenlabel lag im Paket.",
+          "english": "The returns label was in the parcel."
+        }
+      ],
+      "gender": "das",
+      "plural": "Retourenlabels",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "kunde",
+        "noun",
+        "online"
+      ]
+    },
+    {
+      "id": "ch5-266",
+      "german": "die Rückerstattung",
+      "english": "the refund",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RUEK-er-shta-toong",
+      "examples": [
+        {
+          "german": "Die Rückerstattung dauert bis zu 14 Tage.",
+          "english": "The refund takes up to 14 days."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rückerstattungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "kunde",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-267",
+      "german": "erstatten",
+      "english": "to refund",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-SHTA-ten",
+      "examples": [
+        {
+          "german": "Wir erstatten Ihnen den vollen Betrag.",
+          "english": "We will refund you the full amount."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "kunde",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "erstattet",
+        "preterite": "erstattete",
+        "perfect": "hat erstattet"
+      }
+    },
+    {
+      "id": "ch5-268",
+      "german": "Ich möchte das umtauschen.",
+      "english": "I'd like to exchange this.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "OOM-tau-shen",
+      "examples": [
+        {
+          "german": "Guten Tag, ich möchte das umtauschen.",
+          "english": "Hello, I would like to exchange this."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "kunde",
+        "redemittel",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch5-269",
+      "german": "Es ist ungetragen.",
+      "english": "It's unworn.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OON-ge-trah-gen",
+      "examples": [
+        {
+          "german": "Es ist ungetragen, das Etikett ist noch dran.",
+          "english": "It is unworn, the tag is still on."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "kunde",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-270",
+      "german": "Wie lange habe ich Zeit?",
+      "english": "How long do I have?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee LANG-e",
+      "examples": [
+        {
+          "german": "Wie lange habe ich Zeit zum Umtauschen?",
+          "english": "How long do I have to exchange it?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-271",
+      "german": "innerhalb von 14 Tagen",
+      "english": "within 14 days",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "IN-er-halp",
+      "examples": [
+        {
+          "german": "Sie können innerhalb von 14 Tagen zurückgeben.",
+          "english": "You can return within 14 days."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "kunde",
+        "genitive",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-272",
+      "german": "Haben Sie den Bon dabei?",
+      "english": "Do you have the receipt with you?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-BAI",
+      "examples": [
+        {
+          "german": "Haben Sie den Kassenbon zufällig dabei?",
+          "english": "Do you happen to have the receipt with you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-273",
+      "german": "Wir tauschen gern um.",
+      "english": "We're happy to exchange it.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OOM-tau-shen",
+      "examples": [
+        {
+          "german": "Wir tauschen das gern für Sie um.",
+          "english": "We are happy to exchange it for you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "verkaeufer",
+        "redemittel",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch5-274",
+      "german": "Geld zurück gibt es nicht.",
+      "english": "We don't give refunds.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "gelt tsoo-RUEK",
+      "examples": [
+        {
+          "german": "Geld zurück gibt es leider nicht, nur einen Gutschein.",
+          "english": "We do not give refunds, only a voucher, I am afraid."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-275",
+      "german": "Das ist vom Umtausch ausgeschlossen.",
+      "english": "That cannot be exchanged.",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-ge-shlo-sen",
+      "examples": [
+        {
+          "german": "Reduzierte Ware ist vom Umtausch ausgeschlossen.",
+          "english": "Reduced goods cannot be exchanged."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "verkaeufer",
+        "formell",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch5-276",
+      "german": "Ich hole meinen Kollegen.",
+      "english": "I'll fetch my colleague.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HOH-le",
+      "examples": [
+        {
+          "german": "Einen Moment, ich hole meinen Kollegen.",
+          "english": "One moment, I will fetch my colleague."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "retoure",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-277",
+      "german": "der Flohmarkt",
+      "english": "the flea market",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FLOH-markt",
+      "examples": [
+        {
+          "german": "Sonntags gehen wir gern auf den Flohmarkt.",
+          "english": "On Sundays we like going to the flea market."
+        }
+      ],
+      "gender": "der",
+      "plural": "Flohmärkte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-278",
+      "german": "die Kleinanzeige",
+      "english": "the classified ad",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAIN-an-tsai-ge",
+      "examples": [
+        {
+          "german": "Ich habe es über eine Kleinanzeige gefunden.",
+          "english": "I found it through a classified ad."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kleinanzeigen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-279",
+      "german": "Ist das noch zu haben?",
+      "english": "Is it still available?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nokh tsoo HAH-ben",
+      "examples": [
+        {
+          "german": "Hallo, ist das Fahrrad noch zu haben?",
+          "english": "Hello, is the bike still available?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "redemittel",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch5-280",
+      "german": "VB (Verhandlungsbasis)",
+      "english": "o.n.o. (or nearest offer)",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-HAND-loongs-bah-zis",
+      "examples": [
+        {
+          "german": "80 Euro VB — der Preis ist also verhandelbar.",
+          "english": "80 euros o.n.o. — so the price is negotiable."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "noun",
+        "abkuerzung"
+      ]
+    },
+    {
+      "id": "ch5-281",
+      "german": "Geht der Preis noch?",
+      "english": "Is there any give on the price?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "gayt dayr PRAIS nokh",
+      "examples": [
+        {
+          "german": "Geht der Preis noch etwas runter?",
+          "english": "Can the price come down a bit?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "ch5-282",
+      "german": "handeln",
+      "english": "to haggle",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "HAN-deln",
+      "examples": [
+        {
+          "german": "Auf dem Flohmarkt darf man handeln.",
+          "english": "At a flea market you may haggle."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "handelt",
+        "preterite": "handelte",
+        "perfect": "hat gehandelt"
+      }
+    },
+    {
+      "id": "ch5-283",
+      "german": "der Zustand",
+      "english": "the condition",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-shtant",
+      "examples": [
+        {
+          "german": "Der Zustand ist gut, nur ein kleiner Kratzer.",
+          "english": "The condition is good, just a small scratch."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zustände",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-284",
+      "german": "wie neu",
+      "english": "as new",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee NOY",
+      "examples": [
+        {
+          "german": "Kaum benutzt, praktisch wie neu.",
+          "english": "Barely used, practically as new."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-285",
+      "german": "der Kratzer",
+      "english": "the scratch",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAT-ser",
+      "examples": [
+        {
+          "german": "Hinten ist ein kleiner Kratzer.",
+          "english": "There is a small scratch at the back."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kratzer",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-286",
+      "german": "Abholung in …",
+      "english": "collection in …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-hoh-loong",
+      "examples": [
+        {
+          "german": "Abholung in Köln-Ehrenfeld, Versand möglich.",
+          "english": "Collection in Cologne-Ehrenfeld, postage possible."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "anzeigensprache"
+      ]
+    },
+    {
+      "id": "ch5-287",
+      "german": "Privatverkauf, keine Garantie",
+      "english": "private sale, no warranty",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "pri-VAHT-fer-kauf",
+      "examples": [
+        {
+          "german": "Privatverkauf, keine Garantie und keine Rücknahme.",
+          "english": "Private sale, no warranty and no returns."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "anzeigensprache",
+        "formell"
+      ]
+    },
+    {
+      "id": "ch5-288",
+      "german": "sich einigen auf",
+      "english": "to agree on",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AI-ni-gen",
+      "examples": [
+        {
+          "german": "Wir haben uns auf 70 Euro geeinigt.",
+          "english": "We agreed on 70 euros."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "gebraucht",
+        "beide",
+        "verb",
+        "reflexive",
+        "akkusativ"
+      ],
+      "forms": {
+        "present": "einigt sich",
+        "preterite": "einigte sich",
+        "perfect": "hat sich geeinigt"
+      }
     }
   ],
   "usageNotes": [
     "Full CEFR range: filter by level (A1–C2) or pick “Any level” to study the whole chapter.",
     "Pairs with the Chapter 5 grammar quiz (the passive + temporal prepositions).",
-    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+    "Verb cards show Präsens/Präteritum/Perfekt on the front.",
+    "The shop-floor blocks are tagged by who speaks: kunde (you), verkaeufer (the assistant), beide. Learn the verkaeufer cards too — „Haben Sie es passend?\" and „Möchten Sie den Bon?\" come at you fast at a German till.",
+    "Warenkorb appears twice on purpose. In the Online block it is the cart on a website (A2); at C2 it is the statistical basket of goods used to measure inflation. Same word, two different worlds.",
+    "Blocks: Im Laden, Hilfe, Anprobieren, An der Kasse, Bezahlen, Angebote, Online, Retoure, Gebraucht — plus the original vocabulary and Reklamation phrases, which are untouched."
   ]
 }
