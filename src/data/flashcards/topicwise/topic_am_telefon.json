@@ -1,0 +1,2382 @@
+{
+  "topicId": "am-telefon",
+  "topicTitle": "Am Telefon — Calls in German",
+  "theme": "Am Telefon — Calls in German",
+  "level": "B1",
+  "category": "topics",
+  "icon": "📞",
+  "description": "The hardest everyday skill in a foreign language, because nothing helps you: no lip-reading, no gestures, no thinking time, and a stranger talking at full speed. A whole call from both sides — answering with your surname, saying why you rang, being put through or told the line is busy, hearing that someone is „nicht am Platz\", leaving and taking messages, admitting you did not understand, spelling your name with the German spelling alphabet, giving numbers and email addresses aloud, coping with a bad line, voicemail, booking an appointment, and ending the call correctly. A1–B2.",
+  "usageNotes": [
+    "Twelve blocks follow the call in order — Annehmen, Verlangen, Verbinden, Nicht da, Ausrichten, Verstehen, Buchstabieren, Daten, Technik, Mailbox, Termin, Beenden.",
+    "Role tags: anrufer (you calling), angerufener (the person who picks up), beide. The angerufener half matters more here than anywhere else — you cannot ask them to slow down if you did not recognise „Sie ist gerade nicht am Platz\" as a sentence at all.",
+    "Say „Auf Wiederhören\", never „Auf Wiedersehen\". On the phone the second one is simply wrong, and it is the most common single giveaway.",
+    "Germans answer with their surname — „Mustermann, guten Tag\" — not „Hallo\". Answering „Hallo?\" marks you as foreign in one word.",
+    "The Buchstabieren block is not optional decoration. You will be asked to spell your name on nearly every service call, and the spelling alphabet cannot be guessed from the letters. Even half of it removes a whole category of phone panic.",
+    "Learn the fixed expressions whole: „nicht am Platz\", „bleiben Sie dran\", „kann ich etwas ausrichten\". They come at speed and are not worth decoding word by word.",
+    "Two phrases are worth having ready before you ever dial: „Könnten Sie etwas langsamer sprechen?\" and „Ich spreche noch nicht so gut Deutsch.\" Both are normal, and both buy you a slower call."
+  ],
+  "flashcards": [
+    {
+      "id": "tel-001",
+      "german": "Mustermann, guten Tag.",
+      "english": "Mustermann, good day.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "MOOS-ter-man",
+      "examples": [
+        {
+          "german": "Am Telefon meldet man sich mit dem Nachnamen: „Mustermann, guten Tag.\"",
+          "english": "On the phone you answer with your surname."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "angerufener",
+        "melden"
+      ]
+    },
+    {
+      "id": "tel-002",
+      "german": "Sie sprechen mit …",
+      "english": "You are speaking to …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHPRE-khen mit",
+      "examples": [
+        {
+          "german": "Firma Bauer, Sie sprechen mit Frau Klein.",
+          "english": "Bauer company, you are speaking to Ms Klein."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "angerufener",
+        "melden"
+      ]
+    },
+    {
+      "id": "tel-003",
+      "german": "Was kann ich für Sie tun?",
+      "english": "What can I do for you?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fuer zee TOON",
+      "examples": [
+        {
+          "german": "Guten Tag, was kann ich für Sie tun?",
+          "english": "Hello, what can I do for you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "angerufener",
+        "melden"
+      ]
+    },
+    {
+      "id": "tel-004",
+      "german": "Apparat",
+      "english": "extension, line",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-pa-RAHT",
+      "examples": [
+        {
+          "german": "Schmidt am Apparat.",
+          "english": "Schmidt speaking."
+        }
+      ],
+      "gender": "der",
+      "plural": "Apparate",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "angerufener",
+        "noun"
+      ]
+    },
+    {
+      "id": "tel-005",
+      "german": "Am Apparat.",
+      "english": "Speaking.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "am a-pa-RAHT",
+      "examples": [
+        {
+          "german": "„Spreche ich mit Herrn Vogel?\" — „Am Apparat.\"",
+          "english": "\"Am I speaking to Mr Vogel?\" — \"Speaking.\""
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "angerufener",
+        "melden",
+        "idiom"
+      ]
+    },
+    {
+      "id": "tel-006",
+      "german": "Guten Tag, mein Name ist …",
+      "english": "Hello, my name is …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "main NAH-me",
+      "examples": [
+        {
+          "german": "Guten Tag, mein Name ist Aylin Kaya.",
+          "english": "Hello, my name is Aylin Kaya."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "anrufer",
+        "melden"
+      ]
+    },
+    {
+      "id": "tel-007",
+      "german": "Ich rufe an wegen …",
+      "english": "I'm calling about …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ROO-fe an VAY-gen",
+      "examples": [
+        {
+          "german": "Ich rufe wegen der Rechnung an.",
+          "english": "I am calling about the invoice."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "anrufer",
+        "anliegen",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-008",
+      "german": "Es geht um …",
+      "english": "It's about …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "es gayt OOM",
+      "examples": [
+        {
+          "german": "Es geht um meinen Termin am Freitag.",
+          "english": "It is about my appointment on Friday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "anrufer",
+        "anliegen"
+      ]
+    },
+    {
+      "id": "tel-009",
+      "german": "Ich habe eine Frage zu …",
+      "english": "I have a question about …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRAH-ge tsoo",
+      "examples": [
+        {
+          "german": "Ich habe eine Frage zu meinem Vertrag.",
+          "english": "I have a question about my contract."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "anrufer",
+        "anliegen",
+        "dative"
+      ]
+    },
+    {
+      "id": "tel-010",
+      "german": "Störe ich gerade?",
+      "english": "Am I interrupting?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTER-re ikh",
+      "examples": [
+        {
+          "german": "Störe ich gerade, oder passt es Ihnen?",
+          "english": "Am I interrupting, or is now a good time?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "anrufer",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "tel-011",
+      "german": "Haben Sie kurz Zeit?",
+      "english": "Do you have a moment?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "koorts TSAIT",
+      "examples": [
+        {
+          "german": "Haben Sie kurz Zeit für mich?",
+          "english": "Do you have a moment for me?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "annehmen",
+        "anrufer",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "tel-012",
+      "german": "Kann ich bitte … sprechen?",
+      "english": "May I speak to … please?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHPRE-khen",
+      "examples": [
+        {
+          "german": "Kann ich bitte Frau Weber sprechen?",
+          "english": "May I speak to Ms Weber, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verlangen",
+        "anrufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-013",
+      "german": "Ich hätte gern Herrn …",
+      "english": "I'd like to speak to Mr …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HET-te gern",
+      "examples": [
+        {
+          "german": "Ich hätte gern Herrn Doganay von der Buchhaltung.",
+          "english": "I would like Mr Doganay from accounts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verlangen",
+        "anrufer",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "tel-014",
+      "german": "Bin ich richtig bei …?",
+      "english": "Have I reached … ?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RIKH-tikh bai",
+      "examples": [
+        {
+          "german": "Bin ich richtig bei der Hausverwaltung?",
+          "english": "Have I reached the property management?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verlangen",
+        "anrufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-015",
+      "german": "Ist das die Nummer von …?",
+      "english": "Is this the number for …?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "NOO-mer fon",
+      "examples": [
+        {
+          "german": "Ist das die Nummer von der Praxis Dr. Lang?",
+          "english": "Is this the number for Dr Lang’s practice?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verlangen",
+        "anrufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-016",
+      "german": "Wer ist da bitte?",
+      "english": "Who is this, please?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vayr ist DA",
+      "examples": [
+        {
+          "german": "Entschuldigung, wer ist da bitte?",
+          "english": "Sorry, who is this please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verlangen",
+        "anrufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-017",
+      "german": "Ich glaube, ich habe mich verwählt.",
+      "english": "I think I have the wrong number.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-VAYLT",
+      "examples": [
+        {
+          "german": "Oh, Entschuldigung — ich glaube, ich habe mich verwählt.",
+          "english": "Oh, sorry — I think I dialled the wrong number."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verlangen",
+        "anrufer",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "tel-018",
+      "german": "Worum geht es denn?",
+      "english": "What is it regarding?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo-ROOM",
+      "examples": [
+        {
+          "german": "Worum geht es denn, wenn ich fragen darf?",
+          "english": "What is it regarding, if I may ask?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verlangen",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-019",
+      "german": "Wie war Ihr Name?",
+      "english": "What was your name again?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee vahr eer NAH-me",
+      "examples": [
+        {
+          "german": "Entschuldigung, wie war Ihr Name noch mal?",
+          "english": "Sorry, what was your name again?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verlangen",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-020",
+      "german": "Da sind Sie falsch verbunden.",
+      "english": "You've got the wrong number.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "falsh fer-BOON-den",
+      "examples": [
+        {
+          "german": "Tut mir leid, da sind Sie falsch verbunden.",
+          "english": "Sorry, you have got the wrong number."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verlangen",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-021",
+      "german": "Einen Moment, ich verbinde.",
+      "english": "One moment, I’ll put you through.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-BIN-de",
+      "examples": [
+        {
+          "german": "Einen Moment bitte, ich verbinde Sie.",
+          "english": "One moment please, I will put you through."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verbinden",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-022",
+      "german": "Bleiben Sie bitte dran.",
+      "english": "Please hold.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "BLAI-ben zee dran",
+      "examples": [
+        {
+          "german": "Bleiben Sie bitte kurz dran.",
+          "english": "Please hold for a moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verbinden",
+        "angerufener",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "tel-023",
+      "german": "Ich stelle Sie durch.",
+      "english": "I'll transfer you.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTE-le zee doorkh",
+      "examples": [
+        {
+          "german": "Ich stelle Sie zur Fachabteilung durch.",
+          "english": "I will transfer you to the specialist department."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verbinden",
+        "angerufener",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-024",
+      "german": "Die Leitung ist besetzt.",
+      "english": "The line is busy.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAI-toong be-ZETST",
+      "examples": [
+        {
+          "german": "Die Leitung ist gerade besetzt — mögen Sie warten?",
+          "english": "The line is busy — would you like to hold?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verbinden",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-025",
+      "german": "Wollen Sie warten?",
+      "english": "Would you like to hold?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAR-ten",
+      "examples": [
+        {
+          "german": "Es dauert noch einen Moment. Wollen Sie warten?",
+          "english": "It will take a moment. Would you like to hold?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verbinden",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-026",
+      "german": "die Durchwahl",
+      "english": "the direct dial extension",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DOORKH-vahl",
+      "examples": [
+        {
+          "german": "Seine Durchwahl ist die minus 214.",
+          "english": "His extension is minus 214."
+        }
+      ],
+      "gender": "die",
+      "plural": "Durchwahlen",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verbinden",
+        "angerufener",
+        "noun"
+      ]
+    },
+    {
+      "id": "tel-027",
+      "german": "die Zentrale",
+      "english": "the switchboard",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsen-TRAH-le",
+      "examples": [
+        {
+          "german": "Rufen Sie die Zentrale an, die verbindet Sie weiter.",
+          "english": "Call the switchboard, they will put you through."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zentralen",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verbinden",
+        "angerufener",
+        "noun"
+      ]
+    },
+    {
+      "id": "tel-028",
+      "german": "Sie ist gerade nicht am Platz.",
+      "english": "She's away from her desk.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "nikht am PLATS",
+      "examples": [
+        {
+          "german": "Frau Weber ist gerade nicht am Platz.",
+          "english": "Ms Weber is away from her desk at the moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "nicht-da",
+        "angerufener",
+        "redemittel",
+        "idiom"
+      ]
+    },
+    {
+      "id": "tel-029",
+      "german": "Er ist in einer Besprechung.",
+      "english": "He's in a meeting.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-SHPRE-khoong",
+      "examples": [
+        {
+          "german": "Herr Klein ist gerade in einer Besprechung.",
+          "english": "Mr Klein is in a meeting right now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "nicht-da",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-030",
+      "german": "Sie ist heute nicht im Haus.",
+      "english": "She's not in today.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "im HAUS",
+      "examples": [
+        {
+          "german": "Sie ist heute leider nicht im Haus.",
+          "english": "Unfortunately she is not in today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "nicht-da",
+        "angerufener",
+        "redemittel",
+        "idiom"
+      ]
+    },
+    {
+      "id": "tel-031",
+      "german": "Er ist im Urlaub bis …",
+      "english": "He's on holiday until …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OOR-laup",
+      "examples": [
+        {
+          "german": "Er ist im Urlaub bis zum 20. Mai.",
+          "english": "He is on holiday until 20 May."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "nicht-da",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-032",
+      "german": "Versuchen Sie es später noch mal.",
+      "english": "Try again later.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-ZOO-khen",
+      "examples": [
+        {
+          "german": "Versuchen Sie es am besten nach 14 Uhr noch mal.",
+          "english": "Best try again after 2 p.m."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "nicht-da",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-033",
+      "german": "erreichbar",
+      "english": "reachable, available",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "er-RAIKH-bahr",
+      "examples": [
+        {
+          "german": "Ab Montag ist sie wieder erreichbar.",
+          "english": "She is available again from Monday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "nicht-da",
+        "angerufener",
+        "adjective"
+      ]
+    },
+    {
+      "id": "tel-034",
+      "german": "Kann ich etwas ausrichten?",
+      "english": "Can I take a message?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-rikh-ten",
+      "examples": [
+        {
+          "german": "Sie ist nicht da — kann ich etwas ausrichten?",
+          "english": "She is not here — can I take a message?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "ausrichten",
+        "angerufener",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-035",
+      "german": "Soll sie Sie zurückrufen?",
+      "english": "Shall she call you back?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo-RUEK-roo-fen",
+      "examples": [
+        {
+          "german": "Soll sie Sie zurückrufen, sobald sie da ist?",
+          "english": "Shall she call you back as soon as she is in?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "ausrichten",
+        "angerufener",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-036",
+      "german": "Unter welcher Nummer?",
+      "english": "On what number?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OON-ter VEL-kher",
+      "examples": [
+        {
+          "german": "Unter welcher Nummer sind Sie erreichbar?",
+          "english": "On what number can you be reached?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "ausrichten",
+        "angerufener",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-037",
+      "german": "Ich notiere es mir.",
+      "english": "I'll make a note.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "no-TEE-re",
+      "examples": [
+        {
+          "german": "Alles klar, ich notiere es mir.",
+          "english": "Right, I will make a note of it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "ausrichten",
+        "angerufener",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "tel-038",
+      "german": "Bitte richten Sie ihr aus, dass …",
+      "english": "Please tell her that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "RIKH-ten zee eer aus",
+      "examples": [
+        {
+          "german": "Bitte richten Sie ihr aus, dass ich angerufen habe.",
+          "english": "Please tell her that I called."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "ausrichten",
+        "anrufer",
+        "verb",
+        "separable",
+        "dative"
+      ]
+    },
+    {
+      "id": "tel-039",
+      "german": "Ich rufe später noch mal an.",
+      "english": "I'll call again later.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHPAY-ter",
+      "examples": [
+        {
+          "german": "Danke, ich rufe später noch mal an.",
+          "english": "Thanks, I will call again later."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "ausrichten",
+        "anrufer",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-040",
+      "german": "Kann er mich zurückrufen?",
+      "english": "Can he call me back?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo-RUEK-roo-fen",
+      "examples": [
+        {
+          "german": "Kann er mich bitte zurückrufen?",
+          "english": "Could he call me back, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "ausrichten",
+        "anrufer",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-041",
+      "german": "der Rückruf",
+      "english": "the call back",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RUEK-roof",
+      "examples": [
+        {
+          "german": "Ich bitte um einen kurzen Rückruf.",
+          "english": "I would appreciate a quick call back."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rückrufe",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "ausrichten",
+        "anrufer",
+        "noun"
+      ]
+    },
+    {
+      "id": "tel-042",
+      "german": "Ich bin ab … erreichbar.",
+      "english": "I'm available from …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-RAIKH-bahr",
+      "examples": [
+        {
+          "german": "Ich bin ab 15 Uhr wieder erreichbar.",
+          "english": "I am available again from 3 p.m."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "ausrichten",
+        "anrufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-043",
+      "german": "Wie bitte?",
+      "english": "Sorry, what?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee BI-te",
+      "examples": [
+        {
+          "german": "Wie bitte? Das habe ich nicht verstanden.",
+          "english": "Sorry? I did not catch that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verstehen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-044",
+      "german": "Könnten Sie das wiederholen?",
+      "english": "Could you repeat that?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee-der-HOH-len",
+      "examples": [
+        {
+          "german": "Könnten Sie das bitte noch einmal wiederholen?",
+          "english": "Could you repeat that once more, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verstehen",
+        "beide",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "tel-045",
+      "german": "Etwas langsamer, bitte.",
+      "english": "A bit slower, please.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LANG-zah-mer",
+      "examples": [
+        {
+          "german": "Könnten Sie etwas langsamer sprechen, bitte?",
+          "english": "Could you speak a bit more slowly, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verstehen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-046",
+      "german": "Ich verstehe Sie sehr schlecht.",
+      "english": "I can barely hear you.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHLEKHT",
+      "examples": [
+        {
+          "german": "Entschuldigung, ich verstehe Sie sehr schlecht.",
+          "english": "Sorry, I can barely hear you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verstehen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-047",
+      "german": "Habe ich das richtig verstanden?",
+      "english": "Have I understood correctly?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "RIKH-tikh",
+      "examples": [
+        {
+          "german": "Habe ich das richtig verstanden, dass der Termin verschoben wurde?",
+          "english": "Have I understood correctly that the appointment was moved?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verstehen",
+        "beide",
+        "nebensatz"
+      ]
+    },
+    {
+      "id": "tel-048",
+      "german": "Ich wiederhole kurz: …",
+      "english": "Let me repeat back: …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee-der-HOH-le",
+      "examples": [
+        {
+          "german": "Ich wiederhole kurz: Dienstag um zehn.",
+          "english": "Let me repeat back: Tuesday at ten."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verstehen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-049",
+      "german": "Ich spreche noch nicht so gut Deutsch.",
+      "english": "My German isn't very good yet.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DOYTSH",
+      "examples": [
+        {
+          "german": "Entschuldigung, ich spreche noch nicht so gut Deutsch.",
+          "english": "Sorry, my German is not very good yet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "verstehen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-050",
+      "german": "Können Sie das buchstabieren?",
+      "english": "Could you spell that?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "bookh-shta-BEE-ren",
+      "examples": [
+        {
+          "german": "Könnten Sie den Namen bitte buchstabieren?",
+          "english": "Could you spell the name, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-051",
+      "german": "Wie schreibt man das?",
+      "english": "How is that spelled?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee SHRAIPT man",
+      "examples": [
+        {
+          "german": "Kaya — wie schreibt man das?",
+          "english": "Kaya — how is that spelled?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-052",
+      "german": "A wie Anton",
+      "english": "A as in Anton",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ah vee AN-ton",
+      "examples": [
+        {
+          "german": "K wie Kaufmann, A wie Anton, Y wie Ypsilon, A wie Anton.",
+          "english": "K as in Kaufmann, A as in Anton, Y as in Ypsilon, A as in Anton."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "buchstabiertafel"
+      ]
+    },
+    {
+      "id": "tel-053",
+      "german": "B wie Berta",
+      "english": "B as in Berta",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "bay vee BER-ta",
+      "examples": [
+        {
+          "german": "B wie Berta, nicht P wie Paula.",
+          "english": "B as in Berta, not P as in Paula."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "buchstabiertafel"
+      ]
+    },
+    {
+      "id": "tel-054",
+      "german": "D wie Dora",
+      "english": "D as in Dora",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "day vee DOH-ra",
+      "examples": [
+        {
+          "german": "D wie Dora, wie in „Deutschland\".",
+          "english": "D as in Dora, as in \"Deutschland\"."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "buchstabiertafel"
+      ]
+    },
+    {
+      "id": "tel-055",
+      "german": "F wie Friedrich",
+      "english": "F as in Friedrich",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ef vee FREET-rikh",
+      "examples": [
+        {
+          "german": "F wie Friedrich, nicht S wie Samuel.",
+          "english": "F as in Friedrich, not S as in Samuel."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "buchstabiertafel"
+      ]
+    },
+    {
+      "id": "tel-056",
+      "german": "M wie Martha",
+      "english": "M as in Martha",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "em vee MAR-ta",
+      "examples": [
+        {
+          "german": "M wie Martha, N wie Nordpol.",
+          "english": "M as in Martha, N as in Nordpol."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "buchstabiertafel"
+      ]
+    },
+    {
+      "id": "tel-057",
+      "german": "N wie Nordpol",
+      "english": "N as in Nordpol",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "en vee NORT-pohl",
+      "examples": [
+        {
+          "german": "N wie Nordpol — das verwechselt man leicht mit M.",
+          "english": "N as in Nordpol — easily confused with M."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "buchstabiertafel"
+      ]
+    },
+    {
+      "id": "tel-058",
+      "german": "T wie Theodor",
+      "english": "T as in Theodor",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tay vee TAY-o-dor",
+      "examples": [
+        {
+          "german": "T wie Theodor, D wie Dora.",
+          "english": "T as in Theodor, D as in Dora."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "buchstabiertafel"
+      ]
+    },
+    {
+      "id": "tel-059",
+      "german": "Z wie Zacharias",
+      "english": "Z as in Zacharias",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tset vee tsa-kha-REE-as",
+      "examples": [
+        {
+          "german": "Z wie Zacharias — auf Deutsch gesprochen „tset\".",
+          "english": "Z as in Zacharias — pronounced \"tset\" in German."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "buchstabiertafel"
+      ]
+    },
+    {
+      "id": "tel-060",
+      "german": "doppeltes L",
+      "english": "double L",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DO-pel-tes EL",
+      "examples": [
+        {
+          "german": "Müller — mit doppeltem L.",
+          "english": "Müller — with a double L."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "schreibweise"
+      ]
+    },
+    {
+      "id": "tel-061",
+      "german": "mit ck",
+      "english": "with c-k",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "mit tsay-KAH",
+      "examples": [
+        {
+          "german": "Beck mit ck, nicht mit k.",
+          "english": "Beck with ck, not with k."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "schreibweise"
+      ]
+    },
+    {
+      "id": "tel-062",
+      "german": "scharfes S (ß)",
+      "english": "sharp S (ß)",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHAR-fes ES",
+      "examples": [
+        {
+          "german": "Straße — mit scharfem S, nicht mit Doppel-s.",
+          "english": "Straße — with ß, not double s."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "schreibweise"
+      ]
+    },
+    {
+      "id": "tel-063",
+      "german": "mit Umlaut",
+      "english": "with an umlaut",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OOM-laut",
+      "examples": [
+        {
+          "german": "Müller mit ü — also U mit Umlaut.",
+          "english": "Müller with ü — that is, u with an umlaut."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "schreibweise"
+      ]
+    },
+    {
+      "id": "tel-064",
+      "german": "großgeschrieben",
+      "english": "capitalised",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "GROHS-ge-shree-ben",
+      "examples": [
+        {
+          "german": "Alles kleingeschrieben oder großgeschrieben?",
+          "english": "All lower case or capitalised?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "schreibweise"
+      ]
+    },
+    {
+      "id": "tel-065",
+      "german": "getrennt geschrieben",
+      "english": "written as two words",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-TRENT",
+      "examples": [
+        {
+          "german": "Wird das zusammen oder getrennt geschrieben?",
+          "english": "Is that written as one word or two?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "schreibweise"
+      ]
+    },
+    {
+      "id": "tel-066",
+      "german": "der Bindestrich",
+      "english": "the hyphen",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BIN-de-shtrikh",
+      "examples": [
+        {
+          "german": "Meier-Schulz, mit Bindestrich.",
+          "english": "Meier-Schulz, with a hyphen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bindestriche",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "buchstabieren",
+        "beide",
+        "noun",
+        "schreibweise"
+      ]
+    },
+    {
+      "id": "tel-067",
+      "german": "die Vorwahl",
+      "english": "the dialling code",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-vahl",
+      "examples": [
+        {
+          "german": "Die Vorwahl von München ist 089.",
+          "english": "The dialling code for Munich is 089."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vorwahlen",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "daten",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "tel-068",
+      "german": "die Rufnummer",
+      "english": "the phone number",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ROOF-noo-mer",
+      "examples": [
+        {
+          "german": "Geben Sie mir bitte Ihre Rufnummer.",
+          "english": "Please give me your phone number."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rufnummern",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "daten",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "tel-069",
+      "german": "das Kennzeichen",
+      "english": "the reference number",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KEN-tsai-khen",
+      "examples": [
+        {
+          "german": "Haben Sie das Kennzeichen zur Hand?",
+          "english": "Do you have the reference number to hand?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Kennzeichen",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "daten",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "tel-070",
+      "german": "at (@)",
+      "english": "at (@)",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ET",
+      "examples": [
+        {
+          "german": "aylin.kaya at gmail punkt com",
+          "english": "aylin.kaya at gmail dot com"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "daten",
+        "beide",
+        "email"
+      ]
+    },
+    {
+      "id": "tel-071",
+      "german": "Punkt",
+      "english": "dot",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "POONKT",
+      "examples": [
+        {
+          "german": "gmail Punkt com — „Punkt\" ist der Punkt in der Adresse.",
+          "english": "gmail dot com."
+        }
+      ],
+      "gender": "der",
+      "plural": "Punkte",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "daten",
+        "beide",
+        "email"
+      ]
+    },
+    {
+      "id": "tel-072",
+      "german": "der Unterstrich",
+      "english": "the underscore",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-ter-shtrikh",
+      "examples": [
+        {
+          "german": "a_kaya — mit Unterstrich zwischen a und kaya.",
+          "english": "a_kaya — with an underscore between a and kaya."
+        }
+      ],
+      "gender": "der",
+      "plural": "Unterstriche",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "daten",
+        "beide",
+        "noun",
+        "email"
+      ]
+    },
+    {
+      "id": "tel-073",
+      "german": "alles klein",
+      "english": "all lower case",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "A-les KLAIN",
+      "examples": [
+        {
+          "german": "Die Adresse ist alles klein geschrieben.",
+          "english": "The address is all in lower case."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "daten",
+        "beide",
+        "email"
+      ]
+    },
+    {
+      "id": "tel-074",
+      "german": "Ich gebe Ihnen die Nummer durch.",
+      "english": "I'll give you the number.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DOORKH-gay-ben",
+      "examples": [
+        {
+          "german": "Ich gebe Ihnen die Nummer kurz durch.",
+          "english": "I will give you the number now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "daten",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-075",
+      "german": "Die Verbindung ist schlecht.",
+      "english": "The connection is bad.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-BIN-doong",
+      "examples": [
+        {
+          "german": "Die Verbindung ist gerade sehr schlecht.",
+          "english": "The connection is very bad right now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "technik",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-076",
+      "german": "Ich höre Sie nicht.",
+      "english": "I can't hear you.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HER-re zee nikht",
+      "examples": [
+        {
+          "german": "Hallo? Ich höre Sie leider nicht.",
+          "english": "Hello? I am afraid I cannot hear you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "technik",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-077",
+      "german": "Sie brechen ab.",
+      "english": "You're breaking up.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BRE-khen ap",
+      "examples": [
+        {
+          "german": "Sie brechen immer wieder ab.",
+          "english": "You keep breaking up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "technik",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-078",
+      "german": "der Empfang",
+      "english": "the reception (signal)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "emp-FANG",
+      "examples": [
+        {
+          "german": "Ich habe hier kaum Empfang.",
+          "english": "I have hardly any signal here."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "technik",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "tel-079",
+      "german": "Ich rufe Sie gleich zurück.",
+      "english": "I'll call you right back.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "glaikh tsoo-RUEK",
+      "examples": [
+        {
+          "german": "Ich rufe Sie in fünf Minuten zurück.",
+          "english": "I will call you back in five minutes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "technik",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-080",
+      "german": "auflegen",
+      "english": "to hang up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AUF-lay-gen",
+      "examples": [
+        {
+          "german": "Bitte legen Sie noch nicht auf.",
+          "english": "Please do not hang up yet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "technik",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "legt auf",
+        "preterite": "legte auf",
+        "perfect": "hat aufgelegt"
+      }
+    },
+    {
+      "id": "tel-081",
+      "german": "das Gespräch ist unterbrochen",
+      "english": "the call was cut off",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "oon-ter-BRO-khen",
+      "examples": [
+        {
+          "german": "Entschuldigung, das Gespräch war unterbrochen.",
+          "english": "Sorry, the call was cut off."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "technik",
+        "beide",
+        "passiv"
+      ]
+    },
+    {
+      "id": "tel-082",
+      "german": "die Mailbox",
+      "english": "the voicemail",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAYL-boks",
+      "examples": [
+        {
+          "german": "Er geht nicht ran — ich spreche auf die Mailbox.",
+          "english": "He is not picking up — I will leave a voicemail."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mailboxen",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "mailbox",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "tel-083",
+      "german": "auf die Mailbox sprechen",
+      "english": "to leave a voicemail",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHPRE-khen",
+      "examples": [
+        {
+          "german": "Ich habe Ihnen auf die Mailbox gesprochen.",
+          "english": "I left you a voicemail."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "mailbox",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-084",
+      "german": "Sie haben die Mailbox von … erreicht.",
+      "english": "You have reached the voicemail of …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-RAIKHT",
+      "examples": [
+        {
+          "german": "Sie haben die Mailbox von Aylin Kaya erreicht.",
+          "english": "You have reached the voicemail of Aylin Kaya."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "mailbox",
+        "beide",
+        "ansage"
+      ]
+    },
+    {
+      "id": "tel-085",
+      "german": "nach dem Signalton",
+      "english": "after the tone",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zig-NAHL-tohn",
+      "examples": [
+        {
+          "german": "Bitte hinterlassen Sie eine Nachricht nach dem Signalton.",
+          "english": "Please leave a message after the tone."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "mailbox",
+        "beide",
+        "ansage"
+      ]
+    },
+    {
+      "id": "tel-086",
+      "german": "hinterlassen",
+      "english": "to leave (a message)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "hin-ter-LA-sen",
+      "examples": [
+        {
+          "german": "Ich hinterlasse Ihnen meine Nummer.",
+          "english": "I am leaving you my number."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "mailbox",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "hinterlässt",
+        "preterite": "hinterließ",
+        "perfect": "hat hinterlassen"
+      }
+    },
+    {
+      "id": "tel-087",
+      "german": "rangehen",
+      "english": "to pick up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "RAN-gay-en",
+      "examples": [
+        {
+          "german": "Niemand geht ran.",
+          "english": "Nobody is picking up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "mailbox",
+        "beide",
+        "verb",
+        "separable",
+        "umgangssprache"
+      ],
+      "forms": {
+        "present": "geht ran",
+        "preterite": "ging ran",
+        "perfect": "ist rangegangen"
+      }
+    },
+    {
+      "id": "tel-088",
+      "german": "Ich möchte einen Termin vereinbaren.",
+      "english": "I'd like to make an appointment.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-AIN-bah-ren",
+      "examples": [
+        {
+          "german": "Guten Tag, ich möchte einen Termin vereinbaren.",
+          "english": "Hello, I would like to make an appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "termin",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-089",
+      "german": "Wann hätten Sie Zeit?",
+      "english": "When would you be free?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HET-ten zee tsait",
+      "examples": [
+        {
+          "german": "Wann hätten Sie denn Zeit?",
+          "english": "When would you be free?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "termin",
+        "beide",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "tel-090",
+      "german": "Passt Ihnen Dienstag?",
+      "english": "Does Tuesday suit you?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "past EE-nen",
+      "examples": [
+        {
+          "german": "Passt Ihnen Dienstag um zehn?",
+          "english": "Does Tuesday at ten suit you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "termin",
+        "beide",
+        "dative"
+      ]
+    },
+    {
+      "id": "tel-091",
+      "german": "Da kann ich leider nicht.",
+      "english": "I'm afraid I can't then.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAI-der nikht",
+      "examples": [
+        {
+          "german": "Dienstag? Da kann ich leider nicht.",
+          "english": "Tuesday? I am afraid I cannot then."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "termin",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-092",
+      "german": "Geht es auch früher?",
+      "english": "Could it be earlier?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRUE-er",
+      "examples": [
+        {
+          "german": "Geht es auch etwas früher am Tag?",
+          "english": "Could it be a bit earlier in the day?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "termin",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-093",
+      "german": "Ich trage Sie ein.",
+      "english": "I'll put you down.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-trah-gen",
+      "examples": [
+        {
+          "german": "Gut, ich trage Sie für Donnerstag ein.",
+          "english": "Right, I will put you down for Thursday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "termin",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-094",
+      "german": "Ich muss den Termin absagen.",
+      "english": "I have to cancel the appointment.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-zah-gen",
+      "examples": [
+        {
+          "german": "Leider muss ich den Termin absagen.",
+          "english": "Unfortunately I have to cancel the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "termin",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "tel-095",
+      "german": "Ich möchte den Termin verschieben.",
+      "english": "I'd like to move the appointment.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-SHEE-ben",
+      "examples": [
+        {
+          "german": "Ich möchte den Termin gern verschieben.",
+          "english": "I would like to move the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "termin",
+        "beide",
+        "verb"
+      ]
+    },
+    {
+      "id": "tel-096",
+      "german": "Auf Wiederhören!",
+      "english": "Goodbye! (on the phone)",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf VEE-der-her-ren",
+      "examples": [
+        {
+          "german": "Vielen Dank, auf Wiederhören!",
+          "english": "Thank you very much, goodbye!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "beenden",
+        "beide",
+        "redemittel",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "tel-097",
+      "german": "Vielen Dank für Ihren Anruf.",
+      "english": "Thank you for your call.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-roof",
+      "examples": [
+        {
+          "german": "Vielen Dank für Ihren Anruf, Herr Kaya.",
+          "english": "Thank you for your call, Mr Kaya."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "beenden",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-098",
+      "german": "Das war’s von meiner Seite.",
+      "english": "That's everything from my side.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "MAI-ner ZAI-te",
+      "examples": [
+        {
+          "german": "Gut, das war’s von meiner Seite.",
+          "english": "Right, that is everything from my side."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "beenden",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-099",
+      "german": "Schönen Tag noch!",
+      "english": "Have a nice day!",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHER-nen TAHK",
+      "examples": [
+        {
+          "german": "Danke, Ihnen auch — schönen Tag noch!",
+          "english": "Thanks, you too — have a nice day!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "beenden",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-100",
+      "german": "Sie hören von mir.",
+      "english": "You'll hear from me.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HER-ren fon meer",
+      "examples": [
+        {
+          "german": "Ich kümmere mich darum, Sie hören von mir.",
+          "english": "I will see to it, you will hear from me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "beenden",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "tel-101",
+      "german": "Melden Sie sich gern jederzeit.",
+      "english": "Do get in touch any time.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "YAY-der-tsait",
+      "examples": [
+        {
+          "german": "Bei Fragen melden Sie sich gern jederzeit.",
+          "english": "If you have questions, do get in touch any time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "am-telefon",
+        "beenden",
+        "beide",
+        "reflexive"
+      ]
+    }
+  ]
+}

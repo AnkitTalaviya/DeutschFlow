@@ -226,6 +226,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./gcse_tv_film_music.json'),
   },
   {
+    file: "topic_am_telefon.json",
+    theme: "Am Telefon — Calls in German",
+    levels: ["A1","A2","B1","B2"],
+    count: 101,
+    load: () => import('./topic_am_telefon.json'),
+  },
+  {
     file: "topic_environment_society.json",
     theme: "Environment, Culture & Social Issues",
     levels: ["A2","B1"],
