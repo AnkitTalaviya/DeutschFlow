@@ -884,6 +884,90 @@ Was folgt daraus für die Praxis? Nicht, dass man das Prognostizieren einstellen
       },
     ],
   },
+
+  // ── B1 · Konsum ────────────────────────────────────────────────────────────
+  //
+  // Four short notices rather than one long text. That is its own reading
+  // skill: you are not following an argument, you are deciding which of several
+  // similar-sounding items answers the question — and the distractors here are
+  // all true statements about the *wrong* notice.
+  {
+    id: 'lesen-b1-02',
+    skill: 'lesen',
+    level: 'B1',
+    title: 'Vier Meldungen zum Thema Konsum',
+    instruction: 'Lesen Sie die vier Meldungen und lösen Sie die Aufgaben 1–5.',
+    minutes: 12,
+    focus: 'Mehrere kurze Texte nebeneinander auswerten: die Meldung finden, die wirklich gemeint ist, statt die, die ähnlich klingt.',
+    // One line per paragraph, like the other tasks here: the reader renders with
+    // pre-wrap, so hard wraps would break both the phone layout and the
+    // evidence highlighting, which matches on plain substrings.
+    text: `A — Alt wird wieder neu
+Im Stadtteilzentrum Nordend öffnet einmal im Monat die Reparaturwerkstatt. Handwerklich versierte Nachbarinnen und Nachbarn bringen dort defekte Toaster, Lampen und Fahrräder wieder zum Laufen. Alle helfen ehrenamtlich; Werkzeug und Material stehen bereit. Wer nichts zu reparieren hat, kommt trotzdem — für Kaffee und Gespräche. Nächste Termine: 12. und 26. Oktober, 15–18 Uhr.
+
+B — Zu schade für die Tonne
+Die App Restfein verbindet Betriebe, bei denen abends Ware übrig bleibt, mit Kundinnen und Kunden in der Nähe. Bäckereien, Kantinen und kleine Läden stellen kurz vor Ladenschluss ein, was noch da ist; abgeholt wird meist zum halben Preis. Was genau in der Tüte landet, erfährt man erst beim Abholen — das gehört zum Konzept.
+
+C — Wer teilt sich ein Auto?
+Eine Befragung unter 2.400 Personen zeigt, wer Carsharing wirklich nutzt. Am höchsten ist der Anteil bei den 18- bis 29-Jährigen. Deutlich seltener greifen Haushalte mit mehreren Personen darauf zurück: Wer Kinder hat, entscheidet sich in der Regel doch für einen eigenen Wagen. Das Einkommen spielt dagegen eine kleinere Rolle als erwartet.
+
+D — Erst denken, dann entrümpeln
+Der Ratgeber „Weniger tut gut" nimmt sich auf knapp 120 Seiten vor, was die meisten Aufräumbücher auslassen: nicht den Kleiderschrank, sondern die Gewohnheiten dahinter. Warum kaufen wir Dinge, die wir schon besitzen? Die Antworten sind unbequem, aber der Ton bleibt freundlich.`,
+    questions: [
+      {
+        number: 1,
+        question: 'In welcher Meldung geht es darum, Dinge wieder brauchbar zu machen?',
+        options: ['A', 'B', 'D'],
+        correctIndex: 0,
+        explanation: 'B rettet Lebensmittel, D räumt auf. Nur in A werden kaputte Gegenstände tatsächlich repariert.',
+        evidence: 'bringen dort defekte Toaster, Lampen und Fahrräder wieder zum Laufen',
+      },
+      {
+        number: 2,
+        question: 'Was ist bei der App in Meldung B ungewöhnlich?',
+        options: [
+          'Man zahlt den vollen Preis.',
+          'Man weiß vorher nicht, was man bekommt.',
+          'Man muss die Ware liefern lassen.',
+        ],
+        correctIndex: 1,
+        explanation: 'Der halbe Preis und das Abholen sind beide genannt — aber als normale Merkmale. Das Ungewöhnliche ist die Überraschung, und der Text sagt ausdrücklich, dass sie zum Konzept gehört.',
+        evidence: 'erfährt man erst beim Abholen — das gehört zum Konzept',
+      },
+      {
+        number: 3,
+        question: 'Was sagt Meldung C über Familien?',
+        options: [
+          'Sie nutzen Carsharing besonders oft.',
+          'Sie kaufen meistens doch ein eigenes Auto.',
+          'Sie wurden nicht befragt.',
+        ],
+        correctIndex: 1,
+        explanation: 'Die 18- bis 29-Jährigen sind die Gruppe mit dem höchsten Anteil, nicht die Familien. Für Haushalte mit Kindern sagt der Text das Gegenteil.',
+        evidence: 'Wer Kinder hat, entscheidet sich in der Regel doch für einen eigenen Wagen',
+      },
+      {
+        number: 4,
+        question: 'Wodurch unterscheidet sich das Buch in Meldung D von anderen Aufräumbüchern?',
+        options: [
+          'Es ist deutlich kürzer.',
+          'Es beschäftigt sich mit dem Verhalten, nicht mit dem Schrank.',
+          'Es ist strenger im Ton.',
+        ],
+        correctIndex: 1,
+        explanation: 'Die Seitenzahl wird genannt, aber nicht als Unterschied; und der Ton bleibt laut Text ausdrücklich freundlich. Der Unterschied liegt im Gegenstand: die Gewohnheiten.',
+        evidence: 'nicht den Kleiderschrank, sondern die Gewohnheiten dahinter',
+      },
+      {
+        number: 5,
+        question: 'Welche zwei Meldungen kommen ohne Bezahlung aus?',
+        options: ['A und D', 'nur A', 'B und C'],
+        correctIndex: 1,
+        explanation: 'In A helfen alle ehrenamtlich und das Material steht bereit. D ist ein Buch, das man kauft; in B zahlt man den halben Preis. Also nur A.',
+        evidence: 'Alle helfen ehrenamtlich; Werkzeug und Material stehen bereit',
+      },
+    ],
+  },
 ];
 
 export const READING_BY_LEVEL = READING_TASKS.reduce<Record<string, ReadingTask[]>>((acc, task) => {

@@ -17,9 +17,9 @@ written fresh.
 |---|---|---|
 | 1 | Read both source PDFs, audit against the existing deck, write this doc | ✅ done |
 | 2 | Flashcards — new blocks appended to `chapter_5_buy.json` | ✅ done — **288 → 434** (+146), blocks A–M all built |
+| 4 | Zertifikatstraining — cloze + reading + production on this theme | ✅ done — 3 tasks, tests 61 → 67 |
 | 3 | Übungen — grammar practice for the chapter's two focuses | ⬜ todo |
-| 4 | Zertifikatstraining — cloze + reading + production on this theme | ⬜ todo |
-| 5 | Validate (tsc, vitest, build) and commit | ⬜ todo |
+| 5 | Validate (tsc, vitest, build) and commit | ✅ per part |
 
 Update this table as parts land. Each part is committed separately.
 

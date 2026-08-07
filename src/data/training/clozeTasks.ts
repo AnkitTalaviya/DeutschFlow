@@ -371,6 +371,74 @@ Das {{9}} nicht, dass Erinnerung wertlos wäre. Sie ist nur etwas anderes,
         explanation: 'Nach „etwas anderes“ steht „als“, weil ein Unterschied ausgedrückt wird.' },
     ],
   },
+
+  // ── B1 · Konsum & Teilen ───────────────────────────────────────────────────
+  //
+  // A second B1 task, themed on the sharing/consumption chapter so the two
+  // grammar focuses of that chapter — the passive and the temporal
+  // prepositions — get probed in one continuous text rather than in isolation.
+  {
+    id: 'cloze-b1-02',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Der Umsonstschrank im Hof',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'Passiv und temporale Präpositionen im Zusammenhang: Wer etwas tut, bleibt oft ungenannt — wichtig ist, was gemacht wird und wann.',
+    text: `Liebe Nachbarinnen und Nachbarn,
+
+{{1}} zwei Jahren steht bei uns im Hof ein Umsonstschrank. Die Idee dazu {{2}}
+damals bei einem Hoffest entwickelt. Wer etwas nicht mehr braucht, stellt es
+hinein; wer etwas gebrauchen kann, nimmt es mit. Bezahlt {{3}} nichts.
+
+Der Schrank {{4}} von allen Bewohnerinnen und Bewohnern genutzt, und das
+funktioniert erstaunlich gut. {{5}} den ersten Wochen hatten wir Sorge, dass
+Müll darin landet — passiert ist das fast nie.
+
+Ein paar Regeln haben sich bewährt. Kaputte Elektrogeräte {{6}} nicht abgelegt
+werden, dafür gibt es das Repair-Café. Lebensmittel bitte nur, wenn sie
+{{7}} einer Woche haltbar sind. Und alles, was {{8}} vier Wochen niemand
+mitgenommen hat, wird von uns aussortiert.
+
+{{9}} Samstag räumen wir den Schrank gemeinsam auf. Wir treffen uns gegen elf.
+Wer mitmachen möchte, ist herzlich eingeladen — {{10}} des Aufräumens gibt es
+Kaffee und Kuchen.
+
+Viele Grüße
+Eure Hofgemeinschaft`,
+    gaps: [
+      { number: 1, options: ['Seit', 'Vor', 'Ab'], correctIndex: 0,
+        tests: 'Temporalpräposition: Zeitraum bis jetzt', topicId: 'a2-dative-prepositions',
+        explanation: '„seit" beschreibt einen Zeitraum, der in der Vergangenheit beginnt und bis jetzt dauert. „vor zwei Jahren" wäre ein einzelner Punkt in der Vergangenheit, aber der Schrank steht ja immer noch da.' },
+      { number: 2, options: ['wird', 'wurde', 'ist'], correctIndex: 1,
+        tests: 'Passiv Präteritum', topicId: 'b1-passive-present-praeteritum',
+        explanation: '„damals" verlangt die Vergangenheit: werden im Präteritum + Partizip II — die Idee wurde entwickelt.' },
+      { number: 3, options: ['man', 'wird', 'sich'], correctIndex: 1,
+        tests: 'Passiv ohne Handelnden', topicId: 'b1-man-vs-passive',
+        explanation: 'Hier ist unwichtig, wer nicht bezahlt — wichtig ist der Vorgang. „Bezahlt wird nichts." Mit „man" müsste der Satz anders gebaut werden: „Man bezahlt nichts."' },
+      { number: 4, options: ['ist', 'wird', 'hat'], correctIndex: 1,
+        tests: 'Passiv Präsens', topicId: 'b1-passive-present-praeteritum',
+        explanation: 'Gegenwart, also werden im Präsens + Partizip II: Der Schrank wird genutzt. Das „von" danach nennt die handelnden Personen.' },
+      { number: 5, options: ['In', 'Für', 'Während'], correctIndex: 0,
+        tests: 'Temporalpräposition mit Dativ', topicId: 'a2-dative-prepositions',
+        explanation: '„in den ersten Wochen" — ein Zeitraum, in dem etwas geschieht. „für" würde eine geplante Dauer angeben, „während" verlangt den Genitiv.' },
+      { number: 6, options: ['dürfen', 'sollen', 'müssen'], correctIndex: 0,
+        tests: 'Passiv mit Modalverb: Verbot', topicId: 'b1-passive-with-modals',
+        explanation: 'Es geht um eine Regel, die etwas verbietet: dürfen nicht abgelegt werden. „müssen nicht" hieße, dass es erlaubt, aber nicht nötig ist — das Gegenteil.' },
+      { number: 7, options: ['innerhalb', 'außerhalb', 'während'], correctIndex: 0,
+        tests: 'Temporalpräposition mit Genitiv', topicId: 'b1-genitive-intro-articles',
+        explanation: '„innerhalb einer Woche" heißt: in dem Zeitraum von höchstens einer Woche. Alle drei verlangen den Genitiv, aber nur „innerhalb" passt zur Haltbarkeit.' },
+      { number: 8, options: ['seit', 'nach', 'in'], correctIndex: 1,
+        tests: 'Temporalpräposition: Zeitpunkt danach', topicId: 'a2-dative-prepositions',
+        explanation: '„nach vier Wochen" — der Zeitpunkt, ab dem aussortiert wird. „seit" würde einen noch andauernden Zeitraum bezeichnen.' },
+      { number: 9, options: ['Am', 'Im', 'Um'], correctIndex: 0,
+        tests: 'Temporalpräposition bei Wochentagen', topicId: 'a2-daily-life-prepositional-phrases',
+        explanation: 'Bei Wochentagen steht „am": am Samstag. „im" nimmt man für Monate und Jahreszeiten, „um" für Uhrzeiten.' },
+      { number: 10, options: ['Während', 'Innerhalb', 'Außerhalb'], correctIndex: 0,
+        tests: 'Temporalpräposition mit Genitiv: Gleichzeitigkeit', topicId: 'b1-nachdem-bevor-waehrend-seitdem',
+        explanation: '„während des Aufräumens" — beides passiert gleichzeitig. „innerhalb" wäre eine Frist, „außerhalb" schlösse die Zeit gerade aus.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {

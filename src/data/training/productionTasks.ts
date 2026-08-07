@@ -412,6 +412,49 @@ export const PRODUCTION_TASKS: ProductionTask[] = [
     ],
     focus: 'Auf C2 wird nicht geprüft, ob Sie Deutsch können, sondern ob Sie damit etwas ausrichten. Rhetorische Kontrolle schlägt Vokabelbreite.',
   },
+
+  // ── B1 · Schreiben ─────────────────────────────────────────────────────────
+  //
+  // The written complaint is a distinct genre from the spoken one, and the
+  // difference is not vocabulary but temperature: a letter that vents loses.
+  // The checklist is therefore mostly about tone, and the mustCover list is the
+  // five-part structure these letters are marked against.
+  {
+    id: 'schreiben-b1-02',
+    skill: 'schreiben',
+    level: 'B1',
+    title: 'Eine Reklamation schreiben',
+    instruction: 'Schreiben Sie 100–120 Wörter. Achten Sie auf einen sachlichen Ton.',
+    minutes: 30,
+    prompt: 'Sie haben online einen Heimtrainer bestellt (Bestellnummer 372-55893-71). Nach zwei Tagen lässt sich die Trainingsstufe nicht mehr einstellen; Aus- und Einschalten hilft nicht. Schreiben Sie an den Kundenservice.',
+    mustCover: [
+      'Eine Betreffzeile: worum geht es, mit Bestell- oder Rechnungsnummer',
+      'Die Anrede',
+      'Die Beschreibung des Problems — was genau, seit wann, was Sie schon versucht haben',
+      'Ihre Erwartung: was soll passieren',
+      'Der Gruß',
+    ],
+    usefulPhrases: [
+      'Betreff: Reklamation Heimtrainer, Bestellnummer 372-55893-71',
+      'Sehr geehrte Damen und Herren,',
+      'am … habe ich bei Ihnen … bestellt.',
+      'Leider musste ich feststellen, dass …',
+      'Es ist nicht möglich, die Trainingsstufen einzustellen.',
+      'Auch mehrfaches Ein- und Ausschalten hat nicht geholfen.',
+      'Ich bitte um Rückerstattung des Betrags in Höhe von … Euro oder um Umtausch der Ware.',
+      'Über eine Antwort bis zum … würde ich mich freuen.',
+      'Mit freundlichen Grüßen',
+    ],
+    checklist: [
+      'Steht die Bestellnummer im Betreff oder im ersten Satz?',
+      'Habe ich das Problem beschrieben, ohne die Firma zu beschimpfen?',
+      'Steht klar da, was ich möchte — Rückerstattung, Umtausch oder Reparatur?',
+      'Habe ich geschrieben, was ich selbst schon versucht habe?',
+      'Übertreibe ich irgendwo („Schrott", „überhaupt nichts bringt")?',
+      'Ist die Anrede formell und der Gruß vollständig?',
+    ],
+    focus: 'Sachlich bleiben ist hier keine Höflichkeitsfrage, sondern Taktik: eine Mail mit Bestellnummer, Datum und einer klaren Forderung wird bearbeitet, eine wütende wird weitergereicht.',
+  },
 ];
 
 export const PRODUCTION_BY_LEVEL = PRODUCTION_TASKS.reduce<Record<string, ProductionTask[]>>((acc, task) => {
