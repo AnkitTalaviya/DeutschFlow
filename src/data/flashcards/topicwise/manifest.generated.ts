@@ -282,6 +282,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_local_area.json'),
   },
   {
+    file: "topic_precision_synonyms.json",
+    theme: "Say It Better — Beyond machen & gut",
+    levels: ["A2","B1","B2","C1"],
+    count: 82,
+    load: () => import('./topic_precision_synonyms.json'),
+  },
+  {
     file: "topic_restaurant_service.json",
     theme: "Restaurant — Booking to Bill",
     levels: ["A1","A2","B1","B2","C1"],

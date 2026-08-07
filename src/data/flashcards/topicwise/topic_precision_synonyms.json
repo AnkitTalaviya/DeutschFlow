@@ -1,0 +1,1950 @@
+{
+  "topicId": "precision-synonyms",
+  "topicTitle": "Say It Better — Beyond machen & gut",
+  "theme": "Say It Better — Beyond machen & gut",
+  "level": "B2",
+  "category": "topics",
+  "icon": "🎯",
+  "description": "The deck for the moment your German is understood but still sounds like a learner’s. German is strict about which verb goes with which noun — eine Entscheidung *treffen*, einen Fehler *begehen*, einen Vortrag *halten*, Maßnahmen *ergreifen* — and „machen\" fits almost none of them. Blocks replace the five verbs and adjectives that get overused (machen, sagen, gehen, gut/sehr/viel, bekommen/sehen/denken), plus a definition block where each card answers a German definition rather than an English word. A2–C1.",
+  "usageNotes": [
+    "Six blocks: statt-machen, statt-sagen, statt-gehen, statt-gut, statt-bekommen, definition.",
+    "„machen\" is the big one. It is not wrong so much as empty: German has a specific verb for most of these nouns, and using it is the single clearest step from correct German to natural German. Every card in that block shows the swap in the example.",
+    "The Definition block is the matching exercise in card form. The example is the German definition the word answers to — „untersuchen = etwas genau beobachten und analysieren\". Study it in reverse and you are doing the exercise: read the definition, produce the word.",
+    "Definitions are given in German on purpose. If you can only reach a word through English, you cannot reach it in a conversation.",
+    "Pairs with the practice items in b2-meaning-differences, c1-meaning-differences and c1-verb-noun-collocations, which drill the same swaps."
+  ],
+  "flashcards": [
+    {
+      "id": "say-001",
+      "german": "eine Entscheidung treffen",
+      "english": "to make a decision",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ent-SHAI-doong TRE-fen",
+      "examples": [
+        {
+          "german": "Wir müssen eine Entscheidung treffen. (nicht: eine Entscheidung machen)",
+          "english": "We have to make a decision."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-002",
+      "german": "einen Fehler begehen",
+      "english": "to make a mistake",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FAY-ler be-GAY-en",
+      "examples": [
+        {
+          "german": "Dabei habe ich einen schweren Fehler begangen. (statt: gemacht)",
+          "english": "I made a serious mistake there."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-003",
+      "german": "einen Vortrag halten",
+      "english": "to give a talk",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FOR-trahk HAL-ten",
+      "examples": [
+        {
+          "german": "Sie hält morgen einen Vortrag über Ernährung. (nicht: macht)",
+          "english": "She is giving a talk on nutrition tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-004",
+      "german": "eine Frage stellen",
+      "english": "to ask a question",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRAH-ge SHTE-len",
+      "examples": [
+        {
+          "german": "Darf ich eine Frage stellen? (nicht: eine Frage machen)",
+          "english": "May I ask a question?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-005",
+      "german": "einen Antrag stellen",
+      "english": "to submit an application",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-trahk SHTE-len",
+      "examples": [
+        {
+          "german": "Ich habe den Antrag im März gestellt. (nicht: gemacht)",
+          "english": "I submitted the application in March."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "say-006",
+      "german": "eine Prüfung ablegen",
+      "english": "to sit an exam",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "PRUE-foong AP-lay-gen",
+      "examples": [
+        {
+          "german": "Nächste Woche lege ich die Prüfung ab. (gehobener als: mache)",
+          "english": "Next week I sit the exam."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-007",
+      "german": "eine Untersuchung durchführen",
+      "english": "to carry out an examination",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DOORKH-fue-ren",
+      "examples": [
+        {
+          "german": "Die Klinik führt die Untersuchung morgen durch. (nicht: macht)",
+          "english": "The clinic is carrying out the examination tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-008",
+      "german": "einen Beitrag leisten",
+      "english": "to make a contribution",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BAI-trahk LAIS-ten",
+      "examples": [
+        {
+          "german": "Damit leistet jeder einen Beitrag zum Umweltschutz.",
+          "english": "That way everyone makes a contribution to protecting the environment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-009",
+      "german": "Maßnahmen ergreifen",
+      "english": "to take measures",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "MAHS-nah-men er-GRAI-fen",
+      "examples": [
+        {
+          "german": "Die Stadt hat Maßnahmen gegen den Lärm ergriffen. (nicht: gemacht)",
+          "english": "The city has taken measures against the noise."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation",
+        "formell"
+      ]
+    },
+    {
+      "id": "say-010",
+      "german": "Fortschritte erzielen",
+      "english": "to make progress",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FORT-shri-te er-TSEE-len",
+      "examples": [
+        {
+          "german": "In kurzer Zeit hat sie große Fortschritte erzielt.",
+          "english": "She made great progress in a short time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-011",
+      "german": "einen Termin vereinbaren",
+      "english": "to arrange an appointment",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-AIN-bah-ren",
+      "examples": [
+        {
+          "german": "Ich möchte einen Termin vereinbaren. (natürlicher als: machen)",
+          "english": "I would like to arrange an appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-012",
+      "german": "Rücksicht nehmen auf",
+      "english": "to show consideration for",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "RUEK-zikht",
+      "examples": [
+        {
+          "german": "Bitte nehmen Sie Rücksicht auf die Nachbarn.",
+          "english": "Please show consideration for the neighbours."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-013",
+      "german": "Kritik üben an",
+      "english": "to criticise",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kri-TEEK UE-ben",
+      "examples": [
+        {
+          "german": "Der Bericht übt deutliche Kritik an dem Verfahren.",
+          "english": "The report criticises the procedure sharply."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation",
+        "formell"
+      ]
+    },
+    {
+      "id": "say-014",
+      "german": "eine Rolle spielen",
+      "english": "to play a part",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RO-le SHPEE-len",
+      "examples": [
+        {
+          "german": "Der Preis spielt dabei kaum eine Rolle.",
+          "english": "The price hardly plays a part in it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation",
+        "idiom"
+      ]
+    },
+    {
+      "id": "say-015",
+      "german": "etwas in Anspruch nehmen",
+      "english": "to make use of something",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-shprookh",
+      "examples": [
+        {
+          "german": "Sie können unsere Beratung kostenlos in Anspruch nehmen.",
+          "english": "You can make use of our advice free of charge."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation",
+        "formell"
+      ]
+    },
+    {
+      "id": "say-016",
+      "german": "zur Verfügung stellen",
+      "english": "to make available",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-FUE-goong",
+      "examples": [
+        {
+          "german": "Der Verein stellt die Ausrüstung zur Verfügung.",
+          "english": "The club makes the equipment available."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation",
+        "formell"
+      ]
+    },
+    {
+      "id": "say-017",
+      "german": "Hausaufgaben erledigen",
+      "english": "to do homework",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-LAY-di-gen",
+      "examples": [
+        {
+          "german": "Erledige zuerst die Hausaufgaben. („erledigen\" = fertig bearbeiten)",
+          "english": "Do your homework first."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-018",
+      "german": "Essen zubereiten",
+      "english": "to prepare food",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSOO-be-rai-ten",
+      "examples": [
+        {
+          "german": "Das Gericht wird frisch zubereitet. (statt: gemacht)",
+          "english": "The dish is freshly prepared."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-019",
+      "german": "eine Reise unternehmen",
+      "english": "to take a trip",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "oon-ter-NAY-men",
+      "examples": [
+        {
+          "german": "Im Sommer unternehmen wir eine längere Reise.",
+          "english": "In summer we are taking a longer trip."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-020",
+      "german": "Druck ausüben auf",
+      "english": "to put pressure on",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DROOK AUS-ue-ben",
+      "examples": [
+        {
+          "german": "Damit übt man Druck auf die Politik aus.",
+          "english": "That puts pressure on the politicians."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation",
+        "formell"
+      ]
+    },
+    {
+      "id": "say-021",
+      "german": "Aufmerksamkeit schenken",
+      "english": "to pay attention to",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-merk-zahm-kait",
+      "examples": [
+        {
+          "german": "Diesem Punkt sollte man mehr Aufmerksamkeit schenken.",
+          "english": "More attention should be paid to this point."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation",
+        "formell"
+      ]
+    },
+    {
+      "id": "say-022",
+      "german": "ein Foto aufnehmen",
+      "english": "to take a photo",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-nay-men",
+      "examples": [
+        {
+          "german": "Das Foto wurde bei Sonnenaufgang aufgenommen.",
+          "english": "The photo was taken at sunrise."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-machen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-023",
+      "german": "äußern",
+      "english": "to express, to voice",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OY-sern",
+      "examples": [
+        {
+          "german": "Sie äußerte deutliche Kritik. (statt: sagte Kritik)",
+          "english": "She voiced clear criticism."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-sagen",
+        "verb"
+      ],
+      "forms": {
+        "present": "äußert",
+        "preterite": "äußerte",
+        "perfect": "hat geäußert"
+      }
+    },
+    {
+      "id": "say-024",
+      "german": "erwähnen",
+      "english": "to mention",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-VAY-nen",
+      "examples": [
+        {
+          "german": "Er hat den Termin gar nicht erwähnt.",
+          "english": "He did not mention the appointment at all."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-sagen",
+        "verb"
+      ],
+      "forms": {
+        "present": "erwähnt",
+        "preterite": "erwähnte",
+        "perfect": "hat erwähnt"
+      }
+    },
+    {
+      "id": "say-025",
+      "german": "behaupten",
+      "english": "to claim",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-HAUP-ten",
+      "examples": [
+        {
+          "german": "Die Werbung behauptet, das Mittel wirke sofort.",
+          "english": "The advert claims the remedy works immediately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-sagen",
+        "verb"
+      ],
+      "forms": {
+        "present": "behauptet",
+        "preterite": "behauptete",
+        "perfect": "hat behauptet"
+      }
+    },
+    {
+      "id": "say-026",
+      "german": "betonen",
+      "english": "to emphasise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TOH-nen",
+      "examples": [
+        {
+          "german": "Die Ärztin betonte, wie wichtig Bewegung ist.",
+          "english": "The doctor emphasised how important exercise is."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-sagen",
+        "verb"
+      ],
+      "forms": {
+        "present": "betont",
+        "preterite": "betonte",
+        "perfect": "hat betont"
+      }
+    },
+    {
+      "id": "say-027",
+      "german": "mitteilen",
+      "english": "to inform, to notify",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "MIT-tai-len",
+      "examples": [
+        {
+          "german": "Wir teilen Ihnen das Ergebnis schriftlich mit.",
+          "english": "We will notify you of the result in writing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-sagen",
+        "verb",
+        "separable",
+        "formell"
+      ],
+      "forms": {
+        "present": "teilt mit",
+        "preterite": "teilte mit",
+        "perfect": "hat mitgeteilt"
+      }
+    },
+    {
+      "id": "say-028",
+      "german": "ergänzen",
+      "english": "to add (to what was said)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-GEN-tsen",
+      "examples": [
+        {
+          "german": "Dazu möchte ich noch etwas ergänzen.",
+          "english": "I would like to add something to that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-sagen",
+        "verb"
+      ],
+      "forms": {
+        "present": "ergänzt",
+        "preterite": "ergänzte",
+        "perfect": "hat ergänzt"
+      }
+    },
+    {
+      "id": "say-029",
+      "german": "hinzufügen",
+      "english": "to add",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "hin-TSOO-fue-gen",
+      "examples": [
+        {
+          "german": "Sie fügte hinzu, dass es keine Alternative gebe.",
+          "english": "She added that there was no alternative."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-sagen",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "fügt hinzu",
+        "preterite": "fügte hinzu",
+        "perfect": "hat hinzugefügt"
+      }
+    },
+    {
+      "id": "say-030",
+      "german": "feststellen",
+      "english": "to state, to note",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "FEST-shte-len",
+      "examples": [
+        {
+          "german": "Leider musste ich feststellen, dass das Gerät defekt ist.",
+          "english": "Unfortunately I had to note that the device is faulty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-sagen",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stellt fest",
+        "preterite": "stellte fest",
+        "perfect": "hat festgestellt"
+      }
+    },
+    {
+      "id": "say-031",
+      "german": "darauf hinweisen",
+      "english": "to point out",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HIN-vai-zen",
+      "examples": [
+        {
+          "german": "Ich möchte darauf hinweisen, dass die Frist morgen endet.",
+          "english": "I would like to point out that the deadline ends tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-sagen",
+        "verb",
+        "separable",
+        "formell"
+      ]
+    },
+    {
+      "id": "say-032",
+      "german": "sich begeben",
+      "english": "to proceed, to make one’s way",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-GAY-ben",
+      "examples": [
+        {
+          "german": "Bitte begeben Sie sich zum Ausgang. (formell statt: gehen Sie)",
+          "english": "Please proceed to the exit."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gehen",
+        "verb",
+        "reflexive",
+        "formell"
+      ],
+      "forms": {
+        "present": "begibt sich",
+        "preterite": "begab sich",
+        "perfect": "hat sich begeben"
+      }
+    },
+    {
+      "id": "say-033",
+      "german": "spazieren gehen",
+      "english": "to go for a walk",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "shpa-TSEE-ren",
+      "examples": [
+        {
+          "german": "Abends gehen wir eine Runde spazieren.",
+          "english": "In the evening we go for a walk."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gehen",
+        "verb"
+      ]
+    },
+    {
+      "id": "say-034",
+      "german": "aufbrechen",
+      "english": "to set off",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AUF-bre-khen",
+      "examples": [
+        {
+          "german": "Wir brechen morgen früh um sechs auf.",
+          "english": "We set off at six tomorrow morning."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gehen",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "bricht auf",
+        "preterite": "brach auf",
+        "perfect": "ist aufgebrochen"
+      }
+    },
+    {
+      "id": "say-035",
+      "german": "schlendern",
+      "english": "to stroll",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHLEN-dern",
+      "examples": [
+        {
+          "german": "Wir schlenderten über den Wochenmarkt.",
+          "english": "We strolled around the weekly market."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gehen",
+        "verb"
+      ],
+      "forms": {
+        "present": "schlendert",
+        "preterite": "schlenderte",
+        "perfect": "ist geschlendert"
+      }
+    },
+    {
+      "id": "say-036",
+      "german": "eilen",
+      "english": "to hurry",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AI-len",
+      "examples": [
+        {
+          "german": "Sie eilte zum Bahnhof, um den Zug zu bekommen.",
+          "english": "She hurried to the station to catch the train."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gehen",
+        "verb"
+      ],
+      "forms": {
+        "present": "eilt",
+        "preterite": "eilte",
+        "perfect": "ist geeilt"
+      }
+    },
+    {
+      "id": "say-037",
+      "german": "zügig gehen",
+      "english": "to walk briskly",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSUE-gikh",
+      "examples": [
+        {
+          "german": "Schon eine halbe Stunde zügiges Gehen hilft.",
+          "english": "Even half an hour of brisk walking helps."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gehen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "say-038",
+      "german": "hervorragend",
+      "english": "outstanding",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "her-FOR-rah-gent",
+      "examples": [
+        {
+          "german": "Das Essen war hervorragend. (statt: sehr gut)",
+          "english": "The food was outstanding."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adjective"
+      ]
+    },
+    {
+      "id": "say-039",
+      "german": "ausgezeichnet",
+      "english": "excellent",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AUS-ge-tsaikh-net",
+      "examples": [
+        {
+          "german": "Sie spricht ausgezeichnet Deutsch.",
+          "english": "She speaks excellent German."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adjective"
+      ]
+    },
+    {
+      "id": "say-040",
+      "german": "gelungen",
+      "english": "successful, well done",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-LOONG-en",
+      "examples": [
+        {
+          "german": "Der Vortrag war wirklich gelungen.",
+          "english": "The talk was really well done."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adjective"
+      ]
+    },
+    {
+      "id": "say-041",
+      "german": "überzeugend",
+      "english": "convincing",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ue-ber-TSOY-gent",
+      "examples": [
+        {
+          "german": "Ihre Argumente waren überzeugend.",
+          "english": "Her arguments were convincing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adjective"
+      ]
+    },
+    {
+      "id": "say-042",
+      "german": "ansprechend",
+      "english": "appealing",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "AN-shpre-khent",
+      "examples": [
+        {
+          "german": "Die Verpackung ist ansprechend gestaltet. (statt: schön)",
+          "english": "The packaging is appealingly designed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adjective"
+      ]
+    },
+    {
+      "id": "say-043",
+      "german": "angenehm",
+      "english": "pleasant",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "AN-ge-naym",
+      "examples": [
+        {
+          "german": "Ein rauschender Bach wird als angenehm empfunden.",
+          "english": "A babbling brook is perceived as pleasant."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adjective"
+      ]
+    },
+    {
+      "id": "say-044",
+      "german": "äußerst",
+      "english": "extremely",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "OY-serst",
+      "examples": [
+        {
+          "german": "Das ist äußerst wichtig. (statt: sehr wichtig)",
+          "english": "That is extremely important."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adverb"
+      ]
+    },
+    {
+      "id": "say-045",
+      "german": "überaus",
+      "english": "exceedingly",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ue-ber-AUS",
+      "examples": [
+        {
+          "german": "Der Kurs war überaus hilfreich.",
+          "english": "The course was exceedingly helpful."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adverb"
+      ]
+    },
+    {
+      "id": "say-046",
+      "german": "ausgesprochen",
+      "english": "decidedly, particularly",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "AUS-ge-shpro-khen",
+      "examples": [
+        {
+          "german": "Sie ist ausgesprochen zuverlässig.",
+          "english": "She is decidedly reliable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adverb"
+      ]
+    },
+    {
+      "id": "say-047",
+      "german": "zahlreich",
+      "english": "numerous",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "TSAHL-raikh",
+      "examples": [
+        {
+          "german": "Zahlreiche Studien belegen das. (statt: viele)",
+          "english": "Numerous studies confirm that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adjective"
+      ]
+    },
+    {
+      "id": "say-048",
+      "german": "erheblich",
+      "english": "considerable, substantially",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "er-HAYP-likh",
+      "examples": [
+        {
+          "german": "Die Kosten sind erheblich gestiegen.",
+          "english": "The costs have risen considerably."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adjective"
+      ]
+    },
+    {
+      "id": "say-049",
+      "german": "deutlich",
+      "english": "clearly, markedly",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "DOYT-likh",
+      "examples": [
+        {
+          "german": "Die Stimmung war deutlich besser als vorher.",
+          "english": "The mood was markedly better than before."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adverb"
+      ]
+    },
+    {
+      "id": "say-050",
+      "german": "spürbar",
+      "english": "noticeably",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHPUER-bahr",
+      "examples": [
+        {
+          "german": "Das fördert die Gesundheit spürbar.",
+          "english": "That noticeably promotes health."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-gut",
+        "adjective"
+      ]
+    },
+    {
+      "id": "say-051",
+      "german": "erhalten",
+      "english": "to receive",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-HAL-ten",
+      "examples": [
+        {
+          "german": "Sie erhalten in Kürze eine Bestätigung. (formeller als: bekommen)",
+          "english": "You will shortly receive a confirmation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb",
+        "formell"
+      ],
+      "forms": {
+        "present": "erhält",
+        "preterite": "erhielt",
+        "perfect": "hat erhalten"
+      }
+    },
+    {
+      "id": "say-052",
+      "german": "beziehen",
+      "english": "to draw, to receive (regularly)",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TSEE-en",
+      "examples": [
+        {
+          "german": "Er bezieht seit einem Jahr Arbeitslosengeld.",
+          "english": "He has been receiving unemployment benefit for a year."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb"
+      ],
+      "forms": {
+        "present": "bezieht",
+        "preterite": "bezog",
+        "perfect": "hat bezogen"
+      }
+    },
+    {
+      "id": "say-053",
+      "german": "betrachten",
+      "english": "to look at, to regard",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TRAKH-ten",
+      "examples": [
+        {
+          "german": "Betrachten Sie die Grafik genau. (statt: sehen Sie)",
+          "english": "Look at the graph closely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb"
+      ],
+      "forms": {
+        "present": "betrachtet",
+        "preterite": "betrachtete",
+        "perfect": "hat betrachtet"
+      }
+    },
+    {
+      "id": "say-054",
+      "german": "beobachten",
+      "english": "to observe",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-OH-bakh-ten",
+      "examples": [
+        {
+          "german": "Man beobachtet den Trend seit Jahren.",
+          "english": "The trend has been observed for years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb"
+      ],
+      "forms": {
+        "present": "beobachtet",
+        "preterite": "beobachtete",
+        "perfect": "hat beobachtet"
+      }
+    },
+    {
+      "id": "say-055",
+      "german": "wahrnehmen",
+      "english": "to perceive",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "VAHR-nay-men",
+      "examples": [
+        {
+          "german": "Lärm wird sehr unterschiedlich wahrgenommen.",
+          "english": "Noise is perceived very differently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "nimmt wahr",
+        "preterite": "nahm wahr",
+        "perfect": "hat wahrgenommen"
+      }
+    },
+    {
+      "id": "say-056",
+      "german": "erkennen",
+      "english": "to recognise, to make out",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-KE-nen",
+      "examples": [
+        {
+          "german": "An der Grafik kann man gut erkennen, dass …",
+          "english": "You can clearly make out from the graph that …"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb"
+      ],
+      "forms": {
+        "present": "erkennt",
+        "preterite": "erkannte",
+        "perfect": "hat erkannt"
+      }
+    },
+    {
+      "id": "say-057",
+      "german": "vermuten",
+      "english": "to suspect, to presume",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MOO-ten",
+      "examples": [
+        {
+          "german": "Man vermutet, dass die Landschaft eine Rolle spielt.",
+          "english": "It is presumed that the landscape plays a part."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb"
+      ],
+      "forms": {
+        "present": "vermutet",
+        "preterite": "vermutete",
+        "perfect": "hat vermutet"
+      }
+    },
+    {
+      "id": "say-058",
+      "german": "halten für",
+      "english": "to consider (something to be)",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAL-ten fuer",
+      "examples": [
+        {
+          "german": "Ich halte das für einen Irrweg. (statt: ich denke, das ist falsch)",
+          "english": "I consider that a wrong turn."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb",
+        "accusative"
+      ]
+    },
+    {
+      "id": "say-059",
+      "german": "einschätzen",
+      "english": "to assess, to judge",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-shet-sen",
+      "examples": [
+        {
+          "german": "Wie schätzen Sie die Lage ein?",
+          "english": "How do you assess the situation?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schätzt ein",
+        "preterite": "schätzte ein",
+        "perfect": "hat eingeschätzt"
+      }
+    },
+    {
+      "id": "say-060",
+      "german": "davon ausgehen",
+      "english": "to assume",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-gay-en",
+      "examples": [
+        {
+          "german": "Die meisten gehen davon aus, dass sich das ändert.",
+          "english": "Most assume that this will change."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "statt-bekommen",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "say-061",
+      "german": "untersuchen",
+      "english": "to examine, to investigate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "oon-ter-ZOO-khen",
+      "examples": [
+        {
+          "german": "untersuchen = etwas genau beobachten und analysieren",
+          "english": "untersuchen = to observe and analyse something closely"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ],
+      "forms": {
+        "present": "untersucht",
+        "preterite": "untersuchte",
+        "perfect": "hat untersucht"
+      }
+    },
+    {
+      "id": "say-062",
+      "german": "vorhersehen",
+      "english": "to foresee",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "for-HAYR-zay-en",
+      "examples": [
+        {
+          "german": "vorhersehen = in die Zukunft blicken",
+          "english": "vorhersehen = to look into the future"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-063",
+      "german": "verzichten auf",
+      "english": "to do without",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-TSIKH-ten",
+      "examples": [
+        {
+          "german": "verzichten auf = etwas nicht tun oder nicht kaufen",
+          "english": "verzichten auf = not to do or buy something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-064",
+      "german": "die Prognose",
+      "english": "the forecast",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "prog-NOH-ze",
+      "examples": [
+        {
+          "german": "die Prognose = eine Voraussage über die Zukunft",
+          "english": "die Prognose = a prediction about the future"
+        }
+      ],
+      "gender": "die",
+      "plural": "Prognosen",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-065",
+      "german": "annehmen",
+      "english": "to take up, to accept",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-nay-men",
+      "examples": [
+        {
+          "german": "annehmen = etwas Neues gerne nutzen",
+          "english": "annehmen = to take up something new willingly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-066",
+      "german": "ersetzen",
+      "english": "to replace",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-ZET-sen",
+      "examples": [
+        {
+          "german": "ersetzen = etwas gegen etwas anderes austauschen",
+          "english": "ersetzen = to swap one thing for another"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-067",
+      "german": "nützlich",
+      "english": "useful",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "NUETS-likh",
+      "examples": [
+        {
+          "german": "nützlich = etwas, das man gut brauchen kann",
+          "english": "nützlich = something you can put to good use"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-068",
+      "german": "weltweit",
+      "english": "worldwide",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "VELT-vait",
+      "examples": [
+        {
+          "german": "weltweit = auf der ganzen Welt",
+          "english": "weltweit = all over the world"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-069",
+      "german": "langfristig",
+      "english": "long-term",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "LANG-fris-tikh",
+      "examples": [
+        {
+          "german": "langfristig = für längere Zeit",
+          "english": "langfristig = for a longer period"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-070",
+      "german": "mittlerweile",
+      "english": "by now, meanwhile",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "MIT-ler-vai-le",
+      "examples": [
+        {
+          "german": "mittlerweile = inzwischen",
+          "english": "mittlerweile = in the meantime"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-071",
+      "german": "boomen",
+      "english": "to boom",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "BOO-men",
+      "examples": [
+        {
+          "german": "boomen = stark zunehmen, schnell wachsen",
+          "english": "boomen = to increase sharply, to grow fast"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-072",
+      "german": "fördern",
+      "english": "to promote, to support",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "FER-dern",
+      "examples": [
+        {
+          "german": "fördern = unterstützen",
+          "english": "fördern = to support"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-073",
+      "german": "das Symptom",
+      "english": "the symptom",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "zuemp-TOHM",
+      "examples": [
+        {
+          "german": "das Symptom = ein Anzeichen von einer Krankheit",
+          "english": "das Symptom = a sign of an illness"
+        }
+      ],
+      "gender": "das",
+      "plural": "Symptome",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-074",
+      "german": "die Diagnose",
+      "english": "the diagnosis",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "di-ag-NOH-ze",
+      "examples": [
+        {
+          "german": "die Diagnose = die Feststellung, welche Krankheit jemand hat",
+          "english": "die Diagnose = determining which illness someone has"
+        }
+      ],
+      "gender": "die",
+      "plural": "Diagnosen",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-075",
+      "german": "das Gehirn",
+      "english": "the brain",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-HEERN",
+      "examples": [
+        {
+          "german": "das Gehirn = das Organ, mit dem man denkt",
+          "english": "das Gehirn = the organ you think with"
+        }
+      ],
+      "gender": "das",
+      "plural": "Gehirne",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-076",
+      "german": "der Laie",
+      "english": "the layperson",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAI-e",
+      "examples": [
+        {
+          "german": "der Laie = eine Person, die sich in einem Bereich nicht auskennt",
+          "english": "der Laie = someone with no expertise in a field"
+        }
+      ],
+      "gender": "der",
+      "plural": "Laien",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition",
+        "n-declension"
+      ]
+    },
+    {
+      "id": "say-077",
+      "german": "der Blutdruck",
+      "english": "the blood pressure",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BLOOT-drook",
+      "examples": [
+        {
+          "german": "der Blutdruck = der Druck, mit dem das Blut durch die Adern fließt",
+          "english": "der Blutdruck = the pressure with which blood flows through the veins"
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-078",
+      "german": "der Fingerabdruck",
+      "english": "the fingerprint",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FING-er-ap-drook",
+      "examples": [
+        {
+          "german": "der Fingerabdruck = ein individuelles Merkmal an den Händen",
+          "english": "der Fingerabdruck = an individual feature on the hands"
+        }
+      ],
+      "gender": "der",
+      "plural": "Fingerabdrücke",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-079",
+      "german": "vergeblich",
+      "english": "in vain",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-GAYP-likh",
+      "examples": [
+        {
+          "german": "vergeblich = ohne Erfolg",
+          "english": "vergeblich = without success"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-080",
+      "german": "nebensächlich",
+      "english": "of minor importance",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NAY-ben-zekh-likh",
+      "examples": [
+        {
+          "german": "nebensächlich = nicht wichtig",
+          "english": "nebensächlich = not important"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-081",
+      "german": "überflüssig",
+      "english": "superfluous",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ue-ber-FLUE-sikh",
+      "examples": [
+        {
+          "german": "überflüssig = nicht nötig, zu viel",
+          "english": "überflüssig = not needed, surplus"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    },
+    {
+      "id": "say-082",
+      "german": "ehrenamtlich",
+      "english": "voluntary, unpaid",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AY-ren-amt-likh",
+      "examples": [
+        {
+          "german": "ehrenamtlich = freiwillig und ohne Bezahlung",
+          "english": "ehrenamtlich = voluntarily and without pay"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "precision",
+        "definition",
+        "definition"
+      ]
+    }
+  ]
+}

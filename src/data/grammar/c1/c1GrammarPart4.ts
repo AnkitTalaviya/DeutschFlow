@@ -359,17 +359,36 @@ export const c1GrammarPart4: GrammarTopic[] = [
     },
     practice: {
       quickChecks: [
+        { question: 'Welches Verb gehört zu „eine Entscheidung"?', answer: 'treffen.', explanation: 'Nie „machen".' },
+        { question: 'Welches Verb gehört zu „einen Vortrag"?', answer: 'halten.', explanation: 'Einen Vortrag halten, eine Rede halten.' },
+        { question: 'Welches Verb gehört zu „Maßnahmen"?', answer: 'ergreifen.', explanation: 'Maßnahmen ergreifen — gehobene Verwaltungssprache.' },
+        { question: 'Warum lohnt sich der Aufwand, diese Paare zu lernen?', answer: 'Weil sie der deutlichste Schritt von korrektem zu natürlichem Deutsch sind.', explanation: 'Sie fallen sofort auf — in beide Richtungen.' },
         { question: 'Sagt man „einen Antrag machen“ oder „einen Antrag stellen“?', answer: 'einen Antrag stellen', explanation: 'Das ist die natürliche Verbindung.' },
         { question: 'Welche Präposition folgt auf „Stellung nehmen“?', answer: 'zu + Dativ', explanation: 'zu dem Vorschlag Stellung nehmen.' }
       ],
       fillInTheBlank: [
+        { sentence: 'Wir müssen bald eine Entscheidung ___.', answer: 'treffen', explanation: 'eine Entscheidung treffen, nicht machen.' },
+        { sentence: 'Ich möchte einen Termin ___.', answer: 'vereinbaren', explanation: 'einen Termin vereinbaren klingt natürlicher als „machen".' },
+        { sentence: 'Nächste Woche ___ ich die Prüfung ab.', answer: 'lege', explanation: 'eine Prüfung ablegen.' },
+        { sentence: 'Der Verein ___ die Ausrüstung zur Verfügung.', answer: 'stellt', explanation: 'zur Verfügung stellen.' },
+        { sentence: 'In kurzer Zeit hat sie große Fortschritte ___.', answer: 'erzielt', explanation: 'Fortschritte erzielen.' },
+        { sentence: 'Bitte ___ Sie Rücksicht auf die Nachbarn.', answer: 'nehmen', explanation: 'Rücksicht nehmen auf + Akkusativ.' },
         { sentence: 'Die Kommission ___ eine Entscheidung.', answer: 'trifft', explanation: '„eine Entscheidung treffen“.' },
         { sentence: 'Wir nehmen die Beratung in ___ .', answer: 'Anspruch', explanation: '„in Anspruch nehmen“.' }
       ],
       multipleChoice: [
+        { question: 'Verständlich, aber nicht idiomatisch: „Wir müssen eine Entscheidung machen."', options: ['treffen', 'stellen', 'halten'], correctIndex: 0, explanation: 'Eine Entscheidung trifft man. „machen" ist verständlich, markiert den Satz aber sofort als Lernerdeutsch.' },
+        { question: '„Darf ich eine Frage ___?"', options: ['stellen', 'machen', 'geben'], correctIndex: 0, explanation: 'Eine Frage stellt man — nie „machen".' },
+        { question: '„Sie ___ morgen einen Vortrag über Ernährung."', options: ['hält', 'macht', 'gibt'], correctIndex: 0, explanation: 'Einen Vortrag hält man.' },
+        { question: '„Dabei habe ich einen schweren Fehler ___."', options: ['begangen', 'gemacht', 'getroffen'], correctIndex: 0, explanation: '„einen Fehler machen" ist umgangssprachlich möglich, „begehen" ist die gehobene und in Texten erwartete Form.' },
+        { question: '„Die Stadt hat Maßnahmen gegen den Lärm ___."', options: ['ergriffen', 'gemacht', 'genommen'], correctIndex: 0, explanation: 'Maßnahmen ergreift man.' },
+        { question: '„Die Klinik ___ die Untersuchung morgen ___."', options: ['führt … durch', 'macht … fertig', 'stellt … auf'], correctIndex: 0, explanation: 'Eine Untersuchung führt man durch.' },
+        { question: '„Damit ___ jeder einen Beitrag zum Umweltschutz."', options: ['leistet', 'macht', 'gibt'], correctIndex: 0, explanation: 'Einen Beitrag leistet man.' },
+        { question: 'Warum ist „machen" hier ein Problem?', options: ['Weil Deutsch für die meisten dieser Nomen ein eigenes Verb hat.', 'Weil „machen" grammatisch falsch ist.', 'Weil „machen" nur mit Akkusativ geht.'], correctIndex: 0, explanation: '„machen" ist selten falsch, aber fast immer unpräzise — und genau daran erkennt man Lernerdeutsch.' },
         { question: 'Welche Verbindung ist richtig?', options: ['Einfluss machen auf', 'Einfluss nehmen auf', 'Einfluss tun auf'], correctIndex: 1, explanation: 'Der feste Ausdruck ist „Einfluss nehmen auf“.' }
       ],
       sentenceBuild: [
+        { prompt: 'Ersetzen Sie „machen" durch das passende Verb.', correctAnswer: 'Wir müssen heute eine Entscheidung treffen', explanation: 'Eine Entscheidung trifft man.' },
         { prompt: 'Sag: Mehrere Verbände kritisierten die Regelung. (mit „Kritik üben an“)', correctAnswer: 'Mehrere Verbände übten Kritik an der Regelung.', explanation: '„Kritik üben an“ + Dativ.' }
       ]
     },
@@ -454,17 +473,36 @@ export const c1GrammarPart4: GrammarTopic[] = [
     },
     practice: {
       quickChecks: [
+        { question: 'Nenne drei Alternativen zu „sagen".', answer: 'äußern, betonen, mitteilen — je nach Absicht.', explanation: 'Auch: erwähnen, behaupten, ergänzen.' },
+        { question: 'Was ersetzt „sehr viele" in einem Wort?', answer: 'zahlreiche.', explanation: 'Zahlreiche Studien belegen das.' },
+        { question: 'Welches Verb ist formeller als „bekommen"?', answer: 'erhalten.', explanation: 'Sie erhalten in Kürze eine Bestätigung.' },
+        { question: 'Wann benutzt man „behaupten"?', answer: 'Wenn man andeuten will, dass der Beleg fehlt.', explanation: 'Die Werbung behauptet, das Mittel wirke sofort.' },
         { question: 'Welches Wort kann einen falschen Anschein andeuten: anscheinend oder scheinbar?', answer: 'scheinbar', explanation: 'Es kann „nur dem Schein nach“ heißen.' },
         { question: 'Was ist formeller: nur oder lediglich?', answer: 'lediglich', explanation: 'Es ist ein formelles Einschränkungswort.' }
       ],
       fillInTheBlank: [
+        { sentence: 'Dazu möchte ich noch etwas ___. (= hinzufügen)', answer: 'ergänzen', explanation: 'ergänzen und hinzufügen sind beide möglich.' },
+        { sentence: 'Das Essen war ___. (= sehr gut)', answer: 'hervorragend', explanation: 'hervorragend, ausgezeichnet — beide ersetzen „sehr gut".' },
+        { sentence: 'Ihre Argumente waren ___. (= sie haben überzeugt)', answer: 'überzeugend', explanation: 'überzeugend statt „sehr gut" bei Argumenten.' },
+        { sentence: 'Sie ___ in Kürze eine Bestätigung. (formeller als „bekommen")', answer: 'erhalten', explanation: 'erhalten ist die Schriftform von bekommen.' },
+        { sentence: '___ Sie die Grafik genau. (statt: sehen Sie)', answer: 'Betrachten', explanation: 'betrachten heißt: aufmerksam ansehen.' },
+        { sentence: 'Lärm wird sehr unterschiedlich ___. (= empfunden)', answer: 'wahrgenommen', explanation: 'wahrnehmen ist das präzise Verb für sinnliche Eindrücke.' },
         { sentence: 'Die ___ einfache Lösung erwies sich als schwierig. (der Anschein täuschte)', answer: 'scheinbar', explanation: 'Der Anschein war falsch.' },
         { sentence: '___ kleinere Betriebe sind betroffen. (vor allem)', answer: 'Insbesondere', explanation: '„insbesondere“ hebt eine bestimmte Gruppe hervor.' }
       ],
       multipleChoice: [
+        { question: 'Gehobener als „Sie sagte deutliche Kritik":', options: ['Sie äußerte deutliche Kritik.', 'Sie machte deutliche Kritik.', 'Sie gab deutliche Kritik.'], correctIndex: 0, explanation: 'Kritik äußert man — oder übt man an etwas.' },
+        { question: '„Die Ärztin ___, wie wichtig Bewegung ist."', options: ['betonte', 'sagte', 'erzählte'], correctIndex: 0, explanation: 'betonen hebt einen Punkt hervor; „sagen" ist neutral und schwächer.' },
+        { question: '„Wir ___ Ihnen das Ergebnis schriftlich mit."', options: ['teilen', 'sagen', 'geben'], correctIndex: 0, explanation: 'mitteilen ist die formelle Variante für offizielle Schreiben.' },
+        { question: 'Statt „sehr wichtig" im schriftlichen Deutsch:', options: ['äußerst wichtig', 'viel wichtig', 'ganz wichtig'], correctIndex: 0, explanation: '„äußerst" ist die schriftsprachliche Steigerung von „sehr".' },
+        { question: 'Statt „sehr viele Studien":', options: ['zahlreiche Studien', 'viele viele Studien', 'große Studien'], correctIndex: 0, explanation: '„zahlreich" ersetzt „sehr viele" in einem Wort.' },
+        { question: '„Die Kosten sind ___ gestiegen." (= stark, deutlich)', options: ['erheblich', 'sehr viel', 'groß'], correctIndex: 0, explanation: 'erheblich ist das schriftsprachliche Wort für eine deutliche Zunahme.' },
+        { question: 'Was ist der Unterschied zwischen „behaupten" und „sagen"?', options: ['„behaupten" signalisiert, dass der Beleg fehlt.', '„behaupten" ist nur höflicher.', 'Es gibt keinen Unterschied.'], correctIndex: 0, explanation: 'Wer etwas behauptet, hat es nicht bewiesen — das Wort ist nie neutral.' },
+        { question: '„Bitte ___ Sie sich zum Ausgang." (formelle Durchsage)', options: ['begeben', 'gehen', 'laufen'], correctIndex: 0, explanation: 'sich begeben ist die formelle Variante für Durchsagen und Schilder.' },
         { question: 'Welcher Konnektor bedeutet klar „wohingegen“?', options: ['während', 'wohingegen', 'endlich'], correctIndex: 1, explanation: '„wohingegen“ markiert klar einen Gegensatz.' }
       ],
       sentenceBuild: [
+        { prompt: 'Formulieren Sie den Satz schriftsprachlich.', correctAnswer: 'Die Kosten sind erheblich gestiegen', explanation: 'Statt „sehr viel mehr geworden" ein präzises Adverb plus Verb.' },
         { prompt: 'Sag: Dem Anschein nach gab es ein Missverständnis. (mit „anscheinend“)', correctAnswer: 'Anscheinend gab es ein Missverständnis.', explanation: '„anscheinend“ ist ein neutraler Anschein mit Beleg.' }
       ]
     },

@@ -339,14 +339,31 @@ export const b2GrammarPart3: GrammarTopic[] = [
     },
     practice: {
       quickChecks: [
+        { question: 'Was ist der Unterschied zwischen Diagnose und Prognose?', answer: 'Die Diagnose betrifft den jetzigen Zustand, die Prognose die Zukunft.', explanation: 'Erst Diagnose, dann Prognose.' },
+        { question: 'Was heißt „vergeblich"?', answer: 'Ohne Erfolg.', explanation: 'Nährstoffe sucht man in Fast Food vergeblich.' },
+        { question: 'Nenne das Gegenteil von „nützlich".', answer: 'überflüssig — oder schwächer: nebensächlich.', explanation: 'nützlich = brauchbar, überflüssig = nicht nötig.' },
         { question: 'Was ist der Unterschied zwischen „nicht müssen“ und „nicht dürfen“?', answer: '„nicht müssen“ = keine Pflicht. „nicht dürfen“ = verboten / nicht erlaubt.', explanation: '„dürfen“ steht für Erlaubnis und Verbot.' },
         { question: 'Welches Verb nimmst du für eine Tatsache: kennen oder wissen?', answer: 'wissen', explanation: '„wissen“ ist für Informationen, Tatsachen und Antworten. „kennen“ ist für Personen, Orte und Sachen.' }
       ],
       fillInTheBlank: [
+        { sentence: 'Definition: stark zunehmen und schnell wachsen = ___', answer: 'boomen', explanation: 'Sharing-Konzepte boomen seit Jahren.' },
+        { sentence: 'Definition: auf der ganzen Welt = ___', answer: 'weltweit', explanation: 'Das Konzept wird weltweit praktiziert.' },
+        { sentence: 'Definition: für längere Zeit = ___', answer: 'langfristig', explanation: 'Langfristig werden weniger Waren produziert.' },
+        { sentence: 'Definition: unterstützen = ___', answer: 'fördern', explanation: 'So soll der kulturelle Austausch gefördert werden.' },
+        { sentence: 'Definition: inzwischen = ___', answer: 'mittlerweile', explanation: 'Mittlerweile boomt das Konzept auf der ganzen Welt.' },
+        { sentence: 'Definition: ohne Erfolg = ___', answer: 'vergeblich', explanation: 'Vitamine sucht man dort vergeblich.' },
         { sentence: 'Ich studiere hier ___ zwei Semestern.', answer: 'seit', explanation: '„seit“ + Dativ für eine Dauer, die bis jetzt andauert (Präsens).' },
         { sentence: 'Das Projekt begann ___ sechs Monaten.', answer: 'vor', explanation: '„vor“ + Dativ = vor sechs Monaten (ein abgeschlossener Punkt).' }
       ],
       multipleChoice: [
+        { question: 'etwas genau beobachten und analysieren:', options: ['untersuchen', 'annehmen', 'ersetzen'], correctIndex: 0, explanation: 'untersuchen heißt: systematisch prüfen. „annehmen" ist vermuten, „ersetzen" austauschen.' },
+        { question: 'eine Voraussage über die Zukunft:', options: ['die Prognose', 'die Diagnose', 'das Symptom'], correctIndex: 0, explanation: 'Prognose blickt nach vorn, Diagnose stellt den jetzigen Zustand fest.' },
+        { question: 'die Feststellung, welche Krankheit jemand hat:', options: ['die Diagnose', 'die Prognose', 'die Therapie'], correctIndex: 0, explanation: 'Die Diagnose kommt zuerst, die Therapie danach.' },
+        { question: 'etwas nicht tun oder nicht kaufen:', options: ['verzichten auf', 'verfügen über', 'vertrauen auf'], correctIndex: 0, explanation: 'verzichten auf + Akkusativ. Die anderen beiden klingen ähnlich, bedeuten aber etwas ganz anderes.' },
+        { question: 'eine Person, die sich in einem Bereich nicht auskennt:', options: ['der Laie', 'der Zuschauer', 'der Anbieter'], correctIndex: 0, explanation: 'der Laie — Gegenteil: die Fachkraft, der Experte.' },
+        { question: 'etwas, das man gut brauchen kann:', options: ['nützlich', 'nebensächlich', 'überflüssig'], correctIndex: 0, explanation: 'nützlich ist positiv; nebensächlich heißt unwichtig, überflüssig sogar zu viel.' },
+        { question: 'freiwillig und ohne Bezahlung:', options: ['ehrenamtlich', 'hauptsächlich', 'vergeblich'], correctIndex: 0, explanation: 'ehrenamtlich beschreibt unbezahlte Arbeit. „vergeblich" heißt ohne Erfolg.' },
+        { question: 'Welches Wort passt NICHT in die Reihe?', options: ['nützlich', 'praktisch', 'überflüssig'], correctIndex: 2, explanation: 'nützlich und praktisch sind positiv, überflüssig ist das Gegenteil.' },
         {
           question: 'Welcher Satz benutzt „kennen“ und „wissen“ richtig?',
           options: [
@@ -359,6 +376,7 @@ export const b2GrammarPart3: GrammarTopic[] = [
         }
       ],
       sentenceBuild: [
+        { prompt: 'Bilden Sie einen Satz mit dem präziseren Wort.', correctAnswer: 'Die Studie hat den Zusammenhang genau untersucht', explanation: 'Statt „hat sich angeschaut" das präzisere Verb.' },
         { prompt: 'Sag: Du musst nichts mitbringen. (mit „brauchen“)', correctAnswer: 'Du brauchst nichts mitzubringen.', explanation: '„brauchen nicht zu“ = keine Pflicht. Bei „mitbringen“: nichts mitzubringen.' }
       ]
     },
