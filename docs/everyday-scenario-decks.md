@@ -25,7 +25,8 @@ the bottom.
 | 3 | **Bank & Versicherung** — Konto, Lastschrift, kündigen, gesetzlich vs. privat | **79** | ✅ done |
 | 4 | **Zahlen laut sagen** — decimal comma, reversed tens, halb drei | **51** | ✅ done |
 | 5 | **Notfall & Erste Hilfe** — 112/110/116 117, injuries, first aid, A&E | **83** | ✅ done |
-| 6 | *and more* — remaining candidates below | — | ⬜ open |
+| 6 | **Auto & Verkehr** — licence, TÜV, Werkstatt, Panne, Parken, Bußgeld | **90** | ✅ done |
+| 7 | *and more* — remaining candidates below | — | ⬜ open |
 
 One deck per commit.
 
@@ -34,8 +35,6 @@ One deck per commit.
 - **Eltern & Schule** — the one genuine zero in the probe. Kita-Platz,
   Elternabend, Krankmeldung, Zeugnis, Elterngeld, Klassenlehrerin. Only worth
   building if there are children in the picture — not assumed.
-- **Auto & Verkehr** — Führerschein umschreiben, TÜV, Werkstatt, Panne,
-  Bußgeld, Polizeikontrolle. Partially scattered across Local Area.
 - **Handwerker & Reparatur** — Wasserschaden, Heizung, Hausverwaltung, Mangel
   melden, Termin für den Monteur.
 

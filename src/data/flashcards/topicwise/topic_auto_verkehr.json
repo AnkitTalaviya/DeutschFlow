@@ -1,0 +1,2066 @@
+{
+  "topicId": "auto-verkehr",
+  "topicTitle": "Auto & Verkehr",
+  "theme": "Auto & Verkehr",
+  "level": "B2",
+  "category": "topics",
+  "icon": "🚗",
+  "description": "Everything around a car in Germany: converting a foreign licence, buying a used one and registering it, the TÜV inspection and what a Mangel means, the garage and the cost estimate you should always ask for, breakdowns and towing, filling up or charging, parking including the Parkscheibe nobody explains, the rules that catch newcomers — rechts vor links, Umweltzone, roundabout indicating — fines and the points in Flensburg, being pulled over, and swapping details after a bump. A2–C1.",
+  "usageNotes": [
+    "Eleven blocks: Führerschein, Auto kaufen, TÜV, Werkstatt, Panne, Tanken, Parken, Regeln, Bußgeld, Kontrolle, Unfall.",
+    "„Rechts vor links\" is the default at any junction with no signs and no markings, and it catches almost every newcomer. If nothing tells you otherwise, the car on your right goes first.",
+    "A non-EU licence usually has to be converted within a limited window after you register your address. „Den Führerschein umschreiben lassen\" is the phrase, and the deadline is the part people miss.",
+    "Always ask for a Kostenvoranschlag before a garage starts work. It is normal, expected, and the difference between a quote and a surprise.",
+    "The Parkscheibe is the blue cardboard disc you set to your arrival time. Free parking zones often require one, and not having it is a fine even though the parking itself is free.",
+    "Points go to Flensburg — the central register. Eight of them means a Fahrverbot. It is worth knowing because Germans refer to „Punkte in Flensburg\" without ever explaining what Flensburg is.",
+    "For accidents with injuries, use the Notfall & Erste Hilfe deck. This one covers the paperwork side: Schuldfrage, Daten austauschen, Versicherung informieren."
+  ],
+  "flashcards": [
+    {
+      "id": "aut-001",
+      "german": "den Führerschein umschreiben",
+      "english": "to convert a foreign licence",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "OOM-shrai-ben",
+      "examples": [
+        {
+          "german": "Ich muss meinen Führerschein umschreiben lassen.",
+          "english": "I have to have my licence converted."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "fuehrerschein",
+        "kollokation",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "aut-002",
+      "german": "die Fahrerlaubnis",
+      "english": "the driving entitlement",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAH-rer-laup-nis",
+      "examples": [
+        {
+          "german": "Die Fahrerlaubnis ist das Recht, die Karte ist der Führerschein.",
+          "english": "The Fahrerlaubnis is the right; the card is the Führerschein."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fahrerlaubnisse",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "fuehrerschein",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "aut-003",
+      "german": "die Fahrschule",
+      "english": "the driving school",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-shoo-le",
+      "examples": [
+        {
+          "german": "Ich habe mich bei einer Fahrschule angemeldet.",
+          "english": "I have signed up with a driving school."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fahrschulen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "fuehrerschein",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-004",
+      "german": "die theoretische Prüfung",
+      "english": "the theory test",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tay-o-RAY-ti-she",
+      "examples": [
+        {
+          "german": "Die theoretische Prüfung habe ich bestanden.",
+          "english": "I passed the theory test."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "fuehrerschein",
+        "pruefung"
+      ]
+    },
+    {
+      "id": "aut-005",
+      "german": "die praktische Prüfung",
+      "english": "the practical test",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "PRAK-ti-she",
+      "examples": [
+        {
+          "german": "Nächste Woche ist die praktische Prüfung.",
+          "english": "The practical test is next week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "fuehrerschein",
+        "pruefung"
+      ]
+    },
+    {
+      "id": "aut-006",
+      "german": "durchfallen",
+      "english": "to fail (a test)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "DOORKH-fa-len",
+      "examples": [
+        {
+          "german": "Beim ersten Mal bin ich durchgefallen.",
+          "english": "I failed the first time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "fuehrerschein",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "fällt durch",
+        "preterite": "fiel durch",
+        "perfect": "ist durchgefallen"
+      }
+    },
+    {
+      "id": "aut-007",
+      "german": "der Sehtest",
+      "english": "the eye test",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAY-test",
+      "examples": [
+        {
+          "german": "Für den Führerschein braucht man einen Sehtest.",
+          "english": "You need an eye test for the licence."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sehtests",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "fuehrerschein",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-008",
+      "german": "die Klasse B",
+      "english": "category B (car)",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "KLA-se bay",
+      "examples": [
+        {
+          "german": "Führerschein Klasse B — also normale Pkw.",
+          "english": "Category B licence — ordinary cars."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "fuehrerschein",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "aut-009",
+      "german": "der Fahranfänger",
+      "english": "the novice driver",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-an-feng-er",
+      "examples": [
+        {
+          "german": "Für Fahranfänger gilt eine Probezeit von zwei Jahren.",
+          "english": "Novice drivers have a two-year probation period."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fahranfänger",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "fuehrerschein",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-010",
+      "german": "der Gebrauchtwagen",
+      "english": "the used car",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BRAUKHT-vah-gen",
+      "examples": [
+        {
+          "german": "Ich suche einen günstigen Gebrauchtwagen.",
+          "english": "I am looking for a cheap used car."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gebrauchtwagen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "auto-kaufen",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-011",
+      "german": "der Kilometerstand",
+      "english": "the mileage",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ki-lo-MAY-ter-shtant",
+      "examples": [
+        {
+          "german": "Wie hoch ist der Kilometerstand?",
+          "english": "What is the mileage?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Kilometerstände",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "auto-kaufen",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-012",
+      "german": "die Probefahrt",
+      "english": "the test drive",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PROH-be-fahrt",
+      "examples": [
+        {
+          "german": "Kann ich eine Probefahrt machen?",
+          "english": "Can I take a test drive?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Probefahrten",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "auto-kaufen",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-013",
+      "german": "das Auto anmelden",
+      "english": "to register the car",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-mel-den",
+      "examples": [
+        {
+          "german": "Das Auto muss bei der Zulassungsstelle angemeldet werden.",
+          "english": "The car has to be registered at the licensing office."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "auto-kaufen",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "aut-014",
+      "german": "die Zulassungsstelle",
+      "english": "the vehicle licensing office",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-la-soongs-shte-le",
+      "examples": [
+        {
+          "german": "Für die Zulassungsstelle braucht man einen Termin.",
+          "english": "You need an appointment at the licensing office."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zulassungsstellen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "auto-kaufen",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "aut-015",
+      "german": "das Kennzeichen",
+      "english": "the number plate",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KEN-tsai-khen",
+      "examples": [
+        {
+          "german": "Das Kennzeichen bekommt man direkt vor Ort.",
+          "english": "You get the number plate on site."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kennzeichen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "auto-kaufen",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-016",
+      "german": "die Zulassungsbescheinigung",
+      "english": "the vehicle registration document",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-la-soongs-be-shai-ni-goong",
+      "examples": [
+        {
+          "german": "Teil I bleibt im Auto, Teil II zu Hause.",
+          "english": "Part I stays in the car, part II at home."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zulassungsbescheinigungen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "auto-kaufen",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "aut-017",
+      "german": "abmelden",
+      "english": "to deregister (a vehicle)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-mel-den",
+      "examples": [
+        {
+          "german": "Vor dem Verkauf muss man das Auto abmelden.",
+          "english": "You have to deregister the car before selling it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "auto-kaufen",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "meldet ab",
+        "preterite": "meldete ab",
+        "perfect": "hat abgemeldet"
+      }
+    },
+    {
+      "id": "aut-018",
+      "german": "die Kfz-Steuer",
+      "english": "the vehicle tax",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kah-ef-TSET-shtoy-er",
+      "examples": [
+        {
+          "german": "Die Kfz-Steuer wird jährlich abgebucht.",
+          "english": "Vehicle tax is debited annually."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kfz-Steuern",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "auto-kaufen",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-019",
+      "german": "der TÜV",
+      "english": "the vehicle inspection",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TUEF",
+      "examples": [
+        {
+          "german": "Mein Auto muss zum TÜV.",
+          "english": "My car is due for its inspection."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tuev",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "aut-020",
+      "german": "die Hauptuntersuchung (HU)",
+      "english": "the main inspection",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUPT-oon-ter-zoo-khoong",
+      "examples": [
+        {
+          "german": "Die Hauptuntersuchung ist alle zwei Jahre fällig.",
+          "english": "The main inspection is due every two years."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hauptuntersuchungen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tuev",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "aut-021",
+      "german": "die Plakette",
+      "english": "the inspection sticker",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "pla-KE-te",
+      "examples": [
+        {
+          "german": "Auf der Plakette steht, wann der nächste TÜV fällig ist.",
+          "english": "The sticker shows when the next inspection is due."
+        }
+      ],
+      "gender": "die",
+      "plural": "Plaketten",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tuev",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-022",
+      "german": "der Mangel",
+      "english": "the defect",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MANG-el",
+      "examples": [
+        {
+          "german": "Es wurden zwei kleine Mängel festgestellt.",
+          "english": "Two minor defects were found."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mängel",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tuev",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-023",
+      "german": "erheblicher Mangel",
+      "english": "significant defect",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-HAYP-li-kher",
+      "examples": [
+        {
+          "german": "Bei erheblichen Mängeln gibt es keine Plakette.",
+          "english": "With significant defects you get no sticker."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tuev",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "aut-024",
+      "german": "die Nachuntersuchung",
+      "english": "the re-inspection",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAHKH-oon-ter-zoo-khoong",
+      "examples": [
+        {
+          "german": "Nach der Reparatur ist eine Nachuntersuchung nötig.",
+          "english": "After the repair a re-inspection is needed."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nachuntersuchungen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tuev",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-025",
+      "german": "fällig sein",
+      "english": "to be due",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FE-likh",
+      "examples": [
+        {
+          "german": "Der TÜV ist im März fällig.",
+          "english": "The inspection is due in March."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tuev",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "aut-026",
+      "german": "die Werkstatt",
+      "english": "the garage, the workshop",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VERK-shtat",
+      "examples": [
+        {
+          "german": "Das Auto ist in der Werkstatt.",
+          "english": "The car is at the garage."
+        }
+      ],
+      "gender": "die",
+      "plural": "Werkstätten",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "werkstatt",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-027",
+      "german": "der Kostenvoranschlag",
+      "english": "the cost estimate",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KOS-ten-for-an-shlahk",
+      "examples": [
+        {
+          "german": "Machen Sie mir bitte einen Kostenvoranschlag.",
+          "english": "Please give me a cost estimate."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kostenvoranschläge",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "werkstatt",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "aut-028",
+      "german": "die Inspektion",
+      "english": "the service",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "in-spek-TSYOHN",
+      "examples": [
+        {
+          "german": "Die Inspektion ist alle 30.000 Kilometer.",
+          "english": "The service is every 30,000 kilometres."
+        }
+      ],
+      "gender": "die",
+      "plural": "Inspektionen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "werkstatt",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-029",
+      "german": "der Ölwechsel",
+      "english": "the oil change",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ERL-vek-sel",
+      "examples": [
+        {
+          "german": "Beim Ölwechsel wird auch der Filter getauscht.",
+          "english": "The filter is also changed with the oil change."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ölwechsel",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "werkstatt",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-030",
+      "german": "die Bremsen",
+      "english": "the brakes",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BREM-zen",
+      "examples": [
+        {
+          "german": "Die Bremsen quietschen.",
+          "english": "The brakes are squeaking."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bremsen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "werkstatt",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "aut-031",
+      "german": "das Ersatzteil",
+      "english": "the spare part",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-ZATS-tail",
+      "examples": [
+        {
+          "german": "Das Ersatzteil muss erst bestellt werden.",
+          "english": "The spare part has to be ordered first."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ersatzteile",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "werkstatt",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-032",
+      "german": "Was ist das Problem?",
+      "english": "What's the problem?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "pro-BLAYM",
+      "examples": [
+        {
+          "german": "Das Auto macht ein komisches Geräusch — was ist das Problem?",
+          "english": "The car is making a strange noise — what is the problem?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "werkstatt",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "aut-033",
+      "german": "Wie lange dauert die Reparatur?",
+      "english": "How long will the repair take?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "re-pa-ra-TOOR",
+      "examples": [
+        {
+          "german": "Wie lange dauert die Reparatur ungefähr?",
+          "english": "Roughly how long will the repair take?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "werkstatt",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "aut-034",
+      "german": "Das lohnt sich nicht mehr.",
+      "english": "It's not worth repairing.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LOHNT zikh",
+      "examples": [
+        {
+          "german": "Bei dem Alter lohnt sich die Reparatur nicht mehr.",
+          "english": "At that age the repair is no longer worth it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "werkstatt",
+        "idiom"
+      ]
+    },
+    {
+      "id": "aut-035",
+      "german": "die Panne",
+      "english": "the breakdown",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PA-ne",
+      "examples": [
+        {
+          "german": "Ich habe eine Panne auf der A9.",
+          "english": "I have broken down on the A9."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pannen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "panne",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-036",
+      "german": "liegen bleiben",
+      "english": "to break down, to be stranded",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LEE-gen BLAI-ben",
+      "examples": [
+        {
+          "german": "Wir sind auf der Landstraße liegen geblieben.",
+          "english": "We broke down on the country road."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "panne",
+        "verb"
+      ]
+    },
+    {
+      "id": "aut-037",
+      "german": "der Abschleppdienst",
+      "english": "the towing service",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-shlep-deenst",
+      "examples": [
+        {
+          "german": "Ich rufe den Abschleppdienst.",
+          "english": "I will call the towing service."
+        }
+      ],
+      "gender": "der",
+      "plural": "Abschleppdienste",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "panne",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-038",
+      "german": "abschleppen",
+      "english": "to tow",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-shle-pen",
+      "examples": [
+        {
+          "german": "Das Auto wurde in die Werkstatt abgeschleppt.",
+          "english": "The car was towed to the garage."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "panne",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schleppt ab",
+        "preterite": "schleppte ab",
+        "perfect": "hat abgeschleppt"
+      }
+    },
+    {
+      "id": "aut-039",
+      "german": "Die Batterie ist leer.",
+      "english": "The battery is flat.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ba-te-REE",
+      "examples": [
+        {
+          "german": "Die Batterie ist leer, das Auto springt nicht an.",
+          "english": "The battery is flat, the car will not start."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "panne",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "aut-040",
+      "german": "anspringen",
+      "english": "to start (engine)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-shpring-en",
+      "examples": [
+        {
+          "german": "Der Motor springt nicht an.",
+          "english": "The engine will not start."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "panne",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "springt an",
+        "preterite": "sprang an",
+        "perfect": "ist angesprungen"
+      }
+    },
+    {
+      "id": "aut-041",
+      "german": "der Reifen ist platt",
+      "english": "the tyre is flat",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RAI-fen ist PLAT",
+      "examples": [
+        {
+          "german": "Der linke Reifen ist platt.",
+          "english": "The left tyre is flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "panne",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "aut-042",
+      "german": "die Warnweste",
+      "english": "the high-vis vest",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VARN-ves-te",
+      "examples": [
+        {
+          "german": "Die Warnweste ist im Auto Pflicht.",
+          "english": "A high-vis vest is compulsory in the car."
+        }
+      ],
+      "gender": "die",
+      "plural": "Warnwesten",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "panne",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "aut-043",
+      "german": "der Warnblinker",
+      "english": "the hazard lights",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VARN-bling-ker",
+      "examples": [
+        {
+          "german": "Schalten Sie den Warnblinker ein.",
+          "english": "Switch on the hazard lights."
+        }
+      ],
+      "gender": "der",
+      "plural": "Warnblinker",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "panne",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-044",
+      "german": "tanken",
+      "english": "to fill up",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TAN-ken",
+      "examples": [
+        {
+          "german": "Ich muss noch tanken.",
+          "english": "I still need to fill up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tanken",
+        "verb"
+      ],
+      "forms": {
+        "present": "tankt",
+        "preterite": "tankte",
+        "perfect": "hat getankt"
+      }
+    },
+    {
+      "id": "aut-045",
+      "german": "volltanken",
+      "english": "to fill the tank",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FOL-tan-ken",
+      "examples": [
+        {
+          "german": "Einmal volltanken, bitte.",
+          "english": "Fill it up, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tanken",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "aut-046",
+      "german": "die Zapfsäule",
+      "english": "the fuel pump",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAPF-zoy-le",
+      "examples": [
+        {
+          "german": "Ich stand an Zapfsäule vier.",
+          "english": "I was at pump four."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zapfsäulen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tanken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-047",
+      "german": "bleifrei",
+      "english": "unleaded",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "BLAI-frai",
+      "examples": [
+        {
+          "german": "Super bleifrei, bitte.",
+          "english": "Unleaded premium, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tanken",
+        "adjective"
+      ]
+    },
+    {
+      "id": "aut-048",
+      "german": "der Diesel",
+      "english": "diesel",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "DEE-zel",
+      "examples": [
+        {
+          "german": "Der Wagen fährt mit Diesel.",
+          "english": "The car runs on diesel."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tanken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-049",
+      "german": "die Ladesäule",
+      "english": "the charging point",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAH-de-zoy-le",
+      "examples": [
+        {
+          "german": "Wo ist die nächste Ladesäule?",
+          "english": "Where is the nearest charging point?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Ladesäulen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tanken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-050",
+      "german": "die Reichweite",
+      "english": "the range",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAIKH-vai-te",
+      "examples": [
+        {
+          "german": "Die Reichweite reicht noch 80 Kilometer.",
+          "english": "The range is good for another 80 kilometres."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reichweiten",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tanken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-051",
+      "german": "der Verbrauch",
+      "english": "the fuel consumption",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BRAUKH",
+      "examples": [
+        {
+          "german": "Der Verbrauch liegt bei sechs Litern.",
+          "english": "Consumption is around six litres."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "tanken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-052",
+      "german": "die Parklücke",
+      "english": "the parking space",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PARK-lue-ke",
+      "examples": [
+        {
+          "german": "Ich finde keine Parklücke.",
+          "english": "I cannot find a parking space."
+        }
+      ],
+      "gender": "die",
+      "plural": "Parklücken",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "parken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-053",
+      "german": "das Parkhaus",
+      "english": "the multi-storey car park",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PARK-haus",
+      "examples": [
+        {
+          "german": "Im Parkhaus kostet die Stunde zwei Euro.",
+          "english": "In the car park it is two euros an hour."
+        }
+      ],
+      "gender": "das",
+      "plural": "Parkhäuser",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "parken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-054",
+      "german": "der Parkschein",
+      "english": "the parking ticket (to display)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PARK-shain",
+      "examples": [
+        {
+          "german": "Legen Sie den Parkschein gut sichtbar ins Auto.",
+          "english": "Put the parking ticket clearly visible in the car."
+        }
+      ],
+      "gender": "der",
+      "plural": "Parkscheine",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "parken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-055",
+      "german": "die Parkscheibe",
+      "english": "the parking disc",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PARK-shai-be",
+      "examples": [
+        {
+          "german": "Hier braucht man eine Parkscheibe.",
+          "english": "You need a parking disc here."
+        }
+      ],
+      "gender": "die",
+      "plural": "Parkscheiben",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "parken",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "aut-056",
+      "german": "das Halteverbot",
+      "english": "the no-stopping zone",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAL-te-fer-boht",
+      "examples": [
+        {
+          "german": "Hier ist absolutes Halteverbot.",
+          "english": "There is a strict no-stopping rule here."
+        }
+      ],
+      "gender": "das",
+      "plural": "Halteverbote",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "parken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-057",
+      "german": "der Anwohnerparkausweis",
+      "english": "the residents’ parking permit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-voh-ner-park-aus-vais",
+      "examples": [
+        {
+          "german": "Für die Innenstadt brauche ich einen Anwohnerparkausweis.",
+          "english": "I need a residents’ permit for the city centre."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anwohnerparkausweise",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "parken",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-058",
+      "german": "das Knöllchen",
+      "english": "the parking ticket (fine)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KNERL-khen",
+      "examples": [
+        {
+          "german": "Ich habe schon wieder ein Knöllchen bekommen.",
+          "english": "I have got another parking ticket."
+        }
+      ],
+      "gender": "das",
+      "plural": "Knöllchen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "parken",
+        "noun",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "aut-059",
+      "german": "abgeschleppt werden",
+      "english": "to be towed away",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-ge-shlept",
+      "examples": [
+        {
+          "german": "Im Halteverbot wird man abgeschleppt.",
+          "english": "In a no-stopping zone you get towed away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "parken",
+        "passiv"
+      ]
+    },
+    {
+      "id": "aut-060",
+      "german": "rechts vor links",
+      "english": "right before left",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "rekhts for LINKS",
+      "examples": [
+        {
+          "german": "An Kreuzungen ohne Schilder gilt rechts vor links.",
+          "english": "At junctions without signs, right before left applies."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "regeln",
+        "regel",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "aut-061",
+      "german": "die Vorfahrt",
+      "english": "the right of way",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-fahrt",
+      "examples": [
+        {
+          "german": "Du hattest keine Vorfahrt.",
+          "english": "You did not have right of way."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "regeln",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-062",
+      "german": "die Geschwindigkeitsbegrenzung",
+      "english": "the speed limit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHVIN-dikh-kaits-be-gren-tsoong",
+      "examples": [
+        {
+          "german": "Innerorts gilt eine Geschwindigkeitsbegrenzung von 50.",
+          "english": "In built-up areas the speed limit is 50."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geschwindigkeitsbegrenzungen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "regeln",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-063",
+      "german": "innerorts / außerorts",
+      "english": "in / outside built-up areas",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "IN-er-orts",
+      "examples": [
+        {
+          "german": "Innerorts 50, außerorts 100.",
+          "english": "Fifty in town, a hundred outside it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "regeln",
+        "regel"
+      ]
+    },
+    {
+      "id": "aut-064",
+      "german": "überholen",
+      "english": "to overtake",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ue-ber-HOH-len",
+      "examples": [
+        {
+          "german": "Hier darf man nicht überholen.",
+          "english": "Overtaking is not allowed here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "regeln",
+        "verb"
+      ],
+      "forms": {
+        "present": "überholt",
+        "preterite": "überholte",
+        "perfect": "hat überholt"
+      }
+    },
+    {
+      "id": "aut-065",
+      "german": "blinken",
+      "english": "to indicate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "BLING-ken",
+      "examples": [
+        {
+          "german": "Bitte rechtzeitig blinken.",
+          "english": "Please indicate in good time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "regeln",
+        "verb"
+      ],
+      "forms": {
+        "present": "blinkt",
+        "preterite": "blinkte",
+        "perfect": "hat geblinkt"
+      }
+    },
+    {
+      "id": "aut-066",
+      "german": "der Kreisverkehr",
+      "english": "the roundabout",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAIS-fer-kayr",
+      "examples": [
+        {
+          "german": "Im Kreisverkehr blinkt man nur beim Ausfahren.",
+          "english": "In a roundabout you only indicate when leaving."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kreisverkehre",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "regeln",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-067",
+      "german": "der Zebrastreifen",
+      "english": "the pedestrian crossing",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAY-bra-shtrai-fen",
+      "examples": [
+        {
+          "german": "Am Zebrastreifen haben Fußgänger Vorrang.",
+          "english": "Pedestrians have priority at a crossing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zebrastreifen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "regeln",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-068",
+      "german": "die Umweltzone",
+      "english": "the low-emission zone",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-velt-tsoh-ne",
+      "examples": [
+        {
+          "german": "Für die Umweltzone braucht man eine grüne Plakette.",
+          "english": "You need a green sticker for the low-emission zone."
+        }
+      ],
+      "gender": "die",
+      "plural": "Umweltzonen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "regeln",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-069",
+      "german": "das Bußgeld",
+      "english": "the fine",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOOS-gelt",
+      "examples": [
+        {
+          "german": "Das Bußgeld beträgt 60 Euro.",
+          "english": "The fine is 60 euros."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bußgelder",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "bussgeld",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-070",
+      "german": "der Bußgeldbescheid",
+      "english": "the penalty notice",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "BOOS-gelt-be-shait",
+      "examples": [
+        {
+          "german": "Der Bußgeldbescheid kam mit der Post.",
+          "english": "The penalty notice came by post."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bußgeldbescheide",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "bussgeld",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "aut-071",
+      "german": "geblitzt werden",
+      "english": "to be caught by a speed camera",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-BLITST",
+      "examples": [
+        {
+          "german": "Ich bin gestern geblitzt worden.",
+          "english": "I got caught by a speed camera yesterday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "bussgeld",
+        "passiv",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "aut-072",
+      "german": "die Punkte in Flensburg",
+      "english": "points on your licence",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FLENS-boork",
+      "examples": [
+        {
+          "german": "Dafür gibt es einen Punkt in Flensburg.",
+          "english": "That earns you a point in Flensburg."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "bussgeld",
+        "regel",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "aut-073",
+      "german": "das Fahrverbot",
+      "english": "the driving ban",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-fer-boht",
+      "examples": [
+        {
+          "german": "Ab acht Punkten droht ein Fahrverbot.",
+          "english": "From eight points a driving ban looms."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fahrverbote",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "bussgeld",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-074",
+      "german": "zu schnell fahren",
+      "english": "to speed",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo SHNEL",
+      "examples": [
+        {
+          "german": "Ich bin 20 km/h zu schnell gefahren.",
+          "english": "I was doing 20 km/h over the limit."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "bussgeld",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "aut-075",
+      "german": "die Promillegrenze",
+      "english": "the drink-drive limit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-MI-le-gren-tse",
+      "examples": [
+        {
+          "german": "Die Promillegrenze liegt bei 0,5.",
+          "english": "The drink-drive limit is 0.5."
+        }
+      ],
+      "gender": "die",
+      "plural": "Promillegrenzen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "bussgeld",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-076",
+      "german": "Einspruch einlegen",
+      "english": "to appeal",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-shprookh",
+      "examples": [
+        {
+          "german": "Gegen den Bußgeldbescheid kann man Einspruch einlegen.",
+          "english": "You can appeal against the penalty notice."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "bussgeld",
+        "kollokation",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "aut-077",
+      "german": "die Verkehrskontrolle",
+      "english": "the traffic stop",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-KAYRS-kon-tro-le",
+      "examples": [
+        {
+          "german": "Wir sind in eine Verkehrskontrolle geraten.",
+          "english": "We were stopped in a traffic check."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verkehrskontrollen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "kontrolle",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-078",
+      "german": "Führerschein und Fahrzeugschein, bitte.",
+      "english": "Licence and registration, please.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FAHR-tsoyk-shain",
+      "examples": [
+        {
+          "german": "Guten Tag, Führerschein und Fahrzeugschein, bitte.",
+          "english": "Good day, licence and registration, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "kontrolle",
+        "polizei",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "aut-079",
+      "german": "Bitte fahren Sie rechts ran.",
+      "english": "Please pull over.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "rekhts RAN",
+      "examples": [
+        {
+          "german": "Bitte fahren Sie rechts ran und halten Sie an.",
+          "english": "Please pull over and stop."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "kontrolle",
+        "polizei",
+        "imperativ"
+      ]
+    },
+    {
+      "id": "aut-080",
+      "german": "Haben Sie etwas getrunken?",
+      "english": "Have you been drinking?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-TROONG-ken",
+      "examples": [
+        {
+          "german": "Haben Sie heute etwas getrunken?",
+          "english": "Have you had anything to drink today?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "kontrolle",
+        "polizei"
+      ]
+    },
+    {
+      "id": "aut-081",
+      "german": "pusten",
+      "english": "to blow (into a breathalyser)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "POOS-ten",
+      "examples": [
+        {
+          "german": "Würden Sie bitte einmal pusten?",
+          "english": "Would you blow into this, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "kontrolle",
+        "verb",
+        "umgangssprache"
+      ],
+      "forms": {
+        "present": "pustet",
+        "preterite": "pustete",
+        "perfect": "hat gepustet"
+      }
+    },
+    {
+      "id": "aut-082",
+      "german": "Steigen Sie bitte aus.",
+      "english": "Please get out of the vehicle.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTAI-gen zee aus",
+      "examples": [
+        {
+          "german": "Steigen Sie bitte kurz aus.",
+          "english": "Please step out of the vehicle for a moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "kontrolle",
+        "polizei",
+        "separable"
+      ]
+    },
+    {
+      "id": "aut-083",
+      "german": "Alles in Ordnung, gute Fahrt.",
+      "english": "All fine, safe journey.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "GOO-te FAHRT",
+      "examples": [
+        {
+          "german": "Alles in Ordnung — gute Fahrt!",
+          "english": "Everything is fine — safe journey!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "kontrolle",
+        "polizei"
+      ]
+    },
+    {
+      "id": "aut-084",
+      "german": "der Auffahrunfall",
+      "english": "the rear-end collision",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AUF-fahr-oon-fal",
+      "examples": [
+        {
+          "german": "Es war ein klassischer Auffahrunfall.",
+          "english": "It was a classic rear-end collision."
+        }
+      ],
+      "gender": "der",
+      "plural": "Auffahrunfälle",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "unfall",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-085",
+      "german": "der Blechschaden",
+      "english": "damage to the bodywork only",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "BLEKH-shah-den",
+      "examples": [
+        {
+          "german": "Zum Glück nur Blechschaden, keine Verletzten.",
+          "english": "Fortunately only bodywork damage, no injuries."
+        }
+      ],
+      "gender": "der",
+      "plural": "Blechschäden",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "unfall",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-086",
+      "german": "die Schuldfrage",
+      "english": "the question of fault",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOLT-frah-ge",
+      "examples": [
+        {
+          "german": "Die Schuldfrage ist noch nicht geklärt.",
+          "english": "The question of fault has not been settled."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schuldfragen",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "unfall",
+        "noun"
+      ]
+    },
+    {
+      "id": "aut-087",
+      "german": "den Unfall aufnehmen",
+      "english": "to record the accident",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-nay-men",
+      "examples": [
+        {
+          "german": "Die Polizei hat den Unfall aufgenommen.",
+          "english": "The police recorded the accident."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "unfall",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "aut-088",
+      "german": "die Versicherung informieren",
+      "english": "to inform the insurer",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "in-for-MEE-ren",
+      "examples": [
+        {
+          "german": "Ich muss noch meine Versicherung informieren.",
+          "english": "I still have to inform my insurer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "unfall",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "aut-089",
+      "german": "Wer ist schuld?",
+      "english": "Whose fault is it?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vayr ist SHOOLT",
+      "examples": [
+        {
+          "german": "Und wer ist schuld an dem Unfall?",
+          "english": "And whose fault is the accident?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "unfall",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "aut-090",
+      "german": "Daten austauschen",
+      "english": "to exchange details",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-tau-shen",
+      "examples": [
+        {
+          "german": "Wir haben die Daten ausgetauscht.",
+          "english": "We exchanged our details."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "auto-verkehr",
+        "unfall",
+        "kollokation",
+        "wichtig"
+      ]
+    }
+  ]
+}

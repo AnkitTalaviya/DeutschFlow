@@ -233,6 +233,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_am_telefon.json'),
   },
   {
+    file: "topic_auto_verkehr.json",
+    theme: "Auto & Verkehr",
+    levels: ["A2","B1","B2","C1"],
+    count: 90,
+    load: () => import('./topic_auto_verkehr.json'),
+  },
+  {
     file: "topic_bank_versicherung.json",
     theme: "Bank & Versicherung",
     levels: ["A2","B1","B2","C1"],
