@@ -1,0 +1,1887 @@
+{
+  "topicId": "notfall",
+  "topicTitle": "Notfall & Erste Hilfe",
+  "theme": "Notfall & Erste Hilfe",
+  "level": "B1",
+  "category": "topics",
+  "icon": "🚑",
+  "description": "The German you need when something goes wrong: which number to ring and what the operator will ask, describing what happened and to whom, injuries, the words around first aid, who turns up and what they are called, the emergency department, the out-of-hours doctor, calling for help as a bystander, household emergencies from a burst pipe to a gas smell, and reporting a theft. Weighted low on purpose — an emergency is the worst possible moment to need a C1 sentence. A1–C1.",
+  "usageNotes": [
+    "Ten blocks: Notruf, Was passiert, Verletzungen, Erste Hilfe, Rettungsdienst, Notaufnahme, Notdienst, Hilfe rufen, Zuhause, Polizei.",
+    "Three numbers, and mixing them up wastes time you may not have. 112 is fire and ambulance and works across Europe. 110 is the police. 116 117 is the on-call doctor service for when your practice is shut — it is NOT an emergency number, and it exists precisely so that people stop going to A&E with a fever on a Sunday.",
+    "A German emergency call is a fixed sequence: where, what happened, how many injured, what kind of injuries — then you wait. Do not hang up first. The dispatcher ends the call, and they will keep asking while help is already being sent.",
+    "This deck teaches vocabulary, not technique. „Stabile Seitenlage\" and „Herzdruckmassage\" are here so you understand and can say them; how to actually do them belongs in an Erste-Hilfe-Kurs, which in Germany you take for a driving licence anyway.",
+    "Two things are legal duties in Germany and worth knowing the words for: Erste Hilfe leisten — failing to help is an offence — and forming a Rettungsgasse on the motorway.",
+    "The core phrases sit at A1–A2 deliberately. „Hilfe!\", „Rufen Sie einen Krankenwagen!\", „Es brennt!\", „Wo ist der Notfall?\" — under stress you will reach for the simplest thing you know."
+  ],
+  "flashcards": [
+    {
+      "id": "not-001",
+      "german": "112",
+      "english": "the emergency number (fire, ambulance)",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AINS-ains-tsvai",
+      "examples": [
+        {
+          "german": "Die 112 ist für Feuerwehr und Rettungsdienst — in ganz Europa.",
+          "english": "112 is for fire and ambulance — across Europe."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "notruf",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-002",
+      "german": "110",
+      "english": "the police number",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AINS-ains-nool",
+      "examples": [
+        {
+          "german": "Die 110 ist die Polizei.",
+          "english": "110 is the police."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "notruf",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-003",
+      "german": "116 117",
+      "english": "the out-of-hours doctor line",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ains-ains-zeks ains-ains-ZEE-ben",
+      "examples": [
+        {
+          "german": "Die 116 117 ist der ärztliche Bereitschaftsdienst — kein Notruf.",
+          "english": "116 117 is the on-call doctor service — not an emergency number."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "notruf",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-004",
+      "german": "den Notruf absetzen",
+      "english": "to make the emergency call",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "NOHT-roof AP-zet-sen",
+      "examples": [
+        {
+          "german": "Setzen Sie sofort den Notruf ab.",
+          "english": "Make the emergency call immediately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "not-005",
+      "german": "Wo ist der Notfall?",
+      "english": "Where is the emergency?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo ist dayr NOHT-fal",
+      "examples": [
+        {
+          "german": "Die erste Frage ist immer: Wo ist der Notfall?",
+          "english": "The first question is always: where is the emergency?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "notruf",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-006",
+      "german": "Was ist passiert?",
+      "english": "What has happened?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vas ist pa-SEERT",
+      "examples": [
+        {
+          "german": "Was ist passiert? — Ein Mann ist gestürzt.",
+          "english": "What has happened? — A man has fallen."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "notruf"
+      ]
+    },
+    {
+      "id": "not-007",
+      "german": "Wie viele Verletzte?",
+      "english": "How many injured?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-LETS-te",
+      "examples": [
+        {
+          "german": "Wie viele Verletzte gibt es? — Eine Person.",
+          "english": "How many injured are there? — One person."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "notruf"
+      ]
+    },
+    {
+      "id": "not-008",
+      "german": "Ich warte auf Rückfragen.",
+      "english": "I'll wait for your questions.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RUEK-frah-gen",
+      "examples": [
+        {
+          "german": "Legen Sie nicht auf — warten Sie auf Rückfragen.",
+          "english": "Do not hang up — wait for their questions."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "notruf",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-009",
+      "german": "Bitte schicken Sie einen Krankenwagen.",
+      "english": "Please send an ambulance.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "KRANG-ken-vah-gen",
+      "examples": [
+        {
+          "german": "Bitte schicken Sie sofort einen Krankenwagen.",
+          "english": "Please send an ambulance immediately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "notruf"
+      ]
+    },
+    {
+      "id": "not-010",
+      "german": "Die Adresse ist …",
+      "english": "The address is …",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "a-DRE-se",
+      "examples": [
+        {
+          "german": "Die Adresse ist Hauptstraße 14, dritter Stock.",
+          "english": "The address is Hauptstraße 14, third floor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notruf",
+        "notruf"
+      ]
+    },
+    {
+      "id": "not-011",
+      "german": "der Unfall",
+      "english": "the accident",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-fal",
+      "examples": [
+        {
+          "german": "Es hat einen Unfall gegeben.",
+          "english": "There has been an accident."
+        }
+      ],
+      "gender": "der",
+      "plural": "Unfälle",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-012",
+      "german": "stürzen",
+      "english": "to fall",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTUER-tsen",
+      "examples": [
+        {
+          "german": "Eine Frau ist auf der Treppe gestürzt.",
+          "english": "A woman has fallen on the stairs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "verb"
+      ],
+      "forms": {
+        "present": "stürzt",
+        "preterite": "stürzte",
+        "perfect": "ist gestürzt"
+      }
+    },
+    {
+      "id": "not-013",
+      "german": "bewusstlos",
+      "english": "unconscious",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-VOOST-lohs",
+      "examples": [
+        {
+          "german": "Die Person ist bewusstlos.",
+          "english": "The person is unconscious."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "adjective",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-014",
+      "german": "ansprechbar",
+      "english": "responsive",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AN-shprekh-bahr",
+      "examples": [
+        {
+          "german": "Er ist ansprechbar, aber verwirrt.",
+          "english": "He is responsive but confused."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "adjective"
+      ]
+    },
+    {
+      "id": "not-015",
+      "german": "Er atmet nicht.",
+      "english": "He isn't breathing.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AHT-met nikht",
+      "examples": [
+        {
+          "german": "Er atmet nicht und reagiert nicht.",
+          "english": "He is not breathing and not responding."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-016",
+      "german": "Sie blutet stark.",
+      "english": "She's bleeding heavily.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "BLOO-tet shtark",
+      "examples": [
+        {
+          "german": "Sie blutet stark am Kopf.",
+          "english": "She is bleeding heavily from the head."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-017",
+      "german": "der Herzinfarkt",
+      "english": "the heart attack",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HERTS-in-farkt",
+      "examples": [
+        {
+          "german": "Ich glaube, es ist ein Herzinfarkt.",
+          "english": "I think it is a heart attack."
+        }
+      ],
+      "gender": "der",
+      "plural": "Herzinfarkte",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-018",
+      "german": "der Schlaganfall",
+      "english": "the stroke",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLAHK-an-fal",
+      "examples": [
+        {
+          "german": "Bei einem Schlaganfall zählt jede Minute.",
+          "english": "With a stroke every minute counts."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schlaganfälle",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-019",
+      "german": "eingeklemmt",
+      "english": "trapped",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "AIN-ge-klemt",
+      "examples": [
+        {
+          "german": "Eine Person ist im Auto eingeklemmt.",
+          "english": "A person is trapped in the car."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "adjective"
+      ]
+    },
+    {
+      "id": "not-020",
+      "german": "Es brennt!",
+      "english": "There's a fire!",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "es BRENT",
+      "examples": [
+        {
+          "german": "Es brennt im zweiten Stock!",
+          "english": "There is a fire on the second floor!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "was-passiert",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-021",
+      "german": "sich verletzen",
+      "english": "to injure oneself",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-LET-sen",
+      "examples": [
+        {
+          "german": "Ich habe mich am Arm verletzt.",
+          "english": "I have injured my arm."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "verletzungen",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "verletzt sich",
+        "preterite": "verletzte sich",
+        "perfect": "hat sich verletzt"
+      }
+    },
+    {
+      "id": "not-022",
+      "german": "die Wunde",
+      "english": "the wound",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOON-de",
+      "examples": [
+        {
+          "german": "Die Wunde muss versorgt werden.",
+          "english": "The wound needs treating."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wunden",
+      "tags": [
+        "topic",
+        "notfall",
+        "verletzungen",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-023",
+      "german": "gebrochen",
+      "english": "broken (bone)",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-BRO-khen",
+      "examples": [
+        {
+          "german": "Ich glaube, das Bein ist gebrochen.",
+          "english": "I think the leg is broken."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "verletzungen",
+        "adjective"
+      ]
+    },
+    {
+      "id": "not-024",
+      "german": "verstaucht",
+      "english": "sprained",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-SHTAUKHT",
+      "examples": [
+        {
+          "german": "Der Knöchel ist nur verstaucht, nicht gebrochen.",
+          "english": "The ankle is only sprained, not broken."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "verletzungen",
+        "adjective"
+      ]
+    },
+    {
+      "id": "not-025",
+      "german": "die Verbrennung",
+      "english": "the burn",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BRE-noong",
+      "examples": [
+        {
+          "german": "Er hat eine Verbrennung an der Hand.",
+          "english": "He has a burn on his hand."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verbrennungen",
+      "tags": [
+        "topic",
+        "notfall",
+        "verletzungen",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-026",
+      "german": "die Schnittwunde",
+      "english": "the cut",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHNIT-voon-de",
+      "examples": [
+        {
+          "german": "Die Schnittwunde muss genäht werden.",
+          "english": "The cut needs stitches."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schnittwunden",
+      "tags": [
+        "topic",
+        "notfall",
+        "verletzungen",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-027",
+      "german": "die Prellung",
+      "english": "the bruise, the contusion",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "PRE-loong",
+      "examples": [
+        {
+          "german": "Zum Glück ist es nur eine Prellung.",
+          "english": "Fortunately it is only a bruise."
+        }
+      ],
+      "gender": "die",
+      "plural": "Prellungen",
+      "tags": [
+        "topic",
+        "notfall",
+        "verletzungen",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-028",
+      "german": "anschwellen",
+      "english": "to swell up",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-shve-len",
+      "examples": [
+        {
+          "german": "Das Knie ist stark angeschwollen.",
+          "english": "The knee has swollen up badly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "verletzungen",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schwillt an",
+        "preterite": "schwoll an",
+        "perfect": "ist angeschwollen"
+      }
+    },
+    {
+      "id": "not-029",
+      "german": "Wo tut es weh?",
+      "english": "Where does it hurt?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo toot es VAY",
+      "examples": [
+        {
+          "german": "Wo tut es genau weh?",
+          "english": "Where exactly does it hurt?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "verletzungen",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "not-030",
+      "german": "Erste Hilfe leisten",
+      "english": "to give first aid",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AYR-ste HIL-fe",
+      "examples": [
+        {
+          "german": "Jeder ist verpflichtet, Erste Hilfe zu leisten.",
+          "english": "Everyone is obliged to give first aid."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "kollokation",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-031",
+      "german": "der Erste-Hilfe-Kurs",
+      "english": "the first aid course",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AYR-ste-HIL-fe-koors",
+      "examples": [
+        {
+          "german": "Für den Führerschein braucht man einen Erste-Hilfe-Kurs.",
+          "english": "You need a first aid course for a driving licence."
+        }
+      ],
+      "gender": "der",
+      "plural": "Erste-Hilfe-Kurse",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-032",
+      "german": "die stabile Seitenlage",
+      "english": "the recovery position",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "shta-BEE-le ZAI-ten-lah-ge",
+      "examples": [
+        {
+          "german": "Bewusstlose bringt man in die stabile Seitenlage.",
+          "english": "An unconscious person is put in the recovery position."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-033",
+      "german": "die Herzdruckmassage",
+      "english": "chest compressions",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "HERTS-drook-ma-sah-she",
+      "examples": [
+        {
+          "german": "Beginnen Sie sofort mit der Herzdruckmassage.",
+          "english": "Begin chest compressions immediately."
+        }
+      ],
+      "gender": "die",
+      "plural": "Herzdruckmassagen",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-034",
+      "german": "der Verbandkasten",
+      "english": "the first aid kit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BANT-kas-ten",
+      "examples": [
+        {
+          "german": "Im Auto ist ein Verbandkasten Pflicht.",
+          "english": "A first aid kit is compulsory in a car."
+        }
+      ],
+      "gender": "der",
+      "plural": "Verbandkästen",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-035",
+      "german": "das Pflaster",
+      "english": "the plaster, the bandaid",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFLAS-ter",
+      "examples": [
+        {
+          "german": "Hast du ein Pflaster?",
+          "english": "Do you have a plaster?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Pflaster",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-036",
+      "german": "der Druckverband",
+      "english": "the pressure bandage",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "DROOK-fer-bant",
+      "examples": [
+        {
+          "german": "Bei starker Blutung hilft ein Druckverband.",
+          "english": "A pressure bandage helps with heavy bleeding."
+        }
+      ],
+      "gender": "der",
+      "plural": "Druckverbände",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-037",
+      "german": "die Rettungsdecke",
+      "english": "the emergency blanket",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "RE-toongs-de-ke",
+      "examples": [
+        {
+          "german": "Decken Sie die Person mit einer Rettungsdecke zu.",
+          "english": "Cover the person with an emergency blanket."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rettungsdecken",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-038",
+      "german": "die Unfallstelle sichern",
+      "english": "to make the scene safe",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OON-fal-shte-le ZI-khern",
+      "examples": [
+        {
+          "german": "Zuerst die Unfallstelle sichern, dann helfen.",
+          "english": "First make the scene safe, then help."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "not-039",
+      "german": "das Warndreieck",
+      "english": "the warning triangle",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VARN-drai-ek",
+      "examples": [
+        {
+          "german": "Stellen Sie das Warndreieck auf.",
+          "english": "Put up the warning triangle."
+        }
+      ],
+      "gender": "das",
+      "plural": "Warndreiecke",
+      "tags": [
+        "topic",
+        "notfall",
+        "erste-hilfe",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-040",
+      "german": "der Krankenwagen",
+      "english": "the ambulance",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRANG-ken-vah-gen",
+      "examples": [
+        {
+          "german": "Der Krankenwagen ist in fünf Minuten da.",
+          "english": "The ambulance will be here in five minutes."
+        }
+      ],
+      "gender": "der",
+      "plural": "Krankenwagen",
+      "tags": [
+        "topic",
+        "notfall",
+        "rettungsdienst",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-041",
+      "german": "der Rettungswagen",
+      "english": "the emergency ambulance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RE-toongs-vah-gen",
+      "examples": [
+        {
+          "german": "Ein Rettungswagen ist unterwegs.",
+          "english": "An emergency ambulance is on its way."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rettungswagen",
+      "tags": [
+        "topic",
+        "notfall",
+        "rettungsdienst",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-042",
+      "german": "der Notarzt",
+      "english": "the emergency doctor",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NOHT-artst",
+      "examples": [
+        {
+          "german": "Der Notarzt kommt zusätzlich.",
+          "english": "The emergency doctor is coming as well."
+        }
+      ],
+      "gender": "der",
+      "plural": "Notärzte",
+      "tags": [
+        "topic",
+        "notfall",
+        "rettungsdienst",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-043",
+      "german": "der Sanitäter",
+      "english": "the paramedic",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "za-ni-TAY-ter",
+      "examples": [
+        {
+          "german": "Die Sanitäter versorgen ihn schon.",
+          "english": "The paramedics are already treating him."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sanitäter",
+      "tags": [
+        "topic",
+        "notfall",
+        "rettungsdienst",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-044",
+      "german": "die Feuerwehr",
+      "english": "the fire brigade",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOY-er-vayr",
+      "examples": [
+        {
+          "german": "Die Feuerwehr ist schon alarmiert.",
+          "english": "The fire brigade has already been alerted."
+        }
+      ],
+      "gender": "die",
+      "plural": "Feuerwehren",
+      "tags": [
+        "topic",
+        "notfall",
+        "rettungsdienst",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-045",
+      "german": "die Rettungsgasse",
+      "english": "the emergency corridor",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "RE-toongs-ga-se",
+      "examples": [
+        {
+          "german": "Auf der Autobahn muss man eine Rettungsgasse bilden.",
+          "english": "On the motorway you must form an emergency corridor."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rettungsgassen",
+      "tags": [
+        "topic",
+        "notfall",
+        "rettungsdienst",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-046",
+      "german": "unterwegs sein",
+      "english": "to be on the way",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "oon-ter-VAYKS",
+      "examples": [
+        {
+          "german": "Der Rettungswagen ist bereits unterwegs.",
+          "english": "The ambulance is already on the way."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "rettungsdienst",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "not-047",
+      "german": "die Notaufnahme",
+      "english": "the emergency department",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NOHT-auf-nah-me",
+      "examples": [
+        {
+          "german": "Wir fahren in die Notaufnahme.",
+          "english": "We are going to A&E."
+        }
+      ],
+      "gender": "die",
+      "plural": "Notaufnahmen",
+      "tags": [
+        "topic",
+        "notfall",
+        "notaufnahme",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-048",
+      "german": "die Versichertenkarte",
+      "english": "the health insurance card",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ZI-kher-ten-kar-te",
+      "examples": [
+        {
+          "german": "Haben Sie Ihre Versichertenkarte dabei?",
+          "english": "Do you have your health insurance card with you?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Versichertenkarten",
+      "tags": [
+        "topic",
+        "notfall",
+        "notaufnahme",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-049",
+      "german": "die Wartezeit",
+      "english": "the waiting time",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAR-te-tsait",
+      "examples": [
+        {
+          "german": "Die Wartezeit beträgt etwa zwei Stunden.",
+          "english": "The waiting time is about two hours."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wartezeiten",
+      "tags": [
+        "topic",
+        "notfall",
+        "notaufnahme",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-050",
+      "german": "röntgen",
+      "english": "to X-ray",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "RERNT-gen",
+      "examples": [
+        {
+          "german": "Das Bein muss geröntgt werden.",
+          "english": "The leg has to be X-rayed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notaufnahme",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "röntgt",
+        "preterite": "röntgte",
+        "perfect": "hat geröntgt"
+      }
+    },
+    {
+      "id": "not-051",
+      "german": "der Befund",
+      "english": "the findings, the result",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-FOONT",
+      "examples": [
+        {
+          "german": "Der Befund ist zum Glück unauffällig.",
+          "english": "Fortunately the findings are unremarkable."
+        }
+      ],
+      "gender": "der",
+      "plural": "Befunde",
+      "tags": [
+        "topic",
+        "notfall",
+        "notaufnahme",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-052",
+      "german": "stationär",
+      "english": "as an inpatient",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "shta-tsyo-NAYR",
+      "examples": [
+        {
+          "german": "Sie müssen heute Nacht stationär bleiben.",
+          "english": "You will have to stay in overnight as an inpatient."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notaufnahme",
+        "adjective"
+      ]
+    },
+    {
+      "id": "not-053",
+      "german": "ambulant",
+      "english": "as an outpatient",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "am-boo-LANT",
+      "examples": [
+        {
+          "german": "Das können wir ambulant behandeln.",
+          "english": "We can treat that on an outpatient basis."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notaufnahme",
+        "adjective"
+      ]
+    },
+    {
+      "id": "not-054",
+      "german": "die Einweisung",
+      "english": "the hospital referral",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-vai-zoong",
+      "examples": [
+        {
+          "german": "Der Hausarzt hat mir eine Einweisung gegeben.",
+          "english": "My GP gave me a hospital referral."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einweisungen",
+      "tags": [
+        "topic",
+        "notfall",
+        "notaufnahme",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-055",
+      "german": "der Bereitschaftsdienst",
+      "english": "the on-call service",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-RAIT-shafts-deenst",
+      "examples": [
+        {
+          "german": "Am Wochenende hilft der ärztliche Bereitschaftsdienst.",
+          "english": "At the weekend the on-call doctor service helps."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bereitschaftsdienste",
+      "tags": [
+        "topic",
+        "notfall",
+        "notdienst",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-056",
+      "german": "die Notdienstapotheke",
+      "english": "the emergency pharmacy",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NOHT-deenst-a-po-tay-ke",
+      "examples": [
+        {
+          "german": "Welche Notdienstapotheke hat heute geöffnet?",
+          "english": "Which emergency pharmacy is open today?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Notdienstapotheken",
+      "tags": [
+        "topic",
+        "notfall",
+        "notdienst",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-057",
+      "german": "der Notdienst",
+      "english": "the emergency service",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NOHT-deenst",
+      "examples": [
+        {
+          "german": "Der Zahnarztnotdienst ist am Sonntag erreichbar.",
+          "english": "The emergency dentist service is available on Sunday."
+        }
+      ],
+      "gender": "der",
+      "plural": "Notdienste",
+      "tags": [
+        "topic",
+        "notfall",
+        "notdienst",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-058",
+      "german": "Kann das bis morgen warten?",
+      "english": "Can it wait until tomorrow?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "bis MOR-gen",
+      "examples": [
+        {
+          "german": "Kann das bis morgen warten, oder ist es dringend?",
+          "english": "Can it wait until tomorrow, or is it urgent?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notdienst",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "not-059",
+      "german": "dringend",
+      "english": "urgent",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "DRING-ent",
+      "examples": [
+        {
+          "german": "Das ist dringend, ich brauche heute einen Termin.",
+          "english": "That is urgent, I need an appointment today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "notdienst",
+        "adjective"
+      ]
+    },
+    {
+      "id": "not-060",
+      "german": "Hilfe!",
+      "english": "Help!",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HIL-fe",
+      "examples": [
+        {
+          "german": "Hilfe! Hier ist jemand verletzt!",
+          "english": "Help! Someone is injured here!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "hilfe-rufen",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-061",
+      "german": "Rufen Sie einen Krankenwagen!",
+      "english": "Call an ambulance!",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ROO-fen zee",
+      "examples": [
+        {
+          "german": "Rufen Sie bitte sofort einen Krankenwagen!",
+          "english": "Please call an ambulance immediately!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "hilfe-rufen",
+        "imperativ",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-062",
+      "german": "Ist hier ein Arzt?",
+      "english": "Is there a doctor here?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ist heer ain ARTST",
+      "examples": [
+        {
+          "german": "Ist hier zufällig ein Arzt?",
+          "english": "Is there a doctor here by any chance?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "hilfe-rufen",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "not-063",
+      "german": "Können Sie mir helfen?",
+      "english": "Can you help me?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HEL-fen",
+      "examples": [
+        {
+          "german": "Entschuldigung, können Sie mir helfen?",
+          "english": "Excuse me, can you help me?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "hilfe-rufen",
+        "dative"
+      ]
+    },
+    {
+      "id": "not-064",
+      "german": "Bleiben Sie ruhig.",
+      "english": "Stay calm.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BLAI-ben zee ROO-ikh",
+      "examples": [
+        {
+          "german": "Bleiben Sie ruhig, Hilfe ist unterwegs.",
+          "english": "Stay calm, help is on the way."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "hilfe-rufen",
+        "imperativ"
+      ]
+    },
+    {
+      "id": "not-065",
+      "german": "Ich hole Hilfe.",
+      "english": "I'll get help.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HOH-le HIL-fe",
+      "examples": [
+        {
+          "german": "Bleiben Sie hier, ich hole Hilfe.",
+          "english": "Stay here, I will get help."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "hilfe-rufen",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "not-066",
+      "german": "Gehen Sie bitte zur Seite.",
+      "english": "Please step aside.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoor ZAI-te",
+      "examples": [
+        {
+          "german": "Gehen Sie bitte zur Seite, der Notarzt kommt.",
+          "english": "Please step aside, the emergency doctor is coming."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "hilfe-rufen",
+        "imperativ"
+      ]
+    },
+    {
+      "id": "not-067",
+      "german": "der Wasserschaden",
+      "english": "the water damage",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VA-ser-shah-den",
+      "examples": [
+        {
+          "german": "Wir haben einen Wasserschaden in der Küche.",
+          "english": "We have water damage in the kitchen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wasserschäden",
+      "tags": [
+        "topic",
+        "notfall",
+        "zuhause",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-068",
+      "german": "der Rohrbruch",
+      "english": "the burst pipe",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ROHR-brookh",
+      "examples": [
+        {
+          "german": "Bei einem Rohrbruch sofort den Haupthahn zudrehen.",
+          "english": "With a burst pipe, turn off the mains tap immediately."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rohrbrüche",
+      "tags": [
+        "topic",
+        "notfall",
+        "zuhause",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-069",
+      "german": "den Haupthahn zudrehen",
+      "english": "to turn off the mains tap",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAUPT-hahn",
+      "examples": [
+        {
+          "german": "Zuerst den Haupthahn zudrehen, dann anrufen.",
+          "english": "First turn off the mains tap, then call."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "zuhause",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "not-070",
+      "german": "der Rauchmelder",
+      "english": "the smoke detector",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAUKH-mel-der",
+      "examples": [
+        {
+          "german": "Der Rauchmelder piept die ganze Nacht.",
+          "english": "The smoke detector has been beeping all night."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rauchmelder",
+      "tags": [
+        "topic",
+        "notfall",
+        "zuhause",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-071",
+      "german": "Es riecht nach Gas.",
+      "english": "There is a smell of gas.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "reekht nahkh GAHS",
+      "examples": [
+        {
+          "german": "Es riecht nach Gas — nicht das Licht anschalten!",
+          "english": "There is a smell of gas — do not switch on the light!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "zuhause",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "not-072",
+      "german": "der Stromausfall",
+      "english": "the power cut",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTROHM-aus-fal",
+      "examples": [
+        {
+          "german": "Im ganzen Haus ist Stromausfall.",
+          "english": "There is a power cut in the whole building."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stromausfälle",
+      "tags": [
+        "topic",
+        "notfall",
+        "zuhause",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-073",
+      "german": "die Hausverwaltung anrufen",
+      "english": "to call the property management",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAUS-fer-val-toong",
+      "examples": [
+        {
+          "german": "Rufen Sie am besten die Hausverwaltung an.",
+          "english": "It is best to call the property management."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "zuhause",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "not-074",
+      "german": "der Notdienst für Schlüssel",
+      "english": "the emergency locksmith",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHLUE-sel",
+      "examples": [
+        {
+          "german": "Ich habe mich ausgesperrt — ich brauche einen Schlüsseldienst.",
+          "english": "I have locked myself out — I need a locksmith."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "zuhause",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "not-075",
+      "german": "sich aussperren",
+      "english": "to lock oneself out",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AUS-shpe-ren",
+      "examples": [
+        {
+          "german": "Ich habe mich ausgesperrt.",
+          "english": "I have locked myself out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "zuhause",
+        "verb",
+        "separable",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "sperrt sich aus",
+        "preterite": "sperrte sich aus",
+        "perfect": "hat sich ausgesperrt"
+      }
+    },
+    {
+      "id": "not-076",
+      "german": "Anzeige erstatten",
+      "english": "to file a police report",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-tsai-ge er-SHTA-ten",
+      "examples": [
+        {
+          "german": "Ich möchte Anzeige erstatten.",
+          "english": "I would like to file a police report."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "polizei",
+        "kollokation",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "not-077",
+      "german": "der Diebstahl",
+      "english": "the theft",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DEEP-shtahl",
+      "examples": [
+        {
+          "german": "Ich möchte einen Diebstahl melden.",
+          "english": "I would like to report a theft."
+        }
+      ],
+      "gender": "der",
+      "plural": "Diebstähle",
+      "tags": [
+        "topic",
+        "notfall",
+        "polizei",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-078",
+      "german": "gestohlen",
+      "english": "stolen",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-SHTOH-len",
+      "examples": [
+        {
+          "german": "Mein Fahrrad wurde gestohlen.",
+          "english": "My bike has been stolen."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "polizei",
+        "adjective",
+        "passiv"
+      ]
+    },
+    {
+      "id": "not-079",
+      "german": "der Einbruch",
+      "english": "the burglary",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-brookh",
+      "examples": [
+        {
+          "german": "Bei uns hat es einen Einbruch gegeben.",
+          "english": "There has been a burglary at our place."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einbrüche",
+      "tags": [
+        "topic",
+        "notfall",
+        "polizei",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-080",
+      "german": "die Anzeige",
+      "english": "the police report",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-tsai-ge",
+      "examples": [
+        {
+          "german": "Für die Versicherung brauche ich die Anzeige.",
+          "english": "I need the police report for the insurance."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anzeigen",
+      "tags": [
+        "topic",
+        "notfall",
+        "polizei",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-081",
+      "german": "das Fundbüro",
+      "english": "the lost property office",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOONT-bue-ro",
+      "examples": [
+        {
+          "german": "Fragen Sie im Fundbüro nach.",
+          "english": "Ask at the lost property office."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fundbüros",
+      "tags": [
+        "topic",
+        "notfall",
+        "polizei",
+        "noun"
+      ]
+    },
+    {
+      "id": "not-082",
+      "german": "die Papiere sind weg",
+      "english": "my documents are gone",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "pa-PEE-re",
+      "examples": [
+        {
+          "german": "Meine Papiere sind weg — Ausweis und Karten.",
+          "english": "My documents are gone — ID and cards."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "notfall",
+        "polizei",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "not-083",
+      "german": "der Zeuge",
+      "english": "the witness",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOY-ge",
+      "examples": [
+        {
+          "german": "Gibt es Zeugen für den Unfall?",
+          "english": "Are there witnesses to the accident?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Zeugen",
+      "tags": [
+        "topic",
+        "notfall",
+        "polizei",
+        "noun",
+        "n-declension"
+      ]
+    }
+  ]
+}

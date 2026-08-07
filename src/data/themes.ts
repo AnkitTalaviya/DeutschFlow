@@ -107,6 +107,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'beim-amt', label: 'Beim Amt — German Bureaucracy', description: 'The procedure, not just the nouns: Termin, Anmeldung, Formulare, Unterlagen, Antrag, Fristen, Bescheid und Widerspruch — plus decoding Amtsdeutsch and what the clerk says. A1–C1.', category: 'topics', curated: true },
   { id: 'bank-versicherung', label: 'Bank & Versicherung', description: 'Konto eröffnen, Überweisung & Lastschrift, Dispo & Schufa, Karte sperren — plus gesetzlich vs. privat versichert, Schadensfall, Selbstbeteiligung und fristgerecht kündigen. A2–C1.', category: 'topics', curated: true },
   { id: 'zahlen-sagen', label: 'Zahlen laut sagen — Numbers by Ear', description: 'The numbers you can read but not hear: zweiundvierzig, 3,5 = drei Komma fünf, €4,99 = vier neunundneunzig, phone numbers in pairs — and halb drei = 2:30. A1–C1.', category: 'topics', curated: true },
+  { id: 'notfall', label: 'Notfall & Erste Hilfe', description: '112, 110 und 116 117 — was der Notruf fragt, Verletzungen beschreiben, Erste-Hilfe-Wortschatz, Notaufnahme, Hilfe rufen, Wasserschaden und Diebstahl melden. A1–C1.', category: 'topics', curated: true },
 
   // ── Guided chapters (a step-by-step B1+ course; each chapter pairs with a grammar quiz) ──
   { id: 'chapter-1', label: 'Chapter 1 · Time & Everyday Life', description: 'Time & everyday life: past/present/future, chronotypes, work & appointments, time adverbs & routine verbs — B1 (with A2 basics & some B2). Grammar focus: the past tenses.', category: 'chapters', curated: true },

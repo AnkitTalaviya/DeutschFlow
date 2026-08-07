@@ -303,6 +303,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_local_area.json'),
   },
   {
+    file: "topic_notfall.json",
+    theme: "Notfall & Erste Hilfe",
+    levels: ["A1","A2","B1","B2","C1"],
+    count: 83,
+    load: () => import('./topic_notfall.json'),
+  },
+  {
     file: "topic_precision_synonyms.json",
     theme: "Say It Better — Beyond machen & gut",
     levels: ["A2","B1","B2","C1"],
