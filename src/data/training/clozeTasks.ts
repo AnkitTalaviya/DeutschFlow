@@ -928,6 +928,270 @@ Immerhin hat der Minister {{9}}, dass die erste Schätzung falsch war. Das ist m
         explanation: '„beeinflussen" verändert den Verlauf der Debatte. „beeindrucken" hieße nur, dass sie Eindruck macht.' },
     ],
   },
+
+  // ── B1 · Wortwahl: Reisen & Verkehr ────────────────────────────────────────
+  {
+    id: 'cloze-b1-07',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Was passt? — Reisen und Verkehr',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'reisen/fahren, Reise/Fahrt, ein-/um-/aussteigen — Paare, bei denen ein falsches Wort die Richtung oder die Dauer verändert.',
+    text: `Letzten Sommer bin ich zum ersten Mal allein {{1}} — drei Wochen quer durch Skandinavien.
+
+Die {{2}} von Hamburg nach Kopenhagen dauert nur fünf Stunden, aber ich habe fast den Zug {{3}}, weil ich am falschen Gleis stand. Zum Glück hatte er zwanzig Minuten {{4}}.
+
+In Kopenhagen musste ich {{5}}. Ich habe die Ansage nicht verstanden und bin fast zu früh {{6}} — der Schaffner hat mich noch rechtzeitig aufgehalten.
+
+Das Hotel hatte ich schon vorher online {{7}}. Als ich abends endlich {{8}}, war ich zwar müde, aber sehr zufrieden.
+
+Insgesamt war ich drei Wochen {{9}}. Meiner Schwester habe ich aus jeder Stadt eine Postkarte geschickt, und meinen Eltern habe ich am Ende sogar Lakritz {{10}}.`,
+    gaps: [
+      { number: 1, options: ['gereist', 'gefahren', 'gegangen'], correctIndex: 0,
+        tests: 'reisen: längere Reise allgemein', topicId: 'b2-meaning-differences',
+        explanation: '„reisen" beschreibt das Unterwegssein insgesamt. „fahren" braucht ein Verkehrsmittel und meist ein Ziel.' },
+      { number: 2, options: ['Fahrt', 'Reise', 'Strecke'], correctIndex: 0,
+        tests: 'Fahrt vs. Reise', topicId: 'b2-meaning-differences',
+        explanation: 'Eine Fahrt ist die einzelne Strecke von A nach B. Die Reise ist das Ganze — hier geht es um fünf Stunden Zug.' },
+      { number: 3, options: ['verpasst', 'versäumt', 'verloren'], correctIndex: 0,
+        tests: 'verpassen: Verkehrsmittel', topicId: 'b2-meaning-differences',
+        explanation: 'Züge und Busse verpasst man. „versäumen" nimmt man für Termine und Fristen.' },
+      { number: 4, options: ['Verspätung', 'Verzögerung', 'Wartezeit'], correctIndex: 0,
+        tests: 'Verspätung: Verkehr', topicId: 'b2-meaning-differences',
+        explanation: 'Bei Zügen heißt es Verspätung. „Verzögerung" passt eher zu Abläufen und Projekten.' },
+      { number: 5, options: ['umsteigen', 'aussteigen', 'einsteigen'], correctIndex: 0,
+        tests: 'umsteigen: Zug wechseln', topicId: 'b2-meaning-differences',
+        explanation: 'umsteigen = von einem Zug in den anderen wechseln. Aussteigen wäre das Ende der Fahrt.' },
+      { number: 6, options: ['ausgestiegen', 'umgestiegen', 'eingestiegen'], correctIndex: 0,
+        tests: 'aussteigen: verlassen', topicId: 'b2-meaning-differences',
+        explanation: 'Wer zu früh aussteigt, verlässt den Zug an der falschen Station — deshalb hält der Schaffner ihn auf.' },
+      { number: 7, options: ['gebucht', 'reserviert', 'bestellt'], correctIndex: 0,
+        tests: 'buchen: Reise und Hotel', topicId: 'b2-meaning-differences',
+        explanation: 'Hotels, Flüge und Reisen bucht man. „reservieren" passt zu einem Tisch oder einem einzelnen Sitzplatz.' },
+      { number: 8, options: ['ankam', 'erreichte', 'ankomme'], correctIndex: 0,
+        tests: 'ankommen: ohne Objekt', topicId: 'b2-meaning-differences',
+        explanation: '„ankommen" steht ohne Objekt: Ich kam an. „erreichen" verlangt ein Objekt: Ich erreichte das Hotel.' },
+      { number: 9, options: ['unterwegs', 'auf dem Weg', 'weg'], correctIndex: 0,
+        tests: 'unterwegs sein', topicId: 'b2-meaning-differences',
+        explanation: '„unterwegs sein" beschreibt einen längeren Zeitraum des Reisens. „auf dem Weg" wäre eine einzelne Strecke gerade jetzt.' },
+      { number: 10, options: ['mitgebracht', 'mitgenommen', 'gebracht'], correctIndex: 0,
+        tests: 'mitbringen vs. mitnehmen', topicId: 'b2-meaning-differences',
+        explanation: 'mitbringen = von dort hierher, für jemanden. mitnehmen = von hier nach dort. Aus dem Urlaub bringt man etwas mit.' },
+    ],
+  },
+
+  // ── B2 · Wortwahl: Behörde & Formulare ─────────────────────────────────────
+  {
+    id: 'cloze-b2-04',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Was passt? — Behörde und Formulare',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'beantragen/sich bewerben, anmelden/melden, Bescheid/Bescheinigung — Amtswörter, die sich ähneln und nicht dasselbe tun.',
+    text: `Nach dem Umzug musste ich mich innerhalb von zwei Wochen beim Bürgeramt {{1}}. Den Termin habe ich online gebucht.
+
+Vor Ort bekam ich ein Formular, das ich vollständig {{2}} musste. Bei „Familienstand" gab es Kästchen zum {{3}}. Unterschrieben habe ich unten rechts, und meinen Ausweis musste ich zusätzlich {{4}}.
+
+Gleichzeitig wollte ich Kindergeld {{5}}. Das geht allerdings nicht beim Bürgeramt, sondern bei der Familienkasse — dafür ist eine andere Stelle {{6}}.
+
+Zwei Wochen später kam der {{7}}: Der Antrag wurde bewilligt. Für die Bank brauchte ich außerdem eine {{8}}, dass ich hier gemeldet bin.
+
+Wichtig war noch die {{9}}: Widerspruch kann man nur einen Monat lang einlegen. Wer das versäumt, muss den ganzen Antrag noch einmal {{10}}.`,
+    gaps: [
+      { number: 1, options: ['anmelden', 'melden', 'bewerben'], correctIndex: 0,
+        tests: 'sich anmelden: Wohnsitz', topicId: 'b2-meaning-differences',
+        explanation: 'Den Wohnsitz meldet man an: sich anmelden. Bloßes „sich melden" heißt nur: Kontakt aufnehmen.' },
+      { number: 2, options: ['ausfüllen', 'einfüllen', 'erfüllen'], correctIndex: 0,
+        tests: 'ausfüllen: Formular', topicId: 'b2-meaning-differences',
+        explanation: 'Formulare füllt man aus. „erfüllen" heißt eine Bedingung erfüllen — ein völlig anderes Verb.' },
+      { number: 3, options: ['Ankreuzen', 'Anstreichen', 'Ausstreichen'], correctIndex: 0,
+        tests: 'ankreuzen: Kästchen', topicId: 'b2-meaning-differences',
+        explanation: 'Kästchen kreuzt man an. „ausstreichen" wäre durchstreichen — das Gegenteil der Absicht.' },
+      { number: 4, options: ['vorlegen', 'auslegen', 'ablegen'], correctIndex: 0,
+        tests: 'vorlegen: Dokument zeigen', topicId: 'b2-meaning-differences',
+        explanation: 'vorlegen = zur Prüfung zeigen. Das ist das Standardverb im Amtsdeutsch für Ausweise und Nachweise.' },
+      { number: 5, options: ['beantragen', 'bewerben', 'anfragen'], correctIndex: 0,
+        tests: 'beantragen vs. sich bewerben', topicId: 'b2-meaning-differences',
+        explanation: 'Leistungen und Genehmigungen beantragt man. „sich bewerben" gilt nur für Stellen und Studienplätze.' },
+      { number: 6, options: ['zuständig', 'verantwortlich', 'beauftragt'], correctIndex: 0,
+        tests: 'zuständig: Behörde', topicId: 'b2-meaning-differences',
+        explanation: '„zuständig" beschreibt zugewiesene zuständige Aufgaben. „verantwortlich" hieße, jemand trägt die Schuld dafür.' },
+      { number: 7, options: ['Bescheid', 'Bescheinigung', 'Beschluss'], correctIndex: 0,
+        tests: 'Bescheid: die Entscheidung', topicId: 'b2-meaning-differences',
+        explanation: 'Der Bescheid ist die Entscheidung der Behörde über einen Antrag.' },
+      { number: 8, options: ['Bescheinigung', 'Bescheid', 'Bestätigung'], correctIndex: 0,
+        tests: 'Bescheinigung: der Nachweis', topicId: 'b2-meaning-differences',
+        explanation: 'Die Bescheinigung bestätigt eine Tatsache — hier die Meldung. Der Bescheid entscheidet, die Bescheinigung belegt.' },
+      { number: 9, options: ['Frist', 'Zeit', 'Dauer'], correctIndex: 0,
+        tests: 'Frist: rechtlicher Zeitraum', topicId: 'b2-meaning-differences',
+        explanation: 'Eine Frist ist ein Zeitraum mit rechtlichen Folgen. „Dauer" sagt nur, wie lange etwas geht.' },
+      { number: 10, options: ['stellen', 'machen', 'geben'], correctIndex: 0,
+        tests: 'einen Antrag stellen', topicId: 'c1-verb-noun-collocations',
+        explanation: 'Die feste Verbindung heißt „einen Antrag stellen" — nie „machen".' },
+    ],
+  },
+
+  // ── B2 · Wortwahl: Geld & Wirtschaft ───────────────────────────────────────
+  {
+    id: 'cloze-b2-05',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Was passt? — Geld und Wirtschaft',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'leihen/verleihen/ausleihen, Rechnung/Quittung, steigen/erhöhen — Wörter, bei denen Richtung oder Subjekt über das richtige Verb entscheiden.',
+    text: `Über Geld reden wir in der Familie eigentlich offen. Trotzdem gibt es jeden Monat dieselbe Diskussion: Wir {{1}} einfach zu viel für Dinge, die wir nicht brauchen.
+
+Letztes Jahr habe ich meinem Bruder 500 Euro {{2}}. Er hat sie inzwischen zurückgezahlt — aber erst nach einem halben Jahr.
+
+Die Mieten sind bei uns in zwei Jahren stark {{3}}. Der Vermieter hat sie im Frühjahr noch einmal {{4}}, obwohl er nichts renoviert hat.
+
+Beim Einkaufen achte ich inzwischen mehr auf den Preis. Für die Steuer hebe ich jede {{5}} auf; im Supermarkt reicht mir dagegen der einfache {{6}} aus der Kasse.
+
+Ein bisschen Geld {{7}} ich jeden Monat auch — nicht viel, aber es {{8}} sich langfristig. Meine Kollegin {{9}} ihres dagegen in Aktien an, was mir zu riskant ist.
+
+Am Monatsende bleibt bei mir selten etwas übrig. Aber immerhin habe ich keine {{10}} mehr.`,
+    gaps: [
+      { number: 1, options: ['geben … aus', 'bezahlen', 'zahlen'], correctIndex: 0,
+        tests: 'Geld ausgeben für', topicId: 'b2-meaning-differences',
+        explanation: 'Geld gibt man aus. „bezahlen" braucht immer eine konkrete Sache oder Rechnung als Objekt.' },
+      { number: 2, options: ['geliehen', 'ausgeliehen', 'verliehen'], correctIndex: 0,
+        tests: 'leihen: geben (Dativ)', topicId: 'b2-meaning-differences',
+        explanation: '„jemandem etwas leihen" heißt: hergeben. Mit „sich etwas leihen" wäre es umgekehrt — dann bekommt man es.' },
+      { number: 3, options: ['gestiegen', 'erhöht', 'gewachsen'], correctIndex: 0,
+        tests: 'steigen: von selbst', topicId: 'b2-meaning-differences',
+        explanation: 'Preise steigen — das Verb braucht keinen Verursacher. Mit „erhöht" bräuchte der Satz jemanden, der es tut.' },
+      { number: 4, options: ['erhöht', 'gestiegen', 'gewachsen'], correctIndex: 0,
+        tests: 'erhöhen: jemand tut es', topicId: 'b2-meaning-differences',
+        explanation: 'Hier ist der Vermieter das Subjekt, also „erhöhen". Dasselbe Paar wie eben, nur mit Verursacher.' },
+      { number: 5, options: ['Rechnung', 'Quittung', 'Bestellung'], correctIndex: 0,
+        tests: 'Rechnung: Zahlungsaufforderung', topicId: 'b2-meaning-differences',
+        explanation: 'Die Rechnung fordert zur Zahlung auf und ist für die Steuer relevant.' },
+      { number: 6, options: ['Bon', 'Rechnung', 'Vertrag'], correctIndex: 0,
+        tests: 'Bon/Quittung: Zahlungsbeleg', topicId: 'b2-meaning-differences',
+        explanation: 'Der Bon (oder die Quittung) belegt, dass schon bezahlt wurde. Rechnung vorher, Beleg nachher.' },
+      { number: 7, options: ['spare', 'sparen', 'erspare'], correctIndex: 0,
+        tests: 'sparen: zurücklegen', topicId: 'b2-meaning-differences',
+        explanation: 'Geld sparen = zurücklegen. „ersparen" hieße: jemandem etwas Unangenehmes abnehmen.' },
+      { number: 8, options: ['lohnt', 'rentiert', 'zahlt'], correctIndex: 0,
+        tests: 'sich lohnen', topicId: 'b2-meaning-differences',
+        explanation: '„sich lohnen" ist die alltägliche Form. „sich rentieren" ginge auch, klingt aber kaufmännischer.' },
+      { number: 9, options: ['legt', 'spart', 'setzt'], correctIndex: 0,
+        tests: 'Geld anlegen: investieren', topicId: 'b2-meaning-differences',
+        explanation: 'Geld anlegen heißt investieren, damit es mehr wird. Sparen heißt nur: nicht ausgeben.' },
+      { number: 10, options: ['Schulden', 'Kosten', 'Ausgaben'], correctIndex: 0,
+        tests: 'Schulden vs. Kosten', topicId: 'b2-meaning-differences',
+        explanation: 'Schulden sind Geld, das man jemandem zurückzahlen muss. Kosten entstehen einfach.' },
+    ],
+  },
+
+  // ── B2 · Wortwahl: Technik & Medien ────────────────────────────────────────
+  {
+    id: 'cloze-b2-06',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Was passt? — Technik und Medien',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'speichern/sichern, löschen/entfernen, funktionieren/klappen — Technikwörter, die im Deutschen enger verteilt sind, als es aus dem Englischen wirkt.',
+    text: `Gestern hat mein Laptop plötzlich nicht mehr {{1}}. Der Bildschirm blieb schwarz, obwohl das Gerät {{2}} war.
+
+Zum Glück hatte ich meine Dateien am Tag vorher auf einer externen Festplatte {{3}} — sonst wäre alles weg gewesen.
+
+Ein Kollege hat mir geholfen. Er hat zuerst das Kabel neu {{4}} und dann das System {{5}}. Danach musste er noch ein Update {{6}}, das seit Wochen offen war.
+
+Am Ende hat er ein paar alte Programme {{7}}, die ich sowieso nicht mehr benutze. Das Gerät läuft seitdem deutlich schneller.
+
+Ich muss zugeben: Ich kann das Gerät {{8}}, aber ich verstehe nicht wirklich, wie es funktioniert. Wenn etwas nicht {{9}}, rufe ich jemanden an.
+
+Immerhin weiß ich jetzt, dass man wichtige Dateien regelmäßig {{10}} soll.`,
+    gaps: [
+      { number: 1, options: ['funktioniert', 'gearbeitet', 'gegangen'], correctIndex: 0,
+        tests: 'funktionieren: Gerät', topicId: 'b2-meaning-differences',
+        explanation: 'Geräte funktionieren. „arbeiten" nimmt man für Menschen — der häufigste Anglizismus-Fehler hier.' },
+      { number: 2, options: ['eingeschaltet', 'angemacht', 'angezogen'], correctIndex: 0,
+        tests: 'einschalten: Gerät an', topicId: 'b2-meaning-differences',
+        explanation: '„eingeschaltet" ist die neutrale Form. „angemacht" ginge umgangssprachlich auch; „angezogen" gehört zu Kleidung.' },
+      { number: 3, options: ['gesichert', 'gespeichert', 'gerettet'], correctIndex: 0,
+        tests: 'sichern: Backup', topicId: 'b2-meaning-differences',
+        explanation: '„sichern" ist das Backup auf ein zweites Medium. „speichern" ist das normale Ablegen einer Datei.' },
+      { number: 4, options: ['angeschlossen', 'verbunden', 'angemacht'], correctIndex: 0,
+        tests: 'anschließen: Kabel', topicId: 'b2-meaning-differences',
+        explanation: 'Kabel und Geräte schließt man an. „verbinden" nimmt man eher für Netzwerke und Telefonate.' },
+      { number: 5, options: ['neu gestartet', 'angefangen', 'eingerichtet'], correctIndex: 0,
+        tests: 'neu starten vs. einrichten', topicId: 'b2-meaning-differences',
+        explanation: 'neu starten = aus und wieder an. „einrichten" wäre die Erstkonfiguration.' },
+      { number: 6, options: ['installieren', 'einrichten', 'aufbauen'], correctIndex: 0,
+        tests: 'installieren: Software', topicId: 'b2-meaning-differences',
+        explanation: 'Software und Updates installiert man.' },
+      { number: 7, options: ['gelöscht', 'entfernt', 'gestrichen'], correctIndex: 0,
+        tests: 'löschen: Daten', topicId: 'b2-meaning-differences',
+        explanation: 'Dateien und Programme löscht man. „entfernen" ginge auch, ist aber allgemeiner; „streichen" gehört zu Terminen und Wänden.' },
+      { number: 8, options: ['bedienen', 'benutzen', 'behandeln'], correctIndex: 0,
+        tests: 'bedienen vs. benutzen', topicId: 'c1-meaning-differences',
+        explanation: '„bedienen" heißt: mit den Funktionen umgehen können. „benutzen" heißt nur: einsetzen. Der Kontrast im Satz verlangt „bedienen".' },
+      { number: 9, options: ['klappt', 'funktioniert', 'geht'], correctIndex: 0,
+        tests: 'klappen: umgangssprachlich', topicId: 'b2-meaning-differences',
+        explanation: '„klappen" ist die lockere Alltagsform für: es geht wie geplant. Alle drei sind hier möglich, „klappt" passt zum Ton.' },
+      { number: 10, options: ['sichern', 'speichern', 'schützen'], correctIndex: 0,
+        tests: 'sichern: Backup (Wiederholung)', topicId: 'b2-meaning-differences',
+        explanation: 'Wieder das Backup: regelmäßig sichern. Dasselbe Paar wie in Lücke 3, damit der Unterschied sitzt.' },
+    ],
+  },
+
+  // ── B1 · Wortwahl: Natur & Wetter ──────────────────────────────────────────
+  {
+    id: 'cloze-b1-08',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Was passt? — Natur und Wetter',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'Wetter/Klima, wachsen/anbauen, Boden/Erde — und die Wetterverben, die im Deutschen ein unpersönliches „es" verlangen.',
+    text: `Meine Großeltern haben einen kleinen Garten am Stadtrand. Dort {{1}} sie seit Jahren Gemüse an — Tomaten, Bohnen und Kartoffeln.
+
+Dieses Jahr war es schwierig. Im Mai hat es wochenlang nicht {{2}}, und der {{3}} war so trocken, dass nichts richtig {{4}} ist.
+
+Im Juli wurde es dann sehr {{5}} — über dreißig {{6}} an mehreren Tagen hintereinander. Abends hat es zum Glück etwas {{7}}.
+
+Mein Großvater sagt, das {{8}} habe sich in den letzten dreißig Jahren deutlich verändert. Früher sei das {{9}} im Sommer viel verlässlicher gewesen.
+
+Trotzdem gibt er nicht auf. Nächstes Jahr will er andere Sorten {{10}}, die mit Trockenheit besser zurechtkommen.`,
+    gaps: [
+      { number: 1, options: ['bauen', 'wachsen', 'pflanzen'], correctIndex: 0,
+        tests: 'anbauen: der Mensch', topicId: 'b2-meaning-differences',
+        explanation: 'Menschen bauen Gemüse an. „wachsen" tut die Pflanze selbst und hat nie ein Objekt.' },
+      { number: 2, options: ['geregnet', 'geschneit', 'gegossen'], correctIndex: 0,
+        tests: 'regnen: unpersönliches es', topicId: 'b2-meaning-differences',
+        explanation: 'Wetterverben brauchen ein unpersönliches „es": es regnet. „gießen" tut der Mensch mit der Kanne.' },
+      { number: 3, options: ['Boden', 'Erde', 'Grund'], correctIndex: 0,
+        tests: 'Boden vs. Erde', topicId: 'b2-meaning-differences',
+        explanation: 'Der Boden ist die Fläche, auf der etwas wächst. „Erde" ist das Material — und mit großem E der Planet.' },
+      { number: 4, options: ['gewachsen', 'angebaut', 'gepflanzt'], correctIndex: 0,
+        tests: 'wachsen: die Pflanze', topicId: 'b2-meaning-differences',
+        explanation: 'Jetzt ist die Pflanze das Subjekt, also „wachsen". Dasselbe Paar wie in Lücke 1, andersherum.' },
+      { number: 5, options: ['heiß', 'warm', 'schwül'], correctIndex: 0,
+        tests: 'heiß vs. warm', topicId: 'b2-meaning-differences',
+        explanation: 'Über dreißig Grad ist heiß. „warm" ist angenehm und deutlich schwächer.' },
+      { number: 6, options: ['Grad', 'Grade', 'Temperaturen'], correctIndex: 0,
+        tests: 'Grad: unverändert nach Zahl', topicId: 'b2-meaning-differences',
+        explanation: 'Nach einer Zahl bleibt „Grad" im Singular: dreißig Grad. Das gilt auch für Euro, Meter und Kilo.' },
+      { number: 7, options: ['abgekühlt', 'gekühlt', 'erkältet'], correctIndex: 0,
+        tests: 'sich abkühlen: Wetter', topicId: 'b2-meaning-differences',
+        explanation: '„es kühlt ab" beschreibt das Wetter. „erkälten" betrifft Menschen und heißt krank werden.' },
+      { number: 8, options: ['Klima', 'Wetter', 'Jahr'], correctIndex: 0,
+        tests: 'Klima: über Jahrzehnte', topicId: 'b2-meaning-differences',
+        explanation: 'Klima ist der langfristige Durchschnitt über Jahrzehnte — genau das sagt „in den letzten dreißig Jahren".' },
+      { number: 9, options: ['Wetter', 'Klima', 'Land'], correctIndex: 0,
+        tests: 'Wetter: der einzelne Sommer', topicId: 'b2-meaning-differences',
+        explanation: 'Ein einzelner Sommer hat Wetter, kein Klima. Beide Wörter stehen hier absichtlich direkt nebeneinander.' },
+      { number: 10, options: ['anpflanzen', 'anbauen', 'wachsen'], correctIndex: 0,
+        tests: 'anpflanzen: einzeln setzen', topicId: 'b2-meaning-differences',
+        explanation: '„anpflanzen" betont das Einsetzen der einzelnen Pflanze; „anbauen" den Anbau als Ganzes. Beides wäre hier vertretbar.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {

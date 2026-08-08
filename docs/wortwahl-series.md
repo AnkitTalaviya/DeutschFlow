@@ -33,11 +33,13 @@ sentence, which is what the cloze runner does with the option you pick.
 | `cloze-b2-02` | Essen, Einladen, Gastgeben | B2 | 10 | ✅ |
 | `cloze-b2-03` | Menschen & Beziehungen | B2 | 10 | ✅ |
 | `cloze-c1-02` | Meinung, Zweifel, Argument | C1 | 10 | ✅ |
-| — | Reisen & Verkehr | B1 | — | ⬜ |
-| — | Behörde & Formulare | B2 | — | ⬜ |
-| — | Geld & Wirtschaft | B2 | — | ⬜ |
-| — | Technik & Medien | B2 | — | ⬜ |
-| — | Natur & Wetter | B1 | — | ⬜ |
+| `cloze-b1-07` | Reisen & Verkehr | B1 | 10 | ✅ |
+| `cloze-b2-04` | Behörde & Formulare | B2 | 10 | ✅ |
+| `cloze-b2-05` | Geld & Wirtschaft | B2 | 10 | ✅ |
+| `cloze-b2-06` | Technik & Medien | B2 | 10 | ✅ |
+| `cloze-b1-08` | Natur & Wetter | B1 | 10 | ✅ |
+
+**Series complete — 13 Wortwahl tasks, 130 gaps, every one explained.**
 
 ---
 
@@ -60,6 +62,18 @@ Grouped by the confusion they fix, so gaps in coverage are visible.
 verbrauchen/benutzen · vermeiden/verhindern · schützen/sichern/retten
 **Meinung** · behaupten/sagen · bezweifeln/leugnen · zugeben/gestehen ·
 überzeugen/überreden
+**Reisen** · reisen/fahren · Fahrt/Reise · verpassen/versäumen ·
+ein-/um-/aussteigen · buchen/reservieren · ankommen/erreichen ·
+mitbringen/mitnehmen · unterwegs sein
+**Amt** · sich anmelden/sich melden · ausfüllen/erfüllen · ankreuzen ·
+vorlegen · beantragen/sich bewerben · zuständig/verantwortlich ·
+Bescheid/Bescheinigung · Frist/Dauer
+**Geld** · ausgeben/bezahlen · leihen/sich leihen · steigen/erhöhen ·
+Rechnung/Bon · sparen/anlegen · sich lohnen · Schulden/Kosten
+**Technik** · funktionieren/arbeiten · sichern/speichern · anschließen/verbinden ·
+neu starten/einrichten · installieren · löschen/entfernen · bedienen/benutzen
+**Natur** · anbauen/wachsen/anpflanzen · Boden/Erde · regnen (unpersönliches es) ·
+heiß/warm · Grad (Singular nach Zahl) · sich abkühlen/erkälten · Klima/Wetter
 **Beide passen** (in the MC topics) · anschaffen/kaufen · ausschalten/ausmachen ·
 engagieren/einsetzen · protestieren/demonstrieren · verhindern/vermeiden ·
 wirken/scheinen · bedeuten/heißen · Entscheidung treffen/fällen ·
