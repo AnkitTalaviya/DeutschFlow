@@ -1053,6 +1053,234 @@ Die gute Nachricht für alle ohne Berge in der Nähe: Man muss gar nicht wandern
       },
     ],
   },
+
+  // ── Richtig / Falsch / Steht nicht im Text ────────────────────────────────
+  //
+  // The third option is what makes this format worth having. Judging a
+  // statement false and finding that the text simply never addressed it are
+  // different mistakes, and only the first is about comprehension — the second
+  // is about resisting the urge to fill a gap with what you already assume.
+  // Those items carry no evidence quote, because there is nothing to quote.
+  {
+    id: 'lesen-a1-02',
+    skill: 'lesen',
+    format: 'truefalse',
+    level: 'A1',
+    title: 'Hausordnung im Mehrfamilienhaus',
+    instruction: 'Lesen Sie die Hausordnung. Sind die Sätze richtig oder falsch? Manches steht nicht im Text.',
+    minutes: 8,
+    focus: 'Nur das bewerten, was wirklich dasteht — nicht das, was man erwartet.',
+    text: `Hausordnung — Lindenweg 8
+
+Ruhezeiten: von 22.00 bis 7.00 Uhr und sonntags den ganzen Tag.
+
+Müll: Die gelbe Tonne wird jeden zweiten Dienstag geleert. Papier und Glas bringen Sie bitte selbst zu den Containern am Parkplatz.
+
+Treppenhaus: Bitte stellen Sie keine Fahrräder, Schuhe oder Kinderwagen ins Treppenhaus. Der Fahrradkeller ist im Erdgeschoss.
+
+Waschküche: Jede Wohnung hat einen festen Waschtag. Der Plan hängt an der Tür der Waschküche.
+
+Haustür: Ab 21.00 Uhr bitte immer abschließen.
+
+Bei Fragen wenden Sie sich an Frau Kern, Wohnung 3.`,
+    questions: [
+      {
+        number: 1,
+        question: 'Am Sonntag muss man den ganzen Tag leise sein.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 0,
+        explanation: 'Die Ruhezeiten nennen den Sonntag ausdrücklich und ohne Einschränkung: den ganzen Tag.',
+        evidence: 'sonntags den ganzen Tag',
+      },
+      {
+        number: 2,
+        question: 'Fahrräder darf man im Treppenhaus abstellen.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 1,
+        explanation: 'Der Text verbietet genau das und nennt sogar die Alternative: den Fahrradkeller im Erdgeschoss.',
+        evidence: 'Bitte stellen Sie keine Fahrräder, Schuhe oder Kinderwagen ins Treppenhaus.',
+      },
+      {
+        number: 3,
+        question: 'Das Waschen in der Waschküche kostet zwei Euro.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 2,
+        explanation: 'Über Kosten sagt die Hausordnung nichts. Sie regelt nur, dass jede Wohnung einen festen Waschtag hat. Weder richtig noch falsch — es steht einfach nicht da.',
+        evidence: '',
+      },
+      {
+        number: 4,
+        question: 'Papier muss man selbst zu den Containern bringen.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 0,
+        explanation: 'Nur die gelbe Tonne wird abgeholt. Für Papier und Glas nennt der Text die Container am Parkplatz.',
+        evidence: 'Papier und Glas bringen Sie bitte selbst zu den Containern am Parkplatz.',
+      },
+      {
+        number: 5,
+        question: 'Die Haustür muss ab 21 Uhr abgeschlossen werden.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 0,
+        explanation: 'Der Abschnitt Haustür nennt genau diese Uhrzeit.',
+        evidence: 'Ab 21.00 Uhr bitte immer abschließen.',
+      },
+      {
+        number: 6,
+        question: 'Frau Kern ist die Hausmeisterin.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 2,
+        explanation: 'Der Text sagt nur, dass man sich bei Fragen an Frau Kern wenden soll — nicht, was sie ist. Sie könnte auch einfach eine Nachbarin sein.',
+        evidence: '',
+      },
+    ],
+  },
+  {
+    id: 'lesen-a2-02',
+    skill: 'lesen',
+    format: 'truefalse',
+    level: 'A2',
+    title: 'E-Mail von der Sprachschule',
+    instruction: 'Lesen Sie die E-Mail. Sind die Sätze richtig oder falsch? Manches steht nicht im Text.',
+    minutes: 9,
+    focus: 'Genau lesen, was zugesagt wird und was offenbleibt.',
+    text: `Betreff: Ihr Kurs B1.2 — wichtige Informationen
+
+Liebe Kursteilnehmerinnen und Kursteilnehmer,
+
+der Kurs B1.2 beginnt am Montag, dem 14. April, um 18.00 Uhr in Raum 204.
+
+Bitte bringen Sie zur ersten Stunde das Lehrbuch mit. Es kostet 24 Euro und ist im Sekretariat erhältlich. Das Arbeitsbuch brauchen Sie erst ab der dritten Woche.
+
+Der Kurs findet montags und mittwochs statt, insgesamt 16 Termine. In den Osterferien (21. bis 25. April) fällt der Unterricht aus.
+
+Wenn Sie mehr als vier Termine versäumen, können wir Ihnen leider keine Teilnahmebestätigung ausstellen.
+
+Die Prüfung am Ende des Kurses ist freiwillig. Wer teilnehmen möchte, meldet sich bitte bis zum 30. Mai im Sekretariat an.
+
+Mit freundlichen Grüßen
+Sprachschule Mitte`,
+    questions: [
+      {
+        number: 1,
+        question: 'Der Kurs findet zweimal pro Woche statt.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 0,
+        explanation: 'Montags und mittwochs sind zwei Tage in der Woche.',
+        evidence: 'Der Kurs findet montags und mittwochs statt',
+      },
+      {
+        number: 2,
+        question: 'Das Arbeitsbuch muss man zur ersten Stunde mitbringen.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 1,
+        explanation: 'Zur ersten Stunde ist nur das Lehrbuch nötig. Das Arbeitsbuch wird ausdrücklich erst ab der dritten Woche gebraucht.',
+        evidence: 'Das Arbeitsbuch brauchen Sie erst ab der dritten Woche.',
+      },
+      {
+        number: 3,
+        question: 'Die Prüfung kostet zusätzlich Geld.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 2,
+        explanation: 'Die E-Mail sagt, dass die Prüfung freiwillig ist und wie man sich anmeldet — über Kosten steht nichts. Dass eine Prüfung meistens etwas kostet, ist Vorwissen, kein Textinhalt.',
+        evidence: '',
+      },
+      {
+        number: 4,
+        question: 'Wer fünf Termine verpasst, bekommt keine Teilnahmebestätigung.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 0,
+        explanation: 'Die Grenze liegt bei mehr als vier Terminen — fünf ist mehr als vier.',
+        evidence: 'Wenn Sie mehr als vier Termine versäumen',
+      },
+      {
+        number: 5,
+        question: 'In der Woche vom 21. April gibt es keinen Unterricht.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 0,
+        explanation: 'Die Osterferien sind mit genau diesen Daten genannt, und in dieser Zeit fällt der Unterricht aus.',
+        evidence: 'In den Osterferien (21. bis 25. April) fällt der Unterricht aus.',
+      },
+      {
+        number: 6,
+        question: 'Man kann sich noch im Juni für die Prüfung anmelden.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 1,
+        explanation: 'Die Anmeldung läuft bis zum 30. Mai. Im Juni ist die Frist vorbei.',
+        evidence: 'meldet sich bitte bis zum 30. Mai im Sekretariat an',
+      },
+    ],
+  },
+  {
+    id: 'hoeren-b1-02',
+    skill: 'hoeren',
+    format: 'truefalse',
+    level: 'B1',
+    title: 'Durchsage im Schwimmbad',
+    instruction: 'Hören Sie die Durchsage. Sind die Sätze richtig oder falsch? Manches wird nicht gesagt.',
+    minutes: 8,
+    focus: 'Beim Hören unterscheiden, was gesagt wurde und was man nur annimmt.',
+    text: `Liebe Badegäste, eine Durchsage der Badeleitung.
+
+Wegen einer technischen Störung bleibt das Sportbecken heute ab 15 Uhr geschlossen. Das Freizeitbecken und die Sauna sind wie gewohnt geöffnet.
+
+Der Kursbetrieb ist ebenfalls betroffen: Das Aquafitness um 16 Uhr und der Schwimmkurs für Kinder um 17 Uhr fallen heute aus. Bereits gezahlte Kursgebühren werden Ihnen an der Kasse zurückerstattet oder auf den nächsten Termin gutgeschrieben.
+
+Wir bitten alle Gäste, das Sportbecken bis 14.45 Uhr zu verlassen.
+
+Die Rutsche ist ab 18 Uhr wieder in Betrieb.
+
+Wir bedanken uns für Ihr Verständnis und wünschen Ihnen einen angenehmen Aufenthalt.`,
+    questions: [
+      {
+        number: 1,
+        question: 'Das ganze Schwimmbad schließt heute um 15 Uhr.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 1,
+        explanation: 'Nur das Sportbecken schließt. Freizeitbecken und Sauna bleiben ausdrücklich geöffnet — ein klassischer Hörfehler, weil man den ersten Satz allein behält.',
+        evidence: 'Das Freizeitbecken und die Sauna sind wie gewohnt geöffnet.',
+      },
+      {
+        number: 2,
+        question: 'Der Kinderschwimmkurs findet heute nicht statt.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 0,
+        explanation: 'Der Schwimmkurs für Kinder um 17 Uhr wird ausdrücklich als ausgefallen genannt.',
+        evidence: 'der Schwimmkurs für Kinder um 17 Uhr fallen heute aus',
+      },
+      {
+        number: 3,
+        question: 'Die Störung wird bis morgen früh repariert.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 2,
+        explanation: 'Die Durchsage nennt keine Reparaturzeit. Dass die Rutsche ab 18 Uhr wieder läuft, sagt nichts über das Sportbecken.',
+        evidence: '',
+      },
+      {
+        number: 4,
+        question: 'Wer den Kurs bezahlt hat, bekommt das Geld zurück oder einen neuen Termin.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 0,
+        explanation: 'Beide Möglichkeiten werden genannt: Rückerstattung an der Kasse oder Gutschrift auf den nächsten Termin.',
+        evidence: 'werden Ihnen an der Kasse zurückerstattet oder auf den nächsten Termin gutgeschrieben',
+      },
+      {
+        number: 5,
+        question: 'Gäste sollen das Sportbecken schon vor 15 Uhr verlassen.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 0,
+        explanation: '14.45 Uhr liegt vor 15 Uhr. Die Durchsage bittet ausdrücklich um diesen Vorlauf.',
+        evidence: 'das Sportbecken bis 14.45 Uhr zu verlassen',
+      },
+      {
+        number: 6,
+        question: 'Der Eintritt ist heute billiger.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'],
+        correctIndex: 2,
+        explanation: 'Über den Eintrittspreis wird nichts gesagt. Erstattet werden nur Kursgebühren — das ist etwas anderes.',
+        evidence: '',
+      },
+    ],
+  },
 ];
 
 export const READING_BY_LEVEL = READING_TASKS.reduce<Record<string, ReadingTask[]>>((acc, task) => {

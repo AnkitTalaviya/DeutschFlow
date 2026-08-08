@@ -56,7 +56,11 @@ export interface ReadingQuestion {
   options: [string, string, string];
   correctIndex: 0 | 1 | 2;
   explanation: string;
-  /** Where in the text the answer is found — teaches evidence-locating. */
+  /**
+   * Where in the text the answer is found — teaches evidence-locating.
+   * Empty only where the honest answer is that the text never says, which is
+   * the whole point of a „Steht nicht im Text" option.
+   */
   evidence: string;
 }
 
@@ -70,12 +74,122 @@ export interface ReadingTask {
    * learner slow the voice down instead of replaying a fixed recording.
    */
   skill: 'lesen' | 'hoeren';
+  /**
+   * 'truefalse' means the questions are statements judged against the text
+   * rather than questions with three different answers. Same runner, same
+   * shape — only the badge and the fixed option labels change. Absent means
+   * ordinary multiple choice.
+   */
+  format?: 'choice' | 'truefalse';
   level: CEFRLevel;
   title: string;
   instruction: string;
   minutes: number;
   text: string;
   questions: ReadingQuestion[];
+  focus: string;
+}
+
+/**
+ * Wortbank — one text, one shared pool of words, more words than gaps.
+ *
+ * The difference from a ClozeTask is not cosmetic. Three options per gap can be
+ * answered one gap at a time, by feel; a shared bank cannot. Every word taken is
+ * a word the other gaps can no longer have, so the text has to be read whole and
+ * the easy gaps have to be used to settle the hard ones. The surplus words exist
+ * to stop the last gap being free.
+ */
+export interface BankGap {
+  number: number;
+  /** Must appear exactly once in the task's `bank` — the test suite checks it. */
+  answer: string;
+  explanation: string;
+  tests: string;
+  topicId?: string;
+}
+
+export interface BankTask {
+  id: string;
+  skill: 'sprachbausteine';
+  format: 'bank';
+  level: CEFRLevel;
+  title: string;
+  instruction: string;
+  minutes: number;
+  /** Text with {{1}} … {{n}} markers where the gaps go. */
+  text: string;
+  /** Every choosable word, in the order shown. Longer than `gaps`. */
+  bank: string[];
+  gaps: BankGap[];
+  focus: string;
+}
+
+/**
+ * Zuordnung — match each person to the text that suits them.
+ *
+ * The skill is scanning: eight short notices, five people, and the answer is
+ * decided by one detail in each. `correctLetter: null` is the case that teaches
+ * the most — sometimes nothing fits, and a learner who has never met that
+ * option will always force a wrong match rather than leave it.
+ */
+export interface MatchingOption {
+  /** A, B, C … as shown to the learner. */
+  letter: string;
+  title: string;
+  text: string;
+}
+
+export interface MatchingItem {
+  number: number;
+  person: string;
+  need: string;
+  /** null when no text fits — offered as „X" in the UI. */
+  correctLetter: string | null;
+  explanation: string;
+}
+
+export interface MatchingTask {
+  id: string;
+  skill: 'lesen';
+  format: 'matching';
+  level: CEFRLevel;
+  title: string;
+  instruction: string;
+  minutes: number;
+  options: MatchingOption[];
+  items: MatchingItem[];
+  focus: string;
+}
+
+/**
+ * Fehler finden — one sentence, one wrong word, tap it.
+ *
+ * Recognising an error in someone else's sentence is a different act from
+ * choosing between three options, and it is much closer to what proofreading
+ * your own writing requires. Marking the wrong word in the data rather than
+ * numbering it by index keeps the sentences readable and the marker impossible
+ * to put in the wrong place.
+ */
+export interface ErrorItem {
+  number: number;
+  /** The wrong word is wrapped in **asterisks** — exactly one per sentence. */
+  sentence: string;
+  /** What the marked word should have been. */
+  correction: string;
+  explanation: string;
+  tests: string;
+  topicId?: string;
+}
+
+export interface ErrorTask {
+  id: string;
+  skill: 'sprachbausteine';
+  format: 'error';
+  level: CEFRLevel;
+  title: string;
+  instruction: string;
+  minutes: number;
+  items: ErrorItem[];
   focus: string;
 }
 
@@ -99,7 +213,18 @@ export interface ProductionTask {
   focus: string;
 }
 
-export type TrainingTask = ClozeTask | ReadingTask | ProductionTask;
+export type TrainingTask =
+  | ClozeTask | ReadingTask | ProductionTask
+  | BankTask | MatchingTask | ErrorTask;
+
+/**
+ * How a task asks its questions, for the badge on the task list.
+ *
+ * Worth surfacing: the sections are named after the skill they test, so without
+ * this a learner cannot tell that two Sprachbausteine tasks want completely
+ * different things of them, and the variety may as well not exist.
+ */
+export type TaskFormat = 'choice' | 'bank' | 'matching' | 'error' | 'truefalse' | 'production';
 
 export interface TrainingResult {
   taskId: string;

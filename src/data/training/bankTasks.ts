@@ -1,0 +1,476 @@
+import type { BankTask } from '../../types/training';
+
+/**
+ * Wortbank — one text, one shared pool of words, more words than gaps.
+ *
+ * The difference from three options per gap is not cosmetic. A shortlist can be
+ * worked gap by gap, on feel; a shared bank cannot, because every word taken is
+ * a word the remaining gaps can no longer have. The text has to be read whole,
+ * and the gaps you are sure of are what settle the ones you are not — which is
+ * the actual reading strategy the format exists to teach.
+ *
+ * The surplus words are the second half of the design. Without them the last
+ * gap is free, and a learner who has guessed their way through nine gaps is
+ * rewarded for it.
+ *
+ * Authoring rule, enforced by the test suite: every `answer` appears exactly
+ * once in `bank`, and the bank holds more words than there are gaps.
+ */
+export const BANK_TASKS: BankTask[] = [
+  {
+    id: 'bank-a2-01',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'A2',
+    title: 'Eine Einladung zum Umzugsfest',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 9,
+    focus: 'Alltagsverben, Präpositionen und Zeitangaben in einer kurzen Einladung.',
+    bank: [
+      'freuen', 'bringen', 'gefunden', 'wohnen', 'ab', 'gegen',
+      'Bescheid', 'Weg', 'zusammen', 'wenn', 'damit', 'holen',
+    ],
+    text: `Liebe Freunde,
+
+endlich haben wir eine neue Wohnung {{1}}! Sie liegt in der Gartenstraße, im dritten Stock,
+und ab dem 1. Juni {{2}} wir dort.
+
+Das müssen wir feiern. Am Samstag, dem 8. Juni, machen wir eine kleine Party — {{3}} 18 Uhr
+geht es los. Kommt einfach, {{4}} ihr Zeit habt.
+
+Ihr müsst nichts mitbringen, aber wer möchte, kann gern einen Salat {{5}}.
+Getränke sind genug da.
+
+Die Wohnung ist leicht zu finden: vom Bahnhof sind es zehn Minuten zu Fuß. Ich schicke euch
+den {{6}} noch per Nachricht.
+
+Bitte gebt uns kurz {{7}}, ob ihr kommt. Wir {{8}} uns sehr auf euch!
+
+Liebe Grüße
+Nele und Tim`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'gefunden',
+        tests: 'Partizip II im Perfekt',
+        topicId: 'a2-regular-participles',
+        explanation: 'haben … gefunden ist das Perfekt von finden. Das Partizip steht am Satzende, weit weg von haben — das ist die Satzklammer.',
+      },
+      {
+        number: 2,
+        answer: 'wohnen',
+        tests: 'Verb im Präsens für die Zukunft',
+        topicId: 'a1-present-tense',
+        explanation: 'Mit einer Zeitangabe wie ab dem 1. Juni reicht das Präsens für die Zukunft: ab Juni wohnen wir dort.',
+      },
+      {
+        number: 3,
+        answer: 'gegen',
+        tests: 'gegen für eine ungefähre Uhrzeit',
+        topicId: 'a1-time-clock',
+        explanation: 'gegen 18 Uhr heißt ungefähr um 18 Uhr. um wäre genau, ab hieße von da an ohne Ende.',
+      },
+      {
+        number: 4,
+        answer: 'wenn',
+        tests: 'wenn im Bedingungssatz',
+        topicId: 'a2-subordinate-clauses',
+        explanation: 'wenn nennt die Bedingung: Kommt, wenn ihr Zeit habt. damit nennt einen Zweck und passt hier nicht.',
+      },
+      {
+        number: 5,
+        answer: 'bringen',
+        tests: 'bringen und holen',
+        topicId: 'b2-meaning-differences',
+        explanation: 'bringen heißt etwas hierher zu jemandem tragen, holen heißt es woanders abzuholen. Die Gäste bringen den Salat mit.',
+      },
+      {
+        number: 6,
+        answer: 'Weg',
+        tests: 'Nomen: der Weg',
+        topicId: 'a1-noun-gender',
+        explanation: 'den Weg schicken heißt, die Wegbeschreibung zu schicken. Nach ich schicke euch den steht ein maskulines Nomen im Akkusativ.',
+      },
+      {
+        number: 7,
+        answer: 'Bescheid',
+        tests: 'feste Wendung: Bescheid geben',
+        topicId: 'a2-polite-requests-invitations-excuses',
+        explanation: 'Bescheid geben heißt Bescheid sagen, also mitteilen. Die Wendung steht immer ohne Artikel: Gib mir Bescheid.',
+      },
+      {
+        number: 8,
+        answer: 'freuen',
+        tests: 'sich freuen auf',
+        topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich freuen auf blickt nach vorn: Wir freuen uns auf euch. Das uns im Satz zeigt schon, dass ein reflexives Verb fehlt.',
+      },
+    ],
+  },
+  {
+    id: 'bank-b1-01',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B1',
+    title: 'Eine Anfrage an die Hausverwaltung',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 11,
+    focus: 'Formelle Wendungen, Konnektoren und Verben mit Präposition in einem Anliegen.',
+    bank: [
+      'bezüglich', 'seitdem', 'beheben', 'zuständig', 'Mangel', 'darum',
+      'obwohl', 'Bescheid', 'umgehend', 'verantwortlich', 'weshalb', 'melden',
+      'Frist', 'trotzdem',
+    ],
+    text: `Sehr geehrte Damen und Herren,
+
+ich wende mich an Sie {{1}} eines Problems in meiner Wohnung in der Lindenstraße 12.
+
+Seit etwa zwei Wochen tropft der Wasserhahn im Bad. Die Wasserrechnung ist {{2}} deutlich
+gestiegen, und nachts ist das Geräusch kaum auszuhalten.
+
+Ich habe den {{3}} bereits am 3. März telefonisch gemeldet. Leider ist bisher nichts
+geschehen, {{4}} ich mich nun schriftlich an Sie wende.
+
+Könnten Sie mir bitte mitteilen, welche Firma für die Reparatur {{5}} ist? Ich bitte Sie,
+den Schaden {{6}} zu lassen.
+
+Für Ihre Rückmeldung setze ich mir eine {{7}} von zwei Wochen. Bitte geben Sie mir kurz
+{{8}}, wann ein Handwerker kommen kann.
+
+Mit freundlichen Grüßen
+Amina Yildiz`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'bezüglich',
+        tests: 'bezüglich + Genitiv in formellen Briefen',
+        topicId: 'b2-formal-german',
+        explanation: 'bezüglich eines Problems ist die formelle Art, das Thema zu nennen — wie wegen, nur schriftsprachlicher.',
+      },
+      {
+        number: 2,
+        answer: 'seitdem',
+        tests: 'seitdem als Zeitadverb',
+        topicId: 'b1-nachdem-bevor-waehrend-seitdem',
+        explanation: 'Hier steht seitdem als Adverb: seit diesem Zeitpunkt. Es knüpft an den Satz davor an — seit der Hahn tropft. Als Konjunktion würde es einen Nebensatz einleiten.',
+      },
+      {
+        number: 3,
+        answer: 'Mangel',
+        tests: 'der Mangel im Mietrecht',
+        topicId: 'b2-formal-german',
+        explanation: 'Ein Mangel ist ein Fehler an der Mietsache. Das ist der Fachbegriff, den eine Hausverwaltung erwartet — nicht Problem.',
+      },
+      {
+        number: 4,
+        answer: 'weshalb',
+        tests: 'weshalb als anknüpfender Relativsatz',
+        topicId: 'c1-advanced-connectors-cohesion',
+        explanation: 'weshalb knüpft an den ganzen Satz davor an und nennt die Folge: … nichts geschehen, weshalb ich mich schriftlich wende.',
+      },
+      {
+        number: 5,
+        answer: 'zuständig',
+        tests: 'zuständig für',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'zuständig sein für heißt: dafür ist diese Stelle da. verantwortlich klingt nach Schuld und passt hier weniger.',
+      },
+      {
+        number: 6,
+        answer: 'beheben',
+        tests: 'einen Schaden beheben',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'Einen Schaden behebt man. Die Konstruktion etwas beheben lassen heißt, es von jemand anderem machen zu lassen.',
+      },
+      {
+        number: 7,
+        answer: 'Frist',
+        tests: 'eine Frist setzen',
+        topicId: 'b2-formal-german',
+        explanation: 'Eine Frist ist der letzte mögliche Zeitpunkt. Eine Frist setzen ist die feste Wendung — im Schriftverkehr mit Behörden und Vermietern überall.',
+      },
+      {
+        number: 8,
+        answer: 'Bescheid',
+        tests: 'Bescheid geben',
+        topicId: 'a2-polite-requests-invitations-excuses',
+        explanation: 'Bescheid geben heißt mitteilen und steht ohne Artikel. Nicht zu verwechseln mit der Bescheid, dem amtlichen Schreiben.',
+      },
+    ],
+  },
+  {
+    id: 'bank-b1-02',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B1',
+    title: 'Warum ich das Fahrrad genommen habe',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 10,
+    focus: 'Konnektoren, Vergleiche und Verben mit Präposition in einem persönlichen Text.',
+    bank: [
+      'sondern', 'deshalb', 'nämlich', 'kaum', 'sowieso', 'obwohl',
+      'gewöhnt', 'entschieden', 'lohnt', 'trotzdem', 'gespart', 'verzichtet',
+      'weder',
+    ],
+    text: `Vor einem Jahr habe ich mich {{1}}, nicht mehr mit dem Auto zur Arbeit zu fahren,
+{{2}} mit dem Fahrrad.
+
+Der Grund war zuerst das Geld. Parken kostet in der Innenstadt fast hundert Euro im Monat,
+und das Benzin kommt noch dazu. Ich habe im ersten Jahr über tausend Euro {{3}}.
+
+Inzwischen ist mir aber etwas anderes wichtiger. Mit dem Rad bin ich morgens {{4}} langsamer
+als mit dem Auto — im Berufsverkehr sogar oft schneller. Und ich komme wach im Büro an.
+
+Ich würde nicht mehr zurückwechseln, {{5}} es im Winter manchmal unangenehm ist. Man
+{{6}} sich schneller daran, als man denkt.
+
+Auf ein Auto habe ich ganz {{7}}. Für die zwei Wochen Urlaub im Jahr miete ich eines —
+das {{8}} sich mehr, als das ganze Jahr über eines zu besitzen.`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'entschieden',
+        tests: 'sich entscheiden, etwas zu tun',
+        topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich entscheiden steht hier mit einer Infinitivgruppe: Ich habe mich entschieden, nicht mehr zu fahren. Das mich im Satz verlangt ein reflexives Verb.',
+      },
+      {
+        number: 2,
+        answer: 'sondern',
+        tests: 'nicht … sondern',
+        topicId: 'a1-und-aber-oder',
+        explanation: 'Nach einer Verneinung steht sondern, nicht aber: nicht mit dem Auto, sondern mit dem Fahrrad.',
+      },
+      {
+        number: 3,
+        answer: 'gespart',
+        tests: 'Geld sparen',
+        topicId: 'b2-meaning-differences',
+        explanation: 'Geld spart man. verzichten hieße, ganz darauf zu verzichten, und braucht auf: auf etwas verzichten.',
+      },
+      {
+        number: 4,
+        answer: 'kaum',
+        tests: 'kaum als Abschwächung',
+        topicId: 'b1-nicht-position-advanced',
+        explanation: 'kaum langsamer heißt fast gar nicht langsamer. Es ist eine Verneinung, ohne nicht zu sagen.',
+      },
+      {
+        number: 5,
+        answer: 'obwohl',
+        tests: 'obwohl im Nebensatz',
+        topicId: 'a2-subordinate-clauses',
+        explanation: 'Das Verb steht am Ende — ist —, also braucht der Satz obwohl. trotzdem verbindet zwei Hauptsätze.',
+      },
+      {
+        number: 6,
+        answer: 'gewöhnt',
+        tests: 'sich an etwas gewöhnen',
+        topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich an etwas gewöhnen steht mit Akkusativ und wird hier durch daran aufgenommen: Man gewöhnt sich daran.',
+      },
+      {
+        number: 7,
+        answer: 'verzichtet',
+        tests: 'auf etwas verzichten',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'verzichten steht immer mit auf: Auf ein Auto habe ich verzichtet. Das vorangestellte Auf ein Auto zeigt das Verb schon an.',
+      },
+      {
+        number: 8,
+        answer: 'lohnt',
+        tests: 'sich lohnen',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'sich lohnen heißt, den Aufwand wert zu sein: Das lohnt sich mehr. Das sich direkt danach gehört zum Verb.',
+      },
+    ],
+  },
+  {
+    id: 'bank-b2-01',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B2',
+    title: 'Homeoffice — eine Zwischenbilanz',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 12,
+    focus: 'Konnektoren, Nominalstil und feste Verb-Nomen-Verbindungen im Sachtext.',
+    bank: [
+      'zufolge', 'hingegen', 'Voraussetzung', 'erweist', 'Verzicht', 'zunehmend',
+      'insofern', 'ergriffen', 'Auswirkungen', 'stellt', 'gleichwohl', 'Rücksicht',
+      'nachweisen', 'Anspruch',
+    ],
+    text: `Einer aktuellen Untersuchung {{1}} arbeitet inzwischen etwa ein Drittel der Beschäftigten
+in Deutschland zumindest zeitweise von zu Hause aus.
+
+Die {{2}} auf die Produktivität sind schwerer zu messen, als man zunächst annahm. Wer
+konzentriert allein arbeitet, kommt zu Hause oft weiter. Wer auf Absprachen angewiesen ist,
+verliert {{3}} Zeit — Fragen, die im Büro nebenbei geklärt würden, brauchen plötzlich einen
+Termin.
+
+Eine wesentliche {{4}} ist deshalb eine klare Regelung, an welchen Tagen das Team vor Ort ist.
+Wo eine solche Regelung fehlt, {{5}} sich die Freiheit schnell als Belastung: Man ist ständig
+erreichbar und nie wirklich im Feierabend.
+
+Interessant ist, dass viele Beschäftigte den {{6}} auf das tägliche Pendeln höher bewerten als
+eine Gehaltserhöhung. Arbeitgeber, die daraus keine Konsequenzen ziehen, geraten bei der
+Personalsuche {{7}} unter Druck.
+
+Ein Recht auf Homeoffice besteht in Deutschland {{8}} nicht. Wer es nutzen will, ist auf eine
+Vereinbarung mit dem Arbeitgeber angewiesen.`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'zufolge',
+        tests: 'zufolge nachgestellt mit Dativ',
+        topicId: 'b2-prepositions-advanced',
+        explanation: 'zufolge steht hinter dem Nomen und mit Dativ: einer Untersuchung zufolge. Es nennt die Quelle, wie laut oder nach.',
+      },
+      {
+        number: 2,
+        answer: 'Auswirkungen',
+        tests: 'Auswirkungen auf',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'Auswirkungen haben immer ein auf: die Auswirkungen auf die Produktivität. Es ist der Nominalstil zu sich auswirken auf.',
+      },
+      {
+        number: 3,
+        answer: 'hingegen',
+        tests: 'hingegen als Gegensatz',
+        topicId: 'c1-advanced-connectors-cohesion',
+        explanation: 'hingegen stellt zwei Fälle gegenüber und steht im Mittelfeld: Wer allein arbeitet …, wer auf Absprachen angewiesen ist, verliert hingegen Zeit.',
+      },
+      {
+        number: 4,
+        answer: 'Voraussetzung',
+        tests: 'eine Voraussetzung für etwas',
+        topicId: 'b2-formal-german',
+        explanation: 'Eine Voraussetzung ist das, was vorher erfüllt sein muss. Anspruch wäre ein Recht, das man geltend macht — ein anderer Gedanke.',
+      },
+      {
+        number: 5,
+        answer: 'erweist',
+        tests: 'sich erweisen als',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'sich als etwas erweisen heißt, sich als etwas herausstellen: Die Freiheit erweist sich als Belastung. Nach als steht das Nomen ohne Artikel oder das Adjektiv ohne Endung.',
+      },
+      {
+        number: 6,
+        answer: 'Verzicht',
+        tests: 'der Verzicht auf',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'Der Verzicht auf etwas ist die Nominalform von auf etwas verzichten — hier: nicht mehr pendeln zu müssen.',
+      },
+      {
+        number: 7,
+        answer: 'zunehmend',
+        tests: 'zunehmend als Gradadverb',
+        topicId: 'b1-adjective-endings-all-patterns',
+        explanation: 'zunehmend heißt immer mehr und steht hier endungslos beim Verb: geraten zunehmend unter Druck.',
+      },
+      {
+        number: 8,
+        answer: 'gleichwohl',
+        tests: 'gleichwohl als einschränkender Konnektor',
+        topicId: 'c1-advanced-connectors-cohesion',
+        explanation: 'gleichwohl heißt dennoch und gehört in die gehobene Schriftsprache: Ein Recht besteht gleichwohl nicht — trotz allem, was zuvor gesagt wurde.',
+      },
+    ],
+  },
+  {
+    id: 'bank-c1-01',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'C1',
+    title: 'Über den Wert des Nichtwissens',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 13,
+    focus: 'Gehobene Konnektoren, Nominalstil und feste Wendungen im argumentativen Text.',
+    bank: [
+      'mithin', 'Ermangelung', 'gebietet', 'insofern', 'Umstand', 'zumal',
+      'entzieht', 'geschuldet', 'vermeintlich', 'ungeachtet', 'Maßstab', 'obliegt',
+      'zuweilen', 'Rechenschaft',
+    ],
+    text: `Wer eine Frage nicht beantworten kann, gilt schnell als unvorbereitet. Der {{1}}, dass
+manche Fragen sich beim heutigen Kenntnisstand schlicht nicht beantworten lassen, wird dabei
+gern übergangen.
+
+Dabei ist das Eingeständnis des Nichtwissens keine Schwäche, sondern die Voraussetzung jeder
+ernsthaften Untersuchung. Wissenschaftliche Redlichkeit {{2}} es, die Grenzen der eigenen
+Daten zu benennen — auch dann, wenn eine klare Aussage erwartet wird.
+
+Das Problem {{3}} sich einer einfachen Lösung. Öffentlichkeit und Politik verlangen
+Eindeutigkeit, {{4}} Entscheidungen getroffen werden müssen, bevor die Forschung
+abgeschlossen ist. Die {{5}} sichere Antwort ist deshalb oft nur eine, die früh genug kam.
+
+Wem die Deutungshoheit zufällt, ist damit weniger eine Frage der Sorgfalt als des Zeitpunkts.
+Der {{6}}, an dem eine Aussage gemessen wird, verschiebt sich von der Belastbarkeit zur
+Verfügbarkeit.
+
+Sinnvoller wäre es, über Unsicherheit ebenso {{7}} abzulegen wie über Ergebnisse. Wer angibt,
+wie sicher er sich ist, sagt mehr als jemand, der nur sagt, was er gefunden hat — auch wenn
+eine solche Angabe {{8}} als Schwäche gelesen wird.`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'Umstand',
+        tests: 'der Umstand, dass …',
+        topicId: 'c1-sentence-architecture',
+        explanation: 'Der Umstand, dass … ist die Standardwendung, um einen ganzen Sachverhalt zum Subjekt zu machen. Das folgende dass zeigt an, dass ein solches Nomen fehlt.',
+      },
+      {
+        number: 2,
+        answer: 'gebietet',
+        tests: 'etwas gebietet, etwas zu tun',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'gebieten heißt hier zwingend verlangen: Die Redlichkeit gebietet es, die Grenzen zu benennen. Das vorweggenommene es gehört zur Konstruktion.',
+      },
+      {
+        number: 3,
+        answer: 'entzieht',
+        tests: 'sich einer Sache entziehen (+ Dativ)',
+        topicId: 'c1-advanced-prepositions',
+        explanation: 'sich einer Sache entziehen steht mit Dativ: entzieht sich einer einfachen Lösung — es lässt sich so nicht fassen.',
+      },
+      {
+        number: 4,
+        answer: 'zumal',
+        tests: 'zumal als verstärkender Grund',
+        topicId: 'c1-advanced-connectors-cohesion',
+        explanation: 'zumal liefert einen zusätzlichen, besonders gewichtigen Grund und leitet einen Nebensatz ein: …, zumal Entscheidungen getroffen werden müssen.',
+      },
+      {
+        number: 5,
+        answer: 'vermeintlich',
+        tests: 'vermeintlich und tatsächlich',
+        topicId: 'c1-meaning-differences',
+        explanation: 'vermeintlich heißt: nur scheinbar, man hielt es dafür. Die vermeintlich sichere Antwort war also gar nicht sicher.',
+      },
+      {
+        number: 6,
+        answer: 'Maßstab',
+        tests: 'der Maßstab, an dem etwas gemessen wird',
+        topicId: 'c1-advanced-relative-clauses',
+        explanation: 'Der Maßstab ist das, woran man misst. Der Relativsatz an dem … gemessen wird verlangt genau dieses Nomen.',
+      },
+      {
+        number: 7,
+        answer: 'Rechenschaft',
+        tests: 'über etwas Rechenschaft ablegen',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'Rechenschaft ablegen über heißt offenlegen und begründen. Die Verbindung ist fest — Rechenschaft steht dabei ohne Artikel.',
+      },
+      {
+        number: 8,
+        answer: 'zuweilen',
+        tests: 'zuweilen als gehobenes manchmal',
+        topicId: 'c2-register-control',
+        explanation: 'zuweilen heißt gelegentlich und gehört in die gehobene Schriftsprache. Es schwächt die Aussage ab: nicht immer, aber immer wieder wird Offenheit als Schwäche gelesen.',
+      },
+    ],
+  },
+];
+
+export const BANK_BY_LEVEL = BANK_TASKS.reduce<Record<string, BankTask[]>>((acc, task) => {
+  (acc[task.level] ??= []).push(task);
+  return acc;
+}, {});

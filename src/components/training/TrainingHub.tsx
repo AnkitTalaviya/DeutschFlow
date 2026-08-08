@@ -6,14 +6,20 @@ import {
 
 import type { CEFRLevel } from '../../types';
 import type { AppView } from '../../types';
-import type { ProductionTask, ReadingTask, TrainingSkill } from '../../types/training';
+import type { TaskFormat, TrainingSkill } from '../../types/training';
 import { CLOZE_TASKS } from '../../data/training/clozeTasks';
 import { READING_TASKS } from '../../data/training/readingTasks';
 import { PRODUCTION_TASKS } from '../../data/training/productionTasks';
+import { BANK_TASKS } from '../../data/training/bankTasks';
+import { MATCHING_TASKS } from '../../data/training/matchingTasks';
+import { ERROR_TASKS } from '../../data/training/errorTasks';
 import { getResults, saveResult, weakestPoints } from '../../lib/training/trainingStore';
 import { colors, fonts } from '../../lib/theme/tokens';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
+import { BankTaskPage } from './BankTaskPage';
 import { ClozeTaskPage } from './ClozeTaskPage';
+import { ErrorTaskPage } from './ErrorTaskPage';
+import { MatchingTaskPage } from './MatchingTaskPage';
 import { ProductionTaskPage } from './ProductionTaskPage';
 import { ReadingTaskPage } from './ReadingTaskPage';
 
@@ -48,7 +54,40 @@ const SECTIONS: {
 type OpenTask =
   | { kind: 'cloze'; id: string }
   | { kind: 'reading'; id: string }
-  | { kind: 'production'; id: string };
+  | { kind: 'production'; id: string }
+  | { kind: 'bank'; id: string }
+  | { kind: 'matching'; id: string }
+  | { kind: 'error'; id: string };
+
+/** A row in a section's task list. */
+interface TaskRow {
+  id: string;
+  title: string;
+  minutes: number;
+  format: TaskFormat;
+  open: OpenTask;
+}
+
+/** Badge colour per format — the sections themselves stay colour-coded by skill. */
+const FORMAT_ACCENT: Record<TaskFormat, string> = {
+  choice: colors.text.quaternary,
+  bank: colors.semantic.success,
+  matching: colors.semantic.ai,
+  error: colors.semantic.error,
+  truefalse: colors.semantic.attention,
+  production: colors.brand.coral,
+};
+
+/** Spelled out rather than built from the format name, so a key can never be
+ *  silently wrong — 'truefalse' would capitalise to formatTruefalse. */
+const FORMAT_KEY: Record<TaskFormat, string> = {
+  choice: 'training.formatChoice',
+  bank: 'training.formatBank',
+  matching: 'training.formatMatching',
+  error: 'training.formatError',
+  truefalse: 'training.formatTrueFalse',
+  production: 'training.formatProduction',
+};
 
 interface TrainingHubProps {
   setView: (view: AppView) => void;
@@ -120,23 +159,94 @@ export function TrainingHub({ setView, onBack }: TrainingHubProps) {
       const task = PRODUCTION_TASKS.find((p) => p.id === open.id);
       if (task) return <ProductionTaskPage task={task} onBack={close} />;
     }
+    if (open.kind === 'bank') {
+      const task = BANK_TASKS.find((b) => b.id === open.id);
+      if (task) {
+        return (
+          <BankTaskPage
+            task={task}
+            onBack={close}
+            onOpenTopic={openTopic}
+            onComplete={({ correct, total, weakPoints }) => saveResult({
+              taskId: task.id, correct, total, weakPoints,
+              completedAt: new Date().toISOString(),
+            })}
+          />
+        );
+      }
+    }
+    if (open.kind === 'matching') {
+      const task = MATCHING_TASKS.find((m) => m.id === open.id);
+      if (task) {
+        return (
+          <MatchingTaskPage
+            task={task}
+            onBack={close}
+            onComplete={({ correct, total }) => saveResult({
+              taskId: task.id, correct, total, weakPoints: [],
+              completedAt: new Date().toISOString(),
+            })}
+          />
+        );
+      }
+    }
+    if (open.kind === 'error') {
+      const task = ERROR_TASKS.find((e) => e.id === open.id);
+      if (task) {
+        return (
+          <ErrorTaskPage
+            task={task}
+            onBack={close}
+            onOpenTopic={openTopic}
+            onComplete={({ correct, total, weakPoints }) => saveResult({
+              taskId: task.id, correct, total, weakPoints,
+              completedAt: new Date().toISOString(),
+            })}
+          />
+        );
+      }
+    }
     // Unknown id — fall through to the hub rather than showing a blank screen.
     // No state reset here: setting state during render is not allowed, and the
     // stale id is harmless because the next tap replaces it.
   }
 
-  const clozeHere = CLOZE_TASKS.filter((c) => c.level === level);
-  const readingHere = READING_TASKS.filter((r) => r.level === level && r.skill === 'lesen');
-  const listeningHere = READING_TASKS.filter((r) => r.level === level && r.skill === 'hoeren');
-  const writingHere = PRODUCTION_TASKS.filter((p) => p.level === level && p.skill === 'schreiben');
-  const speakingHere = PRODUCTION_TASKS.filter((p) => p.level === level && p.skill === 'sprechen');
+  const here = <T extends { level: CEFRLevel }>(list: T[]) => list.filter((x) => x.level === level);
+  const readingFormat = (r: (typeof READING_TASKS)[number]): TaskFormat =>
+    r.format === 'truefalse' ? 'truefalse' : 'choice';
 
-  const bySection: Record<TrainingSkill, { id: string; title: string; minutes: number; open: OpenTask }[]> = {
-    sprachbausteine: clozeHere.map((c) => ({ id: c.id, title: c.title, minutes: c.minutes, open: { kind: 'cloze', id: c.id } })),
-    lesen: readingHere.map((r) => ({ id: r.id, title: r.title, minutes: r.minutes, open: { kind: 'reading', id: r.id } })),
-    hoeren: listeningHere.map((r) => ({ id: r.id, title: r.title, minutes: r.minutes, open: { kind: 'reading', id: r.id } })),
-    schreiben: writingHere.map((p) => ({ id: p.id, title: p.title, minutes: p.minutes, open: { kind: 'production', id: p.id } })),
-    sprechen: speakingHere.map((p) => ({ id: p.id, title: p.title, minutes: p.minutes, open: { kind: 'production', id: p.id } })),
+  // The new formats slot into the section they belong to rather than adding
+  // sections of their own: a Wortbank is Sprachbausteine, a Zuordnung is Lesen.
+  // Navigation stays as it was; only the variety inside each section grows.
+  const bySection: Record<TrainingSkill, TaskRow[]> = {
+    sprachbausteine: [
+      ...here(CLOZE_TASKS).map((c): TaskRow => ({
+        id: c.id, title: c.title, minutes: c.minutes, format: 'choice', open: { kind: 'cloze', id: c.id },
+      })),
+      ...here(BANK_TASKS).map((b): TaskRow => ({
+        id: b.id, title: b.title, minutes: b.minutes, format: 'bank', open: { kind: 'bank', id: b.id },
+      })),
+      ...here(ERROR_TASKS).map((e): TaskRow => ({
+        id: e.id, title: e.title, minutes: e.minutes, format: 'error', open: { kind: 'error', id: e.id },
+      })),
+    ],
+    lesen: [
+      ...here(READING_TASKS).filter((r) => r.skill === 'lesen').map((r): TaskRow => ({
+        id: r.id, title: r.title, minutes: r.minutes, format: readingFormat(r), open: { kind: 'reading', id: r.id },
+      })),
+      ...here(MATCHING_TASKS).map((m): TaskRow => ({
+        id: m.id, title: m.title, minutes: m.minutes, format: 'matching', open: { kind: 'matching', id: m.id },
+      })),
+    ],
+    hoeren: here(READING_TASKS).filter((r) => r.skill === 'hoeren').map((r): TaskRow => ({
+      id: r.id, title: r.title, minutes: r.minutes, format: readingFormat(r), open: { kind: 'reading', id: r.id },
+    })),
+    schreiben: here(PRODUCTION_TASKS).filter((p) => p.skill === 'schreiben').map((p): TaskRow => ({
+      id: p.id, title: p.title, minutes: p.minutes, format: 'production', open: { kind: 'production', id: p.id },
+    })),
+    sprechen: here(PRODUCTION_TASKS).filter((p) => p.skill === 'sprechen').map((p): TaskRow => ({
+      id: p.id, title: p.title, minutes: p.minutes, format: 'production', open: { kind: 'production', id: p.id },
+    })),
   };
 
   const total = Object.values(bySection).reduce((n, list) => n + list.length, 0);
@@ -287,10 +397,25 @@ export function TrainingHub({ setView, onBack }: TrainingHubProps) {
                     background: colors.surface.s2, border: `1px solid ${colors.line.soft}`,
                   }}
                 >
-                  <span className="wrap-anywhere" style={{
-                    flex: 1, color: colors.text.primary, fontFamily: fonts.display, fontSize: 15,
+                  <span style={{
+                    flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column', gap: 4,
                   }}>
-                    {task.title}
+                    <span className="wrap-anywhere" style={{
+                      color: colors.text.primary, fontFamily: fonts.display, fontSize: 15,
+                    }}>
+                      {task.title}
+                    </span>
+                    {/* Without this a learner cannot tell that two tasks in the
+                        same section want completely different things of them. */}
+                    <span style={{
+                      alignSelf: 'flex-start', padding: '2px 7px', borderRadius: 6,
+                      fontFamily: fonts.mono, fontSize: 9, fontWeight: 600,
+                      letterSpacing: '0.08em', textTransform: 'uppercase',
+                      background: `${FORMAT_ACCENT[task.format]}1A`,
+                      color: FORMAT_ACCENT[task.format],
+                    }}>
+                      {t(FORMAT_KEY[task.format])}
+                    </span>
                   </span>
                   {result ? (
                     <span style={{
