@@ -230,6 +230,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-articles',
       level: 'A1',
+      category: 'Nouns & Articles',
       title: 'Definite & Indefinite Articles',
       summary: 'Learn when German nouns use der, die, das, ein, and eine.',
       explanation:
@@ -277,6 +278,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-present-tense',
       level: 'A1',
+      category: 'Verbs: Present Tense',
       title: 'Present Tense Verb Conjugation',
       summary: 'Conjugate regular -en verbs in the present tense across all six persons.',
       explanation:
@@ -317,6 +319,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-sentence-structure',
       level: 'A1',
+      category: 'Sentence Structure',
       title: 'Basic German Sentence Structure',
       summary: 'German main clauses follow a Subject–Verb–Object baseline before any variation.',
       explanation:
@@ -356,6 +359,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-v2-rule',
       level: 'A1',
+      category: 'Sentence Structure',
       title: 'The Verb-Second (V2) Rule',
       summary: 'In German main clauses the conjugated verb always occupies exactly the second position.',
       explanation:
@@ -395,6 +399,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-yes-no-questions',
       level: 'A1',
+      category: 'Questions',
       title: 'Yes/No Questions',
       summary: 'Move the conjugated verb to position 1 to turn any statement into a yes/no question.',
       explanation:
@@ -433,6 +438,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-w-questions',
       level: 'A1',
+      category: 'Questions',
       title: 'W-Questions',
       summary: 'Use question words (Wer, Was, Wo, Wann, Wie, Warum, Woher, Wohin) in position 1 with the verb in position 2.',
       explanation:
@@ -473,6 +479,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-nicht-negation',
       level: 'A1',
+      category: 'Negation',
       title: 'Negation with nicht',
       summary: 'nicht negates verbs, adjectives, adverbs, and definite-article nouns.',
       explanation:
@@ -511,6 +518,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-kein-negation',
       level: 'A1',
+      category: 'Negation',
       title: 'Negation with kein / keine',
       summary: 'kein replaces ein/eine (and the zero article) to negate nouns.',
       explanation:
@@ -549,6 +557,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-personal-pronouns',
       level: 'A1',
+      category: 'Pronouns',
       title: 'Personal Pronouns',
       summary: 'Learn the subject pronouns ich, du, er, sie, es, wir, ihr, sie, Sie.',
       explanation:
@@ -588,6 +597,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-du-sie-formality',
       level: 'A1',
+      category: 'Pronouns',
       title: 'Du vs. Sie — Formal and Informal Address',
       summary: 'Use du for friends, family, and peers; use Sie (capitalised) for strangers and professional contexts.',
       explanation:
@@ -627,6 +637,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-possessive-articles',
       level: 'A1',
+      category: 'Nouns & Articles',
       title: 'Possessive Articles',
       summary: 'mein, dein, sein, ihr, unser, euer, ihr/Ihr show ownership and agree with the noun they modify.',
       explanation:
@@ -665,6 +676,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-noun-gender',
       level: 'A1',
+      category: 'Nouns & Articles',
       title: 'Noun Gender — Rules and Tips',
       summary: 'Every German noun is masculine (der), feminine (die), or neuter (das), with reliable ending clues.',
       explanation:
@@ -704,6 +716,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-noun-plural',
       level: 'A1',
+      category: 'Nouns & Articles',
       title: 'Forming Plural Nouns',
       summary: 'German plurals follow five patterns — the safest approach is to learn the plural with each noun.',
       explanation:
@@ -742,6 +755,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-nominative-case',
       level: 'A1',
+      category: 'Cases',
       title: 'Nominative Case — The Subject',
       summary: 'The nominative case marks the subject — who or what performs the action.',
       explanation:
@@ -780,6 +794,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-accusative-case',
       level: 'A1',
+      category: 'Cases',
       title: 'Accusative Case — The Direct Object',
       summary: 'The accusative marks the direct object — what the action directly affects.',
       explanation:
@@ -818,6 +833,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-sein',
       level: 'A1',
+      category: 'Verbs: Present Tense',
       title: 'The Verb sein — To Be',
       summary: 'sein is the most important irregular verb in German and must be memorised in all forms.',
       explanation:
@@ -857,6 +873,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-haben',
       level: 'A1',
+      category: 'Verbs: Present Tense',
       title: 'The Verb haben — To Have',
       summary: 'haben expresses possession and doubles as the Perfekt auxiliary for most verbs.',
       explanation:
@@ -895,6 +912,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-irregular-present',
       level: 'A1',
+      category: 'Verbs: Present Tense',
       title: 'Irregular Present Tense — Stem-Vowel Changes',
       summary: 'Many common German verbs change their stem vowel in the du and er/sie/es forms only.',
       explanation:
@@ -933,6 +951,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-separable-verbs',
       level: 'A1',
+      category: 'Verbs: Present Tense',
       title: 'Separable Verbs',
       summary: 'Separable verbs split: the conjugated verb stays in position 2, the prefix goes to the end of the clause.',
       explanation:
@@ -972,6 +991,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-modal-koennen',
       level: 'A1',
+      category: 'Modal Verbs',
       title: 'Modal Verb: können (can / to be able to)',
       summary: 'können expresses ability or possibility; the main verb goes to the end as an infinitive.',
       explanation:
@@ -1010,6 +1030,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-modal-muessen',
       level: 'A1',
+      category: 'Modal Verbs',
       title: 'Modal Verb: müssen (must / have to)',
       summary: 'müssen expresses strong obligation or necessity.',
       explanation:
@@ -1049,6 +1070,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-modal-wollen',
       level: 'A1',
+      category: 'Modal Verbs',
       title: 'Modal Verb: wollen (to want to)',
       summary: 'wollen expresses personal intention or strong desire.',
       explanation:
@@ -1087,6 +1109,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-modal-sollen',
       level: 'A1',
+      category: 'Modal Verbs',
       title: 'Modal Verb: sollen (should / supposed to)',
       summary: 'sollen expresses an external obligation — something someone else expects you to do.',
       explanation:
@@ -1125,6 +1148,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-modal-duerfen',
       level: 'A1',
+      category: 'Modal Verbs',
       title: 'Modal Verb: dürfen (may / allowed to)',
       summary: 'dürfen asks or grants permission — and its negative means must not.',
       explanation:
@@ -1163,6 +1187,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-modal-moegen',
       level: 'A1',
+      category: 'Modal Verbs',
       title: 'Modal Verb: mögen (to like)',
       summary: 'mögen expresses liking something and is used without a following infinitive.',
       explanation:
@@ -1202,6 +1227,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-moechten',
       level: 'A1',
+      category: 'Modal Verbs',
       title: 'möchten — Would Like',
       summary: 'möchten is the polite way to say "would like to" and is used constantly in everyday situations.',
       explanation:
@@ -1240,6 +1266,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-gern',
       level: 'A1',
+      category: 'Imperative & Preferences',
       title: 'gern — Expressing Likes and Preferences',
       summary: 'Add gern after a verb to say you like doing something; nicht gern means you dislike it.',
       explanation:
@@ -1278,6 +1305,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-imperative',
       level: 'A1',
+      category: 'Imperative & Preferences',
       title: 'Imperative — Commands',
       summary: 'Form commands differently for du, ihr, and Sie.',
       explanation:
@@ -1317,6 +1345,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-perfekt-haben',
       level: 'A1',
+      category: 'Talking About the Past',
       title: 'Perfekt with haben',
       summary: 'Most German verbs form the spoken past tense with haben + past participle.',
       explanation:
@@ -1355,6 +1384,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-perfekt-sein',
       level: 'A1',
+      category: 'Talking About the Past',
       title: 'Perfekt with sein',
       summary: 'Verbs of movement or change of state form Perfekt with sein instead of haben.',
       explanation:
@@ -1393,6 +1423,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-partizip-regular',
       level: 'A1',
+      category: 'Talking About the Past',
       title: 'Regular Past Participles (Partizip II)',
       summary: 'Regular verbs form the past participle with ge- + stem + -(e)t.',
       explanation:
@@ -1431,6 +1462,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-partizip-irregular',
       level: 'A1',
+      category: 'Talking About the Past',
       title: 'Irregular Past Participles',
       summary: 'Irregular (strong) verbs form the past participle with ge- + changed stem + -en.',
       explanation:
@@ -1469,6 +1501,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-word-order-tmp',
       level: 'A1',
+      category: 'Sentence Structure',
       title: 'Time–Manner–Place Word Order',
       summary: 'When adding adverbials, put Time before Manner before Place.',
       explanation:
@@ -1512,6 +1545,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-inversion',
       level: 'A1',
+      category: 'Sentence Structure',
       title: 'Inversion — Fronting Elements for Emphasis',
       summary: 'Any element can move to position 1 for emphasis; the verb stays in position 2.',
       explanation:
@@ -1551,6 +1585,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-weil',
       level: 'A1',
+      category: 'Conjunctions',
       title: 'weil — Because Clauses',
       summary: 'weil (because) introduces a subordinate clause where the verb moves to the very end.',
       explanation:
@@ -1594,6 +1629,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-dass',
       level: 'A1',
+      category: 'Conjunctions',
       title: 'dass — That Clauses',
       summary: 'dass introduces a subordinate clause (verb-final) after verbs of saying, thinking, and feeling.',
       explanation:
@@ -1636,6 +1672,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-und-aber-oder',
       level: 'A1',
+      category: 'Conjunctions',
       title: 'Coordinators: und, aber, oder, denn',
       summary: 'These conjunctions join clauses without changing word order.',
       explanation:
@@ -1679,6 +1716,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-prepositions-accusative',
       level: 'A1',
+      category: 'Prepositions',
       title: 'Accusative Prepositions',
       summary: 'durch, für, gegen, ohne, um always require the accusative case.',
       explanation:
@@ -1717,6 +1755,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-prepositions-dative',
       level: 'A1',
+      category: 'Prepositions',
       title: 'Dative Prepositions',
       summary: 'aus, bei, mit, nach, seit, von, zu (and gegenüber) always require the dative case.',
       explanation:
@@ -1755,6 +1794,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-two-way-prepositions',
       level: 'A1',
+      category: 'Prepositions',
       title: 'Two-Way Prepositions (an, auf, in, etc.)',
       summary: 'an, auf, hinter, in, neben, über, unter, vor, zwischen take accusative for movement, dative for location.',
       explanation:
@@ -1794,6 +1834,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-adjective-predicate',
       level: 'A1',
+      category: 'Adjectives',
       title: 'Predicate Adjectives — No Endings',
       summary: 'Adjectives after sein, werden, bleiben take no endings.',
       explanation:
@@ -1832,6 +1873,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-adjective-attributive',
       level: 'A1',
+      category: 'Adjectives',
       title: 'Attributive Adjective Endings',
       summary: 'Adjectives placed before a noun must agree in gender, number, and case.',
       explanation:
@@ -1870,6 +1912,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-numbers',
       level: 'A1',
+      category: 'Numbers, Time & Dates',
       title: 'Numbers and Counting',
       summary: 'Learn numbers 0–100 and beyond, including the compound pattern for 21–99.',
       explanation:
@@ -1908,6 +1951,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-time-clock',
       level: 'A1',
+      category: 'Numbers, Time & Dates',
       title: 'Telling the Time',
       summary: 'Ask and answer "Wie spät ist es?" using official and colloquial time expressions.',
       explanation:
@@ -1946,6 +1990,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-dates-days',
       level: 'A1',
+      category: 'Numbers, Time & Dates',
       title: 'Days, Months, and Dates',
       summary: 'Name the days of the week and months, and express dates using ordinal numbers.',
       explanation:
@@ -1984,6 +2029,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-es-gibt',
       level: 'A1',
+      category: 'Useful Expressions',
       title: 'es gibt — There Is / There Are',
       summary: 'es gibt + accusative is the fixed expression for "there is" or "there are."',
       explanation:
@@ -2022,6 +2068,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-man',
       level: 'A1',
+      category: 'Pronouns',
       title: 'man — Impersonal Subject',
       summary: 'man means "one / people in general" and always takes a third-person singular verb.',
       explanation:
@@ -2060,6 +2107,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-dative-intro',
       level: 'A1',
+      category: 'Cases',
       title: 'Introduction to the Dative Case',
       summary: 'The dative marks the indirect object and is required after dative prepositions and certain verbs.',
       explanation:
@@ -2098,6 +2146,7 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
     createTopic({
       id: 'a1-cases-overview',
       level: 'A1',
+      category: 'Cases',
       title: 'Case Overview — Nominative, Accusative, Dative',
       summary: 'A summary table of how definite and indefinite articles change across the three main cases.',
       explanation:

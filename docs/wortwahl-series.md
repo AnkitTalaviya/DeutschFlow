@@ -91,3 +91,18 @@ Kritik üben/äußern · Maßnahmen ergreifen/treffen · holen/bringen
   both options feel right before the explanation.
 - Where both words really do work, say so in the explanation rather than
   pretending one is wrong.
+
+---
+
+## Related follow-up, now closed
+
+The grammar-quiz list added in `925d805` rendered A1 as a single
+undifferentiated section. Cause: the 49 A1 topics were the only level with no
+`category` field at all, so they all fell into the same fallback bucket. Fixed
+by giving them 15 categories — Nouns & Articles, Cases, Pronouns, Verbs:
+Present Tense, Modal Verbs, Talking About the Past, Sentence Structure,
+Questions, Negation, Conjunctions, Prepositions, Adjectives, Imperative &
+Preferences, Numbers/Time/Dates, Useful Expressions.
+
+Labels are English because A1/A2 grammar is taught in English (german-only plan
+R2). Purely additive: `category` is a display string and nothing branches on it.
