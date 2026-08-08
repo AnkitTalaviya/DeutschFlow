@@ -4,7 +4,9 @@ import { getGrammarTopicByIdAsync } from '../../grammarTopics';
 import { BANK_TASKS } from '../bankTasks';
 import { CLOZE_TASKS } from '../clozeTasks';
 import { ERROR_TASKS } from '../errorTasks';
+import { DICTATION_TASKS } from '../dictationTasks';
 import { MATCHING_TASKS } from '../matchingTasks';
+import { ORDER_TASKS } from '../orderTasks';
 import { PRODUCTION_TASKS } from '../productionTasks';
 import { READING_TASKS } from '../readingTasks';
 
@@ -245,11 +247,75 @@ describe('error-finding tasks', () => {
   }
 });
 
+describe('ordering tasks', () => {
+  it('has unique ids', () => {
+    const ids = ORDER_TASKS.map((t) => t.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  for (const task of ORDER_TASKS) {
+    describe(task.id, () => {
+      it('items are numbered 1..n', () => {
+        expect(task.items.map((i) => i.number)).toEqual(task.items.map((_, i) => i + 1));
+      });
+
+      it('has at least three parts, none of them identical', () => {
+        for (const item of task.items) {
+          expect(item.parts.length).toBeGreaterThanOrEqual(3);
+          // Two identical parts would be interchangeable, so one correct
+          // arrangement would be marked wrong.
+          expect(`${item.number}: ${new Set(item.parts).size}`).toBe(`${item.number}: ${item.parts.length}`);
+          expect(item.parts.every((p) => p.trim().length > 0)).toBe(true);
+        }
+      });
+
+      it('explains every item and names what it tests', () => {
+        for (const item of task.items) {
+          expect(item.explanation.trim().length).toBeGreaterThan(10);
+          expect(item.tests.trim().length).toBeGreaterThan(0);
+        }
+      });
+    });
+  }
+});
+
+describe('dictation tasks', () => {
+  it('has unique ids', () => {
+    const ids = DICTATION_TASKS.map((t) => t.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  for (const task of DICTATION_TASKS) {
+    describe(task.id, () => {
+      it('items are numbered 1..n', () => {
+        expect(task.items.map((i) => i.number)).toEqual(task.items.map((_, i) => i + 1));
+      });
+
+      it('sentences are short enough to type on a phone', () => {
+        for (const item of task.items) {
+          const count = item.sentence.split(/\s+/).filter(Boolean).length;
+          expect(`${item.number}: ${count} words`).toBe(`${item.number}: ${Math.min(count, 12)} words`);
+          expect(count).toBeGreaterThanOrEqual(4);
+        }
+      });
+
+      it('explains every item and names what it tests', () => {
+        for (const item of task.items) {
+          expect(item.explanation.trim().length).toBeGreaterThan(10);
+          expect(item.tests.trim().length).toBeGreaterThan(0);
+        }
+      });
+    });
+  }
+});
+
 describe('grammar links across every format', () => {
   it('resolve to a lesson that exists', async () => {
     const ids = [...new Set([
       ...BANK_TASKS.flatMap((t) => t.gaps.map((g) => g.topicId)),
       ...ERROR_TASKS.flatMap((t) => t.items.map((i) => i.topicId)),
+      ...ORDER_TASKS.flatMap((t) => t.items.map((i) => i.topicId)),
+      ...DICTATION_TASKS.flatMap((t) => t.items.map((i) => i.topicId)),
     ].filter(Boolean) as string[])];
     const missing: string[] = [];
     for (const id of ids) {

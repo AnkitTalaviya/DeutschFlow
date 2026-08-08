@@ -193,6 +193,80 @@ export interface ErrorTask {
   focus: string;
 }
 
+/**
+ * Reihenfolge — put the parts back in order.
+ *
+ * German word order is positional, not intuitive, and the rules that decide it
+ * (verb second, verb last after a subordinator, TeKaMoLo in the middle field)
+ * cannot be tested by choosing between three finished sentences: the answer is
+ * visible in the options. Building the order yourself is the only way to be
+ * asked the question honestly.
+ *
+ * The same mechanic works one level up. At `granularity: 'text'` the parts are
+ * whole lines of a dialogue or paragraphs of an article, and what is being
+ * tested is cohesion — the pronoun that must refer back, the „deshalb" that
+ * cannot come first.
+ */
+export interface OrderItem {
+  number: number;
+  /** The parts in their correct order; shuffled deterministically for display. */
+  parts: string[];
+  explanation: string;
+  tests: string;
+  topicId?: string;
+  /** Optional nudge shown before answering — never the answer itself. */
+  hint?: string;
+}
+
+export interface OrderTask {
+  id: string;
+  skill: 'sprachbausteine' | 'lesen';
+  format: 'order';
+  /** 'sentence' lays the parts out inline; 'text' stacks them as lines. */
+  granularity: 'sentence' | 'text';
+  level: CEFRLevel;
+  title: string;
+  instruction: string;
+  minutes: number;
+  items: OrderItem[];
+  focus: string;
+}
+
+/**
+ * Diktat — write down what you hear.
+ *
+ * Every other listening task here is answered by recognising the right option,
+ * which can be done on gist alone. Writing the sentence down cannot: it needs
+ * the article, the ending and the word order, and it is the one exercise that
+ * exposes the difference between having understood a sentence and having
+ * actually heard it.
+ *
+ * Marking is forgiving about the things a phone keyboard makes hard — case,
+ * punctuation, ae/oe/ue for umlauts, ss for ß — and strict about everything
+ * else, because that is where the learning is.
+ */
+export interface DictationItem {
+  number: number;
+  /** What is spoken and what the answer is compared against. */
+  sentence: string;
+  /** What to listen for, shown after answering. */
+  explanation: string;
+  tests: string;
+  topicId?: string;
+}
+
+export interface DictationTask {
+  id: string;
+  skill: 'hoeren';
+  format: 'dictation';
+  level: CEFRLevel;
+  title: string;
+  instruction: string;
+  minutes: number;
+  items: DictationItem[];
+  focus: string;
+}
+
 /** Writing and speaking cannot be auto-marked, so they ship a checklist the
  *  learner marks off themselves — which is also how exam criteria are worded. */
 export interface ProductionTask {
@@ -215,7 +289,8 @@ export interface ProductionTask {
 
 export type TrainingTask =
   | ClozeTask | ReadingTask | ProductionTask
-  | BankTask | MatchingTask | ErrorTask;
+  | BankTask | MatchingTask | ErrorTask
+  | OrderTask | DictationTask;
 
 /**
  * How a task asks its questions, for the badge on the task list.
@@ -224,7 +299,9 @@ export type TrainingTask =
  * this a learner cannot tell that two Sprachbausteine tasks want completely
  * different things of them, and the variety may as well not exist.
  */
-export type TaskFormat = 'choice' | 'bank' | 'matching' | 'error' | 'truefalse' | 'production';
+export type TaskFormat =
+  | 'choice' | 'bank' | 'matching' | 'error' | 'truefalse' | 'production'
+  | 'order' | 'dictation';
 
 export interface TrainingResult {
   taskId: string;

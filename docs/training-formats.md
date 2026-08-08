@@ -1,8 +1,10 @@
 # Zertifikatstraining — question formats
 
-Build log for the second wave of Zertifikatstraining content: four new question
-formats, added because every one of the 47 tasks that existed before asked its
-questions in exactly the same way.
+Build log for the question formats added on top of the original 49 tasks, all of
+which asked their questions in exactly the same way.
+
+Two waves so far. Wave 1: Fehler finden, Wortbank, Zuordnung, Richtig/Falsch.
+Wave 2: Reihenfolge (Satzbau and text ordering) and Diktat.
 
 ---
 
@@ -23,12 +25,19 @@ to spot their own mistake in an email.
 
 | Format | Section | Tasks | Items | Interaction |
 |---|---|---|---|---|
-| **Fehler finden** | Sprachbausteine | 5 (A1–C1) | 50 | Tap the one wrong word in a sentence |
+| **Fehler finden** | Sprachbausteine | 6 (A1–C2) | 60 | Tap the one wrong word in a sentence |
 | **Wortbank** | Sprachbausteine | 5 (A2–C1) | 40 | One shared word pool, more words than gaps |
+| **Satzbau** | Sprachbausteine | 5 (A1–C1) | 40 | Tap sentence chunks into the right order |
 | **Zuordnung** | Leseverstehen | 3 (A2–B2) | 15 | Match five people to eight short texts |
+| **Reihenfolge** | Leseverstehen | 4 (A2–C1) | 12 | Order the lines of a dialogue or article |
 | **Richtig/Falsch** | Lesen + Hören | 3 (A1–B1) | 18 | Judge statements, incl. „Steht nicht im Text" |
+| **Diktat** | Hörverstehen | 5 (A1–C1) | 30 | Type the sentence you hear |
 
-**16 new tasks, 123 new items.** Total task count 47 → 63.
+**31 new tasks, 215 new items.** Total task count **49 → 80**.
+
+Satzbau and Reihenfolge share one runner (`OrderTaskPage`) and one data file;
+they are the same mechanic at two granularities, and pretending otherwise would
+have meant two copies of the same component.
 
 Each format slots into the section it belongs to rather than adding a section of
 its own — a Wortbank *is* Sprachbausteine, a Zuordnung *is* Leseverstehen. The
@@ -57,6 +66,18 @@ finding the text never addressed it are different mistakes, and only the first
 is comprehension. The second is resisting the urge to fill a gap with what you
 already assume. This one needed no new code: it reuses `ReadingTask` with a
 `format` flag and three fixed option labels.
+
+**Reihenfolge** — German word order is positional, and the rules that decide it
+cannot be tested by choosing between three finished sentences, because the
+answer is sitting there in the options. Building the order yourself is the only
+honest way to ask. At text granularity the same mechanic tests cohesion instead:
+the „deshalb" that cannot open a text, the pronoun that must refer back.
+
+**Diktat** — every other listening task is answered by recognising the right
+option, which gist alone can do. Writing the sentence down cannot: it needs the
+article, the ending, the word order. It is the exercise that separates having
+understood a sentence from having actually heard it — and it filled the section
+that was thinnest.
 
 ---
 
@@ -94,24 +115,40 @@ already assume. This one needed no new code: it reuses `ReadingTask` with a
   there is nothing to quote, and inventing a quote would be a lie. Every other
   evidence string must appear verbatim in the text.
 
+**Reihenfolge / Satzbau**
+- At least three parts per item, and **no two parts identical** — two identical
+  parts are interchangeable, so one correct arrangement would be marked wrong.
+- The shuffle is seeded from `${task.id}:${item.number}`, so parts sit in the
+  same place every session. A reshuffle per render moves pieces under the
+  learner's finger; a random order that happens to be correct hands over the
+  answer, so the shuffle explicitly rejects the identity permutation.
+
+**Diktat**
+- 4–12 words per sentence. Longer is a typing test, not a listening test.
+- Marking ignores case, punctuation, ae/oe/ue and ss; everything else counts.
+  The umlaut and ß rules run *before* punctuation is stripped, so „Strasse"
+  matches „Straße".
+
 All `topicId`s across every format must resolve to a real grammar lesson; the
 suite fails the build otherwise.
 
 ---
 
-## Coverage after this pass
+## Coverage after both waves
 
-| | Sprachbausteine | Lesen | Hören | Schreiben | Sprechen |
-|---|---|---|---|---|---|
-| A1 | 2 | 2 | 1 | 1 | 1 |
-| A2 | 6 | 3 | 1 | 1 | 1 |
-| B1 | 11 | 4 | 2 | 2 | 2 |
-| B2 | 8 | 2 | 1 | 1 | 1 |
-| C1 | 4 | 1 | 1 | 1 | 1 |
-| C2 | 1 | 1 | 1 | 1 | 1 |
+| | Sprachbausteine | Lesen | Hören | Schreiben | Sprechen | Total |
+|---|---|---|---|---|---|---|
+| A1 | 3 | 2 | 2 | 1 | 1 | 9 |
+| A2 | 6 | 4 | 2 | 1 | 1 | 14 |
+| B1 | 12 | 5 | 3 | 2 | 2 | 24 |
+| B2 | 9 | 3 | 2 | 1 | 1 | 16 |
+| C1 | 5 | 2 | 2 | 1 | 1 | 11 |
+| C2 | 2 | 1 | 1 | 1 | 1 | 6 |
 
-Thinnest remaining: **C2 across the board** (one task per section) and **Hören**
-at every level except B1.
+**80 tasks.** Thinnest remaining: **C2**, which still has no Wortbank, Zuordnung,
+Reihenfolge or Diktat, and **Schreiben/Sprechen**, which are one task per level
+everywhere except B1 — those two cannot be auto-marked, so more of them is a
+content decision rather than a format one.
 
 ---
 

@@ -13,13 +13,17 @@ import { PRODUCTION_TASKS } from '../../data/training/productionTasks';
 import { BANK_TASKS } from '../../data/training/bankTasks';
 import { MATCHING_TASKS } from '../../data/training/matchingTasks';
 import { ERROR_TASKS } from '../../data/training/errorTasks';
+import { ORDER_TASKS } from '../../data/training/orderTasks';
+import { DICTATION_TASKS } from '../../data/training/dictationTasks';
 import { getResults, saveResult, weakestPoints } from '../../lib/training/trainingStore';
 import { colors, fonts } from '../../lib/theme/tokens';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
 import { BankTaskPage } from './BankTaskPage';
 import { ClozeTaskPage } from './ClozeTaskPage';
+import { DictationTaskPage } from './DictationTaskPage';
 import { ErrorTaskPage } from './ErrorTaskPage';
 import { MatchingTaskPage } from './MatchingTaskPage';
+import { OrderTaskPage } from './OrderTaskPage';
 import { ProductionTaskPage } from './ProductionTaskPage';
 import { ReadingTaskPage } from './ReadingTaskPage';
 
@@ -57,7 +61,9 @@ type OpenTask =
   | { kind: 'production'; id: string }
   | { kind: 'bank'; id: string }
   | { kind: 'matching'; id: string }
-  | { kind: 'error'; id: string };
+  | { kind: 'error'; id: string }
+  | { kind: 'order'; id: string }
+  | { kind: 'dictation'; id: string };
 
 /** A row in a section's task list. */
 interface TaskRow {
@@ -76,6 +82,8 @@ const FORMAT_ACCENT: Record<TaskFormat, string> = {
   error: colors.semantic.error,
   truefalse: colors.semantic.attention,
   production: colors.brand.coral,
+  order: colors.brand.coral,
+  dictation: colors.semantic.attention,
 };
 
 /** Spelled out rather than built from the format name, so a key can never be
@@ -87,6 +95,8 @@ const FORMAT_KEY: Record<TaskFormat, string> = {
   error: 'training.formatError',
   truefalse: 'training.formatTrueFalse',
   production: 'training.formatProduction',
+  order: 'training.formatOrder',
+  dictation: 'training.formatDictation',
 };
 
 interface TrainingHubProps {
@@ -190,6 +200,38 @@ export function TrainingHub({ setView, onBack }: TrainingHubProps) {
         );
       }
     }
+    if (open.kind === 'order') {
+      const task = ORDER_TASKS.find((o) => o.id === open.id);
+      if (task) {
+        return (
+          <OrderTaskPage
+            task={task}
+            onBack={close}
+            onOpenTopic={openTopic}
+            onComplete={({ correct, total, weakPoints }) => saveResult({
+              taskId: task.id, correct, total, weakPoints,
+              completedAt: new Date().toISOString(),
+            })}
+          />
+        );
+      }
+    }
+    if (open.kind === 'dictation') {
+      const task = DICTATION_TASKS.find((d) => d.id === open.id);
+      if (task) {
+        return (
+          <DictationTaskPage
+            task={task}
+            onBack={close}
+            onOpenTopic={openTopic}
+            onComplete={({ correct, total, weakPoints }) => saveResult({
+              taskId: task.id, correct, total, weakPoints,
+              completedAt: new Date().toISOString(),
+            })}
+          />
+        );
+      }
+    }
     if (open.kind === 'error') {
       const task = ERROR_TASKS.find((e) => e.id === open.id);
       if (task) {
@@ -229,6 +271,9 @@ export function TrainingHub({ setView, onBack }: TrainingHubProps) {
       ...here(ERROR_TASKS).map((e): TaskRow => ({
         id: e.id, title: e.title, minutes: e.minutes, format: 'error', open: { kind: 'error', id: e.id },
       })),
+      ...here(ORDER_TASKS).filter((o) => o.skill === 'sprachbausteine').map((o): TaskRow => ({
+        id: o.id, title: o.title, minutes: o.minutes, format: 'order', open: { kind: 'order', id: o.id },
+      })),
     ],
     lesen: [
       ...here(READING_TASKS).filter((r) => r.skill === 'lesen').map((r): TaskRow => ({
@@ -237,10 +282,18 @@ export function TrainingHub({ setView, onBack }: TrainingHubProps) {
       ...here(MATCHING_TASKS).map((m): TaskRow => ({
         id: m.id, title: m.title, minutes: m.minutes, format: 'matching', open: { kind: 'matching', id: m.id },
       })),
+      ...here(ORDER_TASKS).filter((o) => o.skill === 'lesen').map((o): TaskRow => ({
+        id: o.id, title: o.title, minutes: o.minutes, format: 'order', open: { kind: 'order', id: o.id },
+      })),
     ],
-    hoeren: here(READING_TASKS).filter((r) => r.skill === 'hoeren').map((r): TaskRow => ({
-      id: r.id, title: r.title, minutes: r.minutes, format: readingFormat(r), open: { kind: 'reading', id: r.id },
-    })),
+    hoeren: [
+      ...here(READING_TASKS).filter((r) => r.skill === 'hoeren').map((r): TaskRow => ({
+        id: r.id, title: r.title, minutes: r.minutes, format: readingFormat(r), open: { kind: 'reading', id: r.id },
+      })),
+      ...here(DICTATION_TASKS).map((d): TaskRow => ({
+        id: d.id, title: d.title, minutes: d.minutes, format: 'dictation', open: { kind: 'dictation', id: d.id },
+      })),
+    ],
     schreiben: here(PRODUCTION_TASKS).filter((p) => p.skill === 'schreiben').map((p): TaskRow => ({
       id: p.id, title: p.title, minutes: p.minutes, format: 'production', open: { kind: 'production', id: p.id },
     })),
