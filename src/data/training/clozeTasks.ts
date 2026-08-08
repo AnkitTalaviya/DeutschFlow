@@ -616,6 +616,318 @@ Natürlich kann man mit ein paar Änderungen nicht die ganze Welt {{9}}. Aber ma
         explanation: 'Müll vermeidet man — er entsteht gar nicht erst. „verhindern" hieße, etwas aktiv aufzuhalten.' },
     ],
   },
+
+  // ── A2 · Wortwahl: Zuhause & Tagesablauf ───────────────────────────────────
+  {
+    id: 'cloze-a2-03',
+    skill: 'sprachbausteine',
+    level: 'A2',
+    title: 'Was passt? — Zuhause und Tagesablauf',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 10,
+    focus: 'wohnen/leben, dauern/brauchen, anfangen/beginnen — Paare aus dem Alltag, bei denen beide Wörter im Wörterbuch dasselbe zu bedeuten scheinen.',
+    text: `Seit August {{1}} ich in Leipzig. Vorher war ich zwei Jahre in Wien — dort habe ich sehr gern {{2}}, aber die Miete war zu hoch.
+
+Die Wohnung habe ich über eine Anzeige gefunden. Ich {{3}} sie von einem älteren Ehepaar, das nach Spanien gezogen ist. Der Umzug hat drei Tage {{4}}, und ich {{5}} danach eine ganze Woche, um alles auszupacken.
+
+Mein Tag {{6}} um sieben. Zuerst dusche ich, dann {{7}} ich mich an den Tisch und frühstücke in Ruhe. Um halb neun {{8}} die Arbeit.
+
+Abends {{9}} ich meistens zu Hause und koche. Am Wochenende {{10}} ich mich oft mit Freunden im Park.
+
+Komm mich mal besuchen!`,
+    gaps: [
+      { number: 1, options: ['wohne', 'lebe', 'bleibe'], correctIndex: 0,
+        tests: 'wohnen: konkrete Adresse', topicId: 'b2-meaning-differences',
+        explanation: '„wohnen" nennt den konkreten Ort, an dem die Wohnung steht. „leben" wäre allgemeiner: in Deutschland leben.' },
+      { number: 2, options: ['gewohnt', 'gelebt', 'geblieben'], correctIndex: 1,
+        tests: 'leben: Lebensabschnitt', topicId: 'b2-meaning-differences',
+        explanation: 'Hier geht es um die Zeit und das Leben dort insgesamt, nicht um die Adresse — also „leben".' },
+      { number: 3, options: ['miete', 'vermiete', 'leihe'], correctIndex: 0,
+        tests: 'mieten vs. vermieten', topicId: 'b2-meaning-differences',
+        explanation: 'Wer zahlt, mietet. Wer die Wohnung besitzt und sie hergibt, vermietet. Eine Silbe, entgegengesetzte Rollen.' },
+      { number: 4, options: ['gedauert', 'gebraucht', 'genommen'], correctIndex: 0,
+        tests: 'dauern: die Sache', topicId: 'b2-meaning-differences',
+        explanation: 'Eine Sache dauert: Der Umzug hat drei Tage gedauert. „brauchen" braucht eine Person als Subjekt.' },
+      { number: 5, options: ['dauerte', 'brauchte', 'nahm'], correctIndex: 1,
+        tests: 'brauchen: die Person', topicId: 'b2-meaning-differences',
+        explanation: 'Hier ist „ich" das Subjekt, also „brauchte". Dasselbe Paar wie eben, nur andersherum.' },
+      { number: 6, options: ['beginnt', 'anfängt', 'startet'], correctIndex: 0,
+        tests: 'beginnen vs. anfangen: Wortstellung', topicId: 'b2-meaning-differences',
+        explanation: 'Beide Verben passen inhaltlich, aber „anfangen" ist trennbar: „Mein Tag fängt um sieben an." Hier steht das Verb an Position zwei, also „beginnt".' },
+      { number: 7, options: ['setze', 'sitze', 'stelle'], correctIndex: 0,
+        tests: 'setzen vs. sitzen', topicId: 'b2-meaning-differences',
+        explanation: '„sich setzen" ist die Bewegung, „sitzen" der Zustand danach. Man setzt sich an den Tisch und sitzt dann dort.' },
+      { number: 8, options: ['fängt … an', 'beginnt', 'macht'], correctIndex: 0,
+        tests: 'anfangen: trennbar', topicId: 'b2-meaning-differences',
+        explanation: 'Hier passt die trennbare Form: „Um halb neun fängt die Arbeit an."' },
+      { number: 9, options: ['bleibe', 'wohne', 'lebe'], correctIndex: 0,
+        tests: 'bleiben vs. wohnen', topicId: 'b2-meaning-differences',
+        explanation: '„bleiben" heißt: nicht weggehen. Wo man dauerhaft wohnt, sagt „wohnen".' },
+      { number: 10, options: ['treffe', 'besuche', 'sehe'], correctIndex: 0,
+        tests: 'sich treffen mit', topicId: 'b2-meaning-differences',
+        explanation: '„sich treffen mit" ist verabredet und gegenseitig. „besuchen" hieße, zu jemandem nach Hause zu gehen.' },
+    ],
+  },
+
+  // ── B1 · Wortwahl: Lernen & Arbeit ─────────────────────────────────────────
+  {
+    id: 'cloze-b1-05',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Was passt? — Lernen und Arbeit',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'lernen/studieren, verdienen/gewinnen, kündigen/entlassen — Paare, bei denen die falsche Wahl den Sinn kippt statt ihn nur zu trüben.',
+    text: `Nach der Schule habe ich zuerst eine Ausbildung gemacht und später Informatik {{1}}. Nebenbei musste ich Geld {{2}}, also habe ich in einem Café gearbeitet.
+
+Am Anfang war das Studium hart. Ich musste jeden Abend {{3}}, und vor den Prüfungen habe ich den Stoff mehrmals {{4}}. Manches konnte ich mir einfach nicht {{5}} — besonders die Formeln.
+
+Nach dem Abschluss habe ich mich bei mehreren Firmen {{6}}. Die erste Stelle war leider schlecht: Nach acht Monaten hat mich die Firma {{7}}, weil eine ganze Abteilung geschlossen wurde.
+
+Bei der jetzigen Stelle bin ich seit drei Jahren. Letztes Jahr wollte ich schon {{8}}, aber dann habe ich mit meinem Chef gesprochen und wir haben eine Lösung gefunden.
+
+Jetzt {{9}} ich deutlich mehr als vorher, und die Arbeit macht mir wieder Spaß. Ich habe viel {{10}} in dieser Zeit.`,
+    gaps: [
+      { number: 1, options: ['studiert', 'gelernt', 'gelehrt'], correctIndex: 0,
+        tests: 'studieren: Hochschule', topicId: 'b2-meaning-differences',
+        explanation: '„studieren" heißt: an einer Hochschule eingeschrieben sein. Für alles andere gilt „lernen".' },
+      { number: 2, options: ['verdienen', 'gewinnen', 'bekommen'], correctIndex: 0,
+        tests: 'verdienen vs. gewinnen', topicId: 'b2-meaning-differences',
+        explanation: 'Geld für Arbeit verdient man. „gewinnen" gehört zu Lotterie und Wettkampf.' },
+      { number: 3, options: ['lernen', 'studieren', 'üben'], correctIndex: 0,
+        tests: 'lernen: allgemein', topicId: 'b2-meaning-differences',
+        explanation: 'Das tägliche Arbeiten am Stoff heißt „lernen", auch wenn man studiert.' },
+      { number: 4, options: ['wiederholt', 'geübt', 'gelernt'], correctIndex: 0,
+        tests: 'wiederholen vs. üben', topicId: 'b2-meaning-differences',
+        explanation: '„wiederholen" heißt: schon Gelerntes noch einmal durchgehen. „üben" wäre eine Fertigkeit trainieren.' },
+      { number: 5, options: ['merken', 'erinnern', 'behalten'], correctIndex: 0,
+        tests: 'sich etwas merken vs. sich erinnern', topicId: 'b2-meaning-differences',
+        explanation: 'sich etwas merken = ins Gedächtnis aufnehmen. sich an etwas erinnern = wieder herausholen. Hier geht es um das Aufnehmen.' },
+      { number: 6, options: ['beworben', 'angemeldet', 'gemeldet'], correctIndex: 0,
+        tests: 'sich bewerben vs. sich anmelden', topicId: 'b2-meaning-differences',
+        explanation: 'Um eine Stelle bewirbt man sich. „sich anmelden" nimmt man für Kurse, Behörden und Konten.' },
+      { number: 7, options: ['entlassen', 'gekündigt', 'verlassen'], correctIndex: 0,
+        tests: 'entlassen vs. kündigen: Richtung', topicId: 'b2-meaning-differences',
+        explanation: 'Die Firma entlässt den Menschen. Wenn die Firma kündigt, sagt man: „Die Firma hat mir gekündigt" — mit Dativ.' },
+      { number: 8, options: ['kündigen', 'entlassen', 'aufhören'], correctIndex: 0,
+        tests: 'kündigen: der Arbeitnehmer', topicId: 'b2-meaning-differences',
+        explanation: 'Wer selbst geht, kündigt. Dasselbe Paar wie eben, nur aus der anderen Richtung.' },
+      { number: 9, options: ['verdiene', 'gewinne', 'zahle'], correctIndex: 0,
+        tests: 'verdienen: Gehalt', topicId: 'b2-meaning-differences',
+        explanation: 'Wieder „verdienen" — das Gehalt bekommt man für Arbeit.' },
+      { number: 10, options: ['gelernt', 'studiert', 'erfahren'], correctIndex: 0,
+        tests: 'lernen: Erfahrung', topicId: 'b2-meaning-differences',
+        explanation: '„viel gelernt" heißt hier: an Erfahrung gewonnen. „erfahren" wäre: eine Information bekommen.' },
+    ],
+  },
+
+  // ── B1 · Wortwahl: Gesundheit ──────────────────────────────────────────────
+  {
+    id: 'cloze-b1-06',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Was passt? — Gesundheit und Körper',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'wehtun/schmerzen, behandeln/heilen, Medikament/Medizin — und der Klassiker: „Ich fühle mich" statt „Ich fühle".',
+    text: `Seit dem Wochenende {{1}} mir der Rücken. Am Anfang dachte ich, das geht von allein weg, aber am Dienstag {{2}} ich mich so schlecht, dass ich zum Arzt gegangen bin.
+
+Die Ärztin hat mich gründlich {{3}} und gesagt, es sei nichts Ernstes. Sie hat mir ein {{4}} gegen die Schmerzen verschrieben und mir geraten, mich mehr zu bewegen.
+
+„Das {{5}} nicht von selbst", hat sie gesagt. „Sie müssen etwas ändern." Sie hat mir auch erklärt, dass Wärme oft hilft — sie {{6}} solche Beschwerden meistens ohne Tabletten.
+
+Seitdem gehe ich jeden Tag eine halbe Stunde zügig spazieren. Es {{7}} noch ein bisschen, aber viel weniger als vorher. Ich hoffe, dass es bald ganz {{8}} ist.
+
+Meine Kollegin hat übrigens dasselbe Problem. Sie hat sich aber nicht {{9}} lassen und nimmt seit Monaten Schmerztabletten. Ich glaube, das ist keine gute Idee — davon wird man nicht {{10}}.`,
+    gaps: [
+      { number: 1, options: ['tut … weh', 'schmerzt', 'schadet'], correctIndex: 0,
+        tests: 'wehtun: Alltagssprache', topicId: 'b2-meaning-differences',
+        explanation: '„wehtun" ist die normale gesprochene Form: Mir tut der Rücken weh. „schmerzen" gibt es auch, klingt aber gehobener.' },
+      { number: 2, options: ['fühlte', 'fühlte mich', 'spürte'], correctIndex: 1,
+        tests: 'sich fühlen: reflexiv', topicId: 'b2-meaning-differences',
+        explanation: 'Wie es einem geht, sagt man mit „sich fühlen". „Ich fühle schlecht" ist einer der häufigsten Fehler überhaupt.' },
+      { number: 3, options: ['untersucht', 'behandelt', 'geprüft'], correctIndex: 0,
+        tests: 'untersuchen vs. behandeln', topicId: 'b2-meaning-differences',
+        explanation: 'Erst untersuchen (herausfinden, was los ist), dann behandeln (dagegen etwas tun). Hier kommt die Untersuchung zuerst.' },
+      { number: 4, options: ['Medikament', 'Medizin', 'Mittel'], correctIndex: 0,
+        tests: 'Medikament vs. Medizin', topicId: 'b2-meaning-differences',
+        explanation: '„Medizin" ist das Fach, das man studiert. Was man einnimmt, ist ein Medikament — oder umgangssprachlich ein Mittel.' },
+      { number: 5, options: ['heilt', 'behandelt', 'vergeht'], correctIndex: 2,
+        tests: 'vergehen: von selbst aufhören', topicId: 'b2-meaning-differences',
+        explanation: 'Beschwerden vergehen. „heilen" bräuchte eine Wunde oder eine Krankheit als Subjekt.' },
+      { number: 6, options: ['behandelt', 'heilt', 'untersucht'], correctIndex: 0,
+        tests: 'behandeln: die Ärztin', topicId: 'b2-meaning-differences',
+        explanation: 'Die Ärztin behandelt die Beschwerden — sie tut etwas dagegen.' },
+      { number: 7, options: ['tut weh', 'schmerzt', 'schadet'], correctIndex: 0,
+        tests: 'wehtun ohne Dativ', topicId: 'b2-meaning-differences',
+        explanation: 'Auch ohne genannte Person: „Es tut noch ein bisschen weh."' },
+      { number: 8, options: ['weg', 'vorbei', 'fertig'], correctIndex: 0,
+        tests: 'weg sein: verschwunden', topicId: 'b2-meaning-differences',
+        explanation: 'Schmerzen sind irgendwann weg. „fertig" passt zu Aufgaben, nicht zu Beschwerden.' },
+      { number: 9, options: ['untersuchen', 'behandeln', 'heilen'], correctIndex: 0,
+        tests: 'sich untersuchen lassen', topicId: 'b2-meaning-differences',
+        explanation: 'sich untersuchen lassen = zum Arzt gehen und nachschauen lassen.' },
+      { number: 10, options: ['gesund', 'heil', 'besser'], correctIndex: 0,
+        tests: 'gesund werden', topicId: 'b2-meaning-differences',
+        explanation: 'Die feste Wendung heißt „gesund werden". „heil" nimmt man für Sachen, die nicht kaputt sind.' },
+    ],
+  },
+
+  // ── B2 · Wortwahl: Essen & Gastgeben ───────────────────────────────────────
+  {
+    id: 'cloze-b2-02',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Was passt? — Essen, Einladen, Gastgeben',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'schmecken/probieren/kosten, bestellen/reservieren, satt/voll — Paare rund ums Essen, die im Restaurant sofort auffallen.',
+    text: `Am Samstag hatten wir Gäste. Ich habe schon am Donnerstag einen Tisch im Restaurant {{1}}, weil es am Wochenende immer voll ist. Die Getränke haben wir dann erst vor Ort {{2}}.
+
+Meine Schwester wollte unbedingt die Kürbissuppe {{3}} — sie kannte das Gericht noch nicht. Sie hat einen Löffel genommen und gesagt: „Die {{4}} wirklich hervorragend."
+
+Beim Hauptgang wurde es schwieriger. Der Fisch war gut, aber die Portion war riesig. Nach der Hälfte war ich schon {{5}}, und den Nachtisch habe ich gar nicht mehr geschafft.
+
+Als die Rechnung kam, wollte mein Bruder unbedingt zahlen. „Ich {{6}} euch ein", hat er gesagt. Das Essen hat übrigens weniger {{7}}, als ich gedacht hatte.
+
+Nächstes Mal koche ich selbst. Ich habe ein neues Rezept gefunden, das ich unbedingt {{8}} möchte. Wenn es {{9}}, {{10}} ich euch alle wieder ein.`,
+    gaps: [
+      { number: 1, options: ['reserviert', 'bestellt', 'gebucht'], correctIndex: 0,
+        tests: 'reservieren vs. bestellen', topicId: 'b2-meaning-differences',
+        explanation: 'Einen Tisch reserviert man. Bestellt wird das Essen, wenn man schon da ist.' },
+      { number: 2, options: ['bestellt', 'reserviert', 'genommen'], correctIndex: 0,
+        tests: 'bestellen: im Lokal', topicId: 'b2-meaning-differences',
+        explanation: 'Getränke bestellt man vor Ort — dasselbe Paar wie eben, nur andersherum.' },
+      { number: 3, options: ['probieren', 'schmecken', 'kosten'], correctIndex: 0,
+        tests: 'probieren: aktiv', topicId: 'b2-meaning-differences',
+        explanation: '„probieren" ist das, was der Mensch tut. „schmecken" beschreibt, wie das Essen ist.' },
+      { number: 4, options: ['schmeckt', 'probiert', 'kostet'], correctIndex: 0,
+        tests: 'schmecken: das Essen', topicId: 'b2-meaning-differences',
+        explanation: 'Das Essen schmeckt. Dasselbe Paar, andere Rolle: Der Mensch probiert, das Gericht schmeckt.' },
+      { number: 5, options: ['satt', 'voll', 'fertig'], correctIndex: 0,
+        tests: 'satt vs. voll', topicId: 'b2-meaning-differences',
+        explanation: 'Menschen sind satt. „voll" ist der Teller oder der Bus — und umgangssprachlich betrunken.' },
+      { number: 6, options: ['lade', 'zahle', 'bezahle'], correctIndex: 0,
+        tests: 'jemanden einladen', topicId: 'b2-meaning-differences',
+        explanation: '„Ich lade euch ein" heißt: Ich übernehme die Rechnung. Nicht nur: Ich bitte euch zu kommen.' },
+      { number: 7, options: ['gekostet', 'geschmeckt', 'probiert'], correctIndex: 0,
+        tests: 'kosten: der Preis', topicId: 'b2-meaning-differences',
+        explanation: '„kosten" hat zwei Bedeutungen: einen Preis haben (hier) und probieren. Der Kontext entscheidet.' },
+      { number: 8, options: ['ausprobieren', 'schmecken', 'kosten'], correctIndex: 0,
+        tests: 'ausprobieren: zum ersten Mal', topicId: 'b2-meaning-differences',
+        explanation: 'Ein Rezept probiert man aus — man macht es zum ersten Mal.' },
+      { number: 9, options: ['gelingt', 'schmeckt', 'klappt'], correctIndex: 0,
+        tests: 'gelingen: das Gericht', topicId: 'b2-meaning-differences',
+        explanation: 'Ein Gericht gelingt oder misslingt. „klappen" ginge umgangssprachlich auch.' },
+      { number: 10, options: ['lade', 'rufe', 'frage'], correctIndex: 0,
+        tests: 'einladen: trennbar', topicId: 'b2-meaning-differences',
+        explanation: 'Wieder „einladen", trennbar: lade … ein.' },
+    ],
+  },
+
+  // ── B2 · Wortwahl: Menschen & Beziehungen ──────────────────────────────────
+  {
+    id: 'cloze-b2-03',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Was passt? — Menschen und Beziehungen',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'kennenlernen/treffen, mögen/gefallen, sich streiten/diskutieren — Paare, bei denen der Unterschied nicht im Wörterbuch steht, sondern in der Grammatik.',
+    text: `Meine beste Freundin habe ich vor zehn Jahren im Sprachkurs {{1}}. Wir haben uns sofort gut {{2}} und {{3}} uns seitdem fast jede Woche.
+
+Am Anfang {{4}} mir vor allem ihr Humor. Sie {{5}} übrigens auch meine ganze Familie sehr — meine Mutter fragt jedes Mal nach ihr.
+
+Natürlich läuft nicht immer alles glatt. Letztes Jahr haben wir uns richtig {{6}}, weil ich einen Termin vergessen hatte. Zwei Wochen lang haben wir nicht miteinander gesprochen. Danach haben wir lange über das Problem {{7}} und alles geklärt.
+
+Ich glaube, das gehört dazu. Man {{8}} sich nur richtig kennen, wenn man auch mal aneinandergerät.
+
+Nächsten Monat {{9}} sie — sie hat ihren Freund vor drei Jahren kennengelernt. Ich freue mich sehr für sie und hoffe, dass wir {{10}} bleiben, auch wenn sie in eine andere Stadt zieht.`,
+    gaps: [
+      { number: 1, options: ['kennengelernt', 'getroffen', 'gesehen'], correctIndex: 0,
+        tests: 'kennenlernen: das erste Mal', topicId: 'b2-meaning-differences',
+        explanation: '„kennenlernen" ist die erste Begegnung. „treffen" setzt voraus, dass man sich schon kennt.' },
+      { number: 2, options: ['verstanden', 'verständigt', 'gekannt'], correctIndex: 0,
+        tests: 'sich verstehen: sympathisch sein', topicId: 'b2-meaning-differences',
+        explanation: '„sich gut verstehen" heißt: gut miteinander auskommen, nicht: die Sprache verstehen.' },
+      { number: 3, options: ['treffen', 'lernen … kennen', 'besuchen'], correctIndex: 0,
+        tests: 'treffen: wiederholt', topicId: 'b2-meaning-differences',
+        explanation: 'Jetzt kennt man sich, also „treffen". Kennenlernen geht nur einmal.' },
+      { number: 4, options: ['gefiel', 'mochte', 'liebte'], correctIndex: 0,
+        tests: 'gefallen: Sache als Subjekt', topicId: 'b2-meaning-differences',
+        explanation: 'Bei „gefallen" ist die Sache das Subjekt und die Person steht im Dativ: Ihr Humor gefiel mir.' },
+      { number: 5, options: ['mag', 'gefällt', 'gefällt sich'], correctIndex: 0,
+        tests: 'mögen: Person als Subjekt', topicId: 'b2-meaning-differences',
+        explanation: 'Bei „mögen" ist die Person das Subjekt: Sie mag meine Familie. Dasselbe Gefühl, umgekehrter Satzbau.' },
+      { number: 6, options: ['gestritten', 'diskutiert', 'besprochen'], correctIndex: 0,
+        tests: 'sich streiten vs. diskutieren', topicId: 'b2-meaning-differences',
+        explanation: '„sich streiten" ist der Konflikt mit Emotionen. „diskutieren" ist sachlich — hier passt es nicht.' },
+      { number: 7, options: ['gesprochen', 'gestritten', 'gesagt'], correctIndex: 0,
+        tests: 'sprechen über: sachlich', topicId: 'b2-meaning-differences',
+        explanation: 'Nach dem Streit wird gesprochen — über + Akkusativ.' },
+      { number: 8, options: ['lernt', 'kennt', 'weiß'], correctIndex: 0,
+        tests: 'kennenlernen: Prozess', topicId: 'b2-meaning-differences',
+        explanation: '„Man lernt sich kennen" beschreibt den Prozess. „kennen" wäre schon das Ergebnis.' },
+      { number: 9, options: ['heiratet', 'verheiratet', 'heiratet sich'], correctIndex: 0,
+        tests: 'heiraten: kein Reflexivpronomen', topicId: 'b2-meaning-differences',
+        explanation: '„heiraten" steht ohne „sich" und ohne Präposition: Sie heiratet. Oder: Sie heiratet ihn.' },
+      { number: 10, options: ['in Kontakt', 'im Kontakt', 'am Kontakt'], correctIndex: 0,
+        tests: 'in Kontakt bleiben', topicId: 'b2-meaning-differences',
+        explanation: 'Die feste Wendung ist „in Kontakt bleiben".' },
+    ],
+  },
+
+  // ── C1 · Wortwahl: Meinung & Argument ──────────────────────────────────────
+  {
+    id: 'cloze-c1-02',
+    skill: 'sprachbausteine',
+    level: 'C1',
+    title: 'Was passt? — Meinung, Zweifel, Argument',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 14,
+    focus: 'behaupten/betonen, bezweifeln/leugnen, überzeugen/überreden — Wörter, die nicht die Sache beschreiben, sondern die Haltung des Sprechers dazu.',
+    text: `In der Debatte um das neue Gesetz wird viel geredet und wenig belegt. Die Befürworter {{1}}, die Maßnahme werde die Kosten senken — belegt hat das bisher niemand.
+
+Die Gegenseite {{2}} dagegen, dass es überhaupt einen Zusammenhang gibt. Das ist etwas anderes, als ihn schlicht zu {{3}}: Wer zweifelt, hält es für unwahrscheinlich; wer leugnet, bestreitet es rundheraus.
+
+Der zuständige Ausschuss hat in seinem Bericht {{4}}, wie dünn die Datenlage ist. Er hat außerdem {{5}}, dass eine Nachbesserung nötig sein könnte — ohne sie allerdings zu fordern.
+
+Am Ende geht es um die Frage, wen man {{6}} will. Die Fachleute wurden von den Zahlen {{7}}. Die Öffentlichkeit soll dagegen offenbar eher {{8}} werden, und das ist ein Unterschied ums Ganze.
+
+Immerhin hat der Minister {{9}}, dass die erste Schätzung falsch war. Das ist mehr, als man erwarten konnte — und es {{10}} die Debatte deutlich.`,
+    gaps: [
+      { number: 1, options: ['behaupten', 'betonen', 'erwähnen'], correctIndex: 0,
+        tests: 'behaupten: ohne Beleg', topicId: 'c1-meaning-differences',
+        explanation: '„behaupten" signalisiert, dass der Beleg fehlt — genau das sagt der Nachsatz. Das Wort ist nie neutral.' },
+      { number: 2, options: ['bezweifelt', 'leugnet', 'bestreitet'], correctIndex: 0,
+        tests: 'bezweifeln: für unwahrscheinlich halten', topicId: 'c1-meaning-differences',
+        explanation: '„bezweifeln" heißt: für unwahrscheinlich halten. Der nächste Satz erklärt den Unterschied ausdrücklich.' },
+      { number: 3, options: ['leugnen', 'bezweifeln', 'ablehnen'], correctIndex: 0,
+        tests: 'leugnen: rundheraus bestreiten', topicId: 'c1-meaning-differences',
+        explanation: '„leugnen" ist die stärkere Form: das Bestehen einer Tatsache abstreiten.' },
+      { number: 4, options: ['hervorgehoben', 'behauptet', 'geleugnet'], correctIndex: 0,
+        tests: 'hervorheben: betonen', topicId: 'c1-meaning-differences',
+        explanation: '„hervorheben" heißt: besonders deutlich machen. Es sagt nichts über Belege aus, anders als „behaupten".' },
+      { number: 5, options: ['angedeutet', 'gefordert', 'betont'], correctIndex: 0,
+        tests: 'andeuten: nicht ausdrücklich sagen', topicId: 'c1-meaning-differences',
+        explanation: '„andeuten" passt zu „ohne sie allerdings zu fordern" — man sagt es, ohne es klar auszusprechen.' },
+      { number: 6, options: ['überzeugen', 'überreden', 'beeindrucken'], correctIndex: 0,
+        tests: 'überzeugen vs. überreden', topicId: 'c1-meaning-differences',
+        explanation: '„überzeugen" wirkt über Argumente, „überreden" über Druck oder Beharrlichkeit. Der Text stellt beide gleich gegenüber.' },
+      { number: 7, options: ['überzeugt', 'überredet', 'beeinflusst'], correctIndex: 0,
+        tests: 'überzeugen: durch Argumente', topicId: 'c1-meaning-differences',
+        explanation: 'Fachleute lassen sich von Zahlen überzeugen — das ist der argumentative Weg.' },
+      { number: 8, options: ['überredet', 'überzeugt', 'informiert'], correctIndex: 0,
+        tests: 'überreden: durch Druck', topicId: 'c1-meaning-differences',
+        explanation: '„eher überredet" ist der kritische Punkt des Absatzes: nicht mit Argumenten, sondern mit Beharrlichkeit.' },
+      { number: 9, options: ['eingeräumt', 'behauptet', 'geleugnet'], correctIndex: 0,
+        tests: 'einräumen: zugeben', topicId: 'c1-meaning-differences',
+        explanation: '„einräumen" heißt: etwas zugeben, das einem nicht nützt. Genau darum ist es „mehr, als man erwarten konnte".' },
+      { number: 10, options: ['verändert', 'beeinflusst', 'beeindruckt'], correctIndex: 1,
+        tests: 'beeinflussen vs. beeindrucken', topicId: 'c1-meaning-differences',
+        explanation: '„beeinflussen" verändert den Verlauf der Debatte. „beeindrucken" hieße nur, dass sie Eindruck macht.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {
