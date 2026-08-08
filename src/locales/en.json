@@ -1325,6 +1325,7 @@
     "examModeBody": "{{min}} minutes, no help. Fill everything in, then submit — as it is actually sat.",
     "gap": "Gap",
     "nextGap": "Next gap",
+    "prevGap": "Previous gap",
     "tapAGap": "Tap a gap in the text to answer it",
     "hint": "Give me a hint",
     "thinkAbout": "Think about",

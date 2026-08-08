@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   ArrowLeft, ArrowRight, BookOpen, Check, GraduationCap,
@@ -25,6 +25,13 @@ import { colors, fonts } from '../../lib/theme/tokens';
  * Either way the review is the same, and it is the point of the screen: every
  * gap carries the rule it was probing and a route into the grammar lesson that
  * teaches it, so a score turns into a reading list instead of a verdict.
+ *
+ * Layout note: the options are docked to the bottom of the viewport rather than
+ * placed under the text. A ten-gap text is taller than a phone screen, so in
+ * flow the answers sat below the fold and every single gap cost a scroll down
+ * to answer and a scroll back up to read on. Docked, the text and the answers
+ * are on screen together, which is also the only way to use the rest of the
+ * sentence to decide — the whole skill the section is testing.
  */
 
 interface ClozeTaskPageProps {
@@ -39,6 +46,14 @@ type Answers = Record<number, number | undefined>;
 
 const LETTER = ['a', 'b', 'c'] as const;
 
+/** The tab bar is ~50px of content plus its own bottom safe-area padding (see
+ *  TabBar) — the dock sits directly on top of it. */
+const NAV_H = 'calc(50px + max(env(safe-area-inset-bottom), 12px))';
+
+/** Stand-in for the dock's height in the one frame before it is measured, so the
+ *  spacer under the text does not visibly snap into place. */
+const DOCK_FALLBACK = 260;
+
 export function ClozeTaskPage({ task, onBack, onOpenTopic, onComplete }: ClozeTaskPageProps) {
   const { t } = useTranslation();
   const [mode, setMode] = useState<Mode | null>(null);
@@ -47,6 +62,12 @@ export function ClozeTaskPage({ task, onBack, onOpenTopic, onComplete }: ClozeTa
   const [focused, setFocused] = useState<number | null>(null);
   const [hinted, setHinted] = useState<Set<number>>(new Set());
   const [left, setLeft] = useState(task.minutes * 60);
+  const [dockH, setDockH] = useState(0);
+
+  const gapEls = useRef(new Map<number, HTMLButtonElement | null>());
+  const dockEl = useRef<HTMLDivElement | null>(null);
+  const advanceTimer = useRef<number | null>(null);
+  const scrolledTo = useRef<number | null>(null);
 
   const answered = Object.values(answers).filter((v) => v !== undefined).length;
   const allDone = answered === task.gaps.length;
@@ -83,14 +104,90 @@ export function ClozeTaskPage({ task, onBack, onOpenTopic, onComplete }: ClozeTa
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [submitted]);
 
+  /** Open the first gap as soon as a mode is picked — an empty dock and a
+   *  "tap a gap" prompt is a step that has only one sensible answer. */
+  useEffect(() => {
+    if (mode === null || submitted) return;
+    setFocused((cur) => cur ?? task.gaps[0]?.number ?? null);
+  }, [mode, submitted, task.gaps]);
+
+  /** How much of the screen the dock covers decides where a gap has to sit to
+   *  be readable, and it changes as the hint and explanation appear — so it is
+   *  measured rather than assumed. */
+  useEffect(() => {
+    const el = dockEl.current;
+    if (!el) { setDockH(0); return; }
+    const measure = () => setDockH(el.offsetHeight);
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [focused, submitted, mode]);
+
+  /** Bring the focused gap into the strip of screen the dock leaves visible. */
+  useEffect(() => {
+    if (focused === null || submitted) { scrolledTo.current = null; return; }
+    // Only on a change of gap: the dock grows when the explanation appears, and
+    // yanking the page around while it is being read would be worse than useless.
+    if (scrolledTo.current === focused) return;
+    // The dock mounts in the same commit as the first focus, so its height only
+    // lands on the pass after. Waiting for it costs one frame and is the
+    // difference between placing the gap correctly and guessing.
+    if (dockH === 0) return;
+    scrolledTo.current = focused;
+    const el = gapEls.current.get(focused);
+    if (!el) return;
+    const box = el.getBoundingClientRect();
+    const top = 64;
+    const bottom = window.innerHeight - dockH - 16;
+    if (box.top >= top && box.bottom <= bottom) return; // already comfortable
+    // A third of the way down the strip, not centred: what follows a gap is
+    // usually what settles it, so it is worth keeping on screen.
+    const y = window.scrollY + box.top - top - Math.max(0, bottom - top) * 0.33;
+    window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+  }, [focused, submitted, dockH]);
+
+  useEffect(() => () => {
+    if (advanceTimer.current) window.clearTimeout(advanceTimer.current);
+  }, []);
+
   const mmss = `${String(Math.floor(Math.max(0, left) / 60)).padStart(2, '0')}:${String(Math.max(0, left) % 60).padStart(2, '0')}`;
+
+  /** The next gap still needing an answer, wrapping past the end. */
+  const nextOpen = useCallback((from: number, filled: Answers) => {
+    const order = task.gaps.map((g) => g.number);
+    const at = order.indexOf(from);
+    for (let i = 1; i <= order.length; i += 1) {
+      const n = order[(at + i) % order.length];
+      if (filled[n] === undefined) return n;
+    }
+    return null;
+  }, [task.gaps]);
 
   const pick = (n: number, option: number) => {
     if (submitted) return;
-    setAnswers((prev) => ({ ...prev, [n]: option }));
+    const filled = { ...answers, [n]: option };
+    setAnswers(filled);
+    // Exam mode says nothing back, so there is nothing to stay for — move on and
+    // let the learner tap straight through. Practice mode does say something,
+    // and skipping past it would defeat the entire point of the mode.
+    if (mode !== 'exam') return;
+    const next = nextOpen(n, filled);
+    if (next === null) return;
+    if (advanceTimer.current) window.clearTimeout(advanceTimer.current);
+    // Long enough for the tapped option to register as selected first.
+    advanceTimer.current = window.setTimeout(() => setFocused(next), 240);
+  };
+
+  const submitNow = () => {
+    if (advanceTimer.current) window.clearTimeout(advanceTimer.current);
+    setSubmitted(true);
+    setFocused(null);
   };
 
   const reset = () => {
+    if (advanceTimer.current) window.clearTimeout(advanceTimer.current);
     setAnswers({}); setSubmitted(false); setFocused(null);
     setHinted(new Set()); setLeft(task.minutes * 60); setMode(null);
   };
@@ -189,7 +286,9 @@ export function ClozeTaskPage({ task, onBack, onOpenTopic, onComplete }: ClozeTa
             return (
               <button
                 key={i}
-                onClick={() => setFocused(n)}
+                ref={(el) => { gapEls.current.set(n, el); }}
+                onClick={() => setFocused((cur) => (cur === n ? null : n))}
+                aria-label={`${t('training.gap')} ${n}`}
                 style={{
                   display: 'inline-flex', alignItems: 'baseline', gap: 5,
                   minWidth: 64, justifyContent: 'center',
@@ -217,24 +316,90 @@ export function ClozeTaskPage({ task, onBack, onOpenTopic, onComplete }: ClozeTa
         </p>
       </div>
 
-      {/* ── Options for the focused gap ──────────────────────────────────── */}
+      {/* ── Answer dock ──────────────────────────────────────────────────────
+          Fixed above the tab bar, so the text and its answers share the screen. */}
       {!submitted && focused !== null && (() => {
         const gap = task.gaps.find((g) => g.number === focused);
         if (!gap) return null;
         const chosen = answers[gap.number];
         const settled = practice && chosen !== undefined;
+        const index = task.gaps.findIndex((g) => g.number === gap.number);
+        const prev = task.gaps[index - 1];
+        const jump = nextOpen(gap.number, answers);
         return (
-          <div style={{
-            borderRadius: 16, padding: 14, background: colors.surface.s1,
+          <div ref={dockEl} style={{
+            position: 'fixed', bottom: NAV_H, zIndex: 60,
+            left: '50%', transform: 'translateX(-50%)',
+            width: 'calc(100% - 28px)', maxWidth: 560,
+            maxHeight: '58dvh', overflowY: 'auto',
+            borderRadius: 18, padding: 13, background: colors.surface.s1,
             border: `1px solid ${colors.brand.coral}55`,
+            boxShadow: '0 -10px 34px rgba(0,0,0,0.45)',
             display: 'flex', flexDirection: 'column', gap: 9,
           }}>
-            <span style={{
-              fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.1em',
-              textTransform: 'uppercase', color: colors.brand.coral,
-            }}>
-              {t('training.gap')} {gap.number}
-            </span>
+            {/* Every gap, one tap away — and a progress read at the same time. */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <div style={{ display: 'flex', gap: 5, overflowX: 'auto', flex: 1, padding: '1px 0' }}>
+                {task.gaps.map((g) => {
+                  const has = answers[g.number] !== undefined;
+                  const ok = practice && has && answers[g.number] === g.correctIndex;
+                  const no = practice && has && answers[g.number] !== g.correctIndex;
+                  const here = g.number === gap.number;
+                  return (
+                    <button
+                      key={g.number}
+                      onClick={() => setFocused(g.number)}
+                      aria-label={`${t('training.gap')} ${g.number}`}
+                      aria-current={here || undefined}
+                      style={{
+                        flexShrink: 0, minWidth: 27, height: 27, borderRadius: 8, cursor: 'pointer',
+                        fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
+                        background: here ? colors.brand.coral
+                          : ok ? 'rgba(107,226,181,0.15)'
+                          : no ? 'rgba(255,122,138,0.15)'
+                          : has ? colors.surface.s3 : colors.surface.s2,
+                        border: `1px solid ${here ? colors.brand.coral
+                          : ok ? colors.semantic.success
+                          : no ? colors.semantic.error
+                          : colors.line.soft}`,
+                        color: here ? '#fff'
+                          : ok ? colors.semantic.success
+                          : no ? colors.semantic.error
+                          : has ? colors.text.primary : colors.text.quaternary,
+                      }}
+                    >
+                      {g.number}
+                    </button>
+                  );
+                })}
+              </div>
+              {/* The instruction bar scrolls away; a countdown that goes with it
+                  is no use, so it is repeated here. */}
+              {!practice && (
+                <span style={{
+                  display: 'inline-flex', alignItems: 'center', gap: 4, flexShrink: 0,
+                  padding: '5px 7px', borderRadius: 8,
+                  fontFamily: fonts.mono, fontSize: 11.5, fontWeight: 700,
+                  background: left <= 60 ? 'rgba(255,122,138,0.14)' : colors.surface.s2,
+                  border: `1px solid ${left <= 60 ? colors.semantic.error : colors.line.soft}`,
+                  color: left <= 60 ? colors.semantic.error : colors.text.secondary,
+                }}>
+                  <Timer size={11} />{mmss}
+                </span>
+              )}
+              {/* Get the dock out of the way to read the text in full. */}
+              <button
+                onClick={() => setFocused(null)}
+                aria-label={t('common.close')}
+                style={{
+                  display: 'flex', flexShrink: 0, padding: 6, borderRadius: 8, cursor: 'pointer',
+                  background: 'transparent', border: `1px solid ${colors.line.soft}`,
+                  color: colors.text.tertiary,
+                }}
+              >
+                <X size={13} />
+              </button>
+            </div>
 
             {gap.options.map((opt, i) => {
               const isRight = settled && i === gap.correctIndex;
@@ -314,14 +479,30 @@ export function ClozeTaskPage({ task, onBack, onOpenTopic, onComplete }: ClozeTa
               </span>
             )}
 
+            {/* Once everything is filled the dock offers to submit, so finishing
+                never means scrolling to the foot of the page to find a button. */}
             <div style={{ display: 'flex', gap: 8, marginTop: 2 }}>
-              {gap.number > 1 && (
-                <button onClick={() => setFocused(gap.number - 1)} style={navBtn}>
+              {prev && (
+                <button
+                  onClick={() => setFocused(prev.number)}
+                  aria-label={t('training.prevGap')}
+                  style={navBtn}
+                >
                   <ArrowLeft size={13} />
                 </button>
               )}
-              {gap.number < task.gaps.length && (
-                <button onClick={() => setFocused(gap.number + 1)} style={{ ...navBtn, flex: 1 }}>
+              {allDone ? (
+                <button
+                  onClick={submitNow}
+                  style={{
+                    ...navBtn, flex: 1, background: colors.brand.coral,
+                    border: 'none', color: '#fff', fontWeight: 700, fontSize: 14,
+                  }}
+                >
+                  <Check size={14} />{t('training.submit')}
+                </button>
+              ) : jump !== null && (
+                <button onClick={() => setFocused(jump)} style={{ ...navBtn, flex: 1 }}>
                   {t('training.nextGap')}<ArrowRight size={13} />
                 </button>
               )}
@@ -330,27 +511,31 @@ export function ClozeTaskPage({ task, onBack, onOpenTopic, onComplete }: ClozeTa
         );
       })()}
 
-      {!submitted && focused === null && (
-        <span style={{ color: colors.text.tertiary, fontSize: 12.5, textAlign: 'center' }}>
-          {t('training.tapAGap')}
-        </span>
+      {/* The dock is fixed, so the end of the text needs somewhere to go. */}
+      {!submitted && focused !== null && (
+        <div aria-hidden style={{ height: (dockH || DOCK_FALLBACK) + 16, flexShrink: 0 }} />
       )}
 
-      {/* ── Submit ───────────────────────────────────────────────────────── */}
-      {!submitted && (
-        <button
-          onClick={() => { setSubmitted(true); setFocused(null); }}
-          disabled={!allDone}
-          style={{
-            padding: 14, borderRadius: 14, border: 'none',
-            cursor: allDone ? 'pointer' : 'default',
-            background: allDone ? colors.brand.coral : colors.surface.s3,
-            color: allDone ? '#fff' : colors.text.quaternary,
-            fontWeight: 700, fontSize: 14,
-          }}
-        >
-          {allDone ? t('training.submit') : t('training.fillAll', { count: task.gaps.length - answered })}
-        </button>
+      {/* ── Submit, for when the dock has been dismissed ──────────────────── */}
+      {!submitted && focused === null && (
+        <>
+          <span style={{ color: colors.text.tertiary, fontSize: 12.5, textAlign: 'center' }}>
+            {t('training.tapAGap')}
+          </span>
+          <button
+            onClick={submitNow}
+            disabled={!allDone}
+            style={{
+              padding: 14, borderRadius: 14, border: 'none',
+              cursor: allDone ? 'pointer' : 'default',
+              background: allDone ? colors.brand.coral : colors.surface.s3,
+              color: allDone ? '#fff' : colors.text.quaternary,
+              fontWeight: 700, fontSize: 14,
+            }}
+          >
+            {allDone ? t('training.submit') : t('training.fillAll', { count: task.gaps.length - answered })}
+          </button>
+        </>
       )}
 
       {/* ── Review ───────────────────────────────────────────────────────── */}

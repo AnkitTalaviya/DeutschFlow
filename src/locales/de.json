@@ -1325,6 +1325,7 @@
     "examModeBody": "{{min}} Minuten, keine Hilfe. Erst alles ausfüllen, dann abgeben — wie im Ernstfall.",
     "gap": "Lücke",
     "nextGap": "Nächste Lücke",
+    "prevGap": "Vorherige Lücke",
     "tapAGap": "Tippe im Text auf eine Lücke, um sie zu beantworten",
     "hint": "Hinweis anzeigen",
     "thinkAbout": "Denk an",
