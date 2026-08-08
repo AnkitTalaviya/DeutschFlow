@@ -364,7 +364,7 @@ function AuthenticatedApp() {
       case 'grammar-browser': return <LearningPath setView={setView} onBack={() => goBack()} />;
       case 'grammar-topic':   return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
       case 'grammar-quiz':    return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
-      case 'quizzes':         return <QuizzesLibraryPage onBack={() => goBack()} />;
+      case 'quizzes':         return <QuizzesLibraryPage onBack={() => goBack()} setView={setView} />;
       case 'training':        return <TrainingHub setView={setView} onBack={() => goBack()} />;
       case 'daily-tips':  return <TipHistoryPage onBack={() => goBack()} />;
       case 'games':       return <GamesHub setView={setView} onBack={() => goBack()} />;

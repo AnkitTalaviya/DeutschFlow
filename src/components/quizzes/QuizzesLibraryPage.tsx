@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowLeft, Shuffle, Trophy } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Loader2, Shuffle, Trophy } from 'lucide-react';
 
 import {
   QUIZZES,
@@ -9,9 +9,141 @@ import {
   type QuizDifficulty,
 } from '../../data/quizzes';
 import { DIFFICULTY_LABELS, DIFFICULTY_ORDER } from '../../data/quizzes/types';
+import { useGrammarTopics } from '../../hooks/useGrammarTopics';
 import { getBestScore, recordBestScore, type QuizRunBucket } from '../../lib/quizzes/quizStorage';
 import { cn } from '../../lib/utils';
+import type { AppView, CEFRLevel } from '../../types';
+import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
 import { QuizRunner } from './QuizRunner';
+
+const LEVELS: CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const GRAMMAR_TAB_LEVEL_KEY = 'sprako:quizzes:grammarLevel';
+
+/**
+ * Every grammar topic carries its own quiz, but until now the only way to reach
+ * one was to open the topic and scroll past the lesson. This tab lists them all
+ * — filtered by level, grouped by the topic's own category — so the quizzes can
+ * be used as a practice library in their own right.
+ *
+ * It does NOT re-implement the quiz. Tapping a row stores the topic id and hands
+ * off to the existing grammar-quiz screen, which is the same one the lesson
+ * uses, so scores and behaviour stay identical wherever you start from.
+ */
+function GrammarQuizList({ setView }: { setView: (view: AppView) => void }) {
+  const [level, setLevel] = useState<CEFRLevel>(() => {
+    try {
+      const saved = localStorage.getItem(GRAMMAR_TAB_LEVEL_KEY);
+      return LEVELS.includes(saved as CEFRLevel) ? (saved as CEFRLevel) : 'B1';
+    } catch {
+      return 'B1';
+    }
+  });
+  const [query, setQuery] = useState('');
+  const { topics, loading } = useGrammarTopics(level);
+
+  const pickLevel = (next: CEFRLevel) => {
+    setLevel(next);
+    try { localStorage.setItem(GRAMMAR_TAB_LEVEL_KEY, next); } catch { /* private mode */ }
+  };
+
+  const openQuiz = (topicId: string) => {
+    try { window.sessionStorage.setItem(GRAMMAR_TOPIC_ID_KEY, topicId); } catch { /* ignore */ }
+    setView('grammar-quiz');
+  };
+
+  // Only topics that actually have questions, grouped by their own category so
+  // the list reads as sections rather than 90 undifferentiated rows.
+  const sections = useMemo(() => {
+    const needle = query.trim().toLowerCase();
+    const withQuiz = topics.filter((t) => (t.quiz?.length ?? 0) > 0);
+    const matching = needle
+      ? withQuiz.filter((t) =>
+          t.title.toLowerCase().includes(needle) || (t.category ?? '').toLowerCase().includes(needle))
+      : withQuiz;
+
+    const byCategory = new Map<string, typeof matching>();
+    for (const topic of matching) {
+      const key = topic.category || 'Weitere Themen';
+      if (!byCategory.has(key)) byCategory.set(key, []);
+      byCategory.get(key)!.push(topic);
+    }
+    return [...byCategory.entries()].sort((a, b) => a[0].localeCompare(b[0], 'de'));
+  }, [topics, query]);
+
+  const totalQuizzes = sections.reduce((n, [, list]) => n + list.length, 0);
+  const totalQuestions = sections.reduce(
+    (n, [, list]) => n + list.reduce((m, t) => m + (t.quiz?.length ?? 0), 0), 0);
+
+  return (
+    <div className="space-y-4">
+      {/* Level picker */}
+      <div className="flex gap-1.5 overflow-x-auto pb-1">
+        {LEVELS.map((lvl) => (
+          <button
+            key={lvl}
+            onClick={() => pickLevel(lvl)}
+            className={cn(
+              'shrink-0 rounded-xl px-3.5 py-2 text-xs font-black tracking-wide transition-colors',
+              level === lvl
+                ? 'bg-df-coral text-white'
+                : 'border border-df-line bg-df-s2 text-df-tx3 hover:bg-df-s3',
+            )}
+          >
+            {lvl}
+          </button>
+        ))}
+      </div>
+
+      <input
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        placeholder="Thema suchen …"
+        className="w-full rounded-2xl border border-df-line bg-df-s1 px-4 py-2.5 text-sm text-df-tx placeholder:text-df-tx4 focus:border-df-coral focus:outline-none"
+      />
+
+      {loading ? (
+        <div className="flex items-center justify-center gap-2 py-10 text-sm font-medium text-df-tx4">
+          <Loader2 size={15} className="animate-spin" /> {level} wird geladen …
+        </div>
+      ) : totalQuizzes === 0 ? (
+        <p className="py-10 text-center text-sm font-medium text-df-tx4">
+          {query ? 'Kein Thema gefunden.' : `Auf ${level} gibt es noch keine Quizfragen.`}
+        </p>
+      ) : (
+        <>
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-df-tx4">
+            {totalQuizzes} Quiz · {totalQuestions} Fragen auf {level}
+          </p>
+
+          {sections.map(([category, list]) => (
+            <div key={category} className="space-y-2">
+              <h3 className="pt-1 text-[11px] font-black uppercase tracking-[0.16em] text-df-coral">
+                {category}
+              </h3>
+              <div className="space-y-1.5">
+                {list.map((topic) => (
+                  <button
+                    key={topic.id}
+                    onClick={() => openQuiz(topic.id)}
+                    className="flex w-full items-center gap-3 rounded-2xl border border-df-line bg-df-s1 p-3.5 text-left transition-colors hover:border-df-coral active:scale-[0.99]"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <p className="truncate text-sm font-bold text-df-tx">{topic.title}</p>
+                      <p className="mt-0.5 text-[11px] font-bold uppercase tracking-[0.12em] text-df-tx4">
+                        {topic.quiz.length} Fragen
+                      </p>
+                    </div>
+                    <ChevronRight size={16} className="shrink-0 text-df-tx4" />
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+        </>
+      )}
+    </div>
+  );
+}
 
 const DIFF_CHIP: Record<QuizDifficulty, string> = {
   easy: 'text-df-mint',
@@ -26,10 +158,16 @@ interface ActiveRun {
   label: string;
 }
 
-export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
+type QuizTab = 'sammlung' | 'grammatik';
+
+export function QuizzesLibraryPage({ onBack, setView }: {
+  onBack: () => void;
+  setView: (view: AppView) => void;
+}) {
   const [activeRun, setActiveRun] = useState<ActiveRun | null>(null);
   const [runNonce, setRunNonce] = useState(0);
   const [bestsVersion, setBestsVersion] = useState(0);
+  const [tab, setTab] = useState<QuizTab>('sammlung');
 
   const runQuestions = useMemo(
     // Include the full question set (of the chosen difficulty, or all for Mixed);
@@ -79,13 +217,33 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
         <div>
           <h1 className="text-2xl font-black tracking-tight text-df-tx">Quiz</h1>
           <p className="text-sm font-medium text-df-tx3">
-            Übe Grammatik in verschiedenen Aufgabentypen. Wähle eine Stufe.
+            {tab === 'sammlung'
+              ? 'Übe Grammatik in verschiedenen Aufgabentypen. Wähle eine Stufe.'
+              : 'Alle Quiz aus den Grammatikthemen — nach Niveau und Bereich.'}
           </p>
         </div>
       </div>
 
+      {/* Tabs */}
+      <div className="flex gap-1.5 rounded-2xl border border-df-line bg-df-s1 p-1">
+        {([['sammlung', 'Quiz-Sammlung'], ['grammatik', 'Grammatik-Quiz']] as const).map(([id, label]) => (
+          <button
+            key={id}
+            onClick={() => setTab(id)}
+            className={cn(
+              'flex-1 rounded-xl px-3 py-2 text-xs font-black tracking-wide transition-colors',
+              tab === id ? 'bg-df-coral text-white' : 'text-df-tx3 hover:bg-df-s2',
+            )}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
+      {tab === 'grammatik' && <GrammarQuizList setView={setView} />}
+
       {/* Quiz cards */}
-      <div className="space-y-4" key={bestsVersion}>
+      <div className={cn('space-y-4', tab !== 'sammlung' && 'hidden')} key={bestsVersion}>
         {QUIZZES.map((quiz) => {
           const counts = difficultyCounts(quiz);
           const mixedBest = getBestScore(quiz.id, 'mixed');
@@ -153,9 +311,11 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
         })}
       </div>
 
-      <p className="pb-2 text-center text-xs font-medium text-df-tx4">
-        Weitere Quiz folgen bald — Verben, Fälle, Präpositionen und mehr.
-      </p>
+      {tab === 'sammlung' && (
+        <p className="pb-2 text-center text-xs font-medium text-df-tx4">
+          Weitere Quiz folgen bald — Verben, Fälle, Präpositionen und mehr.
+        </p>
+      )}
     </div>
   );
 }
