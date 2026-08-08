@@ -505,6 +505,117 @@ Kommen Sie einfach vorbei — Sie müssen sich nicht anmelden.`,
         explanation: 'Die feste Wendung ist „sich Sorgen machen um" + Akkusativ.' },
     ],
   },
+
+  // ── A2 · Wortwahl ──────────────────────────────────────────────────────────
+  //
+  // Not grammar: near-synonym choice. Which of two words that both "mean" the
+  // same thing does German actually put in this slot? These are the pairs that
+  // stay wrong for years because both feel right and nothing ever corrects them.
+  {
+    id: 'cloze-a2-02',
+    skill: 'sprachbausteine',
+    level: 'A2',
+    title: 'Was passt? — Wörter, die man leicht verwechselt',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 10,
+    focus: 'Verwechselbare Alltagswörter: kennen/wissen, legen/stellen, holen/bringen — Paare, die beide „richtig" klingen und trotzdem nicht austauschbar sind.',
+    text: `Hallo Marta,
+
+danke für deine Nachricht! Ich {{1}} den Kurs schon, meine Schwester war letztes Jahr dort. Ich {{2}} allerdings nicht, ob es noch freie Plätze gibt.
+
+Am Montag treffen wir uns bei mir. {{3}} deine Unterlagen bitte auf den Tisch im Flur, dann vergessen wir sie nicht. Die Wasserflaschen {{4}} ich in den Kühlschrank.
+
+Kannst du auf dem Weg Brot {{5}}? Ich {{6}} dir das Geld später zurück. Und wenn du magst, {{7}} etwas zu essen mit.
+
+Nach dem Kurs möchte ich noch etwas {{8}} — mein Deutsch wird nur besser, wenn ich viel {{9}}. Am Wochenende gehen wir dann zusammen etwas trinken, da können wir in Ruhe {{10}}.
+
+Bis Montag!
+Yasmin`,
+    gaps: [
+      { number: 1, options: ['kenne', 'weiß', 'kann'], correctIndex: 0,
+        tests: 'kennen vs. wissen: Sache/Person', topicId: 'b2-meaning-differences',
+        explanation: 'Etwas, das man aus Erfahrung kennt, steht mit „kennen": Ich kenne den Kurs. „wissen" braucht einen Nebensatz oder eine Tatsache.' },
+      { number: 2, options: ['kenne', 'weiß', 'kann'], correctIndex: 1,
+        tests: 'kennen vs. wissen: Nebensatz', topicId: 'b2-meaning-differences',
+        explanation: 'Vor einem Nebensatz („ob …", „dass …") steht immer „wissen", nie „kennen".' },
+      { number: 3, options: ['Leg', 'Stell', 'Setz'], correctIndex: 0,
+        tests: 'legen vs. stellen: flach', topicId: 'b2-meaning-differences',
+        explanation: 'Unterlagen liegen flach, also „legen". „stellen" wäre aufrecht.' },
+      { number: 4, options: ['lege', 'stelle', 'setze'], correctIndex: 1,
+        tests: 'legen vs. stellen: aufrecht', topicId: 'b2-meaning-differences',
+        explanation: 'Flaschen stehen aufrecht, also „stellen". Dasselbe Regelpaar wie eben, nur andersherum.' },
+      { number: 5, options: ['holen', 'bringen', 'nehmen'], correctIndex: 0,
+        tests: 'holen vs. bringen: hingehen', topicId: 'b2-meaning-differences',
+        explanation: '„holen" heißt: irgendwohin gehen und es mitnehmen. Auf dem Weg holt man etwas.' },
+      { number: 6, options: ['hole', 'gebe', 'bringe'], correctIndex: 1,
+        tests: 'geben vs. bringen', topicId: 'b2-meaning-differences',
+        explanation: 'Geld gibt man jemandem direkt. „bringen" bräuchte einen Weg dorthin.' },
+      { number: 7, options: ['nimm', 'bring', 'hol'], correctIndex: 1,
+        tests: 'bringen: zum Sprecher hin', topicId: 'b2-meaning-differences',
+        explanation: '„bring … mit" — die Richtung geht zu der Person, die spricht.' },
+      { number: 8, options: ['lernen', 'studieren', 'lehren'], correctIndex: 0,
+        tests: 'lernen vs. studieren', topicId: 'b2-meaning-differences',
+        explanation: '„studieren" heißt an einer Universität eingeschrieben sein. Für alles andere gilt „lernen".' },
+      { number: 9, options: ['spreche', 'sage', 'rede'], correctIndex: 0,
+        tests: 'sprechen vs. sagen', topicId: 'b2-meaning-differences',
+        explanation: '„sprechen" steht ohne Objekt: viel sprechen. „sagen" verlangt immer, WAS gesagt wird.' },
+      { number: 10, options: ['reden', 'sagen', 'erzählen'], correctIndex: 0,
+        tests: 'reden: miteinander', topicId: 'b2-meaning-differences',
+        explanation: '„reden" passt für ein längeres Gespräch miteinander. „erzählen" bräuchte eine Geschichte als Objekt.' },
+    ],
+  },
+
+  // ── B1 · Wortwahl ──────────────────────────────────────────────────────────
+  {
+    id: 'cloze-b1-04',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Was passt? — Umwelt und Konsum',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'Beinahe-Synonyme, bei denen nur eines die richtige Verbindung eingeht: die Umwelt schützen, Müll trennen, Energie sparen, das Verhalten ändern.',
+    text: `Seit einem Jahr versuchen wir in unserer WG, bewusster zu leben. Angefangen hat es damit, dass wir den Müll konsequent {{1}} — vorher landete fast alles im Restmüll.
+
+Dann haben wir gemerkt: Das allein reicht nicht. Wenn man wirklich etwas für die Umwelt tun will, muss man auch sein eigenes Verhalten {{2}}. Also haben wir überlegt, wo wir zu Hause Energie {{3}} können. Seitdem {{4}} wir alle Geräte aus, wenn wir sie nicht benutzen.
+
+Mein Mitbewohner {{5}} sich außerdem sehr für den Naturschutz und geht regelmäßig zu Demonstrationen. Letzten Monat haben Tausende gegen die neuen Pläne {{6}}.
+
+Wir haben uns auch überlegt, ob wir uns E-Bikes {{7}} sollen. Ein eigenes Auto {{8}} einfach zu viel Energie, und für die Stadt brauchen wir es kaum.
+
+Natürlich kann man mit ein paar Änderungen nicht die ganze Welt {{9}}. Aber man kann eine Menge Müll {{10}}, und das ist schon mal ein Anfang.`,
+    gaps: [
+      { number: 1, options: ['trennen', 'teilen', 'sichern'], correctIndex: 0,
+        tests: 'Müll trennen (nicht teilen)', topicId: 'b2-meaning-differences',
+        explanation: 'Müll trennt man nach Sorten. „teilen" heißt etwas gemeinsam nutzen — bei Müll ergibt das keinen Sinn.' },
+      { number: 2, options: ['ändern', 'tauschen', 'wechseln'], correctIndex: 0,
+        tests: 'Verhalten ändern', topicId: 'b2-meaning-differences',
+        explanation: 'Verhalten ändert man. „tauschen" braucht zwei Dinge, die den Platz wechseln.' },
+      { number: 3, options: ['sparen', 'abnehmen', 'senken'], correctIndex: 0,
+        tests: 'Energie sparen', topicId: 'b2-meaning-differences',
+        explanation: 'Energie spart man. „abnehmen" heißt Gewicht verlieren — ein beliebter und sehr sichtbarer Fehler.' },
+      { number: 4, options: ['machen', 'schalten', 'stellen'], correctIndex: 0,
+        tests: 'ausmachen / ausschalten', topicId: 'b2-meaning-differences',
+        explanation: 'Hier passt „machen … aus". „schalten … aus" wäre ebenfalls richtig — beide sind üblich, nur „stellen" nicht.' },
+      { number: 5, options: ['engagiert', 'einsetzt', 'beschäftigt'], correctIndex: 0,
+        tests: 'sich engagieren für', topicId: 'b2-meaning-differences',
+        explanation: 'sich engagieren für + Akkusativ. „sich einsetzen für" ginge auch, aber dann ohne „sich … sehr für" in dieser Wortstellung.' },
+      { number: 6, options: ['demonstriert', 'protestiert', 'reklamiert'], correctIndex: 0,
+        tests: 'demonstrieren gegen', topicId: 'b2-meaning-differences',
+        explanation: 'Bei einer Straßenaktion sagt man „demonstrieren". „protestieren" ginge auch; „reklamieren" gehört in den Laden.' },
+      { number: 7, options: ['anschaffen', 'aufnehmen', 'einnehmen'], correctIndex: 0,
+        tests: 'sich etwas anschaffen', topicId: 'b2-meaning-differences',
+        explanation: 'sich etwas anschaffen = kaufen, mit Betonung auf der Entscheidung. „kaufen" wäre hier ebenso richtig.' },
+      { number: 8, options: ['verbraucht', 'benutzt', 'gebraucht'], correctIndex: 0,
+        tests: 'verbrauchen vs. benutzen', topicId: 'c1-meaning-differences',
+        explanation: 'Energie wird verbraucht — sie ist danach weg. „benutzen" heißt nur: einsetzen.' },
+      { number: 9, options: ['retten', 'sichern', 'schützen'], correctIndex: 0,
+        tests: 'die Welt retten', topicId: 'b2-meaning-differences',
+        explanation: 'Die feste Wendung ist „die Welt retten". „schützen" passt zur Umwelt, „sichern" zu einer Leiter.' },
+      { number: 10, options: ['vermeiden', 'verhindern', 'verbieten'], correctIndex: 0,
+        tests: 'Müll vermeiden', topicId: 'c1-meaning-differences',
+        explanation: 'Müll vermeidet man — er entsteht gar nicht erst. „verhindern" hieße, etwas aktiv aufzuhalten.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {
