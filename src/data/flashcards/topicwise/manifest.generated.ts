@@ -331,6 +331,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_notfall.json'),
   },
   {
+    file: "topic_praesentation_meinung.json",
+    theme: "Präsentation & Meinung — Redemittel",
+    levels: ["A2","B1","B2","C1"],
+    count: 188,
+    load: () => import('./topic_praesentation_meinung.json'),
+  },
+  {
     file: "topic_precision_synonyms.json",
     theme: "Say It Better — Beyond machen & gut",
     levels: ["A2","B1","B2","C1"],

@@ -1,0 +1,4271 @@
+{
+  "topicId": "praesentation-meinung",
+  "topicTitle": "Präsentation & Meinung — Redemittel",
+  "theme": "Präsentation & Meinung — Redemittel",
+  "level": "B1",
+  "category": "topics",
+  "icon": "🎤",
+  "description": "The sentence starters that carry a talk and a discussion: saying what you think, agreeing and disagreeing, giving examples, weighing advantages against disadvantages, comparing, criticising fairly — plus a whole presentation from Einleitung through Hauptteil to Schluss, handling questions, describing a chart, and what to do about nerves. A2–C1.",
+  "usageNotes": [
+    "Thirteen blocks — Meinung, Zustimmung, Beispiele, Vor- und Nachteile, Vergleichen, Kritik, Einleitung, Hauptteil, Schluss, Fragen, Grafiken, Vortragen, Wortschatz.",
+    "Most cards are whole Redemittel rather than single words, because that is how they are used: „Ein Vorteil ist, dass …\" is one move, and learning der Vorteil on its own does not give you the move.",
+    "The three presentation blocks are in running order. Read Einleitung → Hauptteil → Schluss front to back and you have the skeleton of a ten-minute talk: topic, why it matters, three points with a transition between each, a summary, thanks, questions.",
+    "The four opinion strengths are worth separating: „Ich finde …\" (mild), „Ich bin der Meinung, dass …\" (neutral), „Ich bin davon überzeugt, dass …\" (strong), „Es steht für mich außer Frage, dass …\" (very strong, C1). Reaching for the strongest every time is a common and costly habit.",
+    "Disagreeing has a register too. „Ich sehe das anders\" is safe anywhere; „Das kann man so nicht sagen\" is blunter; „Im Prinzip ja, allerdings …\" concedes first and is the most useful of the three in an exam.",
+    "The Vor- und Nachteile block is built for the classic prompt: name an advantage, name a disadvantage, weigh them, then say which way you come down. „Insgesamt überwiegen die Vorteile\" is the sentence that turns a list into an answer.",
+    "Einerseits … andererseits and zwar … aber both hold two sides at once. Examiners listen for exactly this: an answer that only lists one side reads as unfinished no matter how good the German is.",
+    "The Fragen block includes the two things people are least prepared for — being asked something you cannot answer („Darauf habe ich leider keine Antwort\") and not catching the question at all („Könnten Sie die Frage bitte wiederholen?\"). Both are better than guessing.",
+    "Vortragen is the physical half: Lampenfieber, tief durchatmen, Blickkontakt, and why reading a talk out loud loses the room. A short Sprechpause sounds deliberate, not lost."
+  ],
+  "flashcards": [
+    {
+      "id": "meinung-001",
+      "german": "Ich bin der Meinung, dass …",
+      "english": "I am of the opinion that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich bin der Meinung, dass Präsentationen zu lang geplant werden.",
+          "english": "I think presentations are planned too long."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-002",
+      "german": "Meiner Meinung nach …",
+      "english": "In my opinion …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Meiner Meinung nach ist der Anfang am wichtigsten.",
+          "english": "In my opinion the beginning matters most."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-003",
+      "german": "Meiner Ansicht nach …",
+      "english": "In my view …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Meiner Ansicht nach fehlt dem Vortrag ein klarer Schluss.",
+          "english": "In my view the talk lacks a clear ending."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-004",
+      "german": "Ich bin davon überzeugt, dass …",
+      "english": "I am convinced that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich bin davon überzeugt, dass Übung mehr hilft als Talent.",
+          "english": "I am convinced practice helps more than talent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-005",
+      "german": "Ich glaube, dass …",
+      "english": "I believe that …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich glaube, dass die meisten Zuhörer sich drei Punkte merken.",
+          "english": "I believe most listeners remember three points."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-006",
+      "german": "Ich denke, dass …",
+      "english": "I think that …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich denke, dass wir das Thema eingrenzen sollten.",
+          "english": "I think we should narrow the topic down."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-007",
+      "german": "Ich finde, …",
+      "english": "I find / I think …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich finde, zehn Folien reichen völlig aus.",
+          "english": "I think ten slides are quite enough."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-008",
+      "german": "Ich vertrete die Ansicht, dass …",
+      "english": "I take the view that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich vertrete die Ansicht, dass Fachwissen allein nicht überzeugt.",
+          "english": "I take the view that expertise alone does not convince."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-009",
+      "german": "Aus meiner Sicht …",
+      "english": "From my point of view …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Aus meiner Sicht spricht vieles für diese Lösung.",
+          "english": "From my point of view much speaks for this solution."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-010",
+      "german": "Soweit ich weiß, …",
+      "english": "As far as I know …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Soweit ich weiß, gibt es dazu noch keine Studie.",
+          "english": "As far as I know there is no study on this yet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-011",
+      "german": "Wenn Sie mich fragen, …",
+      "english": "If you ask me …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn Sie mich fragen, war die Diskussion der beste Teil.",
+          "english": "If you ask me, the discussion was the best part."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-012",
+      "german": "Ich neige zu der Auffassung, dass …",
+      "english": "I incline to the view that …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich neige zu der Auffassung, dass beide Seiten recht haben.",
+          "english": "I incline to the view that both sides are right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-013",
+      "german": "Es steht für mich außer Frage, dass …",
+      "english": "For me there is no question that …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es steht für mich außer Frage, dass wir handeln müssen.",
+          "english": "For me there is no question that we must act."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-014",
+      "german": "Ich möchte betonen, dass …",
+      "english": "I would like to stress that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich möchte betonen, dass es hier nicht um Schuld geht.",
+          "english": "I would like to stress this is not about blame."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-015",
+      "german": "Ich bin mir nicht sicher, ob …",
+      "english": "I am not sure whether …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich bin mir nicht sicher, ob die Zahlen aktuell sind.",
+          "english": "I am not sure whether the figures are current."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-016",
+      "german": "Man könnte sagen, dass …",
+      "english": "One could say that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Man könnte sagen, dass beide Wege zum Ziel führen.",
+          "english": "One could say both routes reach the goal."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "meinung-017",
+      "german": "die Meinung",
+      "english": "the opinion",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Meinungen gingen weit auseinander.",
+          "english": "Opinions differed widely."
+        }
+      ],
+      "gender": "die",
+      "plural": "Meinungen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "noun"
+      ]
+    },
+    {
+      "id": "meinung-018",
+      "german": "die Ansicht",
+      "english": "the view",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Diese Ansicht teile ich nicht.",
+          "english": "I do not share this view."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ansichten",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "noun"
+      ]
+    },
+    {
+      "id": "meinung-019",
+      "german": "der Standpunkt",
+      "english": "the standpoint",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie hat ihren Standpunkt gut begründet.",
+          "english": "She justified her standpoint well."
+        }
+      ],
+      "gender": "der",
+      "plural": "Standpunkte",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "noun"
+      ]
+    },
+    {
+      "id": "meinung-020",
+      "german": "die Auffassung",
+      "english": "the conception, view",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Nach herrschender Auffassung ist das zulässig.",
+          "english": "According to the prevailing view that is permissible."
+        }
+      ],
+      "gender": "die",
+      "plural": "Auffassungen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "meinung",
+        "noun"
+      ]
+    },
+    {
+      "id": "zustimmen-021",
+      "german": "Da stimme ich Ihnen zu.",
+      "english": "I agree with you there.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Da stimme ich Ihnen zu — der Zeitplan ist zu eng.",
+          "english": "I agree with you there — the schedule is too tight."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-022",
+      "german": "Das sehe ich genauso.",
+      "english": "I see it exactly the same way.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das sehe ich genauso, besonders beim zweiten Punkt.",
+          "english": "I see it the same way, especially on the second point."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-023",
+      "german": "Genau das meine ich auch.",
+      "english": "That is exactly what I mean too.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Genau das meine ich auch — wir brauchen mehr Beispiele.",
+          "english": "That is exactly my point too — we need more examples."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-024",
+      "german": "Da haben Sie völlig recht.",
+      "english": "You are completely right there.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Da haben Sie völlig recht, das habe ich übersehen.",
+          "english": "You are completely right, I overlooked that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-025",
+      "german": "Dem kann ich nur zustimmen.",
+      "english": "I can only agree with that.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Dem kann ich nur zustimmen, die Daten sprechen dafür.",
+          "english": "I can only agree, the data support it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-026",
+      "german": "Ich sehe das anders.",
+      "english": "I see it differently.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich sehe das anders, und zwar aus zwei Gründen.",
+          "english": "I see it differently, for two reasons."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-027",
+      "german": "Da muss ich widersprechen.",
+      "english": "I have to disagree there.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Da muss ich widersprechen — die Zahl stimmt nicht.",
+          "english": "I have to disagree — that figure is wrong."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-028",
+      "german": "Das kann man so nicht sagen.",
+      "english": "You cannot put it like that.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das kann man so nicht sagen, es hängt vom Fall ab.",
+          "english": "You cannot put it like that, it depends on the case."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-029",
+      "german": "Ich bin da anderer Meinung.",
+      "english": "I am of a different opinion there.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich bin da anderer Meinung als mein Vorredner.",
+          "english": "I differ from the previous speaker there."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-030",
+      "german": "Das mag sein, aber …",
+      "english": "That may be, but …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das mag sein, aber die Kosten bleiben ein Problem.",
+          "english": "That may be, but the costs remain a problem."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-031",
+      "german": "Im Prinzip ja, allerdings …",
+      "english": "In principle yes, however …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Prinzip ja, allerdings nur für kleine Gruppen.",
+          "english": "In principle yes, but only for small groups."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-032",
+      "german": "Ich stimme Ihnen teilweise zu.",
+      "english": "I partly agree with you.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich stimme Ihnen teilweise zu, beim Rest bin ich skeptisch.",
+          "english": "I partly agree; on the rest I am sceptical."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "zustimmen-033",
+      "german": "zustimmen",
+      "english": "to agree",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die meisten Zuhörer stimmten ihr zu.",
+          "english": "Most listeners agreed with her."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stimmt zu",
+        "preterite": "stimmte zu",
+        "perfect": "hat zugestimmt"
+      }
+    },
+    {
+      "id": "zustimmen-034",
+      "german": "widersprechen",
+      "english": "to contradict, disagree",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Niemand hat ihm offen widersprochen.",
+          "english": "Nobody openly contradicted him."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "verb"
+      ],
+      "forms": {
+        "present": "widerspricht",
+        "preterite": "widersprach",
+        "perfect": "hat widersprochen"
+      }
+    },
+    {
+      "id": "zustimmen-035",
+      "german": "der Einwand",
+      "english": "the objection",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ihr Einwand war berechtigt.",
+          "english": "Her objection was justified."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einwände",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "noun"
+      ]
+    },
+    {
+      "id": "zustimmen-036",
+      "german": "die Zustimmung",
+      "english": "the agreement, approval",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Vorschlag fand breite Zustimmung.",
+          "english": "The proposal met with broad approval."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "zustimmung",
+        "noun"
+      ]
+    },
+    {
+      "id": "beispiel-037",
+      "german": "Ein Beispiel dafür ist …",
+      "english": "An example of this is …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein Beispiel dafür ist der Umstieg auf digitale Folien.",
+          "english": "An example of this is the switch to digital slides."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-038",
+      "german": "Ein Beispiel hierfür ist …",
+      "english": "An example of this is …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein Beispiel hierfür ist die letzte Umfrage im Betrieb.",
+          "english": "An example of this is the recent survey in the company."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-039",
+      "german": "Als Beispiel kann man Folgendes nennen: …",
+      "english": "As an example one can name the following: …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Als Beispiel kann man Folgendes nennen: kurze Sätze wirken sicherer.",
+          "english": "As an example: short sentences sound more confident."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-040",
+      "german": "Man sollte zum Beispiel bedenken, dass …",
+      "english": "One should consider, for example, that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Man sollte zum Beispiel bedenken, dass nicht jeder mitliest.",
+          "english": "One should consider that not everyone is reading along."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-041",
+      "german": "Ich möchte dazu ein Beispiel nennen.",
+      "english": "I would like to give an example of that.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich möchte dazu ein Beispiel nennen, das viele kennen.",
+          "english": "I would like to give an example many will know."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-042",
+      "german": "Nehmen wir zum Beispiel …",
+      "english": "Let us take, for example, …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Nehmen wir zum Beispiel eine Gruppe von zwanzig Personen.",
+          "english": "Let us take a group of twenty people, for example."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-043",
+      "german": "Das zeigt sich besonders daran, dass …",
+      "english": "This shows particularly in the fact that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das zeigt sich besonders daran, dass die Fragen zunahmen.",
+          "english": "This shows in the fact that questions increased."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-044",
+      "german": "Ein weiteres Beispiel wäre …",
+      "english": "A further example would be …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein weiteres Beispiel wäre die Umstellung im Nachbarbetrieb.",
+          "english": "A further example would be the change next door."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-045",
+      "german": "Denken Sie etwa an …",
+      "english": "Think for instance of …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Denken Sie etwa an die letzten drei Jahre.",
+          "english": "Think for instance of the last three years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-046",
+      "german": "unter anderem",
+      "english": "among other things",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das liegt unter anderem am fehlenden Zeitplan.",
+          "english": "That is due among other things to the missing schedule."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "phrase"
+      ]
+    },
+    {
+      "id": "beispiel-047",
+      "german": "beispielsweise",
+      "english": "for example",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Beispielsweise fehlt eine Angabe zur Quelle.",
+          "english": "For example, a source is missing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "adverb"
+      ]
+    },
+    {
+      "id": "beispiel-048",
+      "german": "veranschaulichen",
+      "english": "to illustrate",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Grafik veranschaulicht den Anstieg.",
+          "english": "The chart illustrates the increase."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "beispiele",
+        "verb"
+      ],
+      "forms": {
+        "present": "veranschaulicht",
+        "preterite": "veranschaulichte",
+        "perfect": "hat veranschaulicht"
+      }
+    },
+    {
+      "id": "vorteil-049",
+      "german": "Ein Vorteil ist, dass …",
+      "english": "One advantage is that …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein Vorteil ist, dass man das Tempo selbst bestimmt.",
+          "english": "An advantage is that you set your own pace."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-050",
+      "german": "Ein Nachteil ist, dass …",
+      "english": "One disadvantage is that …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein Nachteil ist, dass der Kontakt zur Gruppe fehlt.",
+          "english": "A disadvantage is that contact with the group is missing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-051",
+      "german": "Ein weiterer Vorteil ist …",
+      "english": "A further advantage is …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein weiterer Vorteil ist die geringere Reisezeit.",
+          "english": "A further advantage is the shorter travel time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-052",
+      "german": "Ein weiterer Nachteil ist …",
+      "english": "A further disadvantage is …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein weiterer Nachteil ist der höhere Aufwand am Anfang.",
+          "english": "A further disadvantage is the higher initial effort."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-053",
+      "german": "Positiv ist, dass …",
+      "english": "On the positive side, …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Positiv ist, dass alle Beteiligten früh informiert wurden.",
+          "english": "Positively, everyone involved was informed early."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-054",
+      "german": "Negativ ist, dass …",
+      "english": "On the negative side, …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Negativ ist, dass die Kosten schwer zu schätzen sind.",
+          "english": "Negatively, the costs are hard to estimate."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-055",
+      "german": "Für … spricht, dass …",
+      "english": "What speaks for … is that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Für diese Lösung spricht, dass sie sofort einsetzbar ist.",
+          "english": "What speaks for this solution is that it works at once."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-056",
+      "german": "Gegen … spricht, dass …",
+      "english": "What speaks against … is that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Gegen den Plan spricht, dass er zu viel Personal bindet.",
+          "english": "What speaks against the plan is that it ties up staff."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-057",
+      "german": "Ich finde wichtig, dass …",
+      "english": "I find it important that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich finde wichtig, dass niemand übergangen wird.",
+          "english": "I find it important that nobody is passed over."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-058",
+      "german": "Ich finde gut, dass …",
+      "english": "I like the fact that …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich finde gut, dass die Zahlen offengelegt wurden.",
+          "english": "I like that the figures were disclosed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-059",
+      "german": "der Vorteil",
+      "english": "the advantage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der größte Vorteil liegt in der Flexibilität.",
+          "english": "The biggest advantage lies in the flexibility."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vorteile",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "noun"
+      ]
+    },
+    {
+      "id": "vorteil-060",
+      "german": "der Nachteil",
+      "english": "the disadvantage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Nachteil zeigt sich erst nach einem Jahr.",
+          "english": "The disadvantage only shows after a year."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachteile",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "noun"
+      ]
+    },
+    {
+      "id": "vorteil-061",
+      "german": "der Pluspunkt",
+      "english": "the plus point",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein klarer Pluspunkt ist der Preis.",
+          "english": "A clear plus point is the price."
+        }
+      ],
+      "gender": "der",
+      "plural": "Pluspunkte",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "noun"
+      ]
+    },
+    {
+      "id": "vorteil-062",
+      "german": "die Schwäche",
+      "english": "the weakness",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Schwäche des Vortrags war der Schluss.",
+          "english": "The weakness of the talk was the ending."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schwächen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "noun"
+      ]
+    },
+    {
+      "id": "vorteil-063",
+      "german": "die Stärke",
+      "english": "the strength",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Stärke dieser Methode ist ihre Einfachheit.",
+          "english": "The strength of this method is its simplicity."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stärken",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "noun"
+      ]
+    },
+    {
+      "id": "vorteil-064",
+      "german": "überwiegen",
+      "english": "to outweigh, predominate",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Vorteile überwiegen deutlich.",
+          "english": "The advantages clearly outweigh."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "verb"
+      ],
+      "forms": {
+        "present": "überwiegt",
+        "preterite": "überwog",
+        "perfect": "hat überwogen"
+      }
+    },
+    {
+      "id": "vorteil-065",
+      "german": "Die Vorteile überwiegen die Nachteile.",
+      "english": "The advantages outweigh the disadvantages.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Insgesamt überwiegen die Vorteile die Nachteile deutlich.",
+          "english": "On balance the advantages clearly outweigh the disadvantages."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vorteil-066",
+      "german": "in Kauf nehmen",
+      "english": "to accept, put up with",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Diesen Nachteil muss man wohl in Kauf nehmen.",
+          "english": "One will have to accept this disadvantage."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vor-und-nachteile",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-067",
+      "german": "Im Vergleich zu …",
+      "english": "Compared to …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Vergleich zum Vorjahr ist die Zahl gestiegen.",
+          "english": "Compared to last year the figure has risen."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-068",
+      "german": "Im Gegensatz zu …",
+      "english": "In contrast to …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Gegensatz zu früher arbeiten viele von zu Hause.",
+          "english": "In contrast to before, many work from home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-069",
+      "german": "Einerseits …, andererseits …",
+      "english": "On the one hand …, on the other …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Einerseits spart man Zeit, andererseits fehlt der Austausch.",
+          "english": "On the one hand you save time, on the other exchange is missing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-070",
+      "german": "Auf der einen Seite …, auf der anderen Seite …",
+      "english": "On the one side …, on the other side …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Auf der einen Seite ist es günstiger, auf der anderen Seite langsamer.",
+          "english": "On one side it is cheaper, on the other slower."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-071",
+      "german": "… ist zwar …, aber …",
+      "english": "… is admittedly …, but …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Weg ist zwar länger, aber deutlich sicherer.",
+          "english": "The route is longer, admittedly, but much safer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-072",
+      "german": "Außerdem …",
+      "english": "Furthermore …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Außerdem kostet die Lösung weniger Zeit.",
+          "english": "Furthermore the solution costs less time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-073",
+      "german": "Trotzdem …",
+      "english": "Nevertheless …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Trotzdem würde ich noch einmal nachrechnen.",
+          "english": "Nevertheless I would check the figures again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-074",
+      "german": "Dagegen …",
+      "english": "By contrast …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Dagegen ist die zweite Variante deutlich teurer.",
+          "english": "By contrast the second option is much dearer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-075",
+      "german": "Ähnlich verhält es sich mit …",
+      "english": "It is similar with …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ähnlich verhält es sich mit der Vorbereitungszeit.",
+          "english": "It is similar with the preparation time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-076",
+      "german": "Verglichen mit …",
+      "english": "Compared with …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Verglichen mit anderen Anbietern ist das günstig.",
+          "english": "Compared with other providers that is cheap."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vergleich-077",
+      "german": "abwägen",
+      "english": "to weigh up",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Man muss Nutzen und Aufwand abwägen.",
+          "english": "One must weigh benefit against effort."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "wägt ab",
+        "preterite": "wog ab",
+        "perfect": "hat abgewogen"
+      }
+    },
+    {
+      "id": "vergleich-078",
+      "german": "vergleichen",
+      "english": "to compare",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Vergleichen Sie bitte die beiden Grafiken.",
+          "english": "Please compare the two charts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "verb"
+      ],
+      "forms": {
+        "present": "vergleicht",
+        "preterite": "verglich",
+        "perfect": "hat verglichen"
+      }
+    },
+    {
+      "id": "vergleich-079",
+      "german": "der Unterschied",
+      "english": "the difference",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Unterschied ist kleiner als erwartet.",
+          "english": "The difference is smaller than expected."
+        }
+      ],
+      "gender": "der",
+      "plural": "Unterschiede",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "noun"
+      ]
+    },
+    {
+      "id": "vergleich-080",
+      "german": "die Gemeinsamkeit",
+      "english": "the thing in common",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Beide Wege haben eine wichtige Gemeinsamkeit.",
+          "english": "Both routes have one important thing in common."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gemeinsamkeiten",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vergleichen",
+        "noun"
+      ]
+    },
+    {
+      "id": "kritik-081",
+      "german": "Problematisch ist, dass …",
+      "english": "What is problematic is that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Problematisch ist, dass die Quelle nicht genannt wird.",
+          "english": "What is problematic is that the source is not named."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-082",
+      "german": "Das Problem dabei ist …",
+      "english": "The problem with this is …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das Problem dabei ist der enge Zeitrahmen.",
+          "english": "The problem with this is the tight timeframe."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-083",
+      "german": "Man darf dabei nicht vergessen, dass …",
+      "english": "One must not forget that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Man darf dabei nicht vergessen, dass die Gruppe klein war.",
+          "english": "One must not forget the group was small."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-084",
+      "german": "Man muss auch sehen, dass …",
+      "english": "One must also see that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Man muss auch sehen, dass die Zahlen älter sind.",
+          "english": "One must also see that the figures are older."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-085",
+      "german": "Das sehe ich kritisch, weil …",
+      "english": "I see that critically, because …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das sehe ich kritisch, weil niemand die Daten geprüft hat.",
+          "english": "I see that critically because nobody checked the data."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-086",
+      "german": "Das ist schlecht für …",
+      "english": "That is bad for …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das ist schlecht für alle, die früh anfangen müssen.",
+          "english": "That is bad for everyone who has to start early."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-087",
+      "german": "Fraglich ist, ob …",
+      "english": "It is questionable whether …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Fraglich ist, ob sich das auf große Betriebe übertragen lässt.",
+          "english": "It is questionable whether that transfers to large firms."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-088",
+      "german": "Dabei bleibt offen, wie …",
+      "english": "It remains open how …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Dabei bleibt offen, wie die Kosten gedeckt werden.",
+          "english": "It remains open how the costs will be covered."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-089",
+      "german": "Kritisch anzumerken ist, dass …",
+      "english": "It should be noted critically that …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Kritisch anzumerken ist, dass nur eine Quelle genutzt wurde.",
+          "english": "Critically, only one source was used."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-090",
+      "german": "Ein Schwachpunkt ist …",
+      "english": "A weak point is …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein Schwachpunkt ist die fehlende Vergleichsgruppe.",
+          "english": "A weak point is the missing control group."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-091",
+      "german": "Kritik üben an …",
+      "english": "to criticise, level criticism at …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "An diesem Punkt möchte ich Kritik üben.",
+          "english": "On this point I would like to level criticism."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "kritik-092",
+      "german": "bezweifeln",
+      "english": "to doubt",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich bezweifle, dass die Frist reicht.",
+          "english": "I doubt the deadline is enough."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "verb"
+      ],
+      "forms": {
+        "present": "bezweifelt",
+        "preterite": "bezweifelte",
+        "perfect": "hat bezweifelt"
+      }
+    },
+    {
+      "id": "kritik-093",
+      "german": "die Kritik",
+      "english": "the criticism",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Kritik war sachlich und gut begründet.",
+          "english": "The criticism was factual and well founded."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "noun"
+      ]
+    },
+    {
+      "id": "kritik-094",
+      "german": "der Nachteil überwiegt",
+      "english": "the disadvantage prevails",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Hier überwiegt der Nachteil ganz klar.",
+          "english": "Here the disadvantage clearly prevails."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "kritisch-bewerten",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-095",
+      "german": "Das Thema meiner Präsentation ist …",
+      "english": "The topic of my presentation is …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das Thema meiner Präsentation ist gesunde Ernährung im Alltag.",
+          "english": "The topic of my presentation is healthy eating in everyday life."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-096",
+      "german": "Ich spreche heute über das Thema …",
+      "english": "Today I am speaking about the topic …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich spreche heute über das Thema Lernen im Beruf.",
+          "english": "Today I am speaking about learning at work."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-097",
+      "german": "Zuerst möchte ich über … sprechen, dann über …",
+      "english": "First I would like to speak about …, then about …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Zuerst möchte ich über die Ursachen sprechen, dann über die Folgen.",
+          "english": "First the causes, then the consequences."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-098",
+      "german": "Mein Vortrag gliedert sich in drei Teile.",
+      "english": "My talk is divided into three parts.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Mein Vortrag gliedert sich in drei Teile: Ursache, Wirkung, Lösung.",
+          "english": "My talk has three parts: cause, effect, solution."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-099",
+      "german": "Ich habe mein Thema in drei Punkte unterteilt.",
+      "english": "I have divided my topic into three points.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich habe mein Thema in drei Punkte unterteilt.",
+          "english": "I have divided my topic into three points."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-100",
+      "german": "Warum habe ich dieses Thema gewählt?",
+      "english": "Why did I choose this topic?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Warum habe ich dieses Thema gewählt? Weil es uns alle betrifft.",
+          "english": "Why did I choose this topic? Because it affects us all."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-101",
+      "german": "Ich freue mich, dass Sie da sind.",
+      "english": "I am glad you are here.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Guten Morgen, ich freue mich, dass Sie da sind.",
+          "english": "Good morning, I am glad you are here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-102",
+      "german": "Fragen können Sie gern am Ende stellen.",
+      "english": "You are welcome to ask questions at the end.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Fragen können Sie gern am Ende stellen.",
+          "english": "You are welcome to ask questions at the end."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-103",
+      "german": "Der Vortrag dauert etwa zehn Minuten.",
+      "english": "The talk lasts about ten minutes.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Vortrag dauert etwa zehn Minuten.",
+          "english": "The talk lasts about ten minutes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "phrase"
+      ]
+    },
+    {
+      "id": "einleitung-104",
+      "german": "die Einleitung",
+      "english": "the introduction",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Einleitung sollte kurz und konkret sein.",
+          "english": "The introduction should be short and concrete."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einleitungen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "noun"
+      ]
+    },
+    {
+      "id": "einleitung-105",
+      "german": "die Gliederung",
+      "english": "the structure, outline",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Gliederung steht auf der zweiten Folie.",
+          "english": "The outline is on the second slide."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gliederungen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "noun"
+      ]
+    },
+    {
+      "id": "einleitung-106",
+      "german": "begrüßen",
+      "english": "to welcome, greet",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich begrüße Sie herzlich zu meinem Vortrag.",
+          "english": "I warmly welcome you to my talk."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-einleitung",
+        "verb"
+      ],
+      "forms": {
+        "present": "begrüßt",
+        "preterite": "begrüßte",
+        "perfect": "hat begrüßt"
+      }
+    },
+    {
+      "id": "hauptteil-107",
+      "german": "Ich komme jetzt zum ersten Punkt.",
+      "english": "I now come to the first point.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich komme jetzt zum ersten Punkt: den Kosten.",
+          "english": "I now come to the first point: the costs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-108",
+      "german": "Ich komme jetzt zum nächsten Punkt.",
+      "english": "I now come to the next point.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich komme jetzt zum nächsten Punkt.",
+          "english": "I now come to the next point."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-109",
+      "german": "Dabei ist auch wichtig, dass …",
+      "english": "It is also important here that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Dabei ist auch wichtig, dass alle dieselben Zahlen nutzen.",
+          "english": "It is also important that everyone uses the same figures."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-110",
+      "german": "Dabei ist auch wichtig, wie …",
+      "english": "It is also important here how …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Dabei ist auch wichtig, wie die Frage gestellt wurde.",
+          "english": "It also matters how the question was asked."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-111",
+      "german": "Folgendes Beispiel zeigt gut, …",
+      "english": "The following example shows well …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Folgendes Beispiel zeigt gut, wie schnell das geht.",
+          "english": "The following example shows well how fast that goes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-112",
+      "german": "Das ist besonders interessant, weil …",
+      "english": "That is particularly interesting because …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das ist besonders interessant, weil niemand damit gerechnet hat.",
+          "english": "That is interesting because nobody expected it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-113",
+      "german": "Kommen wir nun zu …",
+      "english": "Let us now turn to …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Kommen wir nun zu den Folgen für den Alltag.",
+          "english": "Let us now turn to the everyday consequences."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-114",
+      "german": "Soweit zum ersten Teil.",
+      "english": "So much for the first part.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Soweit zum ersten Teil — nun zum zweiten.",
+          "english": "So much for the first part — now the second."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-115",
+      "german": "Das führt mich zu der Frage, ob …",
+      "english": "That brings me to the question whether …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das führt mich zu der Frage, ob sich der Aufwand lohnt.",
+          "english": "That brings me to whether the effort is worth it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-116",
+      "german": "Ich möchte das kurz erläutern.",
+      "english": "I would like to explain that briefly.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich möchte das kurz erläutern.",
+          "english": "I would like to explain that briefly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-117",
+      "german": "Wie Sie hier sehen können, …",
+      "english": "As you can see here, …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wie Sie hier sehen können, steigt die Kurve ab 2020.",
+          "english": "As you can see, the curve rises from 2020."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "phrase"
+      ]
+    },
+    {
+      "id": "hauptteil-118",
+      "german": "der Hauptteil",
+      "english": "the main part",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Hauptteil sollte den meisten Raum bekommen.",
+          "english": "The main part should get the most room."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hauptteile",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "noun"
+      ]
+    },
+    {
+      "id": "hauptteil-119",
+      "german": "der Übergang",
+      "english": "the transition",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein guter Übergang verbindet zwei Punkte.",
+          "english": "A good transition links two points."
+        }
+      ],
+      "gender": "der",
+      "plural": "Übergänge",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "noun"
+      ]
+    },
+    {
+      "id": "hauptteil-120",
+      "german": "erläutern",
+      "english": "to explain, elucidate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie erläuterte den Ablauf Schritt für Schritt.",
+          "english": "She explained the process step by step."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-hauptteil",
+        "verb"
+      ],
+      "forms": {
+        "present": "erläutert",
+        "preterite": "erläuterte",
+        "perfect": "hat erläutert"
+      }
+    },
+    {
+      "id": "schluss-121",
+      "german": "Abschließend möchte ich noch sagen, dass …",
+      "english": "In closing I would like to say that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Abschließend möchte ich noch sagen, dass es sich lohnt.",
+          "english": "In closing I would like to say it is worth it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "phrase"
+      ]
+    },
+    {
+      "id": "schluss-122",
+      "german": "Zum Schluss möchte ich noch sagen, dass …",
+      "english": "To finish I would like to say that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Zum Schluss möchte ich noch sagen, dass wir Zeit brauchen.",
+          "english": "To finish, I would say we need time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "phrase"
+      ]
+    },
+    {
+      "id": "schluss-123",
+      "german": "Für die Zukunft ist es wichtig, dass …",
+      "english": "For the future it is important that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Für die Zukunft ist es wichtig, dass wir früher planen.",
+          "english": "For the future it matters that we plan earlier."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "phrase"
+      ]
+    },
+    {
+      "id": "schluss-124",
+      "german": "Vielen Dank für Ihre Aufmerksamkeit.",
+      "english": "Thank you for your attention.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Vielen Dank für Ihre Aufmerksamkeit.",
+          "english": "Thank you for your attention."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "phrase"
+      ]
+    },
+    {
+      "id": "schluss-125",
+      "german": "Vielen Dank für eure Aufmerksamkeit.",
+      "english": "Thank you (informal) for your attention.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Vielen Dank für eure Aufmerksamkeit.",
+          "english": "Thank you for your attention."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "phrase"
+      ]
+    },
+    {
+      "id": "schluss-126",
+      "german": "Gibt es Fragen?",
+      "english": "Are there any questions?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Gibt es Fragen? Gern auch Anmerkungen.",
+          "english": "Any questions? Comments welcome too."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "phrase"
+      ]
+    },
+    {
+      "id": "schluss-127",
+      "german": "Zusammenfassend lässt sich sagen, dass …",
+      "english": "To summarise, it can be said that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Zusammenfassend lässt sich sagen, dass beide Wege funktionieren.",
+          "english": "To summarise, both routes work."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "phrase"
+      ]
+    },
+    {
+      "id": "schluss-128",
+      "german": "Ich fasse die drei Punkte kurz zusammen.",
+      "english": "I will briefly summarise the three points.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich fasse die drei Punkte kurz zusammen.",
+          "english": "I will briefly summarise the three points."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "phrase"
+      ]
+    },
+    {
+      "id": "schluss-129",
+      "german": "die Zusammenfassung",
+      "english": "the summary",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Eine kurze Zusammenfassung hilft dem Publikum.",
+          "english": "A short summary helps the audience."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zusammenfassungen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "noun"
+      ]
+    },
+    {
+      "id": "schluss-130",
+      "german": "das Fazit",
+      "english": "the conclusion, bottom line",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Mein Fazit lautet: der Aufwand lohnt sich.",
+          "english": "My conclusion: the effort is worth it."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fazits",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "praesentation-schluss",
+        "noun"
+      ]
+    },
+    {
+      "id": "fragen-131",
+      "german": "Das ist eine gute Frage.",
+      "english": "That is a good question.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das ist eine gute Frage, danke dafür.",
+          "english": "That is a good question, thank you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "phrase"
+      ]
+    },
+    {
+      "id": "fragen-132",
+      "german": "Wenn ich Sie richtig verstehe, meinen Sie …",
+      "english": "If I understand you correctly, you mean …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn ich Sie richtig verstehe, meinen Sie die zweite Variante.",
+          "english": "If I understand correctly, you mean the second option."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "phrase"
+      ]
+    },
+    {
+      "id": "fragen-133",
+      "german": "Könnten Sie die Frage bitte wiederholen?",
+      "english": "Could you repeat the question, please?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Könnten Sie die Frage bitte wiederholen?",
+          "english": "Could you repeat the question, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "phrase"
+      ]
+    },
+    {
+      "id": "fragen-134",
+      "german": "Darauf habe ich leider keine Antwort.",
+      "english": "I am afraid I have no answer to that.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Darauf habe ich leider keine Antwort, ich frage nach.",
+          "english": "I have no answer to that; I will find out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "phrase"
+      ]
+    },
+    {
+      "id": "fragen-135",
+      "german": "Das kann ich Ihnen gern nachreichen.",
+      "english": "I can gladly send that on to you afterwards.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die genaue Zahl kann ich Ihnen gern nachreichen.",
+          "english": "I can send you the exact figure afterwards."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "phrase"
+      ]
+    },
+    {
+      "id": "fragen-136",
+      "german": "Darauf komme ich später noch zu sprechen.",
+      "english": "I will come to that later.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Darauf komme ich später noch zu sprechen.",
+          "english": "I will come to that later."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "phrase"
+      ]
+    },
+    {
+      "id": "fragen-137",
+      "german": "Habe ich Ihre Frage damit beantwortet?",
+      "english": "Does that answer your question?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Habe ich Ihre Frage damit beantwortet?",
+          "english": "Does that answer your question?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "phrase"
+      ]
+    },
+    {
+      "id": "fragen-138",
+      "german": "Ich würde gern noch etwas ergänzen.",
+      "english": "I would like to add something.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich würde gern noch etwas ergänzen.",
+          "english": "I would like to add something."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "phrase"
+      ]
+    },
+    {
+      "id": "fragen-139",
+      "german": "Darf ich kurz nachfragen?",
+      "english": "May I just ask a follow-up?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Darf ich kurz nachfragen, welche Jahre gemeint sind?",
+          "english": "May I ask which years you mean?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "phrase"
+      ]
+    },
+    {
+      "id": "fragen-140",
+      "german": "nachfragen",
+      "english": "to ask a follow-up question",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn etwas unklar ist, fragen Sie bitte nach.",
+          "english": "If anything is unclear, please ask."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "fragt nach",
+        "preterite": "fragte nach",
+        "perfect": "hat nachgefragt"
+      }
+    },
+    {
+      "id": "fragen-141",
+      "german": "die Rückfrage",
+      "english": "the follow-up question",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Für Rückfragen stehe ich gern zur Verfügung.",
+          "english": "I am happy to take follow-up questions."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rückfragen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "noun"
+      ]
+    },
+    {
+      "id": "fragen-142",
+      "german": "die Diskussion",
+      "english": "the discussion",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Nach dem Vortrag folgt eine kurze Diskussion.",
+          "english": "A short discussion follows the talk."
+        }
+      ],
+      "gender": "die",
+      "plural": "Diskussionen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "fragen-diskussion",
+        "noun"
+      ]
+    },
+    {
+      "id": "visual-143",
+      "german": "die Folie",
+      "english": "the slide",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Auf der nächsten Folie sehen Sie die Zahlen.",
+          "english": "On the next slide you see the figures."
+        }
+      ],
+      "gender": "die",
+      "plural": "Folien",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "noun"
+      ]
+    },
+    {
+      "id": "visual-144",
+      "german": "das Diagramm",
+      "english": "the chart, diagram",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das Diagramm zeigt die Entwicklung seit 2015.",
+          "english": "The chart shows the trend since 2015."
+        }
+      ],
+      "gender": "das",
+      "plural": "Diagramme",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "noun"
+      ]
+    },
+    {
+      "id": "visual-145",
+      "german": "die Grafik",
+      "english": "the graphic, chart",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Diese Grafik fasst alles Wichtige zusammen.",
+          "english": "This graphic sums up the essentials."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grafiken",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "noun"
+      ]
+    },
+    {
+      "id": "visual-146",
+      "german": "die Tabelle",
+      "english": "the table",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "In der Tabelle stehen die genauen Werte.",
+          "english": "The exact values are in the table."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tabellen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "noun"
+      ]
+    },
+    {
+      "id": "visual-147",
+      "german": "die Achse",
+      "english": "the axis",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Auf der waagerechten Achse steht die Zeit.",
+          "english": "Time is on the horizontal axis."
+        }
+      ],
+      "gender": "die",
+      "plural": "Achsen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "noun"
+      ]
+    },
+    {
+      "id": "visual-148",
+      "german": "die Quelle",
+      "english": "the source",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Quelle steht unten rechts auf der Folie.",
+          "english": "The source is at the bottom right of the slide."
+        }
+      ],
+      "gender": "die",
+      "plural": "Quellen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "noun"
+      ]
+    },
+    {
+      "id": "visual-149",
+      "german": "Wie die Grafik zeigt, …",
+      "english": "As the chart shows, …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wie die Grafik zeigt, sinkt der Wert seit drei Jahren.",
+          "english": "As the chart shows, the value has fallen for three years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "phrase"
+      ]
+    },
+    {
+      "id": "visual-150",
+      "german": "Die Zahlen sprechen für sich.",
+      "english": "The figures speak for themselves.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Zahlen sprechen für sich: eine Verdopplung in zwei Jahren.",
+          "english": "The figures speak for themselves: a doubling in two years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "phrase"
+      ]
+    },
+    {
+      "id": "visual-151",
+      "german": "deutlich steigen",
+      "english": "to rise noticeably",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Anteil ist seit 2020 deutlich gestiegen.",
+          "english": "The share has risen noticeably since 2020."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "phrase"
+      ]
+    },
+    {
+      "id": "visual-152",
+      "german": "leicht sinken",
+      "english": "to fall slightly",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Kosten sind zuletzt leicht gesunken.",
+          "english": "Costs have fallen slightly of late."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "phrase"
+      ]
+    },
+    {
+      "id": "visual-153",
+      "german": "rund / etwa / knapp",
+      "english": "roughly / about / just under",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Knapp die Hälfte der Befragten stimmte zu.",
+          "english": "Just under half of respondents agreed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "phrase"
+      ]
+    },
+    {
+      "id": "visual-154",
+      "german": "der Anteil",
+      "english": "the share, proportion",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Anteil liegt bei etwa dreißig Prozent.",
+          "english": "The share is around thirty per cent."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anteile",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "noun"
+      ]
+    },
+    {
+      "id": "visual-155",
+      "german": "darstellen",
+      "english": "to depict, represent",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Kurve stellt den Verbrauch pro Monat dar.",
+          "english": "The curve represents consumption per month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stellt dar",
+        "preterite": "stellte dar",
+        "perfect": "hat dargestellt"
+      }
+    },
+    {
+      "id": "visual-156",
+      "german": "hinweisen auf",
+      "english": "to point out, refer to",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich möchte auf einen wichtigen Punkt hinweisen.",
+          "english": "I would like to point out an important point."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "folien-grafiken",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "weist hin",
+        "preterite": "wies hin",
+        "perfect": "hat hingewiesen"
+      }
+    },
+    {
+      "id": "vortragen-157",
+      "german": "nervös",
+      "english": "nervous",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Vor dem Vortrag bin ich immer etwas nervös.",
+          "english": "I am always a bit nervous before a talk."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "adjective"
+      ]
+    },
+    {
+      "id": "vortragen-158",
+      "german": "tief durchatmen",
+      "english": "to breathe deeply",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Vor dem ersten Satz einmal tief durchatmen.",
+          "english": "Breathe deeply once before the first sentence."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vortragen-159",
+      "german": "der Blickkontakt",
+      "english": "eye contact",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Halten Sie Blickkontakt zum Publikum.",
+          "english": "Keep eye contact with the audience."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "noun"
+      ]
+    },
+    {
+      "id": "vortragen-160",
+      "german": "die Körpersprache",
+      "english": "body language",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Körpersprache wirkt oft stärker als das Wort.",
+          "english": "Body language often works more strongly than words."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "noun"
+      ]
+    },
+    {
+      "id": "vortragen-161",
+      "german": "Mimik und Gestik",
+      "english": "facial expression and gesture",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Mimik und Gestik sollten zum Inhalt passen.",
+          "english": "Expression and gesture should match the content."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vortragen-162",
+      "german": "frei sprechen",
+      "english": "to speak without notes",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Versuchen Sie, möglichst frei zu sprechen.",
+          "english": "Try to speak as freely as possible."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "phrase"
+      ]
+    },
+    {
+      "id": "vortragen-163",
+      "german": "ablesen",
+      "english": "to read out (from notes)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wer nur abliest, verliert das Publikum.",
+          "english": "Anyone who only reads out loses the audience."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "liest ab",
+        "preterite": "las ab",
+        "perfect": "hat abgelesen"
+      }
+    },
+    {
+      "id": "vortragen-164",
+      "german": "das Publikum",
+      "english": "the audience",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das Publikum stellte viele Fragen.",
+          "english": "The audience asked many questions."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "noun"
+      ]
+    },
+    {
+      "id": "vortragen-165",
+      "german": "die Stichwortkarte",
+      "english": "the cue card",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Auf der Stichwortkarte stehen nur Schlagwörter.",
+          "english": "The cue card has only keywords on it."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stichwortkarten",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "noun"
+      ]
+    },
+    {
+      "id": "vortragen-166",
+      "german": "das Lampenfieber",
+      "english": "stage fright",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein bisschen Lampenfieber ist ganz normal.",
+          "english": "A little stage fright is quite normal."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "noun"
+      ]
+    },
+    {
+      "id": "vortragen-167",
+      "german": "sich verhaspeln",
+      "english": "to stumble over your words",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn ich mich verhasple, mache ich einfach weiter.",
+          "english": "If I stumble, I simply carry on."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "verb"
+      ],
+      "forms": {
+        "present": "verhaspelt sich",
+        "preterite": "verhaspelte sich",
+        "perfect": "hat sich verhaspelt"
+      }
+    },
+    {
+      "id": "vortragen-168",
+      "german": "die Sprechpause",
+      "english": "the pause in speech",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Eine kurze Sprechpause wirkt souverän.",
+          "english": "A short pause sounds confident."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sprechpausen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "vortragen-koerpersprache",
+        "noun"
+      ]
+    },
+    {
+      "id": "wortschatz-169",
+      "german": "das Argument",
+      "english": "the argument (point)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das stärkste Argument kam zum Schluss.",
+          "english": "The strongest argument came at the end."
+        }
+      ],
+      "gender": "das",
+      "plural": "Argumente",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "noun"
+      ]
+    },
+    {
+      "id": "wortschatz-170",
+      "german": "die Begründung",
+      "english": "the justification, reason given",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ohne Begründung überzeugt keine These.",
+          "english": "No thesis convinces without a justification."
+        }
+      ],
+      "gender": "die",
+      "plural": "Begründungen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "noun"
+      ]
+    },
+    {
+      "id": "wortschatz-171",
+      "german": "der Grund",
+      "english": "the reason",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Dafür gibt es zwei Gründe.",
+          "english": "There are two reasons for that."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gründe",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "noun"
+      ]
+    },
+    {
+      "id": "wortschatz-172",
+      "german": "die Folge",
+      "english": "the consequence",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Folgen zeigen sich erst später.",
+          "english": "The consequences only show later."
+        }
+      ],
+      "gender": "die",
+      "plural": "Folgen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "noun"
+      ]
+    },
+    {
+      "id": "wortschatz-173",
+      "german": "die These",
+      "english": "the thesis, claim",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Seine These war klar formuliert.",
+          "english": "His thesis was clearly formulated."
+        }
+      ],
+      "gender": "die",
+      "plural": "Thesen",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "noun"
+      ]
+    },
+    {
+      "id": "wortschatz-174",
+      "german": "der Aspekt",
+      "english": "the aspect",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein wichtiger Aspekt fehlt noch.",
+          "english": "One important aspect is still missing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aspekte",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "noun"
+      ]
+    },
+    {
+      "id": "wortschatz-175",
+      "german": "begründen",
+      "english": "to justify, give reasons for",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Bitte begründen Sie Ihre Meinung.",
+          "english": "Please justify your opinion."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "verb"
+      ],
+      "forms": {
+        "present": "begründet",
+        "preterite": "begründete",
+        "perfect": "hat begründet"
+      }
+    },
+    {
+      "id": "wortschatz-176",
+      "german": "überzeugen",
+      "english": "to convince",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ihr Beispiel hat mich überzeugt.",
+          "english": "Her example convinced me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "verb"
+      ],
+      "forms": {
+        "present": "überzeugt",
+        "preterite": "überzeugte",
+        "perfect": "hat überzeugt"
+      }
+    },
+    {
+      "id": "wortschatz-177",
+      "german": "bewerten",
+      "english": "to assess, evaluate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wie bewerten Sie diesen Vorschlag?",
+          "english": "How do you assess this proposal?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "verb"
+      ],
+      "forms": {
+        "present": "bewertet",
+        "preterite": "bewertete",
+        "perfect": "hat bewertet"
+      }
+    },
+    {
+      "id": "wortschatz-178",
+      "german": "betonen",
+      "english": "to emphasise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie betonte den zweiten Punkt besonders.",
+          "english": "She emphasised the second point in particular."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "verb"
+      ],
+      "forms": {
+        "present": "betont",
+        "preterite": "betonte",
+        "perfect": "hat betont"
+      }
+    },
+    {
+      "id": "wortschatz-179",
+      "german": "bedenken",
+      "english": "to consider, bear in mind",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Man muss die Kosten bedenken.",
+          "english": "One must bear the costs in mind."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "verb"
+      ],
+      "forms": {
+        "present": "bedenkt",
+        "preterite": "bedachte",
+        "perfect": "hat bedacht"
+      }
+    },
+    {
+      "id": "wortschatz-180",
+      "german": "zusammenfassen",
+      "english": "to summarise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Fassen Sie bitte kurz zusammen.",
+          "english": "Please summarise briefly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "fasst zusammen",
+        "preterite": "fasste zusammen",
+        "perfect": "hat zusammengefasst"
+      }
+    },
+    {
+      "id": "wortschatz-181",
+      "german": "eingehen auf",
+      "english": "to go into, address",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Auf diesen Einwand möchte ich kurz eingehen.",
+          "english": "I would like to address this objection briefly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "geht ein",
+        "preterite": "ging ein",
+        "perfect": "ist eingegangen"
+      }
+    },
+    {
+      "id": "wortschatz-182",
+      "german": "sachlich",
+      "english": "factual, objective",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Bleiben wir bitte sachlich.",
+          "english": "Let us please stay objective."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "adjective"
+      ]
+    },
+    {
+      "id": "wortschatz-183",
+      "german": "überzeugend",
+      "english": "convincing",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das Beispiel war sehr überzeugend.",
+          "english": "The example was very convincing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "adjective"
+      ]
+    },
+    {
+      "id": "wortschatz-184",
+      "german": "nachvollziehbar",
+      "english": "comprehensible, understandable",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ihre Begründung ist gut nachvollziehbar.",
+          "english": "Your reasoning is easy to follow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "adjective"
+      ]
+    },
+    {
+      "id": "wortschatz-185",
+      "german": "einseitig",
+      "english": "one-sided",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Darstellung wirkt etwas einseitig.",
+          "english": "The account seems somewhat one-sided."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "adjective"
+      ]
+    },
+    {
+      "id": "wortschatz-186",
+      "german": "umstritten",
+      "english": "controversial, disputed",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Dieser Punkt ist nach wie vor umstritten.",
+          "english": "This point remains controversial."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "adjective"
+      ]
+    },
+    {
+      "id": "wortschatz-187",
+      "german": "der Zuhörer / die Zuhörerin",
+      "english": "the listener",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Zuhörer wirkten sehr interessiert.",
+          "english": "The listeners seemed very interested."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zuhörer",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "noun"
+      ]
+    },
+    {
+      "id": "wortschatz-188",
+      "german": "das Thema eingrenzen",
+      "english": "to narrow the topic down",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Zehn Minuten reichen nur, wenn Sie das Thema eingrenzen.",
+          "english": "Ten minutes are only enough if you narrow the topic."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "praesentation-meinung",
+        "argumentieren-wortschatz",
+        "phrase"
+      ]
+    }
+  ]
+}

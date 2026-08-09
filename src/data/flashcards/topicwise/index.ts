@@ -58,6 +58,7 @@ import topicNotfall from './topic_notfall.json';
 import topicAutoVerkehr from './topic_auto_verkehr.json';
 import topicHandwerker from './topic_handwerker.json';
 import topicElternSchule from './topic_eltern_schule.json';
+import topicPraesentationMeinung from './topic_praesentation_meinung.json';
 import chapter1Time from './chapter_1_time.json';
 import chapter2Learning from './chapter_2_learning.json';
 import chapter3Home from './chapter_3_home.json';
@@ -143,6 +144,7 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicAutoVerkehr as unknown as TopicwiseDeck,
   topicHandwerker as unknown as TopicwiseDeck,
   topicElternSchule as unknown as TopicwiseDeck,
+  topicPraesentationMeinung as unknown as TopicwiseDeck,
   chapter1Time as unknown as TopicwiseDeck,
   chapter2Learning as unknown as TopicwiseDeck,
   chapter3Home as unknown as TopicwiseDeck,
