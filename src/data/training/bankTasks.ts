@@ -377,6 +377,93 @@ Vereinbarung mit dem Arbeitgeber angewiesen.`,
     ],
   },
   {
+    id: 'bank-b1-03',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B1',
+    title: 'Eine Präsentation vorbereiten',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 11,
+    focus: 'Redemittel für Vortrag und Meinung: gliedern, nennen, betonen, zusammenfassen.',
+    bank: [
+      'Meinung', 'gliedert', 'Vorteil', 'Beispiel', 'zusammen', 'Aufmerksamkeit',
+      'Ansicht', 'Nachteil', 'überzeugt', 'betonen', 'Fazit', 'eingrenzen',
+      'Gliederung', 'abwägen',
+    ],
+    text: `Am Montag halte ich meinen ersten Vortrag auf Deutsch. Zehn Minuten klingen kurz,
+aber ich habe gemerkt: Man muss das Thema stark {{1}}, sonst schafft man es nie.
+
+Mein Vortrag {{2}} sich in drei Teile. Zuerst erkläre ich, worum es geht, dann nenne ich
+Vor- und Nachteile, und am Ende sage ich, was ich selbst denke.
+
+Ein großer {{3}} des Themas ist, dass es alle betrifft — niemand muss sich erst einlesen.
+Ein Nachteil ist, dass viele schon eine feste {{4}} dazu haben.
+
+Zu jedem Punkt möchte ich ein {{5}} nennen, weil abstrakte Sätze schnell vergessen werden.
+Besonders {{6}} möchte ich, dass es hier nicht um Schuld geht.
+
+Am Schluss fasse ich die drei Punkte kurz {{7}} und bedanke mich für die {{8}}.
+Dann bleibt hoffentlich noch Zeit für Fragen.`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'eingrenzen',
+        tests: 'ein Thema eingrenzen',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'Ein Thema grenzt man ein, wenn man es kleiner macht. abwägen heißt zwei Seiten gegeneinander halten und passt hier nicht.',
+      },
+      {
+        number: 2,
+        answer: 'gliedert',
+        tests: 'sich gliedern in',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'sich gliedern in heißt aus Teilen bestehen: Der Vortrag gliedert sich in drei Teile. Das sich im Satz zeigt an, dass ein reflexives Verb fehlt.',
+      },
+      {
+        number: 3,
+        answer: 'Vorteil',
+        tests: 'der Vorteil',
+        topicId: 'a1-noun-gender',
+        explanation: 'Der Gegensatz folgt zwei Zeilen später mit „Ein Nachteil ist …". Nach Ein großer steht hier ein maskulines Nomen.',
+      },
+      {
+        number: 4,
+        answer: 'Meinung',
+        tests: 'eine feste Meinung haben',
+        topicId: 'b2-meaning-differences',
+        explanation: 'Eine Meinung hat man zu einem Thema. Ansicht wäre ebenfalls möglich, wird aber im Text schon nicht gebraucht — und eine feste Meinung ist die übliche Verbindung.',
+      },
+      {
+        number: 5,
+        answer: 'Beispiel',
+        tests: 'ein Beispiel nennen',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'Ein Beispiel nennt man. Der Nachsatz über abstrakte Sätze erklärt genau, wozu das Beispiel dient.',
+      },
+      {
+        number: 6,
+        answer: 'betonen',
+        tests: 'betonen, dass …',
+        topicId: 'b2-verb-patterns-advanced',
+        explanation: 'Ich möchte betonen, dass … hebt einen Punkt hervor. Nach möchte steht der Infinitiv, hier durch Besonders ans Satzende gerückt.',
+      },
+      {
+        number: 7,
+        answer: 'zusammen',
+        tests: 'trennbares Verb: zusammenfassen',
+        topicId: 'a1-separable-verbs',
+        explanation: 'fasse … zusammen gehört zusammen. Die Vorsilbe steht am Ende des Satzteils, weit weg vom Verb.',
+      },
+      {
+        number: 8,
+        answer: 'Aufmerksamkeit',
+        tests: 'Vielen Dank für Ihre Aufmerksamkeit',
+        topicId: 'a2-polite-requests-invitations-excuses',
+        explanation: 'Der Standardschluss eines Vortrags lautet: Vielen Dank für Ihre Aufmerksamkeit. Die Wendung ist fest.',
+      },
+    ],
+  },
+  {
     id: 'bank-c1-01',
     skill: 'sprachbausteine',
     format: 'bank',
