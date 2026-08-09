@@ -15,6 +15,7 @@ import { draftToExportCard } from '../../lib/flashcards/pdfExport';
 import { buildDuplicateKey, buildNormalizedWord } from '../../lib/srs/defaults';
 import type { CEFRLevel, FlashcardDraft, SRSItem } from '../../types';
 import { FLASHCARD_THEMES } from '../../data/themes';
+import { FLASHCARD_THEME_KEY, takeHandoff } from '../../lib/search/keys';
 import { FlashcardPreviewList } from './FlashcardPreviewList';
 import { FlashcardThemePicker } from './FlashcardThemePicker';
 
@@ -44,7 +45,13 @@ export function FlashcardThemeGenerator({
   const [source, setSource] = useState<'static' | 'ai'>(feature.enabled ? 'ai' : 'static');
   // 'ANY' = random/any CEFR level (pulls the whole theme across levels).
   const [level, setLevel] = useState<LevelChoice>(defaultLevel);
-  const [theme, setTheme] = useState<string>(FLASHCARD_THEME_OPTIONS[0] ?? 'Bakery');
+  // A search result can name the deck to study. Read once and cleared, so
+  // returning here by any other route does not reopen the searched deck.
+  const [theme, setTheme] = useState<string>(() => {
+    const wanted = takeHandoff(FLASHCARD_THEME_KEY);
+    if (wanted && FLASHCARD_THEME_OPTIONS.includes(wanted)) return wanted;
+    return FLASHCARD_THEME_OPTIONS[0] ?? 'Bakery';
+  });
   // 'ALL' = the complete theme (every card), instead of a fixed 5/10/15/20.
   const [count, setCount] = useState<CountChoice>(10);
 

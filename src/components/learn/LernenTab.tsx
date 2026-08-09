@@ -10,10 +10,13 @@ interface LernenTabProps {
 export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
   return (
     <div>
-      {/* Persistent dictionary search bar */}
+      {/* Persistent search bar. Points at the content search rather than
+          straight at the dictionary: a learner typing „Dativ" here almost never
+          wants a single word's translation, they want the lesson, the quiz and
+          the deck. The dictionary is the first result inside. */}
       <button
-        onClick={() => setView('dictionary')}
-        aria-label="Search dictionary"
+        onClick={() => setView('search')}
+        aria-label="Search decks, grammar, quizzes and training"
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -33,7 +36,7 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           <path d="M21 21l-4.35-4.35" />
         </svg>
         <span style={{ fontFamily: fonts.body, fontSize: 14, color: colors.text.tertiary, fontWeight: 400 }}>
-          Search dictionary…
+          Decks, Grammatik, Quiz, Training …
         </span>
       </button>
 

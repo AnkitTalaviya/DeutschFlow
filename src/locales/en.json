@@ -1300,6 +1300,17 @@
     "toQuiz": "Practice — {{count}} questions",
     "checksDone": "{{count}} checks done"
   },
+  "search": {
+    "placeholder": "Search decks, grammar, quizzes…",
+    "scope": "Searches {{decks}} flashcard decks, {{grammar}} grammar topics and their quizzes, and {{training}} exam tasks. Spelling does not have to be perfect.",
+    "jumpTo": "Jump to",
+    "noResults": "Nothing found for „{{query}}“",
+    "noResultsHint": "Try a shorter word, or the German term — searching for a single word's meaning is the dictionary's job.",
+    "tryDictionary": "Look it up in the dictionary",
+    "corrected": "No exact match for „{{query}}“ — showing the closest results.",
+    "showAll": "Show all {{count}}",
+    "showLess": "Show fewer"
+  },
   "training": {
     "dashboardEyebrow": "Exam practice",
     "dashboardDesc": "Sprachbausteine · Lesen · Hören · Schreiben · Sprechen",

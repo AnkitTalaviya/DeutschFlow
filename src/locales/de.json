@@ -1300,6 +1300,17 @@
     "toQuiz": "Üben — {{count}} Fragen",
     "checksDone": "{{count}} Fragen beantwortet"
   },
+  "search": {
+    "placeholder": "Decks, Grammatik, Quiz durchsuchen …",
+    "scope": "Durchsucht {{decks}} Karteikarten-Decks, {{grammar}} Grammatikthemen samt Quiz und {{training}} Prüfungsaufgaben. Die Schreibweise muss nicht stimmen.",
+    "jumpTo": "Direkt zu",
+    "noResults": "Nichts gefunden für „{{query}}“",
+    "noResultsHint": "Versuche ein kürzeres Wort oder den deutschen Begriff — die Bedeutung eines einzelnen Wortes findest du im Wörterbuch.",
+    "tryDictionary": "Im Wörterbuch nachschlagen",
+    "corrected": "Keine genaue Übereinstimmung für „{{query}}“ — hier sind die nächstliegenden Treffer.",
+    "showAll": "Alle {{count}} anzeigen",
+    "showLess": "Weniger anzeigen"
+  },
   "training": {
     "dashboardEyebrow": "Prüfungstraining",
     "dashboardDesc": "Sprachbausteine · Lesen · Hören · Schreiben · Sprechen",

@@ -16,6 +16,7 @@ import { ERROR_TASKS } from '../../data/training/errorTasks';
 import { ORDER_TASKS } from '../../data/training/orderTasks';
 import { DICTATION_TASKS } from '../../data/training/dictationTasks';
 import { getResults, saveResult, weakestPoints } from '../../lib/training/trainingStore';
+import { TRAINING_TASK_ID_KEY, takeHandoff } from '../../lib/search/keys';
 import { colors, fonts } from '../../lib/theme/tokens';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
 import { BankTaskPage } from './BankTaskPage';
@@ -114,7 +115,23 @@ export function TrainingHub({ setView, onBack }: TrainingHubProps) {
       return 'B1';
     }
   });
-  const [open, setOpen] = useState<OpenTask | null>(null);
+  // A search result can name a task directly. Read once and cleared, so coming
+  // back to the hub by any other route does not reopen it.
+  const [open, setOpen] = useState<OpenTask | null>(() => {
+    const id = takeHandoff(TRAINING_TASK_ID_KEY);
+    if (!id) return null;
+    {
+      if (CLOZE_TASKS.some((t) => t.id === id)) return { kind: 'cloze', id };
+      if (READING_TASKS.some((t) => t.id === id)) return { kind: 'reading', id };
+      if (PRODUCTION_TASKS.some((t) => t.id === id)) return { kind: 'production', id };
+      if (BANK_TASKS.some((t) => t.id === id)) return { kind: 'bank', id };
+      if (MATCHING_TASKS.some((t) => t.id === id)) return { kind: 'matching', id };
+      if (ERROR_TASKS.some((t) => t.id === id)) return { kind: 'error', id };
+      if (ORDER_TASKS.some((t) => t.id === id)) return { kind: 'order', id };
+      if (DICTATION_TASKS.some((t) => t.id === id)) return { kind: 'dictation', id };
+      return null;
+    }
+  });
   const [resultsVersion, setResultsVersion] = useState(0);
 
   const results = useMemo(() => getResults(), [resultsVersion]);

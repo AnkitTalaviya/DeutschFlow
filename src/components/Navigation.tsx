@@ -31,6 +31,7 @@ const VIEW_TO_TAB: Record<AppView, DFTab> = {
   training:        'lernen',
   srs:             'lernen',
   dictionary:      'lernen',
+  search:          'lernen',
   phrasebook:      'lernen',
   starred:         'lernen',
 
