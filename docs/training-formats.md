@@ -134,21 +134,34 @@ suite fails the build otherwise.
 
 ---
 
-## Coverage after both waves
+## Coverage
 
 | | Sprachbausteine | Lesen | Hören | Schreiben | Sprechen | Total |
 |---|---|---|---|---|---|---|
-| A1 | 3 | 2 | 2 | 1 | 1 | 9 |
+| **A1** | **8** | **5** | **4** | **2** | **2** | **21** |
 | A2 | 6 | 4 | 2 | 1 | 1 | 14 |
 | B1 | 12 | 5 | 3 | 2 | 2 | 24 |
 | B2 | 9 | 3 | 2 | 1 | 1 | 16 |
 | C1 | 5 | 2 | 2 | 1 | 1 | 11 |
 | C2 | 2 | 1 | 1 | 1 | 1 | 6 |
 
-**80 tasks.** Thinnest remaining: **C2**, which still has no Wortbank, Zuordnung,
-Reihenfolge or Diktat, and **Schreiben/Sprechen**, which are one task per level
-everywhere except B1 — those two cannot be auto-marked, so more of them is a
-content decision rather than a format one.
+**99 tasks.**
+
+### Levelling out, A1 first
+
+The counts above started life very uneven — B1 had 24 tasks and A1 had 9, which
+is backwards: A1 is where the most learners are and where a single format is the
+least forgiving.
+
+A1 now carries **every format the hub has**. It was missing three outright —
+Wortbank, Zuordnung and Reihenfolge — so those came first, then a second theme
+in each format A1 already had.
+
+Remaining, in order of how thin they are: **A2** (14), which has no Fehler
+finden, Diktat or Satzbau; **C2** (6), which has none of Wortbank, Zuordnung,
+Reihenfolge or Diktat; and **Schreiben/Sprechen** generally, which are one task
+per level outside A1 and B1. Those last two cannot be auto-marked, so more of
+them is a content decision rather than a format one.
 
 ---
 

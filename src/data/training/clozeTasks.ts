@@ -74,6 +74,132 @@ Meera`,
   },
 
   {
+    id: 'cloze-a1-02',
+    skill: 'sprachbausteine',
+    level: 'A1',
+    title: 'Einkaufen und bezahlen',
+    instruction: 'Lesen Sie den Text. Welches Wort (a, b oder c) passt in die Lücken 1 bis 10?',
+    minutes: 8,
+    focus: 'Artikel im Akkusativ, Verben im Präsens, Zahlen und Preise.',
+    text: `Am Samstag gehe ich immer {{1}} Supermarkt. Ich nehme {{2}} Einkaufswagen und
+gehe zuerst zum Obst.
+
+Ich kaufe {{3}} Kilo Äpfel und eine Packung Milch. Milch {{4}} 1,19 Euro.
+Brot kaufe ich nicht hier, {{5}} beim Bäcker — dort ist es frischer.
+
+An der Kasse frage ich: „{{6}} ich mit Karte bezahlen?" Die Frau sagt: „Ja, gern."
+Ich bezahle {{7}} Karte und stecke alles in {{8}} Tasche.
+
+Draußen sehe ich, dass ich die Butter vergessen {{9}}. Also gehe ich noch einmal
+zurück. {{10}} nächsten Mal schreibe ich eine Liste.`,
+    gaps: [
+      { number: 1, options: ['in den', 'in dem', 'in die'], correctIndex: 0,
+        tests: 'Wechselpräposition mit Bewegung: Akkusativ',
+        topicId: 'a1-two-way-prepositions',
+        explanation: 'gehen ist eine Bewegung dorthin, also Akkusativ: in den Supermarkt. Mit Dativ (in dem) wäre man schon drin.' },
+      { number: 2, options: ['ein', 'einen', 'eine'], correctIndex: 1,
+        tests: 'unbestimmter Artikel im Akkusativ, maskulin',
+        topicId: 'a1-accusative-case',
+        explanation: 'der Einkaufswagen ist maskulin, im Akkusativ wird ein zu einen: Ich nehme einen Einkaufswagen.' },
+      { number: 3, options: ['ein', 'eine', 'einen'], correctIndex: 0,
+        tests: 'Genus: das Kilo',
+        topicId: 'a1-noun-gender',
+        explanation: 'das Kilo ist sächlich und bleibt im Akkusativ ein: ein Kilo Äpfel.' },
+      { number: 4, options: ['kostet', 'kosten', 'kostest'], correctIndex: 0,
+        tests: 'Verb im Singular',
+        topicId: 'a1-present-tense',
+        explanation: 'Milch ist Singular, also kostet. Im Plural hieße es: Die Äpfel kosten.' },
+      { number: 5, options: ['aber', 'sondern', 'oder'], correctIndex: 1,
+        tests: 'sondern nach einer Verneinung',
+        topicId: 'a1-und-aber-oder',
+        explanation: 'Nach nicht steht sondern, nicht aber: Ich kaufe es nicht hier, sondern beim Bäcker.' },
+      { number: 6, options: ['Kann', 'Kanne', 'Könne'], correctIndex: 0,
+        tests: 'können in der Ja/Nein-Frage',
+        topicId: 'a1-modal-koennen',
+        explanation: 'In der Frage steht das Verb ganz vorn und ohne Endung bei ich: Kann ich bezahlen?' },
+      { number: 7, options: ['mit', 'bei', 'für'], correctIndex: 0,
+        tests: 'mit für das Mittel',
+        topicId: 'a1-prepositions-dative',
+        explanation: 'Womit bezahle ich? — mit Karte, mit Bargeld. bei nennt einen Ort, für einen Zweck.' },
+      { number: 8, options: ['die', 'der', 'das'], correctIndex: 0,
+        tests: 'Akkusativ feminin',
+        topicId: 'a1-accusative-case',
+        explanation: 'die Tasche ist feminin und bleibt im Akkusativ die: in die Tasche.' },
+      { number: 9, options: ['habe', 'bin', 'hat'], correctIndex: 0,
+        tests: 'Perfekt mit haben, 1. Person',
+        topicId: 'a1-perfekt-haben',
+        explanation: 'vergessen bildet das Perfekt mit haben: ich habe vergessen. bin steht nur bei Bewegung und einigen anderen Verben.' },
+      { number: 10, options: ['Am', 'Um', 'Beim'], correctIndex: 0,
+        tests: 'am nächsten Mal — Zeitangabe',
+        topicId: 'a1-time-clock',
+        explanation: 'Bei Zeitpunkten wie Tagen und Gelegenheiten steht am: am Montag, am nächsten Mal. um gehört zur Uhrzeit.' },
+    ],
+  },
+  {
+    id: 'cloze-a1-03',
+    skill: 'sprachbausteine',
+    level: 'A1',
+    title: 'Meine Familie und meine Wohnung',
+    instruction: 'Lesen Sie den Text. Welches Wort (a, b oder c) passt in die Lücken 1 bis 10?',
+    minutes: 8,
+    focus: 'Possessivartikel, Pluralformen, Verbposition und Verneinung.',
+    text: `Ich heiße Nora und ich wohne in Bremen. {{1}} Familie ist nicht groß:
+ich habe einen Bruder und {{2}} Schwester.
+
+{{3}} Bruder heißt Jan. Er ist zwanzig Jahre alt und {{4}} in Hamburg.
+Meine Schwester Lena ist noch klein — sie geht in {{5}} Schule.
+
+Unsere Wohnung hat drei {{6}}. Das Wohnzimmer ist groß, die Küche ist klein.
+Einen Balkon haben wir leider {{7}}.
+
+Am Wochenende {{8}} wir oft zusammen. Meine Mutter kocht gern, und ich helfe
+{{9}}. Danach spielen wir Karten oder sehen einen Film.
+
+{{10}} ihr auch am Wochenende Zeit für die Familie?`,
+    gaps: [
+      { number: 1, options: ['Meine', 'Mein', 'Meinen'], correctIndex: 0,
+        tests: 'Possessivartikel im Nominativ, feminin',
+        topicId: 'a1-possessive-articles',
+        explanation: 'die Familie ist feminin, also meine Familie. Mein steht bei maskulin und neutral.' },
+      { number: 2, options: ['ein', 'eine', 'einen'], correctIndex: 1,
+        tests: 'Akkusativ feminin',
+        topicId: 'a1-accusative-case',
+        explanation: 'die Schwester ist feminin und bleibt im Akkusativ eine — anders als der Bruder, der zu einen wird.' },
+      { number: 3, options: ['Mein', 'Meine', 'Meinen'], correctIndex: 0,
+        tests: 'Possessivartikel im Nominativ, maskulin',
+        topicId: 'a1-possessive-articles',
+        explanation: 'der Bruder ist maskulin und Subjekt des Satzes, also Nominativ: Mein Bruder heißt Jan.' },
+      { number: 4, options: ['wohnt', 'wohnen', 'wohne'], correctIndex: 0,
+        tests: 'Verbendung in der 3. Person',
+        topicId: 'a1-present-tense',
+        explanation: 'Er ist 3. Person Singular, also wohnt. Die Endung -t gehört zu er, sie und es.' },
+      { number: 5, options: ['die', 'der', 'dem'], correctIndex: 0,
+        tests: 'in die Schule gehen',
+        topicId: 'a1-two-way-prepositions',
+        explanation: 'gehen ist eine Bewegung dorthin, also Akkusativ: in die Schule. Wo jemand ist, stünde im Dativ: in der Schule.' },
+      { number: 6, options: ['Zimmer', 'Zimmern', 'Zimmers'], correctIndex: 0,
+        tests: 'Plural: das Zimmer bleibt gleich',
+        topicId: 'a1-noun-plural',
+        explanation: 'Nomen auf -er ändern sich im Plural oft nicht: ein Zimmer, drei Zimmer.' },
+      { number: 7, options: ['nicht', 'kein', 'keinen'], correctIndex: 0,
+        tests: 'nicht bei einem schon genannten Objekt',
+        topicId: 'a1-nicht-negation',
+        explanation: 'Einen Balkon steht schon am Satzanfang, verneint wird das Verb: haben wir leider nicht. keinen bräuchte man ohne das vorangestellte Objekt: Wir haben keinen Balkon.' },
+      { number: 8, options: ['kochen', 'kocht', 'koche'], correctIndex: 0,
+        tests: 'Verb in der 1. Person Plural',
+        topicId: 'a1-present-tense',
+        explanation: 'wir verlangt die Endung -en: wir kochen. Das Verb steht an zweiter Stelle, weil der Satz mit Am Wochenende beginnt.' },
+      { number: 9, options: ['ihr', 'sie', 'ihre'], correctIndex: 0,
+        tests: 'helfen + Dativ',
+        topicId: 'a1-dative-intro',
+        explanation: 'helfen steht mit Dativ: Ich helfe ihr. Mit Akkusativ (sie) stünden andere Verben, etwa fragen.' },
+      { number: 10, options: ['Habt', 'Habe', 'Hat'], correctIndex: 0,
+        tests: 'haben in der 2. Person Plural',
+        topicId: 'a1-haben',
+        explanation: 'ihr habt — in der Frage steht das Verb vorn: Habt ihr Zeit?' },
+    ],
+  },
+  {
     id: 'cloze-a2-01',
     skill: 'sprachbausteine',
     level: 'A2',

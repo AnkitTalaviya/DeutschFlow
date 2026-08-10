@@ -14,6 +14,63 @@ import type { MatchingTask } from '../../types/training';
  */
 export const MATCHING_TASKS: MatchingTask[] = [
   {
+    id: 'zuordnung-a1-01',
+    skill: 'lesen',
+    format: 'matching',
+    level: 'A1',
+    title: 'Schilder und Aushänge',
+    instruction: 'Wohin muss die Person gehen? Für eine Person passt kein Schild.',
+    minutes: 8,
+    focus: 'Kurze Schilder überfliegen und das eine Wort finden, das entscheidet.',
+    options: [
+      { letter: 'A', title: 'Apotheke', text: 'Mo–Fr 8–18 Uhr, Sa 9–13 Uhr. Notdienst am Wochenende: siehe Aushang.' },
+      { letter: 'B', title: 'Post', text: 'Pakete und Briefe. Mo–Fr 9–17 Uhr. Samstag geschlossen.' },
+      { letter: 'C', title: 'Bäckerei', text: 'Täglich frisches Brot ab 6 Uhr. Auch Kaffee zum Mitnehmen.' },
+      { letter: 'D', title: 'Arztpraxis Dr. Klein', text: 'Termine nach Vereinbarung. Telefon 0221 445566. Mittwochnachmittag geschlossen.' },
+      { letter: 'E', title: 'Waschsalon', text: 'Waschmaschine 4 €, Trockner 2 €. Täglich 7–22 Uhr. Nur Münzen.' },
+      { letter: 'F', title: 'Bibliothek', text: 'Bücher ausleihen kostenlos mit Ausweis. Di–Sa 10–18 Uhr.' },
+      { letter: 'G', title: 'Supermarkt', text: 'Mo–Sa 7–20 Uhr. Sonntag geschlossen. Pfandautomat im Eingang.' },
+      { letter: 'H', title: 'Friseur Anna', text: 'Ohne Termin. Mo–Fr 10–19 Uhr. Haare schneiden ab 20 €.' },
+    ],
+    items: [
+      {
+        number: 1,
+        person: 'Lea',
+        need: 'braucht ein Medikament. Es ist Samstag, 10 Uhr.',
+        correctLetter: 'A',
+        explanation: 'A hat samstags von 9 bis 13 Uhr offen — 10 Uhr liegt genau darin. Medikamente gibt es nur dort.',
+      },
+      {
+        number: 2,
+        person: 'Herr Sahin',
+        need: 'möchte am Mittwoch um 16 Uhr zum Arzt gehen.',
+        correctLetter: null,
+        explanation: 'D ist der Arzt, hat aber Mittwochnachmittag geschlossen. 16 Uhr am Mittwoch geht also nicht — und kein anderes Schild ist eine Arztpraxis. Wenn nichts passt, ist das die richtige Antwort.',
+      },
+      {
+        number: 3,
+        person: 'Mika',
+        need: 'hat kein Bargeld dabei, nur eine Karte, und möchte ein Paket abgeben.',
+        correctLetter: 'B',
+        explanation: 'Pakete gibt man bei B ab. Nur E verlangt ausdrücklich Münzen — bei B steht dazu nichts, also ist es kein Hindernis.',
+      },
+      {
+        number: 4,
+        person: 'Frau Novak',
+        need: 'will sich die Haare schneiden lassen, hat aber keinen Termin.',
+        correctLetter: 'H',
+        explanation: 'H sagt ausdrücklich „Ohne Termin". D wäre der Gegensatz: dort geht es nur nach Vereinbarung.',
+      },
+      {
+        number: 5,
+        person: 'Tom',
+        need: 'sucht am Sonntagmorgen frische Brötchen.',
+        correctLetter: 'C',
+        explanation: 'C hat täglich ab 6 Uhr offen, also auch sonntags. G ist sonntags geschlossen.',
+      },
+    ],
+  },
+  {
     id: 'zuordnung-a2-01',
     skill: 'lesen',
     format: 'matching',

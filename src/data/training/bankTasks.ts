@@ -18,6 +18,92 @@ import type { BankTask } from '../../types/training';
  */
 export const BANK_TASKS: BankTask[] = [
   {
+    id: 'bank-a1-01',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'A1',
+    title: 'Eine Nachricht an einen Freund',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 8,
+    focus: 'Die häufigsten Wörter einer kurzen Nachricht: Artikel, sein und haben, Zeitangaben.',
+    bank: [
+      'bin', 'habe', 'um', 'am', 'einen', 'eine',
+      'kannst', 'mit', 'zu', 'ist', 'aber', 'sehr',
+    ],
+    text: `Hallo Ben,
+
+wie geht es dir? Ich {{1}} jetzt in Köln. Die Stadt ist schön, {{2}} sehr groß.
+
+Ich {{3}} eine kleine Wohnung im dritten Stock. Sie hat nur ein Zimmer, aber das
+reicht mir.
+
+Ich habe {{4}} Samstag Zeit. Wollen wir {{5}} 15 Uhr einen Kaffee trinken?
+Es gibt hier {{6}} nette Bäckerei am Bahnhof.
+
+Du {{7}} mir gern schreiben, ob das geht. Ich komme dann {{8}} dem Bus.
+
+Viele Grüße
+Amir`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'bin',
+        tests: 'sein in der 1. Person',
+        topicId: 'a1-sein',
+        explanation: 'ich bin — sein ist unregelmäßig. Man kann es nicht aus dem Infinitiv ableiten, man muss es lernen.',
+      },
+      {
+        number: 2,
+        answer: 'aber',
+        tests: 'aber verbindet zwei Aussagen',
+        topicId: 'a1-und-aber-oder',
+        explanation: 'Schön und sehr groß passen nicht ganz zusammen, deshalb aber. Mit und wären es einfach zwei gute Dinge.',
+      },
+      {
+        number: 3,
+        answer: 'habe',
+        tests: 'haben in der 1. Person',
+        topicId: 'a1-haben',
+        explanation: 'Besitz sagt man mit haben: Ich habe eine Wohnung. Mit bin würde der Satz bedeuten, dass ich selbst die Wohnung wäre.',
+      },
+      {
+        number: 4,
+        answer: 'am',
+        tests: 'am bei Wochentagen',
+        topicId: 'a1-time-clock',
+        explanation: 'Bei Tagen steht am: am Samstag, am Montag. Bei Uhrzeiten steht um.',
+      },
+      {
+        number: 5,
+        answer: 'um',
+        tests: 'um bei Uhrzeiten',
+        topicId: 'a1-time-clock',
+        explanation: 'Uhrzeiten stehen mit um: um 15 Uhr. Genau darum geht es hier — nicht um den Tag.',
+      },
+      {
+        number: 6,
+        answer: 'eine',
+        tests: 'unbestimmter Artikel im Akkusativ, feminin',
+        topicId: 'a1-articles',
+        explanation: 'die Bäckerei ist feminin und bleibt im Akkusativ eine: es gibt eine nette Bäckerei. Nur maskuline Nomen werden zu einen.',
+      },
+      {
+        number: 7,
+        answer: 'kannst',
+        tests: 'Modalverb mit Infinitiv am Ende',
+        topicId: 'a1-modal-koennen',
+        explanation: 'Nach können steht der Infinitiv am Satzende: Du kannst mir schreiben. Nur das Modalverb wird konjugiert.',
+      },
+      {
+        number: 8,
+        answer: 'mit',
+        tests: 'mit + Dativ für Verkehrsmittel',
+        topicId: 'a1-prepositions-dative',
+        explanation: 'Verkehrsmittel stehen mit mit und Dativ: mit dem Bus, mit dem Zug, mit dem Fahrrad.',
+      },
+    ],
+  },
+  {
     id: 'bank-a2-01',
     skill: 'sprachbausteine',
     format: 'bank',

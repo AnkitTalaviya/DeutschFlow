@@ -1135,6 +1135,135 @@ Bei Fragen wenden Sie sich an Frau Kern, Wohnung 3.`,
     ],
   },
   {
+    id: 'lesen-a1-03',
+    skill: 'lesen',
+    level: 'A1',
+    title: 'Eine Speisekarte',
+    instruction: 'Lesen Sie die Karte und beantworten Sie die Fragen.',
+    minutes: 7,
+    focus: 'Preise, Zeiten und Zusätze in einer Karte finden — nicht jedes Wort verstehen.',
+    text: `Café am Markt — Speisekarte
+
+Frühstück (nur bis 11.30 Uhr)
+Kleines Frühstück: Brötchen, Butter, Marmelade, Kaffee — 5,50 €
+Großes Frühstück: dazu Ei, Käse, Wurst, Orangensaft — 9,80 €
+
+Mittagessen (11.30–15.00 Uhr)
+Suppe des Tages — 4,20 €
+Nudeln mit Tomatensoße (vegetarisch) — 8,50 €
+Schnitzel mit Kartoffeln und Salat — 12,90 €
+
+Kuchen — 3,50 € pro Stück
+Kaffee — 2,80 € · Tee — 2,50 € · Wasser — 2,20 €
+
+Montag Ruhetag. Dienstag bis Sonntag 8–18 Uhr.
+Wir nehmen keine Karte. Bitte bar bezahlen.`,
+    questions: [
+      {
+        number: 1,
+        question: 'Sie kommen um 12 Uhr. Was können Sie noch bestellen?',
+        options: ['nur das Mittagessen', 'Frühstück und Mittagessen', 'nur das große Frühstück'],
+        correctIndex: 0,
+        explanation: 'Frühstück gibt es nur bis 11.30 Uhr. Um 12 Uhr ist die Zeit vorbei, das Mittagessen läuft aber schon.',
+        evidence: 'Frühstück (nur bis 11.30 Uhr)',
+      },
+      {
+        number: 2,
+        question: 'Was kostet das große Frühstück?',
+        options: ['5,50 €', '9,80 €', '12,90 €'],
+        correctIndex: 1,
+        explanation: 'Der Preis steht direkt hinter der Beschreibung des großen Frühstücks.',
+        evidence: 'Großes Frühstück: dazu Ei, Käse, Wurst, Orangensaft — 9,80 €',
+      },
+      {
+        number: 3,
+        question: 'Sie essen kein Fleisch. Was passt?',
+        options: ['Schnitzel mit Kartoffeln', 'Nudeln mit Tomatensoße', 'Suppe des Tages'],
+        correctIndex: 1,
+        explanation: 'Bei den Nudeln steht ausdrücklich „vegetarisch". Bei der Suppe steht nicht, was darin ist — das reicht nicht.',
+        evidence: 'Nudeln mit Tomatensoße (vegetarisch)',
+      },
+      {
+        number: 4,
+        question: 'Sie möchten am Montag ins Café gehen. Geht das?',
+        options: ['Ja, von 8 bis 18 Uhr', 'Nein, montags ist geschlossen', 'Nur am Vormittag'],
+        correctIndex: 1,
+        explanation: 'Ruhetag heißt geschlossen. Die Öffnungszeiten gelten erst ab Dienstag.',
+        evidence: 'Montag Ruhetag.',
+      },
+      {
+        number: 5,
+        question: 'Wie können Sie bezahlen?',
+        options: ['mit Karte', 'mit Bargeld', 'mit Karte oder bar'],
+        correctIndex: 1,
+        explanation: 'Der letzte Satz sagt es direkt: keine Karte, bitte bar bezahlen.',
+        evidence: 'Wir nehmen keine Karte.',
+      },
+    ],
+  },
+  {
+    id: 'hoeren-a1-02',
+    skill: 'hoeren',
+    level: 'A1',
+    title: 'Nachricht auf dem Anrufbeantworter',
+    instruction: 'Hören Sie die Nachricht und beantworten Sie die Fragen.',
+    minutes: 8,
+    focus: 'Namen, Uhrzeiten und Telefonnummern beim Hören festhalten.',
+    text: `Hallo Frau Bauer, hier ist Kaya Demir von der Sprachschule Mitte.
+
+Ich rufe wegen Ihres Kurses an. Der Deutschkurs A1 beginnt nicht am Montag, sondern erst am Mittwoch. Wir fangen um achtzehn Uhr an, nicht um siebzehn Uhr.
+
+Der Raum ist auch neu: Raum zweihundertvier im zweiten Stock.
+
+Bitte bringen Sie zur ersten Stunde das Buch mit. Sie können es bei uns kaufen, es kostet vierundzwanzig Euro.
+
+Wenn Sie Fragen haben, rufen Sie mich an: null zwei zwei eins, vier vier fünf fünf sechs sechs.
+
+Auf Wiederhören!`,
+    questions: [
+      {
+        number: 1,
+        question: 'Wann beginnt der Kurs?',
+        options: ['am Montag', 'am Mittwoch', 'am Freitag'],
+        correctIndex: 1,
+        explanation: 'Die Nachricht nennt beide Tage. Montag ist der alte Termin — „nicht am Montag, sondern erst am Mittwoch".',
+        evidence: 'Der Deutschkurs A1 beginnt nicht am Montag, sondern erst am Mittwoch.',
+      },
+      {
+        number: 2,
+        question: 'Um wie viel Uhr fängt der Kurs an?',
+        options: ['um 17 Uhr', 'um 18 Uhr', 'um 20 Uhr'],
+        correctIndex: 1,
+        explanation: 'Auch hier stehen zwei Zeiten im Satz. Die neue ist achtzehn Uhr, siebzehn Uhr wird ausdrücklich verneint.',
+        evidence: 'Wir fangen um achtzehn Uhr an, nicht um siebzehn Uhr.',
+      },
+      {
+        number: 3,
+        question: 'Wo findet der Kurs statt?',
+        options: ['in Raum 204', 'in Raum 240', 'in Raum 402'],
+        correctIndex: 0,
+        explanation: 'zweihundertvier ist 204. Die Ziffern in der Hörreihenfolge zu notieren führt hier zum Fehler.',
+        evidence: 'Raum zweihundertvier im zweiten Stock',
+      },
+      {
+        number: 4,
+        question: 'Was kostet das Buch?',
+        options: ['14 Euro', '24 Euro', '44 Euro'],
+        correctIndex: 1,
+        explanation: 'vierundzwanzig ist 24 — erst die Vier, dann die Zwanzig.',
+        evidence: 'es kostet vierundzwanzig Euro',
+      },
+      {
+        number: 5,
+        question: 'Was soll Frau Bauer zur ersten Stunde mitbringen?',
+        options: ['das Buch', 'einen Ausweis', 'das Geld für den Kurs'],
+        correctIndex: 0,
+        explanation: 'Nur das Buch wird genannt. Über Ausweis oder Kursgebühr sagt die Nachricht nichts.',
+        evidence: 'Bitte bringen Sie zur ersten Stunde das Buch mit.',
+      },
+    ],
+  },
+  {
     id: 'lesen-a2-02',
     skill: 'lesen',
     format: 'truefalse',
