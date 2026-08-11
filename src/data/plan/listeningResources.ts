@@ -20,6 +20,12 @@ import type { DailyLibrary } from '../../lib/plan/dailyActivity';
  * Only landing pages are linked — channels, series and course homes. A channel
  * outlives any single upload, and a dead link in a daily habit is worse than no
  * link at all.
+ *
+ * YouTube entries deliberately use a search URL rather than a /@handle. A handle
+ * is exact: one wrong character and the learner gets "This page isn't available"
+ * — which is what happened with 24h Deutsch. A search URL always resolves and
+ * puts the channel at the top. Institutional sites (dw.com, goethe.de,
+ * tagesschau.de) are linked directly, because those domains are stable.
  */
 
 
@@ -80,7 +86,7 @@ export const LISTENING_LIBRARY: DailyLibrary = {
     id: 'learn-german-anja',
     title: 'Learn German with Anja',
     what: 'Beginner explanations in slow German with heavy repetition.',
-    url: 'https://www.youtube.com/@LearnGermanwithAnja',
+    url: 'https://www.youtube.com/results?search_query=Learn+German+with+Anja',
     features: ['youtube', 'subtitles'],
     levels: ['A1', 'A2'],
   },
@@ -88,7 +94,7 @@ export const LISTENING_LIBRARY: DailyLibrary = {
     id: 'hallo-deutschschule',
     title: 'Hallo Deutschschule',
     what: 'Animated beginner stories and dialogues, spoken slowly.',
-    url: 'https://www.youtube.com/@HalloDeutschschule',
+    url: 'https://www.youtube.com/results?search_query=Hallo+Deutschschule',
     features: ['youtube', 'subtitles'],
     levels: ['A1', 'A2'],
   },
@@ -96,7 +102,7 @@ export const LISTENING_LIBRARY: DailyLibrary = {
     id: 'germanpod101',
     title: 'GermanPod101',
     what: 'Short dialogue lessons with the phrases broken down afterwards.',
-    url: 'https://www.youtube.com/@GermanPod101',
+    url: 'https://www.youtube.com/results?search_query=GermanPod101',
     features: ['youtube', 'subtitles'],
     levels: ['A1', 'A2', 'B1'],
   },
@@ -104,7 +110,7 @@ export const LISTENING_LIBRARY: DailyLibrary = {
     id: '24h-deutsch',
     title: '24h Deutsch',
     what: 'Goethe-Institut’s YouTube series on everyday German, hosted in German.',
-    url: 'https://www.youtube.com/@24hDeutsch',
+    url: 'https://www.youtube.com/results?search_query=24h+Deutsch+Goethe',
     features: ['youtube', 'subtitles'],
     levels: ['A1', 'A2', 'B1'],
   },
@@ -112,7 +118,7 @@ export const LISTENING_LIBRARY: DailyLibrary = {
     id: 'lingoni-german',
     title: 'lingoni GERMAN',
     what: 'Level-tagged lessons and listening clips, all in German.',
-    url: 'https://www.youtube.com/@lingoniGERMAN',
+    url: 'https://www.youtube.com/results?search_query=lingoni+German',
     features: ['youtube', 'subtitles'],
     levels: ['A1', 'A2', 'B1', 'B2'],
   },
@@ -120,7 +126,7 @@ export const LISTENING_LIBRARY: DailyLibrary = {
     id: 'deutsch-mit-marija',
     title: 'Deutsch mit Marija',
     what: 'Grammar and listening explained entirely in clear German.',
-    url: 'https://www.youtube.com/@deutschmitmarija',
+    url: 'https://www.youtube.com/results?search_query=Deutsch+mit+Marija',
     features: ['youtube', 'subtitles'],
     levels: ['A2', 'B1', 'B2'],
   },
@@ -128,7 +134,7 @@ export const LISTENING_LIBRARY: DailyLibrary = {
     id: 'easy-german',
     title: 'Easy German',
     what: 'Street interviews with real people, subtitled in German and English.',
-    url: 'https://www.youtube.com/@EasyGerman',
+    url: 'https://www.youtube.com/results?search_query=Easy+German',
     features: ['youtube', 'subtitles'],
     levels: ['A2', 'B1', 'B2', 'C1', 'C2'],
   },
@@ -171,7 +177,7 @@ export const LISTENING_LIBRARY: DailyLibrary = {
     id: 'dw-doku',
     title: 'DW Doku',
     what: 'Full-length documentaries in German on science, history and society.',
-    url: 'https://www.youtube.com/@dwdoku',
+    url: 'https://www.youtube.com/results?search_query=DW+Doku',
     features: ['youtube', 'subtitles'],
     levels: ['B2', 'C1', 'C2'],
   },
@@ -205,7 +211,7 @@ export const LISTENING_LIBRARY: DailyLibrary = {
     id: 'zdfheute',
     title: 'ZDFheute Nachrichten',
     what: 'Full German news bulletins at native speed, uncut.',
-    url: 'https://www.youtube.com/@ZDFheute',
+    url: 'https://www.youtube.com/results?search_query=ZDFheute+Nachrichten',
     features: ['youtube', 'subtitles'],
     levels: ['B2', 'C1', 'C2'],
   },

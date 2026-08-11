@@ -40,6 +40,17 @@ describe('the library', () => {
     }
   });
 
+  it('never links a YouTube /@handle', () => {
+    // A handle is exact and 404s if one character is wrong — @24hDeutsch did.
+    // A search URL always resolves and puts the channel at the top.
+    for (const r of LISTENING_RESOURCES) {
+      expect(`${r.id}: ${r.url}`).not.toMatch(/youtube\.com\/@/);
+      if (r.url.includes('youtube.com')) {
+        expect(`${r.id}: ${r.url}`).toMatch(/results\?search_query=/);
+      }
+    }
+  });
+
   it('offers several sites at every level', () => {
     for (const level of LEVELS) {
       expect(listeningResourcesFor(level).length).toBeGreaterThanOrEqual(6);
