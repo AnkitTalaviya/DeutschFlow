@@ -4,8 +4,9 @@ import { Check, ExternalLink, Flame, Headphones, Shuffle } from 'lucide-react';
 
 import type { CEFRLevel } from '../../types';
 import {
-  daysWithoutRepeat, loadDailyListening, pickForDay, saveDailyListening, streak,
-} from '../../lib/plan/dailyListening';
+  daysWithoutRepeat, loadDaily, pickForDay, saveDaily, streak,
+  type DailyLibrary,
+} from '../../lib/plan/dailyActivity';
 import { today } from '../../lib/plan/examPlan';
 import { colors, fonts } from '../../lib/theme/tokens';
 
@@ -18,25 +19,33 @@ import { colors, fonts } from '../../lib/theme/tokens';
  * dated task with a streak behind it is something you actually open.
  */
 
-interface DailyListeningProps {
+interface DailyActivityCardProps {
   level: CEFRLevel;
+  library: DailyLibrary;
+  /** localStorage key — listening and reading keep separate streaks. */
+  storageKey: string;
+  heading: string;
+  accent: string;
+  icon: typeof Headphones;
 }
 
-export function DailyListening({ level }: DailyListeningProps) {
+export function DailyActivityCard({
+  level, library, storageKey, heading, accent, icon: Icon,
+}: DailyActivityCardProps) {
   const { t } = useTranslation();
-  const [state, setState] = useState(() => loadDailyListening());
+  const [state, setState] = useState(() => loadDaily(storageKey));
   const day = today();
 
   const activity = useMemo(
-    () => pickForDay(level, day, state.offset),
-    [level, day, state.offset],
+    () => pickForDay(library, level, day, state.offset),
+    [library, level, day, state.offset],
   );
-  const runway = useMemo(() => daysWithoutRepeat(level), [level]);
+  const runway = useMemo(() => daysWithoutRepeat(library, level), [library, level]);
 
   const doneToday = Boolean(state.done[day]);
   const run = streak(state, day);
 
-  const persist = (next: typeof state) => { saveDailyListening(next); setState(next); };
+  const persist = (next: typeof state) => { saveDaily(storageKey, next); setState(next); };
 
   const toggleDone = () => {
     if (!activity) return;
@@ -52,17 +61,17 @@ export function DailyListening({ level }: DailyListeningProps) {
     <div style={{
       borderRadius: 16, padding: 15,
       background: colors.surface.s1,
-      border: `1px solid ${doneToday ? `${colors.semantic.success}55` : `${colors.semantic.attention}55`}`,
+      border: `1px solid ${doneToday ? `${colors.semantic.success}55` : `${accent}55`}`,
       display: 'flex', flexDirection: 'column', gap: 12,
     }}>
       {/* ── Heading ──────────────────────────────────────────────────────── */}
       <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-        <Headphones size={13} style={{ color: colors.semantic.attention, flexShrink: 0 }} />
+        <Icon size={13} style={{ color: accent, flexShrink: 0 }} />
         <span style={{
           fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.1em',
-          textTransform: 'uppercase', color: colors.semantic.attention,
+          textTransform: 'uppercase', color: accent,
         }}>
-          {t('listening.todayHeading')}
+          {heading}
         </span>
         {run > 0 && (
           <span style={{
@@ -90,7 +99,7 @@ export function DailyListening({ level }: DailyListeningProps) {
         </span>
         <span style={{
           alignSelf: 'flex-start', marginTop: 3, padding: '3px 9px', borderRadius: 7,
-          background: `${colors.semantic.attention}1A`, color: colors.semantic.attention,
+          background: `${accent}1A`, color: accent,
           fontFamily: fonts.mono, fontSize: 9.5, fontWeight: 700,
           letterSpacing: '0.06em', textTransform: 'uppercase',
         }}>
@@ -124,7 +133,7 @@ export function DailyListening({ level }: DailyListeningProps) {
         style={{
           display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8,
           padding: 13, borderRadius: 12, textDecoration: 'none',
-          background: colors.semantic.attention, color: '#0B0B0F',
+          background: accent, color: '#0B0B0F',
           fontWeight: 700, fontSize: 14,
         }}
       >

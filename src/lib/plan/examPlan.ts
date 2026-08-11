@@ -1,5 +1,5 @@
 import { SEARCH_INDEX } from '../../data/search/index.generated';
-import { listeningResourcesFor } from '../../data/plan/listeningResources';
+import { listeningResourcesFor } from './dailyListening';
 import type { CEFRLevel } from '../../types';
 
 /**

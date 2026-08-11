@@ -1,4 +1,4 @@
-import type { CEFRLevel } from '../../types';
+import type { DailyLibrary } from '../../lib/plan/dailyActivity';
 
 /**
  * The listening library: where to practise, and how.
@@ -22,20 +22,9 @@ import type { CEFRLevel } from '../../types';
  * link at all.
  */
 
-/** What a site offers, so a technique can be matched to it. */
-export type ResourceFeature = 'subtitles' | 'transcript' | 'exercises' | 'youtube';
 
-export interface ListeningResource {
-  id: string;
-  title: string;
-  /** What the site is, in one line. */
-  what: string;
-  url: string;
-  features: ResourceFeature[];
-  levels: CEFRLevel[];
-}
-
-export const LISTENING_RESOURCES: ListeningResource[] = [
+export const LISTENING_LIBRARY: DailyLibrary = {
+  resources: [
   // ── Structured courses ────────────────────────────────────────────────────
   {
     id: 'dw-nicos-weg',
@@ -228,24 +217,13 @@ export const LISTENING_RESOURCES: ListeningResource[] = [
     features: [],
     levels: ['B1', 'B2', 'C1', 'C2'],
   },
-];
+  ],
 
-/**
- * How to listen. Varying the technique is what builds the skill — replaying the
+  /**
+   * How to listen. Varying the technique is what builds the skill — replaying the
  * same kind of clip in the same way mostly rehearses what you can already do.
- */
-export interface ListeningTechnique {
-  id: string;
-  /** Short name for the badge. */
-  label: string;
-  /** The instruction. */
-  task: string;
-  minutes: number;
-  /** Only offered on sites that have these. Empty means it works anywhere. */
-  needs: ResourceFeature[];
-}
-
-export const LISTENING_TECHNIQUES: ListeningTechnique[] = [
+   */
+  techniques: [
   {
     id: 'gist',
     label: 'Gist first',
@@ -365,14 +343,5 @@ export const LISTENING_TECHNIQUES: ListeningTechnique[] = [
     minutes: 20,
     needs: ['exercises'],
   },
-];
-
-export function listeningResourcesFor(level: CEFRLevel): ListeningResource[] {
-  return LISTENING_RESOURCES.filter((r) => r.levels.includes(level));
-}
-
-export function techniquesFor(resource: ListeningResource): ListeningTechnique[] {
-  return LISTENING_TECHNIQUES.filter(
-    (t) => t.needs.every((need) => resource.features.includes(need)),
-  );
-}
+  ],
+};

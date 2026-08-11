@@ -15,6 +15,8 @@ import { MATCHING_TASKS } from '../../data/training/matchingTasks';
 import { ERROR_TASKS } from '../../data/training/errorTasks';
 import { ORDER_TASKS } from '../../data/training/orderTasks';
 import { DICTATION_TASKS } from '../../data/training/dictationTasks';
+import { LISTENING_LIBRARY } from '../../data/plan/listeningResources';
+import { READING_LIBRARY } from '../../data/plan/readingResources';
 import { getResults, saveResult, weakestPoints } from '../../lib/training/trainingStore';
 import { TRAINING_TASK_ID_KEY, takeHandoff } from '../../lib/search/keys';
 import { colors, fonts } from '../../lib/theme/tokens';
@@ -26,7 +28,7 @@ import { ErrorTaskPage } from './ErrorTaskPage';
 import { MatchingTaskPage } from './MatchingTaskPage';
 import { OrderTaskPage } from './OrderTaskPage';
 import { ProductionTaskPage } from './ProductionTaskPage';
-import { DailyListening } from './DailyListening';
+import { DailyActivityCard } from './DailyActivityCard';
 import { ReadingTaskPage } from './ReadingTaskPage';
 
 /**
@@ -458,9 +460,28 @@ export function TrainingHub({ setView, onBack }: TrainingHubProps) {
               </span>
             ) : null}
 
-            {/* One listening activity a day, done on the other site. A list of
-                links was the same four every time and nobody opened them. */}
-            {section.id === 'hoeren' && <DailyListening level={level} />}
+            {/* One activity a day, done on the original site. Listening and
+                reading each keep their own streak. */}
+            {section.id === 'hoeren' && (
+              <DailyActivityCard
+                level={level}
+                library={LISTENING_LIBRARY}
+                storageKey="sprako:listening:daily"
+                heading={t('listening.todayHeading')}
+                accent={colors.semantic.attention}
+                icon={Headphones}
+              />
+            )}
+            {section.id === 'lesen' && (
+              <DailyActivityCard
+                level={level}
+                library={READING_LIBRARY}
+                storageKey="sprako:reading:daily"
+                heading={t('reading.todayHeading')}
+                accent={colors.semantic.ai}
+                icon={BookOpen}
+              />
+            )}
 
             {tasks.map((task) => {
               const result = results[task.id];

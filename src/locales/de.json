@@ -1300,6 +1300,9 @@
     "toQuiz": "Üben — {{count}} Fragen",
     "checksDone": "{{count}} Fragen beantwortet"
   },
+  "reading": {
+    "todayHeading": "Lesen heute"
+  },
   "listening": {
     "todayHeading": "Hören heute",
     "yourTask": "Deine Aufgabe",

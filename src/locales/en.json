@@ -1300,6 +1300,9 @@
     "toQuiz": "Practice — {{count}} questions",
     "checksDone": "{{count}} checks done"
   },
+  "reading": {
+    "todayHeading": "Reading today"
+  },
   "listening": {
     "todayHeading": "Listening today",
     "yourTask": "Your task",

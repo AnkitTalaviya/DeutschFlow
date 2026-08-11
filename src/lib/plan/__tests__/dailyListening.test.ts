@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
 
+import { LISTENING_LIBRARY } from '../../../data/plan/listeningResources';
 import {
-  LISTENING_RESOURCES, listeningResourcesFor, techniquesFor,
-} from '../../../data/plan/listeningResources';
-import {
-  activitiesFor, daysWithoutRepeat, pickForDay, streak,
-  type DailyListeningState,
+  activitiesForLevel, daysWithoutRepeat, listeningResourcesFor, pickForDay,
+  streak, techniquesFor, type DailyListeningState,
 } from '../dailyListening';
+
+const LISTENING_RESOURCES = LISTENING_LIBRARY.resources;
 import type { CEFRLevel } from '../../../types';
 
 /**
@@ -109,7 +109,7 @@ describe('three months of daily practice', () => {
   });
 
   it('uses every site and rotates the technique too', () => {
-    const all = activitiesFor('B1');
+    const all = activitiesForLevel('B1');
     expect(new Set(all.map((a) => a.resource.id)).size).toBe(listeningResourcesFor('B1').length);
     expect(new Set(all.map((a) => a.technique.id)).size).toBeGreaterThan(5);
   });
