@@ -53,6 +53,7 @@ const AIStoryGenerator = lazy(() => import('./components/AIStoryGenerator').then
 const PronunciationPractice = lazy(() => import('./components/PronunciationPractice').then((m) => ({ default: m.PronunciationPractice })));
 const DictionarySearch = lazy(() => import('./components/DictionarySearch').then((m) => ({ default: m.DictionarySearch })));
 const SearchPage = lazy(() => import('./components/search/SearchPage').then((m) => ({ default: m.SearchPage })));
+const ExamPlanPage = lazy(() => import('./components/plan/ExamPlanPage').then((m) => ({ default: m.ExamPlanPage })));
 const Profile = lazy(() => import('./components/Profile').then((m) => ({ default: m.Profile })));
 const QRScannerPage = lazy(() => import('./components/social/QRScannerPage').then((m) => ({ default: m.QRScannerPage })));
 const LearningPath = lazy(() => import('./components/LearningPath').then((m) => ({ default: m.LearningPath })));
@@ -358,6 +359,7 @@ function AuthenticatedApp() {
       case 'qr-scanner':  return <QRScannerPage onBack={() => goBack()} onOpenProfile={openSocialProfile} />;
       case 'dictionary':  return <DictionarySearch setView={setView} />;
       case 'search':      return <SearchPage setView={setView} onBack={() => goBack()} />;
+      case 'exam-plan':   return <ExamPlanPage setView={setView} onBack={() => goBack()} />;
       case 'phrasebook':  return <Phrasebook setView={setView} onBack={() => { goBack(); }} />;
       case 'starred':     return <StarredVocab setView={setView} onBack={() => goBack()} />;
       case 'story':       return <AIStoryGenerator />;

@@ -183,6 +183,7 @@ export type AppView =
   | 'quiz'
   | 'dictionary'
   | 'search'
+  | 'exam-plan'
   | 'starred'
   | 'phrasebook'
   | 'daily-tips'

@@ -116,6 +116,44 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
         </svg>
       </button>
 
+      {/* Prüfungsplan — countdown to the exam date, with today's share of the work */}
+      <button
+        onClick={() => setView('exam-plan')}
+        aria-label="Open exam study plan"
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          width: '100%',
+          padding: '12px 16px',
+          marginBottom: 10,
+          background: `linear-gradient(135deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
+          border: `1px solid ${colors.brand.coral}44`,
+          borderRadius: radius.xl,
+          cursor: 'pointer',
+          textAlign: 'left',
+          transition: `opacity ${motion.duration.micro} ${motion.easing.standard}`,
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={colors.brand.coral} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <path d="M16 2v4M8 2v4M3 10h18" />
+          </svg>
+          <div>
+            <div style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.primary }}>
+              Prüfungsplan
+            </div>
+            <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
+              Countdown zur Prüfung — dein Pensum für heute
+            </div>
+          </div>
+        </div>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={colors.text.tertiary} strokeWidth={2} strokeLinecap="round">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </button>
+
       {/* Zertifikatstraining — exam-format practice, A1–C2, all sections */}
       <button
         onClick={() => setView('training')}

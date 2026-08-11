@@ -1300,6 +1300,28 @@
     "toQuiz": "Practice — {{count}} questions",
     "checksDone": "{{count}} checks done"
   },
+  "plan": {
+    "title": "Exam plan",
+    "intro": "Tell us your exam date and level. We build a complete plan across grammar, vocabulary, reading, listening, writing and speaking — then show you only today's share of it. Miss a day and the rest is spread over the days that remain.",
+    "examDate": "Exam date",
+    "level": "Your level",
+    "create": "Build my plan",
+    "daysLeft": "days until your exam",
+    "examToday": "your exam is today — good luck",
+    "examPassed": "the exam date has passed",
+    "overall": "{{done}} of {{total}} done",
+    "pace": "{{perDay}} items a day keeps you on schedule.",
+    "behind": "{{behind}} behind — now {{perDay}} a day to finish in time.",
+    "allDone": "Every item is done. Revise whatever felt shakiest.",
+    "bySkill": "By skill",
+    "todayHeading": "Today",
+    "everythingLeft": "Everything left",
+    "showAll": "Show all {{count}}",
+    "showToday": "Show today only",
+    "doneForToday": "Today's {{count}} done. Anything more is ahead of schedule.",
+    "markDone": "Mark as done",
+    "reset": "Delete this plan"
+  },
   "search": {
     "placeholder": "Search decks, grammar, quizzes…",
     "scope": "Searches {{decks}} flashcard decks, {{grammar}} grammar topics and their quizzes, and {{training}} exam tasks. Spelling does not have to be perfect.",

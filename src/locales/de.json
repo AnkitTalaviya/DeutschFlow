@@ -1300,6 +1300,28 @@
     "toQuiz": "Üben — {{count}} Fragen",
     "checksDone": "{{count}} Fragen beantwortet"
   },
+  "plan": {
+    "title": "Prüfungsplan",
+    "intro": "Nenne dein Prüfungsdatum und dein Niveau. Wir erstellen einen vollständigen Plan für Grammatik, Wortschatz, Lesen, Hören, Schreiben und Sprechen — und zeigen dir nur den Teil für heute. Wenn du einen Tag verpasst, verteilt sich der Rest auf die verbleibenden Tage.",
+    "examDate": "Prüfungsdatum",
+    "level": "Dein Niveau",
+    "create": "Plan erstellen",
+    "daysLeft": "Tage bis zur Prüfung",
+    "examToday": "Heute ist deine Prüfung — viel Erfolg",
+    "examPassed": "Das Prüfungsdatum ist vorbei",
+    "overall": "{{done}} von {{total}} erledigt",
+    "pace": "{{perDay}} Aufgaben pro Tag — dann bist du rechtzeitig fertig.",
+    "behind": "{{behind}} im Rückstand — jetzt {{perDay}} pro Tag bis zur Prüfung.",
+    "allDone": "Alles erledigt. Wiederhole, was sich noch unsicher anfühlt.",
+    "bySkill": "Nach Fertigkeit",
+    "todayHeading": "Heute",
+    "everythingLeft": "Alles Offene",
+    "showAll": "Alle {{count}} anzeigen",
+    "showToday": "Nur heute anzeigen",
+    "doneForToday": "Die {{count}} Aufgaben für heute sind erledigt. Alles Weitere ist Vorsprung.",
+    "markDone": "Als erledigt markieren",
+    "reset": "Diesen Plan löschen"
+  },
   "search": {
     "placeholder": "Decks, Grammatik, Quiz durchsuchen …",
     "scope": "Durchsucht {{decks}} Karteikarten-Decks, {{grammar}} Grammatikthemen samt Quiz und {{training}} Prüfungsaufgaben. Die Schreibweise muss nicht stimmen.",

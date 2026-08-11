@@ -32,6 +32,7 @@ const VIEW_TO_TAB: Record<AppView, DFTab> = {
   srs:             'lernen',
   dictionary:      'lernen',
   search:          'lernen',
+  'exam-plan':     'lernen',
   phrasebook:      'lernen',
   starred:         'lernen',
 
