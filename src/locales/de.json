@@ -1300,6 +1300,16 @@
     "toQuiz": "Üben — {{count}} Fragen",
     "checksDone": "{{count}} Fragen beantwortet"
   },
+  "listening": {
+    "todayHeading": "Hören heute",
+    "yourTask": "Deine Aufgabe",
+    "open": "Öffnen und üben · {{minutes}} Min.",
+    "markDone": "Erledigt",
+    "doneToday": "Heute erledigt",
+    "another": "Etwas anderes zeigen",
+    "streak": "{{count}} Tage",
+    "note": "Du machst das auf der anderen Seite und hakst es hier ab. Morgen kommt eine neue Aufgabe."
+  },
   "plan": {
     "title": "Prüfungsplan",
     "intro": "Nenne dein Prüfungsdatum und dein Niveau. Wir erstellen einen vollständigen Plan für Grammatik, Wortschatz, Lesen, Hören, Schreiben und Sprechen — und zeigen dir nur den Teil für heute. Wenn du einen Tag verpasst, verteilt sich der Rest auf die verbleibenden Tage.",

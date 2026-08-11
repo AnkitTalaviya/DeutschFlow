@@ -1,12 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
-  ArrowLeft, Check, ExternalLink, Eye, Headphones, Pause, Play, RotateCcw,
-  Timer, Volume2, X,
+  ArrowLeft, Check, Eye, Headphones, Pause, Play, RotateCcw, Timer, X,
 } from 'lucide-react';
 
 import type { ReadingTask } from '../../types/training';
-import { listeningResourcesFor } from '../../data/plan/listeningResources';
 import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import { colors, fonts } from '../../lib/theme/tokens';
 
@@ -216,45 +214,6 @@ export function ReadingTaskPage({ task, onBack, onComplete }: ReadingTaskPagePro
               {mobileTip}
             </span>
           )}
-
-          {/* Real German voices.
-              The player above is the device's voice reading this task's text —
-              that is what lets the questions match word for word, but it is not
-              a German speaker. These links are, and they are where the ear
-              actually gets trained. Deliberately not attached to the questions:
-              their content changes, and questions written against material that
-              cannot be checked would simply be wrong. */}
-          <div style={{
-            borderRadius: 12, padding: '11px 12px', background: colors.surface.s2,
-            border: `1px solid ${colors.line.soft}`,
-            display: 'flex', flexDirection: 'column', gap: 8,
-          }}>
-            <span className="wrap-anywhere" style={{
-              color: colors.text.tertiary, fontSize: 11.5, lineHeight: 1.5,
-            }}>
-              {t('training.realVoices')}
-            </span>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-              {listeningResourcesFor(task.level).slice(0, 4).map((resource) => (
-                <a
-                  key={resource.id}
-                  href={resource.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: 'inline-flex', alignItems: 'center', gap: 6,
-                    padding: '7px 11px', borderRadius: 10, textDecoration: 'none',
-                    background: colors.surface.s1, border: `1px solid ${accent}44`,
-                    color: colors.text.primary, fontSize: 12.5, fontWeight: 600,
-                  }}
-                >
-                  <Volume2 size={12} style={{ color: accent, flexShrink: 0 }} />
-                  {resource.title}
-                  <ExternalLink size={11} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
-                </a>
-              ))}
-            </div>
-          </div>
 
           {!submitted && (
             <button

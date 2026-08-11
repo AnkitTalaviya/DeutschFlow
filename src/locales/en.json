@@ -1300,6 +1300,16 @@
     "toQuiz": "Practice — {{count}} questions",
     "checksDone": "{{count}} checks done"
   },
+  "listening": {
+    "todayHeading": "Listening today",
+    "yourTask": "Your task",
+    "open": "Open and practise · {{minutes}} min",
+    "markDone": "I did it",
+    "doneToday": "Done today",
+    "another": "Show me another",
+    "streak": "{{count}} days",
+    "note": "You do this on their site, then come back and tick it. A new activity appears tomorrow."
+  },
   "plan": {
     "title": "Exam plan",
     "intro": "Tell us your exam date and level. We build a complete plan across grammar, vocabulary, reading, listening, writing and speaking — then show you only today's share of it. Miss a day and the rest is spread over the days that remain.",
