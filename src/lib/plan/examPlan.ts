@@ -140,7 +140,9 @@ export function buildBacklog(level: CEFRLevel): PlanItem[] {
       skill: 'listening',
       title: resource.title,
       subtitle: resource.what,
-      minutes: resource.minutes,
+      // Length now belongs to the technique rather than the site, and the plan
+      // does not pick one — a typical session is the honest figure here.
+      minutes: 15,
       action: { kind: 'link', url: resource.url },
     });
   }

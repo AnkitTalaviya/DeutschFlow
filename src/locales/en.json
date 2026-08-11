@@ -1308,7 +1308,7 @@
     "doneToday": "Done today",
     "another": "Show me another",
     "streak": "{{count}} days",
-    "note": "You do this on their site, then come back and tick it. A new activity appears tomorrow."
+    "note": "You do this on their site, then come back and tick it. A different activity every day â {{days}} of them before anything repeats."
   },
   "plan": {
     "title": "Exam plan",

@@ -4,7 +4,7 @@ import { Check, ExternalLink, Flame, Headphones, Shuffle } from 'lucide-react';
 
 import type { CEFRLevel } from '../../types';
 import {
-  loadDailyListening, pickForDay, saveDailyListening, streak,
+  daysWithoutRepeat, loadDailyListening, pickForDay, saveDailyListening, streak,
 } from '../../lib/plan/dailyListening';
 import { today } from '../../lib/plan/examPlan';
 import { colors, fonts } from '../../lib/theme/tokens';
@@ -27,10 +27,11 @@ export function DailyListening({ level }: DailyListeningProps) {
   const [state, setState] = useState(() => loadDailyListening());
   const day = today();
 
-  const resource = useMemo(
+  const activity = useMemo(
     () => pickForDay(level, day, state.offset),
     [level, day, state.offset],
   );
+  const runway = useMemo(() => daysWithoutRepeat(level), [level]);
 
   const doneToday = Boolean(state.done[day]);
   const run = streak(state, day);
@@ -38,13 +39,14 @@ export function DailyListening({ level }: DailyListeningProps) {
   const persist = (next: typeof state) => { saveDailyListening(next); setState(next); };
 
   const toggleDone = () => {
-    if (!resource) return;
+    if (!activity) return;
     const done = { ...state.done };
-    if (done[day]) delete done[day]; else done[day] = resource.id;
+    if (done[day]) delete done[day]; else done[day] = activity.id;
     persist({ ...state, done });
   };
 
-  if (!resource) return null;
+  if (!activity) return null;
+  const { resource, technique } = activity;
 
   return (
     <div style={{
@@ -86,6 +88,14 @@ export function DailyListening({ level }: DailyListeningProps) {
         }}>
           {resource.what}
         </span>
+        <span style={{
+          alignSelf: 'flex-start', marginTop: 3, padding: '3px 9px', borderRadius: 7,
+          background: `${colors.semantic.attention}1A`, color: colors.semantic.attention,
+          fontFamily: fonts.mono, fontSize: 9.5, fontWeight: 700,
+          letterSpacing: '0.06em', textTransform: 'uppercase',
+        }}>
+          {technique.label}
+        </span>
       </div>
 
       {/* The instruction is the point — a link without one is just a bookmark. */}
@@ -102,7 +112,7 @@ export function DailyListening({ level }: DailyListeningProps) {
         <span className="wrap-anywhere" style={{
           color: colors.text.mid, fontSize: 13.5, lineHeight: 1.55,
         }}>
-          {resource.task}
+          {technique.task}
         </span>
       </div>
 
@@ -118,7 +128,7 @@ export function DailyListening({ level }: DailyListeningProps) {
           fontWeight: 700, fontSize: 14,
         }}
       >
-        {t('listening.open', { minutes: resource.minutes })}
+        {t('listening.open', { minutes: technique.minutes })}
         <ExternalLink size={14} />
       </a>
 
@@ -154,7 +164,7 @@ export function DailyListening({ level }: DailyListeningProps) {
       <span className="wrap-anywhere" style={{
         color: colors.text.quaternary, fontSize: 11, lineHeight: 1.45,
       }}>
-        {t('listening.note')}
+        {t('listening.note', { days: runway })}
       </span>
     </div>
   );

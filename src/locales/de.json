@@ -1308,7 +1308,7 @@
     "doneToday": "Heute erledigt",
     "another": "Etwas anderes zeigen",
     "streak": "{{count}} Tage",
-    "note": "Du machst das auf der anderen Seite und hakst es hier ab. Morgen kommt eine neue Aufgabe."
+    "note": "Du machst das auf der anderen Seite und hakst es hier ab. Jeden Tag eine andere Aufgabe â {{days}}, bevor sich etwas wiederholt."
   },
   "plan": {
     "title": "Prüfungsplan",

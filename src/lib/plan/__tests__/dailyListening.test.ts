@@ -1,36 +1,117 @@
 import { describe, expect, it } from 'vitest';
 
-import { listeningResourcesFor } from '../../../data/plan/listeningResources';
-import { pickForDay, streak, type DailyListeningState } from '../dailyListening';
+import {
+  LISTENING_RESOURCES, listeningResourcesFor, techniquesFor,
+} from '../../../data/plan/listeningResources';
+import {
+  activitiesFor, daysWithoutRepeat, pickForDay, streak,
+  type DailyListeningState,
+} from '../dailyListening';
+import type { CEFRLevel } from '../../../types';
 
 /**
- * The two promises this makes are that the activity changes every day and that
- * it does NOT change within a day. Both are easy to break and neither is
- * visible in a screenshot, so they are pinned here.
+ * The promise this feature makes is that a learner preparing for three months
+ * gets something different every day. That is not visible in a screenshot and is
+ * easy to regress by trimming the library, so it is asserted directly.
  */
+
+const LEVELS: CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const THREE_MONTHS = 92;
 
 const state = (days: string[]): DailyListeningState => ({
   done: Object.fromEntries(days.map((d) => [d, 'x'])),
   offset: 0,
 });
 
-describe('resource pool', () => {
-  it('gives every level something to do', () => {
-    for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const) {
-      expect(listeningResourcesFor(level).length).toBeGreaterThan(2);
-    }
-  });
+const isoAfter = (startISO: string, days: number) => {
+  const d = new Date(`${startISO}T00:00:00`);
+  d.setDate(d.getDate() + days);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+};
 
-  it('gives every resource a concrete task, not just a link', () => {
-    for (const r of listeningResourcesFor('B1')) {
-      expect(r.task.trim().length).toBeGreaterThan(20);
-      expect(r.url).toMatch(/^https:\/\//);
-    }
-  });
-
-  it('has unique ids', () => {
-    const ids = listeningResourcesFor('B1').map((r) => r.id);
+describe('the library', () => {
+  it('has real, stable https links and no duplicate ids', () => {
+    const ids = LISTENING_RESOURCES.map((r) => r.id);
     expect(new Set(ids).size).toBe(ids.length);
+    for (const r of LISTENING_RESOURCES) {
+      expect(r.url).toMatch(/^https:\/\//);
+      expect(r.what.trim().length).toBeGreaterThan(15);
+      expect(r.levels.length).toBeGreaterThan(0);
+    }
+  });
+
+  it('offers several sites at every level', () => {
+    for (const level of LEVELS) {
+      expect(listeningResourcesFor(level).length).toBeGreaterThanOrEqual(6);
+    }
+  });
+
+  it('only offers a technique on a site that supports it', () => {
+    for (const r of LISTENING_RESOURCES) {
+      for (const t of techniquesFor(r)) {
+        for (const need of t.needs) expect(r.features).toContain(need);
+      }
+    }
+    // A site with no transcript must never be asked for dictation.
+    const noTranscript = LISTENING_RESOURCES.find((r) => !r.features.includes('transcript'))!;
+    expect(techniquesFor(noTranscript).map((t) => t.id)).not.toContain('dictation');
+  });
+
+  it('gives every technique a usable instruction', () => {
+    for (const r of listeningResourcesFor('B1')) {
+      for (const t of techniquesFor(r)) {
+        expect(t.task.trim().length).toBeGreaterThan(40);
+        expect(t.label.trim().length).toBeGreaterThan(0);
+      }
+    }
+  });
+});
+
+describe('three months of daily practice', () => {
+  it('never repeats an activity within 92 days, at any level', () => {
+    for (const level of LEVELS) {
+      const seen = new Set<string>();
+      for (let i = 0; i < THREE_MONTHS; i += 1) {
+        const activity = pickForDay(level, isoAfter('2026-02-01', i))!;
+        expect(activity).toBeTruthy();
+        seen.add(activity.id);
+      }
+      expect(`${level}: ${seen.size} distinct`).toBe(`${level}: ${THREE_MONTHS} distinct`);
+    }
+  });
+
+  it('reports a runway of at least three months for every level', () => {
+    for (const level of LEVELS) {
+      expect(`${level}:${daysWithoutRepeat(level) >= THREE_MONTHS}`).toBe(`${level}:true`);
+    }
+  });
+
+  it('does not put the same site on two days in a row', () => {
+    for (const level of LEVELS) {
+      for (let i = 0; i < 40; i += 1) {
+        const a = pickForDay(level, isoAfter('2026-02-01', i))!;
+        const b = pickForDay(level, isoAfter('2026-02-01', i + 1))!;
+        expect(a.resource.id).not.toBe(b.resource.id);
+      }
+    }
+  });
+
+  it('varies the technique too, not just the site', () => {
+    // Built technique-major this used to give a week of shadowing in a row.
+    for (const level of LEVELS) {
+      for (let start = 0; start < 20; start += 7) {
+        const window = Array.from({ length: 14 }, (_, i) =>
+          pickForDay(level, isoAfter('2026-02-01', start + i))!.technique.id);
+        expect(`${level}@${start}: ${new Set(window).size}`)
+          .toBe(`${level}@${start}: ${Math.max(6, new Set(window).size)}`);
+      }
+    }
+  });
+
+  it('uses every site and rotates the technique too', () => {
+    const all = activitiesFor('B1');
+    expect(new Set(all.map((a) => a.resource.id)).size).toBe(listeningResourcesFor('B1').length);
+    expect(new Set(all.map((a) => a.technique.id)).size).toBeGreaterThan(5);
   });
 });
 
@@ -43,31 +124,13 @@ describe('pickForDay', () => {
     expect(pickForDay('A1', '2026-02-10')?.id).not.toBe(pickForDay('A1', '2026-02-11')?.id);
   });
 
-  it('cycles through the whole pool before repeating', () => {
-    const pool = listeningResourcesFor('B1');
-    const seen = new Set<string>();
-    const start = new Date('2026-02-01T00:00:00');
-    for (let i = 0; i < pool.length; i += 1) {
-      const d = new Date(start);
-      d.setDate(d.getDate() + i);
-      const iso = d.toISOString().slice(0, 10);
-      seen.add(pickForDay('B1', iso)!.id);
-    }
-    expect(seen.size).toBe(pool.length);
-  });
-
   it('offset moves to a different activity on the same day', () => {
-    const a = pickForDay('B1', '2026-02-10', 0)?.id;
-    const b = pickForDay('B1', '2026-02-10', 1)?.id;
-    expect(a).not.toBe(b);
+    expect(pickForDay('B1', '2026-02-10', 0)?.id).not.toBe(pickForDay('B1', '2026-02-10', 1)?.id);
   });
 
-  it('only ever returns something valid for the level', () => {
-    for (let i = 0; i < 20; i += 1) {
-      const d = new Date('2026-02-01T00:00:00');
-      d.setDate(d.getDate() + i);
-      const picked = pickForDay('A1', d.toISOString().slice(0, 10))!;
-      expect(picked.levels).toContain('A1');
+  it('only ever returns a site valid for the level', () => {
+    for (let i = 0; i < 30; i += 1) {
+      expect(pickForDay('A1', isoAfter('2026-02-01', i))!.resource.levels).toContain('A1');
     }
   });
 });
@@ -82,7 +145,6 @@ describe('streak', () => {
   });
 
   it('survives today still being open', () => {
-    // Yesterday and the day before are done; today is not yet. The run stands.
     expect(streak(state(['2026-02-08', '2026-02-09']), '2026-02-10')).toBe(2);
   });
 
