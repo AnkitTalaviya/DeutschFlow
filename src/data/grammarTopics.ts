@@ -4198,6 +4198,80 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
         { id: 'a1-prat-q9', type: 'sentence_order', prompt: 'Put the sentence in the correct order.', tokens: ['zu Hause', 'Ich', 'gestern', 'war'], correctAnswer: ['Ich', 'war', 'gestern', 'zu Hause'], explanation: 'The verb war stays in second position.' },
         { id: 'a1-prat-q10', type: 'sentence_order', prompt: 'Put the question in the correct order.', tokens: ['du', 'Wo', 'warst'], correctAnswer: ['Wo', 'warst', 'du'], explanation: 'Question word first, verb second, subject third.' },
       ],
+      lesson: {
+        overview:
+          'German normally builds the past with the Perfekt, but two verbs refuse to play along. sein and haben are used in their simple past forms — war and hatte — in ordinary speech. Because those two verbs turn up in almost every conversation about yesterday, these forms do more work than any other past tense at A1.',
+        coreRule:
+          'sein: ich war · du warst · er war · wir waren · ihr wart · sie waren. haben: ich hatte · du hattest · er hatte · wir hatten · ihr hattet · sie hatten.',
+        detail: [
+          'The ich and er/sie/es forms are identical and take no ending: ich war, er war; ich hatte, er hatte. This mirrors the modal verbs.',
+          '"Ich bin gewesen" and "ich habe gehabt" are grammatically possible but sound wrong in speech. Germans say ich war and ich hatte.',
+          'Every other verb does the opposite: in speech it takes the Perfekt (ich habe gearbeitet), and the simple past belongs to writing and narration.',
+          'That makes sein and haben the exception worth learning early — you can talk about the past long before you have mastered participles.',
+          'The endings otherwise follow the familiar pattern: -st for du, -t for ihr, -en for wir/sie/Sie.',
+          'haben inserts a -t- before the endings: hatte, hattest, hatte. Do not confuse hatte (had) with hätte (would have), which is the subjunctive and comes much later.',
+          'war is also the past of the auxiliary in Perfekt-of-movement sentences at higher levels, so the form keeps paying off.',
+        ],
+        patterns: [
+          'Statement: Ich war gestern zu Hause. · Wir hatten keine Zeit.',
+          'Question: Wo warst du? · Hattest du gestern Unterricht?',
+          'Negation: Ich war nicht da. · Ich hatte kein Geld.',
+          'Describing: Das Wetter war schön. · Es war sehr laut.',
+          'Formal: Waren Sie schon einmal in Berlin?',
+        ],
+        tips: [
+          'Learn war and hatte as a pair — same job, same endingless ich/er form.',
+          'When you catch yourself building "ich bin gewesen", replace it with ich war. It is shorter and it is what people say.',
+          'Do not confuse war (was) with wahr (true); they sound identical.',
+        ],
+        comparisons: [
+          { concept: 'war vs. bin gewesen', explanation: 'Both exist; only war is normal in speech. bin gewesen is rare and sounds heavy.' },
+          { concept: 'sein/haben vs. every other verb', explanation: 'These two use the simple past in speech; everything else uses the Perfekt. Ich war müde, but Ich habe gearbeitet.' },
+          { concept: 'hatte vs. hätte', explanation: 'hatte = had (real past). hätte = would have (subjunctive). One umlaut changes the meaning completely.' },
+        ],
+        summary: [
+          'war · warst · war · waren · wart · waren.',
+          'hatte · hattest · hatte · hatten · hattet · hatten.',
+          'ich and er take no ending.',
+          'Use these instead of the Perfekt for sein and haben.',
+        ],
+        mistakes: [
+          { wrong: 'Ich bin gestern krank gewesen.', why: 'Grammatical, but sein uses its simple past in speech.', right: 'Ich war gestern krank.' },
+          { wrong: 'Ich ware zu Hause.', why: 'The ich form takes no ending.', right: 'Ich war zu Hause.' },
+          { wrong: 'Ihr waren nicht da.', why: 'ihr takes -t: wart.', right: 'Ihr wart nicht da.' },
+          { wrong: 'Ich habe gestern Zeit gehabt.', why: 'haben uses hatte in speech.', right: 'Ich hatte gestern Zeit.' },
+        ],
+        checks: [
+          { question: 'What is the past of "ich bin"?', answer: 'ich war', explanation: 'No ending on the ich form.' },
+          { question: 'Which two verbs avoid the Perfekt in speech?', answer: 'sein and haben', explanation: 'Everything else uses it.' },
+          { question: 'What is the ihr form of sein in the past?', answer: 'wart', explanation: 'ihr takes -t.' },
+          { question: 'What is the difference between hatte and hätte?', answer: 'had vs would have.', explanation: 'The umlaut marks the subjunctive.' },
+        ],
+        recap: [
+          { front: 'ich / er war', back: 'was — no ending' },
+          { front: 'du warst', back: 'you were' },
+          { front: 'ihr wart', back: 'you all were' },
+          { front: 'wir / sie waren', back: 'we / they were' },
+          { front: 'ich / er hatte', back: 'had — no ending' },
+          { front: 'du hattest · ihr hattet', back: 'you had / you all had' },
+          { front: 'Rule', back: 'sein & haben use the SIMPLE past in speech' },
+        ],
+        choices: [
+          { question: 'Ich ___ gestern krank.', options: ['war', 'bin', 'ware'], correctIndex: 0, explanation: 'The past of sein.' },
+          { question: 'Wir ___ keine Zeit.', options: ['hatten', 'hattet', 'hatte'], correctIndex: 0, explanation: 'wir takes -en.' },
+          { question: 'Which sounds natural in speech?', options: ['Ich war gestern müde.', 'Ich bin gestern müde gewesen.', 'Ich habe gestern müde gehabt.'], correctIndex: 0, explanation: 'Simple past for sein.' },
+        ],
+        blanks: [
+          { sentence: 'Er ___ gestern Geburtstag. (haben)', answer: 'hatte', explanation: 'No ending on er.' },
+          { sentence: '___ Sie schon einmal in Berlin? (sein)', answer: 'Waren', explanation: 'Formal Sie takes -en.' },
+          { sentence: 'Meine Eltern ___ sehr froh. (sein)', answer: 'waren', explanation: 'Plural takes -en.' },
+        ],
+        builds: [
+          { prompt: 'Build: I / was / at home / yesterday', correctAnswer: 'Ich war gestern zu Hause.', explanation: 'Verb second.' },
+          { prompt: 'Build: where / were / you (du)', correctAnswer: 'Wo warst du?', explanation: 'Question word, verb, subject.' },
+          { prompt: 'Build: we / had / no time', correctAnswer: 'Wir hatten keine Zeit.', explanation: 'kein before the noun.' },
+        ],
+      },
     }),
     createTopic({
       id: 'a1-pronouns-accusative-dative',
@@ -4233,6 +4307,80 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
         { id: 'a1-objpron-q9', type: 'sentence_order', prompt: 'Put the sentence in the correct order.', tokens: ['dich', 'Ich', 'an', 'morgen', 'rufe'], correctAnswer: ['Ich', 'rufe', 'dich', 'morgen', 'an'], explanation: 'The pronoun comes early, and the prefix an goes to the end.' },
         { id: 'a1-objpron-q10', type: 'sentence_order', prompt: 'Put the question in the correct order.', tokens: ['mir', 'du', 'Kannst', 'helfen'], correctAnswer: ['Kannst', 'du', 'mir', 'helfen'], explanation: 'Modal verb first in a yes/no question, infinitive last.' },
       ],
+      lesson: {
+        overview:
+          'Pronouns change shape depending on their job. You already know them as subjects — ich, du, er. As objects they take different forms, and which set you need is decided by the verb, not by the meaning. Learning the verb together with its case is what makes this automatic.',
+        coreRule:
+          'Accusative: mich · dich · ihn · sie · es · uns · euch · sie/Sie. Dative: mir · dir · ihm · ihr · ihm · uns · euch · ihnen/Ihnen.',
+        detail: [
+          'The verb decides the case. anrufen, sehen, fragen, besuchen, kennen take the accusative; helfen, danken, gehören, gefallen, antworten take the dative.',
+          'The pair that causes the most trouble is er → ihn (accusative) but ihm (dative). Ich sehe ihn vs Ich gebe ihm das Buch.',
+          'uns and euch are the same in both cases, which removes two decisions entirely.',
+          'sie and es do not change in the accusative either — only the masculine is visibly different.',
+          'When a verb has two objects, the person is dative and the thing accusative: Ich gebe dir das Buch.',
+          'Fixed phrases follow the same rules and are worth learning whole: Wie geht es dir? Das gefällt mir. Das gehört mir.',
+          'The formal Ihnen is capitalised, like Sie itself: Ich danke Ihnen.',
+        ],
+        patterns: [
+          'Accusative: Ich rufe dich an. · Ich kenne ihn. · Wir besuchen euch.',
+          'Dative: Kannst du mir helfen? · Das gehört ihr. · Ich danke Ihnen.',
+          'Two objects: Ich gebe dir das Buch.',
+          'Fixed: Wie geht es dir? · Das gefällt mir.',
+          'Contrast: Ruf mich an, aber hilf mir auch.',
+        ],
+        tips: [
+          'Never learn a verb without its case. anrufen + Akkusativ, helfen + Dativ — stored together, recalled together.',
+          'Drill the pair "Kannst du mich anrufen?" / "Kannst du mir helfen?" side by side. Same sentence shape, different case.',
+          'If a sentence has both a person and a thing, put the person in the dative.',
+        ],
+        comparisons: [
+          { concept: 'mich vs. mir', explanation: 'mich is the direct object (Ruf mich an); mir is the indirect one, and the case a handful of common verbs demand (Hilf mir).' },
+          { concept: 'ihn vs. ihm', explanation: 'Both mean him. ihn is accusative (Ich sehe ihn), ihm is dative (Ich helfe ihm).' },
+          { concept: 'anrufen vs. helfen', explanation: 'Two everyday verbs with opposite cases. Getting them the wrong way round is the most common pronoun error at A1.' },
+        ],
+        summary: [
+          'Accusative: mich, dich, ihn, sie, es, uns, euch, sie.',
+          'Dative: mir, dir, ihm, ihr, ihm, uns, euch, ihnen.',
+          'The verb decides, not the meaning.',
+          'Person dative, thing accusative when both appear.',
+        ],
+        mistakes: [
+          { wrong: 'Kannst du mir anrufen?', why: 'anrufen takes the accusative.', right: 'Kannst du mich anrufen?' },
+          { wrong: 'Kannst du mich helfen?', why: 'helfen takes the dative.', right: 'Kannst du mir helfen?' },
+          { wrong: 'Ich gebe ihn das Buch.', why: 'The person receiving stands in the dative.', right: 'Ich gebe ihm das Buch.' },
+          { wrong: 'Wie geht es dich?', why: 'The fixed phrase always takes the dative.', right: 'Wie geht es dir?' },
+        ],
+        checks: [
+          { question: 'Which case does helfen take?', answer: 'Dative.', explanation: 'Ich helfe dir.' },
+          { question: 'What is the accusative of er?', answer: 'ihn', explanation: 'The dative is ihm.' },
+          { question: 'Which two pronouns are identical in both cases?', answer: 'uns and euch', explanation: 'Two fewer decisions to make.' },
+          { question: 'In "Ich gebe dir das Buch", which is dative?', answer: 'dir — the person.', explanation: 'The thing stays accusative.' },
+        ],
+        recap: [
+          { front: 'ich → ?', back: 'mich (akk) / mir (dat)' },
+          { front: 'du → ?', back: 'dich (akk) / dir (dat)' },
+          { front: 'er → ?', back: 'ihn (akk) / ihm (dat)' },
+          { front: 'sie (she) → ?', back: 'sie (akk) / ihr (dat)' },
+          { front: 'wir / ihr → ?', back: 'uns / euch — same in both' },
+          { front: 'anrufen', back: '+ Akkusativ — Ruf mich an' },
+          { front: 'helfen', back: '+ Dativ — Hilf mir' },
+        ],
+        choices: [
+          { question: 'Kannst du ___ bitte anrufen?', options: ['mich', 'mir', 'ich'], correctIndex: 0, explanation: 'anrufen + accusative.' },
+          { question: 'Kannst du ___ bitte helfen?', options: ['mir', 'mich', 'ich'], correctIndex: 0, explanation: 'helfen + dative.' },
+          { question: 'Ich gebe ___ das Buch.', options: ['ihm', 'ihn', 'er'], correctIndex: 0, explanation: 'The receiver is dative.' },
+        ],
+        blanks: [
+          { sentence: 'Ich besuche ___ (du) am Wochenende.', answer: 'dich', explanation: 'besuchen + accusative.' },
+          { sentence: 'Wie geht es ___ (du)?', answer: 'dir', explanation: 'Fixed dative phrase.' },
+          { sentence: 'Der Film hat ___ (wir) gefallen.', answer: 'uns', explanation: 'gefallen + dative; uns is the same either way.' },
+        ],
+        builds: [
+          { prompt: 'Build: I / will call / you (du) / tomorrow', correctAnswer: 'Ich rufe dich morgen an.', explanation: 'Accusative pronoun, prefix last.' },
+          { prompt: 'Build: can / you (du) / help / me', correctAnswer: 'Kannst du mir helfen?', explanation: 'helfen takes the dative.' },
+          { prompt: 'Build: the book / belongs / to her', correctAnswer: 'Das Buch gehört ihr.', explanation: 'gehören takes the dative.' },
+        ],
+      },
     }),
     createTopic({
       id: 'a1-dative-verbs',
