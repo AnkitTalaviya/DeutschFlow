@@ -1,7 +1,8 @@
 import { useCallback, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
-  ArrowLeft, BookOpen, Check, Headphones, Mic, PenLine, Puzzle, TrendingDown,
+  ArrowLeft, BookOpen, Check, ExternalLink, Headphones, Mic, PenLine, Puzzle,
+  TrendingDown, Volume2,
 } from 'lucide-react';
 
 import type { CEFRLevel } from '../../types';
@@ -15,6 +16,7 @@ import { MATCHING_TASKS } from '../../data/training/matchingTasks';
 import { ERROR_TASKS } from '../../data/training/errorTasks';
 import { ORDER_TASKS } from '../../data/training/orderTasks';
 import { DICTATION_TASKS } from '../../data/training/dictationTasks';
+import { listeningResourcesFor } from '../../data/plan/listeningResources';
 import { getResults, saveResult, weakestPoints } from '../../lib/training/trainingStore';
 import { TRAINING_TASK_ID_KEY, takeHandoff } from '../../lib/search/keys';
 import { colors, fonts } from '../../lib/theme/tokens';
@@ -455,7 +457,63 @@ export function TrainingHub({ setView, onBack }: TrainingHubProps) {
               <span style={{ color: colors.text.quaternary, fontSize: 12.5, padding: '4px 2px' }}>
                 {t('training.noneAtLevel', { level })}
               </span>
-            ) : tasks.map((task) => {
+            ) : null}
+
+            {/* Real German voices for the listening section. The tasks above are
+                read by the device so their questions can match word for word;
+                these are actual speakers, which is what trains the ear. */}
+            {section.id === 'hoeren' && (
+              <div style={{
+                borderRadius: 12, padding: '11px 12px', marginTop: 2,
+                background: colors.surface.s2, border: `1px solid ${colors.line.soft}`,
+                display: 'flex', flexDirection: 'column', gap: 8,
+              }}>
+                <span className="wrap-anywhere" style={{
+                  color: colors.text.tertiary, fontSize: 11.5, lineHeight: 1.5,
+                }}>
+                  {t('training.realVoices')}
+                </span>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+                  {listeningResourcesFor(level).map((resource) => (
+                    <a
+                      key={resource.id}
+                      href={resource.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        display: 'flex', alignItems: 'center', gap: 9, textDecoration: 'none',
+                        padding: '10px 12px', borderRadius: 10,
+                        background: colors.surface.s1,
+                        border: `1px solid ${colors.semantic.attention}33`,
+                      }}
+                    >
+                      <Volume2 size={13} style={{ color: colors.semantic.attention, flexShrink: 0 }} />
+                      <span style={{ flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column', gap: 2 }}>
+                        <span className="wrap-anywhere" style={{
+                          color: colors.text.primary, fontSize: 13.5, fontWeight: 600,
+                        }}>
+                          {resource.title}
+                        </span>
+                        <span className="wrap-anywhere" style={{
+                          color: colors.text.tertiary, fontSize: 11.5, lineHeight: 1.45,
+                        }}>
+                          {resource.what}
+                        </span>
+                      </span>
+                      <span style={{
+                        flexShrink: 0, fontFamily: fonts.mono, fontSize: 10,
+                        color: colors.text.quaternary,
+                      }}>
+                        {resource.minutes} min
+                      </span>
+                      <ExternalLink size={12} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {tasks.map((task) => {
               const result = results[task.id];
               return (
                 <button
