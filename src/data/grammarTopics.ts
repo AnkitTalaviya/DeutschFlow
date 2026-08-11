@@ -4416,6 +4416,80 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
         { id: 'a1-datv-q9', type: 'sentence_order', prompt: 'Put the sentence in the correct order.', tokens: ['mir', 'Das Buch', 'gut', 'gefällt'], correctAnswer: ['Das Buch', 'gefällt', 'mir', 'gut'], explanation: 'The book is the subject and comes first; mir is the dative object.' },
         { id: 'a1-datv-q10', type: 'sentence_order', prompt: 'Put the sentence in the correct order.', tokens: ['meinem', 'Das Auto', 'gehört', 'Vater'], correctAnswer: ['Das Auto', 'gehört', 'meinem', 'Vater'], explanation: 'gehören takes the dative: meinem Vater.' },
       ],
+      lesson: {
+        overview:
+          'Most German verbs take an accusative object, so the dative ones have to be learned as a list. It is a short list, and two of its members work backwards compared to English — which is the real difficulty, not the endings.',
+        coreRule:
+          'helfen, danken, gehören, gefallen, schmecken, passen, antworten take a dative object. Dative articles: dem (m) · der (f) · dem (n) · den + -n (plural).',
+        detail: [
+          'The everyday A1 group is small enough to memorise: helfen, danken, gehören, gefallen, schmecken, passen, antworten.',
+          'gefallen and schmecken reverse the English subject. "Der Film gefällt mir" is literally "the film pleases me" — the film is the subject and I am in the dative, even though English says "I like the film".',
+          'Getting the subject the right way round is what makes these hard. Ich gefalle den Film is not a case error, it is the whole sentence built backwards.',
+          'gehören says who owns something: Das Buch gehört meinem Bruder. The owner is dative.',
+          'The dative changes the article: der → dem, die → der, das → dem, and the plural takes den with an -n added to the noun (den Kindern).',
+          'Possessives follow the same pattern: meinem Vater, meiner Schwester, meinen Eltern.',
+          'Pronouns take their dative forms too: mir, dir, ihm, ihr, uns, euch, ihnen. Kannst du mir helfen?',
+        ],
+        patterns: [
+          'helfen: Ich helfe dir. · Ich helfe dem Mann.',
+          'gefallen: Der Film gefällt mir. · Die Stadt gefällt uns.',
+          'schmecken: Die Suppe schmeckt mir nicht.',
+          'gehören: Das Auto gehört meinem Vater.',
+          'danken: Ich danke Ihnen für Ihre Hilfe.',
+        ],
+        tips: [
+          'Learn the list as a set phrase — helfen, danken, gehören, gefallen, schmecken, passen, antworten — rather than meeting them one at a time.',
+          'For gefallen and schmecken, ask "what pleases whom?" The thing is the subject; the person goes in the dative.',
+          'If you can say "Ich helfe dir" without thinking, the rest of the list will follow the same shape.',
+        ],
+        comparisons: [
+          { concept: 'helfen vs. besuchen', explanation: 'helfen takes the dative (Ich helfe dir), besuchen the accusative (Ich besuche dich). Both are everyday verbs, so the pair is worth drilling together.' },
+          { concept: 'gefallen vs. mögen', explanation: 'Same idea, opposite structure. Der Film gefällt mir (film = subject) vs Ich mag den Film (I = subject).' },
+          { concept: 'Dative vs. accusative articles', explanation: 'Accusative changes only the masculine (den); the dative changes all of them: dem, der, dem, den.' },
+        ],
+        summary: [
+          'The list: helfen, danken, gehören, gefallen, schmecken, passen, antworten.',
+          'gefallen and schmecken put the THING as subject.',
+          'Dative articles: dem · der · dem · den (+ -n on plural nouns).',
+          'Pronouns: mir, dir, ihm, ihr, uns, euch, ihnen.',
+        ],
+        mistakes: [
+          { wrong: 'Ich helfe dich.', why: 'helfen takes the dative.', right: 'Ich helfe dir.' },
+          { wrong: 'Ich gefalle den Film.', why: 'The film is the subject with gefallen.', right: 'Der Film gefällt mir.' },
+          { wrong: 'Das Buch gehört meinen Bruder.', why: 'gehören takes the dative: meinem.', right: 'Das Buch gehört meinem Bruder.' },
+          { wrong: 'Ich danke dich.', why: 'danken is on the dative list.', right: 'Ich danke dir.' },
+        ],
+        checks: [
+          { question: 'Name four dative verbs.', answer: 'helfen, danken, gehören, gefallen', explanation: 'Also schmecken, passen, antworten.' },
+          { question: 'What is the subject in "Der Film gefällt mir"?', answer: 'Der Film.', explanation: 'The person is dative.' },
+          { question: 'What is the dative of die Frau?', answer: 'der Frau', explanation: 'Feminine die becomes der.' },
+          { question: 'How do you say "Can you help me?"', answer: 'Kannst du mir helfen?', explanation: 'helfen + dative pronoun.' },
+        ],
+        recap: [
+          { front: 'helfen / danken / gehören', back: '+ Dativ' },
+          { front: 'gefallen / schmecken', back: '+ Dativ — and the THING is the subject' },
+          { front: 'der → ?', back: 'dem' },
+          { front: 'die → ?', back: 'der' },
+          { front: 'das → ?', back: 'dem' },
+          { front: 'plural → ?', back: 'den + -n on the noun' },
+          { front: 'Der Film gefällt mir', back: 'I like the film' },
+        ],
+        choices: [
+          { question: 'Ich helfe ___ Mann.', options: ['dem', 'den', 'der'], correctIndex: 0, explanation: 'Masculine dative.' },
+          { question: 'How do you say "I like the film"?', options: ['Der Film gefällt mir.', 'Ich gefalle den Film.', 'Ich mag den Film gefallen.'], correctIndex: 0, explanation: 'The thing is the subject.' },
+          { question: 'Das Fahrrad gehört ___ Schwester.', options: ['meiner', 'meine', 'meinen'], correctIndex: 0, explanation: 'Feminine dative.' },
+        ],
+        blanks: [
+          { sentence: 'Kannst du ___ (ich) helfen?', answer: 'mir', explanation: 'helfen + dative.' },
+          { sentence: 'Diese Jacke passt ___ (du) sehr gut.', answer: 'dir', explanation: 'passen + dative.' },
+          { sentence: 'Ich danke ___ (Sie) herzlich.', answer: 'Ihnen', explanation: 'Formal dative, capitalised.' },
+        ],
+        builds: [
+          { prompt: 'Build: can / you (du) / help / me', correctAnswer: 'Kannst du mir helfen?', explanation: 'Dative pronoun.' },
+          { prompt: 'Build: the film / pleases / me', correctAnswer: 'Der Film gefällt mir.', explanation: 'Thing as subject.' },
+          { prompt: 'Build: the car / belongs / to my father', correctAnswer: 'Das Auto gehört meinem Vater.', explanation: 'gehören + dative.' },
+        ],
+      },
     }),
     createTopic({
       id: 'a1-dieser-demonstratives',
@@ -4451,6 +4525,80 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
         { id: 'a1-dies-q9', type: 'sentence_order', prompt: 'Put the sentence in the correct order.', tokens: ['Tasche', 'nehme', 'Ich', 'diese'], correctAnswer: ['Ich', 'nehme', 'diese', 'Tasche'], explanation: 'Verb in second position, then the object.' },
         { id: 'a1-dies-q10', type: 'sentence_order', prompt: 'Put the question in the correct order.', tokens: ['du', 'nimmst', 'Welchen', 'Zug'], correctAnswer: ['Welchen', 'Zug', 'nimmst', 'du'], explanation: 'The question phrase Welchen Zug counts as one unit in first position.' },
       ],
+      lesson: {
+        overview:
+          'dieser points at a specific item — this one here, not that one. Its great virtue is that it needs almost no new learning: it copies the endings of der/die/das exactly. Its question partner welcher works the same way, so the two come as a pair.',
+        coreRule:
+          'dieser copies der: dieser (m) · diese (f) · dieses (n) · diese (pl), and diesen in the masculine accusative. welcher follows the identical pattern.',
+        detail: [
+          'Wherever you would say der, say dieser; die → diese; das → dieses; plural die → diese.',
+          'The accusative changes only the masculine, exactly as with the article: Ich nehme diesen Pullover.',
+          'welcher asks which one out of a known set and takes the same endings: Welcher Bus? Welches Buch? Welchen Zug nimmst du?',
+          'A welcher phrase counts as one element in position 1, so the verb still comes straight after: Welchen Zug nimmst du?',
+          'In the dative both follow the article too: in diesem Haus, in welcher Straße.',
+          'was für ein is different — it asks what KIND of thing, not which one: Was für ein Auto hast du? The ein inside still declines normally.',
+          'In casual speech Germans often just stress der/die/das instead of using dieser, but in a shop or when choosing between options dieser is the clear and polite form.',
+        ],
+        patterns: [
+          'Nominative: Dieser Pullover ist zu klein. · Diese Tasche ist schön.',
+          'Accusative: Ich nehme diesen Pullover / diese Tasche / dieses Buch.',
+          'Plural: Diese Schuhe sind bequem.',
+          'Question: Welcher Bus fährt zum Bahnhof? · Welches Buch möchtest du?',
+          'Dative: In diesem Haus wohne ich.',
+        ],
+        tips: [
+          'If you know der/die/das in a case, you already know dieser and welcher in it. Swap the word, keep the ending.',
+          'In a shop, the two sentences you need are Ich nehme diesen … and Welche … haben Sie?',
+          'Keep welcher and was für ein apart: which one from a set, versus what kind of thing.',
+        ],
+        comparisons: [
+          { concept: 'dieser vs. der', explanation: 'Same endings, sharper meaning. der Pullover is the jumper; dieser Pullover is this particular one.' },
+          { concept: 'welcher vs. was für ein', explanation: 'Welches Hemd? picks one from those present. Was für ein Hemd? asks what type you are after.' },
+          { concept: 'dieser vs. das (pointing)', explanation: 'Das ist mein Buch uses the neutral pointing word das for any gender. dieser must agree with its noun.' },
+        ],
+        summary: [
+          'dieser copies der/die/das exactly.',
+          'Only the masculine accusative changes: diesen.',
+          'welcher follows the same pattern and asks which one.',
+          'was für ein asks what kind, not which one.',
+        ],
+        mistakes: [
+          { wrong: 'Ich nehme dieser Pullover.', why: 'The accusative masculine is diesen.', right: 'Ich nehme diesen Pullover.' },
+          { wrong: 'Dieses Frau ist meine Lehrerin.', why: 'die Frau is feminine: diese.', right: 'Diese Frau ist meine Lehrerin.' },
+          { wrong: 'Welche Buch möchtest du?', why: 'das Buch is neuter: welches.', right: 'Welches Buch möchtest du?' },
+          { wrong: 'Welchen Zug du nimmst?', why: 'The question phrase is position 1, so the verb follows it.', right: 'Welchen Zug nimmst du?' },
+        ],
+        checks: [
+          { question: 'Which article does dieser copy?', answer: 'der/die/das.', explanation: 'Same endings throughout.' },
+          { question: 'What is the masculine accusative?', answer: 'diesen', explanation: 'Ich nehme diesen Pullover.' },
+          { question: 'What does welcher ask?', answer: 'Which one, from a known set.', explanation: 'Welches Buch?' },
+          { question: 'How do you ask what KIND of car someone has?', answer: 'Was für ein Auto hast du?', explanation: 'Not welches.' },
+        ],
+        recap: [
+          { front: 'der →', back: 'dieser' },
+          { front: 'die →', back: 'diese' },
+          { front: 'das →', back: 'dieses' },
+          { front: 'plural die →', back: 'diese' },
+          { front: 'Accusative masculine', back: 'diesen — Ich nehme diesen Pullover' },
+          { front: 'welcher', back: 'which one, same endings as dieser' },
+          { front: 'was für ein', back: 'what kind of' },
+        ],
+        choices: [
+          { question: '___ Mann ist mein Nachbar.', options: ['Dieser', 'Diese', 'Dieses'], correctIndex: 0, explanation: 'Masculine.' },
+          { question: 'Ich kaufe ___ Pullover.', options: ['diesen', 'dieser', 'dieses'], correctIndex: 0, explanation: 'Masculine accusative.' },
+          { question: '___ Bus fährt zum Bahnhof?', options: ['Welcher', 'Welches', 'Welche'], correctIndex: 0, explanation: 'der Bus, subject.' },
+        ],
+        blanks: [
+          { sentence: '___ Buch möchtest du lesen?', answer: 'Welches', explanation: 'das Buch is neuter.' },
+          { sentence: 'In ___ Straße wohnst du?', answer: 'welcher', explanation: 'in + dative, feminine.' },
+          { sentence: '___ Schuhe sind sehr bequem.', answer: 'Diese', explanation: 'Plural takes diese.' },
+        ],
+        builds: [
+          { prompt: 'Build: I / will take / this bag', correctAnswer: 'Ich nehme diese Tasche.', explanation: 'Feminine stays diese.' },
+          { prompt: 'Build: which train / are you (du) taking', correctAnswer: 'Welchen Zug nimmst du?', explanation: 'Question phrase in position 1.' },
+          { prompt: 'Build: this jumper / is / too small', correctAnswer: 'Dieser Pullover ist zu klein.', explanation: 'Masculine nominative.' },
+        ],
+      },
     }),
     createTopic({
       id: 'a1-gern-lieber-am-liebsten',
