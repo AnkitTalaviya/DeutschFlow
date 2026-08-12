@@ -380,6 +380,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_talking_about_the_past.json'),
   },
   {
+    file: "topic_verwechslungsgefahr.json",
+    theme: "Confusable Words (Verwechslungsgefahr)",
+    levels: ["A1","A2","B1","B2","C1"],
+    count: 100,
+    load: () => import('./topic_verwechslungsgefahr.json'),
+  },
+  {
     file: "topic_vorsilben_verben.json",
     theme: "Verb Prefixes (Vorsilben)",
     levels: ["A1","A2","B1","B2"],
