@@ -345,6 +345,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_precision_synonyms.json'),
   },
   {
+    file: "topic_pronomen.json",
+    theme: "Pronouns at a Glance (Pronomen)",
+    levels: ["A1","A2","B1"],
+    count: 50,
+    load: () => import('./topic_pronomen.json'),
+  },
+  {
     file: "topic_restaurant_service.json",
     theme: "Restaurant — Booking to Bill",
     levels: ["A1","A2","B1","B2","C1"],

@@ -278,6 +278,104 @@ Jetzt geht es mir schon viel besser.`,
     ],
   },
   {
+    id: 'bank-a2-03',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'A2',
+    title: 'Pronomen in einer E-Mail',
+    instruction: 'Welches Pronomen passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 9,
+    focus: 'Personalpronomen im Akkusativ und Dativ — welches Verb welchen Fall verlangt.',
+    bank: [
+      'sie', 'ihn', 'mir', 'ihm', 'uns', 'dich',
+      'ihr', 'ihnen', 'euch', 'mich', 'dir', 'es',
+    ],
+    text: `Hallo Sara,
+
+danke für deine Nachricht! Ich habe {{1}} erst heute Morgen gelesen.
+
+Tom hat mich gestern angerufen. Ich habe {{2}} lange nicht gesehen. Er wollte
+wissen, wie es {{3}} geht. Er hat jetzt eine neue Stelle, und die Arbeit
+gefällt {{4}} sehr gut.
+
+Am Freitag treffen wir {{5}} um sieben am Bahnhof. Kommst du mit? Ich hätte
+{{6}} wirklich gern dabei.
+
+Meine Kollegin Frau Weber kommt auch. Ich habe {{7}} schon viel von dir erzählt.
+Ihre beiden Kinder kommen mit, und ich habe {{8}} versprochen, dass wir Pizza
+essen.
+
+Wenn ihr wirklich alle kommt, hole ich {{9}} gern am Bahnhof ab.
+
+Liebe Grüße
+Nadja`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'sie',
+        tests: 'Akkusativpronomen für ein feminines Nomen',
+        topicId: 'a2-object-pronouns-review',
+        explanation: 'Gemeint ist die Nachricht — feminin. Im Akkusativ bleibt sie unverändert: Ich habe sie gelesen.',
+      },
+      {
+        number: 2,
+        answer: 'ihn',
+        tests: 'sehen + Akkusativ',
+        topicId: 'a2-object-pronouns-review',
+        explanation: 'Tom ist maskulin und das direkte Objekt von sehen, also ihn. ihm wäre Dativ.',
+      },
+      {
+        number: 3,
+        answer: 'mir',
+        tests: 'Es geht + Dativ',
+        topicId: 'a2-dative-verbs',
+        explanation: 'Die feste Wendung heißt: Wie geht es dir/mir/ihm? Immer mit Dativ.',
+      },
+      {
+        number: 4,
+        answer: 'ihm',
+        tests: 'gefallen + Dativ',
+        topicId: 'a2-dative-verbs',
+        explanation: 'Bei gefallen ist die Sache das Subjekt und die Person steht im Dativ: Die Arbeit gefällt ihm.',
+      },
+      {
+        number: 5,
+        answer: 'uns',
+        tests: 'Reflexivpronomen bei sich treffen',
+        topicId: 'a2-reflexive-verbs-core',
+        explanation: 'sich treffen braucht ein Reflexivpronomen. Für wir heißt es uns.',
+      },
+      {
+        number: 6,
+        answer: 'dich',
+        tests: 'Akkusativ bei du',
+        topicId: 'a2-object-pronouns-review',
+        explanation: 'jemanden dabeihaben verlangt den Akkusativ: Ich hätte dich gern dabei.',
+      },
+      {
+        number: 7,
+        answer: 'ihr',
+        tests: 'erzählen + Dativ der Person',
+        topicId: 'a2-object-pronouns-review',
+        explanation: 'Frau Weber bekommt die Erzählung, also Dativ. Der Dativ von sie (Singular) ist ihr.',
+      },
+      {
+        number: 8,
+        answer: 'ihnen',
+        tests: 'Dativ im Plural',
+        topicId: 'a2-object-pronouns-review',
+        explanation: 'Die Kinder sind Plural, und versprechen verlangt den Dativ: ihnen.',
+      },
+      {
+        number: 9,
+        answer: 'euch',
+        tests: 'Akkusativ bei ihr',
+        topicId: 'a2-object-pronouns-review',
+        explanation: 'Angesprochen sind mehrere Personen (ihr), und abholen verlangt den Akkusativ: euch.',
+      },
+    ],
+  },
+  {
     id: 'bank-b1-01',
     skill: 'sprachbausteine',
     format: 'bank',

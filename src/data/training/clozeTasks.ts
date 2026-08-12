@@ -259,6 +259,64 @@ Tomas Nowak`,
   },
 
   {
+    id: 'cloze-a2-04',
+    skill: 'sprachbausteine',
+    level: 'A2',
+    title: 'er, ihn oder ihm?',
+    instruction: 'Lesen Sie die E-Mail. Welches Wort (a, b oder c) passt in die Lücken 1 bis 10?',
+    minutes: 9,
+    focus: 'Nominativ, Akkusativ und Dativ der Personalpronomen im selben Text unterscheiden.',
+    text: `Sehr geehrte Frau Klein,
+
+vielen Dank für Ihre E-Mail. Ich habe {{1}} gestern Abend gelesen.
+
+Mein Kollege Herr Yilmaz hat mir gesagt, dass {{2}} am Montag eigentlich frei hat.
+Ich habe {{3}} trotzdem gefragt, ob er kurz Zeit hat. {{4}} hat sofort Ja gesagt.
+Der Termin um zehn Uhr passt {{5}} gut.
+
+Meine Chefin ist auch dabei. Ich habe {{6}} heute Morgen informiert, und {{7}}
+findet die Idee sehr gut.
+
+Können {{8}} uns also am Montag um zehn Uhr treffen? Passt {{9}} das auch?
+Bitte sagen Sie {{10}} kurz Bescheid.
+
+Mit freundlichen Grüßen
+Daniel Berg`,
+    gaps: [
+      { number: 1, options: ['sie', 'ihn', 'ihr'], correctIndex: 0,
+        tests: 'Akkusativ, feminines Nomen', topicId: 'a2-object-pronouns-review',
+        explanation: 'Gemeint ist die E-Mail — feminin. Im Akkusativ heißt es sie.' },
+      { number: 2, options: ['er', 'ihn', 'ihm'], correctIndex: 0,
+        tests: 'Nominativ als Subjekt im Nebensatz', topicId: 'a1-personal-pronouns',
+        explanation: 'Im dass-Satz ist Herr Yilmaz das Subjekt, also Nominativ: dass er frei hat.' },
+      { number: 3, options: ['er', 'ihn', 'ihm'], correctIndex: 1,
+        tests: 'fragen + Akkusativ', topicId: 'a2-accusative-vs-dative-verbs',
+        explanation: 'fragen verlangt die Person im Akkusativ: Ich habe ihn gefragt. Bei antworten wäre es ihm.' },
+      { number: 4, options: ['Er', 'Ihn', 'Ihm'], correctIndex: 0,
+        tests: 'Nominativ am Satzanfang', topicId: 'a1-personal-pronouns',
+        explanation: 'Er ist das Subjekt des Satzes und steht auf Position 1.' },
+      { number: 5, options: ['er', 'ihn', 'ihm'], correctIndex: 2,
+        tests: 'passen + Dativ', topicId: 'a2-dative-verbs',
+        explanation: 'passen gehört zu den Dativverben: Der Termin passt ihm.' },
+      { number: 6, options: ['sie', 'ihr', 'ihnen'], correctIndex: 0,
+        tests: 'informieren + Akkusativ', topicId: 'a2-accusative-vs-dative-verbs',
+        explanation: 'jemanden informieren verlangt den Akkusativ. Bei sie (Singular) sieht man den Unterschied nicht — aber ihr wäre Dativ.' },
+      { number: 7, options: ['sie', 'ihr', 'ihnen'], correctIndex: 0,
+        tests: 'Nominativ als Subjekt', topicId: 'a1-personal-pronouns',
+        explanation: 'Die Chefin ist hier das Subjekt von findet, also Nominativ: sie findet.' },
+      { number: 8, options: ['wir', 'uns', 'Sie'], correctIndex: 0,
+        tests: 'Subjekt in der Ja/Nein-Frage', topicId: 'a1-personal-pronouns',
+        explanation: 'Das Subjekt ist wir; uns steht schon als Reflexivpronomen im Satz.' },
+      { number: 9, options: ['Sie', 'Ihnen', 'sie'], correctIndex: 1,
+        tests: 'passen + Dativ in der Höflichkeitsform', topicId: 'a2-object-pronouns-review',
+        explanation: 'passen verlangt Dativ, und der höfliche Dativ heißt Ihnen — großgeschrieben.' },
+      { number: 10, options: ['mich', 'mir', 'ich'], correctIndex: 1,
+        tests: 'Bescheid sagen + Dativ', topicId: 'a2-object-pronouns-review',
+        explanation: 'jemandem Bescheid sagen verlangt den Dativ: Sagen Sie mir Bescheid.' },
+    ],
+  },
+
+  {
     id: 'cloze-b1-01',
     skill: 'sprachbausteine',
     level: 'B1',
