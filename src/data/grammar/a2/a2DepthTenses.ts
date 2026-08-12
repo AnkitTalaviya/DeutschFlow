@@ -732,7 +732,7 @@ export const a2DepthTenses: A2DepthMap = {
       'werden + infinitive adds prediction, promise or assumption.',
     ],
     checks: [
-      { question: 'Can "Morgen arbeite ich" mean "I will work tomorrow"?', answer: 'Yes', explanation: 'The time word carries the future meaning.' },
+      { question: 'When do you actually need werden rather than the present?', answer: 'For a prediction, a promise or an assumption', explanation: 'A plain plan with a time word does not need it.' },
       { question: 'What is the du-form of werden?', answer: 'du wirst', explanation: 'Irregular — not werdest.' },
     ],
     choices: [

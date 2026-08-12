@@ -10,8 +10,8 @@ import { a2DepthUnmatchedIds, a2Grammar } from '../a2Grammar';
  * in it, a question asked twice in the same topic.
  */
 
-const DEEPENED_CATEGORIES = ['A1 Review', 'Cases', 'Verbs', 'Tenses'];
-const deepened = a2Grammar.filter((t) => DEEPENED_CATEGORIES.includes(t.category));
+// Every A2 category is now deepened, so the floor applies to all 61 topics.
+const deepened = a2Grammar;
 
 describe('the depth layer', () => {
   it('matches every patch to a real topic', () => {
