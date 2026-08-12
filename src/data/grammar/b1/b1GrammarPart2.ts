@@ -4264,5 +4264,213 @@ export const b1GrammarPart2: GrammarTopic[] = [
       'b1-a2-subordinate-clause-review',
       'b1-tekamolo-deeper'
     ]
+  }),
+  createB1Topic({
+    id: 'b1-verb-prefixes-system',
+    category: 'Verb Patterns',
+    title: 'Das System der Vorsilben',
+    shortDescription: 'Aus wenigen Verben und wenigen Vorsilben entstehen Hunderte Wörter — mit System.',
+    whyItMatters: 'Du musst nicht jedes Wort einzeln lernen. Wenn du das System kennst, verstehst du auch Verben, die du noch nie gesehen hast.',
+    difficulty: 'medium',
+    estimatedMinutes: 35,
+    prerequisites: ['a2-separable-verbs-present-perfekt', 'a2-inseparable-verbs-basics'],
+    tags: ['vorsilben', 'trennbare verben', 'untrennbare verben', 'wortbildung', 'wortschatz'],
+    lesson: {
+      overview: 'Deutsch baut sehr viele Verben aus zwei Teilen: einer Vorsilbe und einem bekannten Verb. machen wird zu aufmachen, zumachen, anmachen, ausmachen, abmachen, mitmachen.',
+      coreRule: 'Die Betonung entscheidet alles: Betonung auf der Vorsilbe → das Verb trennt sich und bekommt ge- in der Mitte. Betonung auf dem Verb → es trennt sich nie und bekommt kein ge-.',
+      detailedExplanation: [
+        'Lerne nie ein Verb mit Vorsilbe allein. Lerne immer die ganze Familie: aufmachen, zumachen, anmachen, ausmachen.',
+        'Noch besser sind Gegensatzpaare. aufmachen und zumachen gehören zusammen. anmachen und ausmachen auch.',
+        'So lernst du mit einer Karte sechs Wörter statt einem. Das ist der schnellste Weg zu mehr Wortschatz.',
+        'Sprich die Wörter laut. Bei ÁNrufen hörst du die Betonung vorne. Bei verSTÉHen hörst du sie hinten.',
+        'Trennbare Vorsilben sind fast immer selbst kleine Wörter: ab, an, auf, aus, ein, mit, nach, vor, zu, zurück, weg.',
+        'Untrennbare Vorsilben sind keine eigenen Wörter: be-, emp-, ent-, er-, ge-, miss-, ver-, zer-. Es sind genau acht.',
+        'Auch Verben auf -ieren haben kein ge-: studieren wird studiert, telefonieren wird telefoniert.',
+        'Jede Vorsilbe hat eine Grundidee. auf- heißt oft „öffnen“ oder „nach oben“. zu- heißt oft „geschlossen“. aus- heißt oft „heraus“ oder „fertig“.',
+        'ver- bedeutet oft, dass etwas falsch läuft: sich verlaufen, sich verfahren, verschlafen, sich versprechen.',
+        'er- zeigt oft ein Ergebnis: erklären, erreichen, erfahren, erfinden.',
+        'ent- bedeutet oft „weg“ oder „ohne“: entlassen, entschuldigen, entstehen.',
+        'zer- bedeutet „in kleine Teile“: zerbrechen, zerstören.',
+        'Achtung: Fünf Vorsilben können beides sein — um-, über-, unter-, durch-, wieder-. Dann ändert die Betonung die Bedeutung.',
+        'Beispiel: ÚMfahren heißt „mit dem Auto etwas kaputt fahren“. umFÁHREN heißt „um etwas herumfahren“. Das ist fast das Gegenteil.',
+        'Beispiel: übersétzen heißt „in eine andere Sprache bringen“. ÚBersetzen heißt „mit dem Boot ans andere Ufer bringen“.',
+        'Manchmal passt die Bedeutung nicht zur Vorsilbe. bekommen heißt nicht „werden“, sondern „erhalten“. Das musst du einzeln lernen.',
+        'Auch umbringen ist so ein Fall: es heißt „töten“ und hat mit bringen wenig zu tun.',
+        'Ein Verb kann mehrere Bedeutungen haben. ausmachen heißt „abschalten“, „vereinbaren“ und auch „stören“.',
+        'Bei einem trennbaren Verb steht die Vorsilbe am Satzende: Ich rufe dich morgen nach der Arbeit an.',
+        'Nach einem Modalverb bleibt das Verb zusammen: Ich muss dich morgen anrufen.',
+        'Im Nebensatz bleibt es auch zusammen: Ich hoffe, dass der Zug pünktlich ankommt.',
+        'Bei „zu“ steht das zu in der Mitte: Ich habe vergessen, dich anzurufen.',
+        'hin- und her- zeigen die Richtung: her- kommt zu mir, hin- geht von mir weg.'
+      ],
+      structurePatterns: [
+        'Betonung vorne → trennbar: ÁNrufen, ÁUFmachen, ÉINsteigen',
+        'Betonung hinten → untrennbar: verSTÉHen, beSÚCHen, erKLÄren',
+        'Partizip trennbar: an + ge + rufen → angerufen',
+        'Partizip untrennbar: kein ge- → verstanden, besucht, erklärt',
+        'zu-Infinitiv: anzurufen, mitzubringen, auszufüllen',
+        'Untrennbar: be-, emp-, ent-, er-, ge-, miss-, ver-, zer-',
+        'Beides möglich: um-, über-, unter-, durch-, wieder-'
+      ],
+      memoryTips: [
+        'Sprich das Wort laut. Die Betonung sagt dir sofort, ob sich das Verb trennt.',
+        'Ist die Vorsilbe ein eigenes Wort? Dann trennt sich das Verb fast immer.',
+        'Lerne in Paaren: auf/zu, an/aus, ein/aus, hin/her. Ein Paar ist leichter als zwei Wörter.',
+        'Lerne in Familien: alles mit machen zusammen, alles mit stellen zusammen.',
+        'Bei einem neuen Verb: Kennst du das Grundverb? Kennst du die Vorsilbe? Dann rate die Bedeutung.',
+        'Die acht untrennbaren Vorsilben passen in einen Satz. Lerne sie auswendig, dann sparst du viel Zeit.'
+      ],
+      commonMistakes: [
+        { mistake: '„Ich habe geeinkauft“ sagen.', whyWrong: 'Bei trennbaren Verben steht ge- in der Mitte, nicht vorne.', correctForm: 'Ich habe gestern eingekauft.' },
+        { mistake: '„Ich habe den Text geverstanden“ sagen.', whyWrong: 'Untrennbare Verben haben nie ein ge-.', correctForm: 'Ich habe den Text verstanden.' },
+        { mistake: '„Ich muss ihn an rufen“ schreiben.', whyWrong: 'Nach einem Modalverb bleibt das Verb ein Wort.', correctForm: 'Ich muss ihn anrufen.' },
+        { mistake: '„Ich hoffe, dass er bald an kommt“ sagen.', whyWrong: 'Im Nebensatz steht das Verb wieder zusammen am Ende.', correctForm: 'Ich hoffe, dass er bald ankommt.' },
+        { mistake: '„Ich habe vergessen, zu anrufen“ sagen.', whyWrong: 'Bei trennbaren Verben steht zu in der Mitte.', correctForm: 'Ich habe vergessen, anzurufen.' },
+        { mistake: 'bekommen mit „werden“ verwechseln.', whyWrong: 'bekommen heißt „erhalten“. Für „werden“ benutzt man werden.', correctForm: 'Ich bekomme einen Brief. Sie wird Ärztin.' },
+        { mistake: '„Ich anrufe dich morgen“ sagen.', whyWrong: 'Im Hauptsatz steht die Vorsilbe am Ende.', correctForm: 'Ich rufe dich morgen an.' },
+        { mistake: 'Bei umfahren die Betonung ignorieren.', whyWrong: 'Die Betonung ändert hier die Bedeutung komplett.', correctForm: 'Er hat das Schild umgefahren. Er hat die Stadt umfahren.' }
+      ],
+      examples: [
+        { german: 'Mach bitte das Fenster auf und die Tür zu.', english: 'auf und zu sind ein Paar.', breakdown: 'Zwei trennbare Verben in einem Satz.' },
+        { german: 'Mach das Licht an, aber mach den Fernseher aus.', english: 'an und aus sind auch ein Paar.', breakdown: 'Die Vorsilbe steht jeweils am Ende.' },
+        { german: 'Ich habe dich gestern dreimal angerufen.', english: 'ge- steht in der Mitte: an-ge-rufen.', breakdown: 'Trennbares Verb im Perfekt.' },
+        { german: 'Ich habe deine Nachricht leider nicht verstanden.', english: 'Kein ge-, weil ver- untrennbar ist.', breakdown: 'Untrennbares Verb im Perfekt.' },
+        { german: 'Ich muss morgen früh zum Amt gehen und mich anmelden.', english: 'Nach dem Modalverb bleibt anmelden zusammen.', breakdown: 'Infinitiv am Satzende.' },
+        { german: 'Ich hoffe, dass der Kurs nächste Woche anfängt.', english: 'Im Nebensatz steht anfängt zusammen am Ende.', breakdown: 'Nebensatz mit dass.' },
+        { german: 'Ich habe vergessen, die Unterlagen mitzubringen.', english: 'zu steht in der Mitte: mit-zu-bringen.', breakdown: 'zu-Infinitiv mit trennbarem Verb.' },
+        { german: 'Wir ziehen im Mai um, deshalb müssen wir uns ummelden.', english: 'Zwei Verben aus derselben Familie.', breakdown: 'um- als trennbare Vorsilbe.' },
+        { german: 'Der Unterricht fällt heute leider aus.', english: 'ausfallen heißt „findet nicht statt“.', breakdown: 'Die Vorsilbe gibt dem Verb eine neue Bedeutung.' },
+        { german: 'Mir fällt der Name gerade nicht ein.', english: 'einfallen heißt „ich erinnere mich“.', breakdown: 'Gleiches Verb, andere Vorsilbe, andere Bedeutung.' },
+        { german: 'Ist dir aufgefallen, dass er heute anders aussieht?', english: 'auffallen heißt „bemerken“.', breakdown: 'Dritte Vorsilbe zum selben Verb.' },
+        { german: 'Er hat mit dem Auto das Schild umgefahren.', english: 'Betonung vorne: das Schild ist kaputt.', breakdown: 'ÚMfahren, trennbar.' },
+        { german: 'Er hat die Innenstadt großzügig umfahren.', english: 'Betonung hinten: er ist außen herumgefahren.', breakdown: 'umFÁHREN, untrennbar.' },
+        { german: 'Können Sie den Satz bitte wiederholen?', english: 'wiederholen ist untrennbar.', breakdown: 'Betonung auf hol-.' },
+        { german: 'Kommen Sie bitte morgen wieder.', english: 'wiederkommen ist trennbar.', breakdown: 'Betonung auf wieder-.' },
+        { german: 'Wie gehst du eigentlich mit so viel Stress um?', english: 'umgehen mit heißt „behandeln“.', breakdown: 'Trennbar, mit Dativ.' },
+        { german: 'Ich bekomme die Schlüssel erst nächste Woche.', english: 'bekommen heißt „erhalten“.', breakdown: 'Untrennbar, kein ge-.' },
+        { german: 'Wir haben einen Termin für Freitag ausgemacht.', english: 'Hier heißt ausmachen „vereinbaren“.', breakdown: 'Ein Verb, mehrere Bedeutungen.' }
+      ],
+      comparisons: [
+        { concept: 'Trennbar oder untrennbar?', explanation: 'Sprich das Wort laut. Liegt die Betonung vorne, trennt sich das Verb. Liegt sie hinten, bleibt es immer zusammen.' },
+        { concept: 'Die Vorsilbe als eigenes Wort', explanation: 'ab, an, auf, aus, ein, mit, vor, zu sind auch allein Wörter. Deshalb trennen sie sich. be-, ver-, er-, ent- gibt es nicht allein. Deshalb trennen sie sich nie.' },
+        { concept: 'Familie statt Einzelwort', explanation: 'Lerne machen mit allen Vorsilben zusammen. Eine Karte für auf-, zu-, an-, aus-, ab- und mit- bringt dir sechs Wörter statt einem.' },
+        { concept: 'Wenn die Logik nicht reicht', explanation: 'Meistens kannst du die Bedeutung raten. Bei bekommen, umbringen und unterhalten funktioniert das nicht. Diese Verben lernst du einzeln.' },
+        { concept: 'hin- und her-', explanation: 'her- zeigt zu mir: Komm her! hin- zeigt von mir weg: Geh hin! Bei herein und hinaus siehst du dasselbe System.' }
+      ],
+      quickSummary: [
+        'Betonung vorne → trennbar, mit ge- in der Mitte.',
+        'Betonung hinten → untrennbar, ohne ge-.',
+        'Acht untrennbare Vorsilben: be-, emp-, ent-, er-, ge-, miss-, ver-, zer-.',
+        'Fünf Vorsilben können beides: um-, über-, unter-, durch-, wieder-.',
+        'Lerne Familien und Gegensatzpaare, nicht einzelne Wörter.',
+        'Nach Modalverb, im Nebensatz und im Infinitiv bleibt das Verb zusammen.',
+        'Bei zu steht das zu in der Mitte: anzurufen.',
+        'Einige Verben musst du trotzdem einzeln lernen: bekommen, umbringen.'
+      ]
+    },
+    practice: {
+      quickChecks: [
+        { question: 'Wo liegt die Betonung bei einem trennbaren Verb?', answer: 'Auf der Vorsilbe', explanation: 'ÁNrufen, ÁUFmachen, ÉINkaufen.' },
+        { question: 'Wie viele untrennbare Vorsilben gibt es?', answer: 'Acht', explanation: 'be-, emp-, ent-, er-, ge-, miss-, ver-, zer-.' },
+        { question: 'Wie heißt das Partizip von einkaufen?', answer: 'eingekauft', explanation: 'ge- steht in der Mitte.' },
+        { question: 'Wie heißt das Partizip von verstehen?', answer: 'verstanden', explanation: 'Untrennbare Verben haben kein ge-.' },
+        { question: 'Wo steht zu bei anrufen?', answer: 'In der Mitte: anzurufen', explanation: 'Nie vor dem ganzen Wort.' },
+        { question: 'Was bedeutet bekommen?', answer: 'erhalten', explanation: 'Nicht „werden“ — das heißt werden.' },
+        { question: 'Welche fünf Vorsilben können trennbar und untrennbar sein?', answer: 'um-, über-, unter-, durch-, wieder-', explanation: 'Die Betonung entscheidet die Bedeutung.' }
+      ],
+      multipleChoice: [
+        {
+          question: 'Welches Partizip ist richtig?',
+          options: ['geeinkauft', 'eingekauft', 'einkauft'],
+          correctIndex: 1,
+          explanation: 'Bei trennbaren Verben steht ge- zwischen Vorsilbe und Verb.'
+        },
+        {
+          question: 'Welches Verb ist untrennbar?',
+          options: ['aufstehen', 'verstehen', 'mitkommen'],
+          correctIndex: 1,
+          explanation: 'ver- ist eine der acht untrennbaren Vorsilben.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: ['Ich anrufe dich morgen.', 'Ich rufe dich morgen an.', 'Ich rufe an dich morgen.'],
+          correctIndex: 1,
+          explanation: 'Das Verb steht auf Position 2, die Vorsilbe am Ende.'
+        },
+        {
+          question: 'Welcher Nebensatz ist richtig?',
+          options: ['…, dass der Zug pünktlich an kommt.', '…, dass der Zug pünktlich ankommt.', '…, dass der Zug kommt pünktlich an.'],
+          correctIndex: 1,
+          explanation: 'Im Nebensatz steht das Verb zusammen am Ende.'
+        },
+        {
+          question: 'Welche Form ist richtig?',
+          options: ['Ich habe vergessen, zu anrufen.', 'Ich habe vergessen, anzurufen.', 'Ich habe vergessen, anrufen zu.'],
+          correctIndex: 1,
+          explanation: 'Bei trennbaren Verben steht zu in der Mitte.'
+        },
+        {
+          question: 'Was bedeutet „Er hat die Stadt umfahren“ (Betonung hinten)?',
+          options: ['Er ist außen herumgefahren.', 'Er hat die Stadt kaputt gefahren.', 'Er ist in die Stadt gefahren.'],
+          correctIndex: 0,
+          explanation: 'Betonung hinten = untrennbar = „herumfahren“.'
+        },
+        {
+          question: 'Welches Wort passt als Gegenteil zu aufmachen?',
+          options: ['anmachen', 'zumachen', 'ausmachen'],
+          correctIndex: 1,
+          explanation: 'auf und zu sind ein Paar: öffnen und schließen.'
+        },
+        {
+          question: 'Welches Wort passt als Gegenteil zu anmachen?',
+          options: ['zumachen', 'ausmachen', 'abmachen'],
+          correctIndex: 1,
+          explanation: 'an und aus sind ein Paar: einschalten und ausschalten.'
+        },
+        {
+          question: 'Welches Verb bedeutet „findet nicht statt“?',
+          options: ['einfallen', 'auffallen', 'ausfallen'],
+          correctIndex: 2,
+          explanation: 'Der Kurs fällt heute aus.'
+        },
+        {
+          question: 'Welche Vorsilbe zeigt oft, dass etwas falsch läuft?',
+          options: ['auf-', 'ver-', 'mit-'],
+          correctIndex: 1,
+          explanation: 'sich verlaufen, verschlafen, sich versprechen.'
+        }
+      ],
+      fillInTheBlank: [
+        { sentence: 'Ich habe gestern lange mit ihm telefoniert und ihn dann noch einmal ___. (anrufen, Perfekt)', answer: 'angerufen', explanation: 'an + ge + rufen.' },
+        { sentence: 'Wir haben die Wohnung schon ___. (besichtigen, Perfekt)', answer: 'besichtigt', explanation: 'be- ist untrennbar, also kein ge-.' },
+        { sentence: 'Mach bitte das Licht ___, ich sehe nichts.', answer: 'an', explanation: 'anmachen — die Vorsilbe steht am Ende.' },
+        { sentence: 'Vergiss nicht, den Herd ___. (ausmachen, zu-Infinitiv)', answer: 'auszumachen', explanation: 'zu steht in der Mitte.' },
+        { sentence: 'Ich hoffe, dass der Kurs nächste Woche ___. (anfangen)', answer: 'anfängt', explanation: 'Im Nebensatz bleibt das Verb zusammen.' },
+        { sentence: 'Ich muss dich morgen unbedingt ___. (anrufen, nach Modalverb)', answer: 'anrufen', explanation: 'Nach einem Modalverb bleibt das Verb ein Wort.' },
+        { sentence: 'Mir ___ der Name gerade nicht ein.', answer: 'fällt', explanation: 'einfallen — das Verb steht auf Position 2.' },
+        { sentence: 'Sie hat den Vertrag ins Englische ___. (übersetzen, Perfekt)', answer: 'übersetzt', explanation: 'Hier untrennbar, also kein ge-.' }
+      ],
+      sentenceBuild: [
+        { prompt: 'Sag: Ich rufe dich morgen nach der Arbeit an.', correctAnswer: 'Ich rufe dich morgen nach der Arbeit an.', explanation: 'Verb auf Position 2, Vorsilbe am Ende.' },
+        { prompt: 'Sag im Perfekt: gestern einkaufen (wir).', correctAnswer: 'Wir haben gestern eingekauft.', explanation: 'ge- steht in der Mitte.' },
+        { prompt: 'Sag mit Modalverb: ich / mich anmelden / müssen.', correctAnswer: 'Ich muss mich anmelden.', explanation: 'Nach dem Modalverb bleibt anmelden zusammen.' },
+        { prompt: 'Sag im Nebensatz: Ich hoffe / der Zug / pünktlich ankommen.', correctAnswer: 'Ich hoffe, dass der Zug pünktlich ankommt.', explanation: 'Im Nebensatz steht das Verb zusammen am Ende.' },
+        { prompt: 'Sag mit zu: Ich habe vergessen / die Unterlagen mitbringen.', correctAnswer: 'Ich habe vergessen, die Unterlagen mitzubringen.', explanation: 'zu steht in der Mitte.' },
+        { prompt: 'Sag: Der Unterricht fällt heute aus.', correctAnswer: 'Der Unterricht fällt heute aus.', explanation: 'ausfallen — die Vorsilbe steht am Ende.' }
+      ]
+    },
+    reviewCards: [
+      { front: 'Der schnellste Test', back: 'Betonung vorne → trennbar. Betonung hinten → untrennbar.' },
+      { front: 'Die acht untrennbaren Vorsilben', back: 'be-, emp-, ent-, er-, ge-, miss-, ver-, zer-' },
+      { front: 'Partizip trennbar', back: 'an + ge + rufen → angerufen' },
+      { front: 'Partizip untrennbar', back: 'kein ge-: verstanden, besucht, erklärt' },
+      { front: 'zu-Infinitiv', back: 'anzurufen, mitzubringen, auszufüllen' },
+      { front: 'Wann bleibt das Verb zusammen?', back: 'Nach Modalverb, im Nebensatz, im Infinitiv.' },
+      { front: 'Fünf Vorsilben mit zwei Bedeutungen', back: 'um-, über-, unter-, durch-, wieder-' },
+      { front: 'Die beste Lernstrategie', back: 'Gegensatzpaare und Wortfamilien statt Einzelwörter.' },
+      { front: 'machen-Familie', back: 'aufmachen, zumachen, anmachen, ausmachen, abmachen, mitmachen' },
+      { front: 'Vorsicht', back: 'bekommen = erhalten. umbringen = töten.' }
+    ],
+    relatedTopics: ['a2-separable-verbs-present-perfekt', 'a2-inseparable-verbs-basics', 'b1-verbs-with-prepositions-depth']
   })
 ];

@@ -32,6 +32,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   // ── Core & grammar ──
   { id: 'idiomatic-expressions', label: 'Idiomatic Expressions', description: 'Common German idioms for natural, fluent speech (B2).', category: 'core', curated: true },
   { id: 'separable-verbs', label: 'Separable Verbs', description: 'Complex separable-prefix verbs for work and academia (B2).', category: 'core', curated: true },
+  { id: 'verb-prefixes', label: 'Verb Prefixes (Vorsilben)', description: 'Learn prefix verbs as families and opposites — aufmachen/zumachen, anmachen/ausmachen — plus what each prefix means (A1–B2).', category: 'core', curated: true },
   { id: 'rhetoric-argumentation', label: 'Rhetoric & Argumentation', description: 'Opinions, arguments, agreement, and structuring ideas (B2).', category: 'core', curated: true },
   { id: 'formal-informal-address', label: 'Formal & Informal Address', description: 'Register, salutations, polite requests, and etiquette (B2).', category: 'core', curated: true },
 

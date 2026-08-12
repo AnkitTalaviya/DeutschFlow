@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+import { FLASHCARD_THEMES } from '../../themes';
 import { TOPICWISE_MANIFEST } from '../topicwise/manifest.generated';
 
 /**
@@ -50,5 +51,14 @@ describe('topic-wise deck manifest', () => {
   it('has unique themes, so a theme maps to exactly one deck', () => {
     const themes = TOPICWISE_MANIFEST.map((e) => e.theme);
     expect(new Set(themes).size).toBe(themes.length);
+  });
+
+  it('gives every deck a matching FLASHCARD_THEMES label, so it is selectable', () => {
+    // Step 3 of the "add a deck" recipe in topicwise/index.ts, and the one that
+    // fails silently: without a label the deck builds, loads and tests fine —
+    // it just never appears in the theme dropdown, so no user can ever open it.
+    const labels = new Set(FLASHCARD_THEMES.map((t) => t.label));
+    const orphans = TOPICWISE_MANIFEST.filter((e) => !labels.has(e.theme));
+    expect(orphans.map((e) => `${e.file} → "${e.theme}"`)).toEqual([]);
   });
 });

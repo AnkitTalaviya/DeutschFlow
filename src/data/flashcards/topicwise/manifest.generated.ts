@@ -380,6 +380,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_talking_about_the_past.json'),
   },
   {
+    file: "topic_vorsilben_verben.json",
+    theme: "Verb Prefixes (Vorsilben)",
+    levels: ["A1","A2","B1","B2"],
+    count: 90,
+    load: () => import('./topic_vorsilben_verben.json'),
+  },
+  {
     file: "topic_work_future_jobs.json",
     theme: "Work, Future Study & Jobs",
     levels: ["A2","B1"],
