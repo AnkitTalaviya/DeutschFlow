@@ -1,4 +1,6 @@
 import { GrammarIndex, GrammarTopic, GrammarTopicMeta } from '../../types/grammar';
+import { a2DepthCases } from './a2/a2DepthCases';
+import { applyA2Depth } from './a2/a2GrammarDepth';
 import { a2GrammarPart1 } from './a2/a2GrammarPart1';
 import { a2GrammarPart2 } from './a2/a2GrammarPart2';
 import { a2GrammarPart3 } from './a2/a2GrammarPart3';
@@ -17,11 +19,21 @@ export const A2_CATEGORIES = [
   'Infinitive Clauses'
 ];
 
-export const a2Grammar: GrammarTopic[] = [
+const a2GrammarBase: GrammarTopic[] = [
   ...a2GrammarPart1,
   ...a2GrammarPart2,
   ...a2GrammarPart3
 ];
+
+/**
+ * Depth patches are appended to the base topics, never substituted for them —
+ * see a2/a2GrammarDepth.ts. `unmatched` is exported so a mistyped topic id
+ * fails a test instead of silently losing a topic's extra questions.
+ */
+const deepened = applyA2Depth(a2GrammarBase, a2DepthCases);
+
+export const a2Grammar: GrammarTopic[] = deepened.topics;
+export const a2DepthUnmatchedIds: string[] = deepened.unmatched;
 
 export const a2GrammarLearningOrder = a2Grammar.map((topic) => topic.id);
 
