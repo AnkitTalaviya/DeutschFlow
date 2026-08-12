@@ -194,6 +194,90 @@ Nele und Tim`,
     ],
   },
   {
+    id: 'bank-a2-02',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'A2',
+    title: 'Ein Tag beim Arzt',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 10,
+    focus: 'Perfekt, Modalverben und feste Wendungen rund um Arzt und Apotheke.',
+    bank: [
+      'wehgetan', 'anrufen', 'musste', 'Termin', 'verschrieben', 'krankgeschrieben',
+      'darf', 'Rezept', 'gegangen', 'abgeholt', 'wollte', 'Beschwerden',
+      'genommen', 'gefragt',
+    ],
+    text: `Letzte Woche hat mir drei Tage lang der Rücken {{1}}. Am Montag habe ich
+in der Praxis angerufen und einen {{2}} für Dienstag bekommen.
+
+Beim Arzt {{3}} ich erst zwanzig Minuten warten. Dann hat mich die Ärztin nach meinen
+{{4}} gefragt und den Rücken untersucht.
+
+Sie hat mir eine Salbe {{5}} und gesagt, ich soll mich mehr bewegen. Für zwei Tage hat
+sie mich auch {{6}}.
+
+Danach bin ich in die Apotheke {{7}} und habe das Medikament {{8}}.
+Jetzt geht es mir schon viel besser.`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'wehgetan',
+        tests: 'wehtun im Perfekt',
+        topicId: 'a2-regular-participles',
+        explanation: 'wehtun ist trennbar: hat wehgetan, mit dem ge- in der Mitte. Der Rücken tut mir weh — im Perfekt hat mir der Rücken wehgetan.',
+      },
+      {
+        number: 2,
+        answer: 'Termin',
+        tests: 'einen Termin bekommen',
+        topicId: 'a2-polite-requests-invitations-excuses',
+        explanation: 'Einen Termin bekommt oder vereinbart man. Nach einen steht ein maskulines Nomen im Akkusativ.',
+      },
+      {
+        number: 3,
+        answer: 'musste',
+        tests: 'Modalverb im Präteritum',
+        topicId: 'a2-modal-verbs-deeper',
+        explanation: 'Modalverben stehen in der Vergangenheit im Präteritum, nicht im Perfekt: ich musste warten, nicht ich habe warten müssen.',
+      },
+      {
+        number: 4,
+        answer: 'Beschwerden',
+        tests: 'fragen nach + Dativ',
+        topicId: 'a2-dative-prepositions',
+        explanation: 'fragen nach steht mit Dativ: nach meinen Beschwerden. Beschwerden sind das, was einem fehlt.',
+      },
+      {
+        number: 5,
+        answer: 'verschrieben',
+        tests: 'ein Medikament verschreiben',
+        topicId: 'c1-verb-noun-collocations',
+        explanation: 'Ein Arzt verschreibt ein Medikament. Das Partizip hat kein ge-, weil das Verb mit ver- beginnt.',
+      },
+      {
+        number: 6,
+        answer: 'krankgeschrieben',
+        tests: 'jemanden krankschreiben',
+        topicId: 'a1-separable-verbs',
+        explanation: 'krankschreiben ist trennbar, das ge- steht in der Mitte: hat mich krankgeschrieben. Es heißt, man darf offiziell zu Hause bleiben.',
+      },
+      {
+        number: 7,
+        answer: 'gegangen',
+        tests: 'Perfekt mit sein',
+        topicId: 'a1-perfekt-sein',
+        explanation: 'gehen ist ein Bewegungsverb: ich bin gegangen. Das bin im Satz zeigt schon an, dass hier kein haben-Partizip stehen kann.',
+      },
+      {
+        number: 8,
+        answer: 'abgeholt',
+        tests: 'etwas abholen im Perfekt',
+        topicId: 'a2-regular-participles',
+        explanation: 'abholen ist trennbar und regelmäßig: hat abgeholt, mit ge- in der Mitte und -t am Ende.',
+      },
+    ],
+  },
+  {
     id: 'bank-b1-01',
     skill: 'sprachbausteine',
     format: 'bank',

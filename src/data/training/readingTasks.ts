@@ -1340,6 +1340,150 @@ Sprachschule Mitte`,
     ],
   },
   {
+    id: 'lesen-a2-03',
+    skill: 'lesen',
+    level: 'A2',
+    title: 'Vier Wohnungsanzeigen',
+    instruction: 'Lesen Sie die Anzeigen und beantworten Sie die Fragen.',
+    minutes: 9,
+    focus: 'Abkürzungen und Bedingungen in Anzeigen verstehen, ohne jedes Wort zu kennen.',
+    text: `A) 2-Zimmer-Wohnung, 54 m², 3. Stock ohne Aufzug. 620 € warm.
+Kaution: 2 Monatsmieten. Keine Haustiere. Frei ab 1. März.
+
+B) 1-Zimmer-Apartment, 28 m², möbliert, Internet inklusive. 550 € warm.
+Nur für 6 Monate zu vermieten. Frei ab sofort.
+
+C) 3-Zimmer-Wohnung mit Balkon, 78 m², Erdgeschoss. 890 € warm.
+Haustiere nach Absprache. Waschmaschine vorhanden. Frei ab 15. April.
+
+D) Zimmer in 4er-WG, 16 m², 380 € warm. Küche und Bad gemeinsam.
+Nur an Studierende. Frei ab 1. März.
+
+Alle Anzeigen: Besichtigung nur nach Terminvereinbarung, Tel. 0221 998877.`,
+    questions: [
+      {
+        number: 1,
+        question: 'Welche Wohnung ist möbliert?',
+        options: ['A', 'B', 'C'],
+        correctIndex: 1,
+        explanation: 'Nur bei B steht „möbliert". Bei den anderen wird nichts über Möbel gesagt.',
+        evidence: '1-Zimmer-Apartment, 28 m², möbliert, Internet inklusive.',
+      },
+      {
+        number: 2,
+        question: 'Sie haben eine Katze. Welche Wohnung kommt infrage?',
+        options: ['A', 'C', 'D'],
+        correctIndex: 1,
+        explanation: 'C erlaubt Haustiere nach Absprache. A verbietet sie ausdrücklich, und bei D geht es um ein WG-Zimmer nur für Studierende.',
+        evidence: 'Haustiere nach Absprache.',
+      },
+      {
+        number: 3,
+        question: 'Welche Wohnung ist am günstigsten?',
+        options: ['B', 'D', 'A'],
+        correctIndex: 1,
+        explanation: 'D kostet 380 € — deutlich weniger als B mit 550 €.',
+        evidence: 'Zimmer in 4er-WG, 16 m², 380 € warm.',
+      },
+      {
+        number: 4,
+        question: 'Sie brauchen eine Wohnung nur für ein halbes Jahr.',
+        options: ['B passt', 'C passt', 'Keine passt'],
+        correctIndex: 0,
+        explanation: 'B wird ausdrücklich nur für sechs Monate vermietet — genau ein halbes Jahr.',
+        evidence: 'Nur für 6 Monate zu vermieten.',
+      },
+      {
+        number: 5,
+        question: 'Wie bekommt man einen Besichtigungstermin?',
+        options: ['einfach vorbeikommen', 'anrufen', 'eine E-Mail schreiben'],
+        correctIndex: 1,
+        explanation: 'Am Ende steht: Besichtigung nur nach Terminvereinbarung, mit einer Telefonnummer.',
+        evidence: 'Besichtigung nur nach Terminvereinbarung, Tel. 0221 998877.',
+      },
+      {
+        number: 6,
+        question: 'Welche Wohnung hat keinen Aufzug?',
+        options: ['A', 'B', 'C'],
+        correctIndex: 0,
+        explanation: 'Bei A steht „3. Stock ohne Aufzug". C liegt im Erdgeschoss, dort braucht man keinen.',
+        evidence: '3. Stock ohne Aufzug.',
+      },
+    ],
+  },
+  {
+    id: 'hoeren-a2-02',
+    skill: 'hoeren',
+    level: 'A2',
+    title: 'Durchsage im Kaufhaus',
+    instruction: 'Hören Sie die Durchsage und beantworten Sie die Fragen.',
+    minutes: 8,
+    focus: 'Stockwerke, Uhrzeiten und Angebote heraushören.',
+    text: `Liebe Kundinnen und Kunden, herzlich willkommen im Kaufhaus Nord.
+
+Wir möchten Sie auf unser Angebot der Woche hinweisen: Im zweiten Stock finden Sie alle Winterjacken um dreißig Prozent reduziert. Das Angebot gilt nur noch bis Samstag.
+
+Unser Restaurant im vierten Stock hat heute bis zwanzig Uhr geöffnet. Der Mittagstisch kostet acht Euro fünfzig.
+
+Bitte beachten Sie: Die Rolltreppe zum dritten Stock wird gerade repariert. Benutzen Sie bitte den Aufzug neben der Information im Erdgeschoss.
+
+Das Kaufhaus schließt heute um einundzwanzig Uhr. Wir danken für Ihren Einkauf.`,
+    questions: [
+      {
+        number: 1,
+        question: 'Wo finden Sie die reduzierten Winterjacken?',
+        options: ['im zweiten Stock', 'im dritten Stock', 'im vierten Stock'],
+        correctIndex: 0,
+        explanation: 'Die Durchsage nennt drei Stockwerke. Die Jacken sind im zweiten, das Restaurant im vierten.',
+        evidence: 'Im zweiten Stock finden Sie alle Winterjacken um dreißig Prozent reduziert.',
+      },
+      {
+        number: 2,
+        question: 'Wie lange gilt das Angebot?',
+        options: ['bis Freitag', 'bis Samstag', 'bis Sonntag'],
+        correctIndex: 1,
+        explanation: 'Das Angebot gilt nur noch bis Samstag.',
+        evidence: 'Das Angebot gilt nur noch bis Samstag.',
+      },
+      {
+        number: 3,
+        question: 'Was kostet der Mittagstisch?',
+        options: ['8,50 €', '8,15 €', '18,50 €'],
+        correctIndex: 0,
+        explanation: 'acht Euro fünfzig ist 8,50 €. Preise werden ohne Komma gesprochen.',
+        evidence: 'Der Mittagstisch kostet acht Euro fünfzig.',
+      },
+      {
+        number: 4,
+        question: 'Warum sollen Sie den Aufzug benutzen?',
+        options: [
+          'Die Rolltreppe zum dritten Stock ist kaputt',
+          'Der Aufzug ist schneller',
+          'Die Rolltreppe ist zu voll',
+        ],
+        correctIndex: 0,
+        explanation: 'Die Rolltreppe wird gerade repariert, deshalb der Hinweis auf den Aufzug.',
+        evidence: 'Die Rolltreppe zum dritten Stock wird gerade repariert.',
+      },
+      {
+        number: 5,
+        question: 'Wann schließt das Kaufhaus?',
+        options: ['um 20 Uhr', 'um 21 Uhr', 'um 22 Uhr'],
+        correctIndex: 1,
+        explanation: 'Zwei Uhrzeiten kommen vor: das Restaurant schließt um 20 Uhr, das Kaufhaus um 21 Uhr.',
+        evidence: 'Das Kaufhaus schließt heute um einundzwanzig Uhr.',
+      },
+      {
+        number: 6,
+        question: 'Wo steht der Aufzug?',
+        options: ['neben der Information im Erdgeschoss', 'im zweiten Stock', 'neben dem Restaurant'],
+        correctIndex: 0,
+        explanation: 'Der Aufzug steht neben der Information im Erdgeschoss.',
+        evidence: 'Benutzen Sie bitte den Aufzug neben der Information im Erdgeschoss.',
+      },
+    ],
+  },
+  {
     id: 'hoeren-b1-02',
     skill: 'hoeren',
     format: 'truefalse',
