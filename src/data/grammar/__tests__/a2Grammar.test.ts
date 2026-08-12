@@ -10,7 +10,7 @@ import { a2DepthUnmatchedIds, a2Grammar } from '../a2Grammar';
  * in it, a question asked twice in the same topic.
  */
 
-const DEEPENED_CATEGORIES = ['A1 Review', 'Cases'];
+const DEEPENED_CATEGORIES = ['A1 Review', 'Cases', 'Verbs', 'Tenses'];
 const deepened = a2Grammar.filter((t) => DEEPENED_CATEGORIES.includes(t.category));
 
 describe('the depth layer', () => {
