@@ -5,1004 +5,3210 @@
   "level": "A2",
   "category": "core",
   "icon": "🧩",
-  "description": "German builds hundreds of verbs from a handful of stems plus a prefix. Learn them as families and opposites — aufmachen with zumachen, anmachen with ausmachen — instead of one word at a time (A1–B2).",
+  "description": "One verb per card, but ordered so the whole family sits together: eintragen, vortragen, beitragen one after another. You learn the stem once and then only the prefix changes (A1–B2).",
   "flashcards": [
     {
       "id": "vorsilben-001",
-      "german": "aufmachen ↔ zumachen",
-      "english": "to open ↔ to close",
-      "phonetics": "OWF-ma-chen / TSOO-ma-chen",
+      "german": "aufmachen",
+      "english": "to open",
+      "phonetics": "OWF-ma-chen",
       "partOfSpeech": "verb",
       "level": "A1",
-      "example1": { "german": "Mach bitte das Fenster auf, es ist warm.", "english": "Please open the window, it's warm." },
-      "example2": { "german": "Machst du bitte die Tür zu?", "english": "Could you close the door?" },
-      "tags": ["prefix-pair", "machen", "separable", "a1"]
+      "example1": {
+        "german": "Machst du bitte das Fenster auf?",
+        "english": "Could you open the window please?"
+      },
+      "example2": {
+        "german": "Ich habe die Tür schon aufgemacht.",
+        "english": "I already opened the door."
+      },
+      "tags": [
+        "machen",
+        "separable",
+        "auf",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-002",
-      "german": "anmachen ↔ ausmachen",
-      "english": "to switch on ↔ to switch off",
-      "phonetics": "AN-ma-chen / OWS-ma-chen",
+      "german": "zumachen",
+      "english": "to close, to shut",
+      "phonetics": "TSOO-ma-chen",
       "partOfSpeech": "verb",
       "level": "A1",
-      "example1": { "german": "Mach bitte das Licht an, ich sehe nichts.", "english": "Please switch the light on, I can't see anything." },
-      "example2": { "german": "Vergiss nicht, den Herd auszumachen.", "english": "Don't forget to switch the stove off." },
-      "tags": ["prefix-pair", "machen", "separable", "a1"]
+      "example1": {
+        "german": "Mach bitte das Fenster zu, es zieht.",
+        "english": "Please close the window, there's a draught."
+      },
+      "example2": {
+        "german": "Der Laden hat um acht zugemacht.",
+        "english": "The shop closed at eight."
+      },
+      "tags": [
+        "machen",
+        "separable",
+        "zu",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-003",
-      "german": "einschalten ↔ ausschalten",
-      "english": "to switch on ↔ to switch off (the neutral, written form)",
-      "phonetics": "AIN-shal-ten / OWS-shal-ten",
+      "german": "anmachen",
+      "english": "to switch on, to turn on",
+      "phonetics": "AN-ma-chen",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Bitte schalten Sie Ihr Handy während des Fluges aus.", "english": "Please switch off your phone during the flight." },
-      "example2": { "german": "Ich schalte den Computer jeden Morgen um acht ein.", "english": "I switch the computer on at eight every morning." },
-      "tags": ["prefix-pair", "schalten", "separable", "a2"]
+      "level": "A1",
+      "example1": {
+        "german": "Machst du bitte das Licht an?",
+        "english": "Could you turn the light on?"
+      },
+      "example2": {
+        "german": "Ich habe die Heizung angemacht.",
+        "english": "I turned the heating on."
+      },
+      "tags": [
+        "machen",
+        "separable",
+        "an",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-004",
-      "german": "anziehen ↔ ausziehen",
-      "english": "to put on ↔ to take off (clothes)",
-      "phonetics": "AN-tsee-en / OWS-tsee-en",
+      "german": "ausmachen",
+      "english": "to switch off; also: to matter, to arrange",
+      "phonetics": "OWS-ma-chen",
       "partOfSpeech": "verb",
-      "level": "A1",
-      "example1": { "german": "Zieh dir bitte eine Jacke an, es ist kalt.", "english": "Please put a jacket on, it's cold." },
-      "example2": { "german": "Zieh die nassen Schuhe aus.", "english": "Take the wet shoes off." },
-      "tags": ["prefix-pair", "ziehen", "separable", "a1"]
+      "level": "A2",
+      "example1": {
+        "german": "Mach bitte den Fernseher aus.",
+        "english": "Please turn the TV off."
+      },
+      "example2": {
+        "german": "Macht es dir etwas aus, wenn ich rauche?",
+        "english": "Do you mind if I smoke?"
+      },
+      "tags": [
+        "machen",
+        "separable",
+        "aus",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-005",
-      "german": "einsteigen ↔ aussteigen ↔ umsteigen",
-      "english": "to get on ↔ to get off ↔ to change (trains)",
-      "phonetics": "AIN-shtai-gen / OWS-shtai-gen / UM-shtai-gen",
+      "german": "abmachen",
+      "english": "to take off, to detach; also: to agree on",
+      "phonetics": "AP-ma-chen",
       "partOfSpeech": "verb",
-      "level": "A1",
-      "example1": { "german": "Wir steigen in Frankfurt um und dann in Köln aus.", "english": "We change in Frankfurt and then get off in Cologne." },
-      "example2": { "german": "Bitte einsteigen und die Türen schließen!", "english": "Please board and close the doors!" },
-      "tags": ["prefix-pair", "steigen", "separable", "travel", "a1"]
+      "level": "B1",
+      "example1": {
+        "german": "Kannst du das Preisschild abmachen?",
+        "english": "Can you take the price tag off?"
+      },
+      "example2": {
+        "german": "Wir haben abgemacht, dass wir uns um acht treffen.",
+        "english": "We agreed to meet at eight."
+      },
+      "tags": [
+        "machen",
+        "separable",
+        "ab",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-006",
-      "german": "einziehen ↔ ausziehen ↔ umziehen",
-      "english": "to move in ↔ to move out ↔ to move house",
-      "phonetics": "AIN-tsee-en / OWS-tsee-en / UM-tsee-en",
+      "german": "mitmachen",
+      "english": "to join in, to take part",
+      "phonetics": "MIT-ma-chen",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Wir ziehen nächsten Monat in die neue Wohnung ein.", "english": "We're moving into the new flat next month." },
-      "example2": { "german": "Sie ist letztes Jahr nach Hamburg umgezogen.", "english": "She moved to Hamburg last year." },
-      "tags": ["prefix-pair", "ziehen", "separable", "housing", "a2"]
+      "example1": {
+        "german": "Machst du beim Kurs mit?",
+        "english": "Are you joining the course?"
+      },
+      "example2": {
+        "german": "Alle Kollegen haben mitgemacht.",
+        "english": "All the colleagues joined in."
+      },
+      "tags": [
+        "machen",
+        "separable",
+        "mit",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-007",
-      "german": "anfangen ↔ aufhören",
-      "english": "to start ↔ to stop",
-      "phonetics": "AN-fan-gen / OWF-hoe-ren",
+      "german": "nachmachen",
+      "english": "to imitate, to copy",
+      "phonetics": "NAAKH-ma-chen",
       "partOfSpeech": "verb",
-      "level": "A1",
-      "example1": { "german": "Der Kurs fängt um neun Uhr an.", "english": "The course starts at nine." },
-      "example2": { "german": "Hör bitte auf, so laut zu sprechen.", "english": "Please stop talking so loudly." },
-      "tags": ["prefix-pair", "separable", "a1"]
+      "level": "B1",
+      "example1": {
+        "german": "Das Kind macht alles nach, was die Eltern tun.",
+        "english": "The child copies everything the parents do."
+      },
+      "example2": {
+        "german": "Er hat meine Unterschrift nachgemacht.",
+        "english": "He forged my signature."
+      },
+      "tags": [
+        "machen",
+        "separable",
+        "nach",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-008",
-      "german": "aufwachen ↔ einschlafen",
-      "english": "to wake up ↔ to fall asleep",
-      "phonetics": "OWF-va-chen / AIN-shlaa-fen",
+      "german": "einschalten",
+      "english": "to switch on (a device)",
+      "phonetics": "AIN-shal-ten",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Ich bin heute schon um fünf Uhr aufgewacht.", "english": "I woke up at five today." },
-      "example2": { "german": "Das Kind ist sofort eingeschlafen.", "english": "The child fell asleep immediately." },
-      "tags": ["prefix-pair", "separable", "sein-perfekt", "a2"]
+      "example1": {
+        "german": "Schalten Sie bitte das Gerät ein.",
+        "english": "Please switch the device on."
+      },
+      "example2": {
+        "german": "Ich habe den Computer schon eingeschaltet.",
+        "english": "I've already switched the computer on."
+      },
+      "tags": [
+        "schalten",
+        "separable",
+        "ein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-009",
-      "german": "einpacken ↔ auspacken",
-      "english": "to pack ↔ to unpack",
-      "phonetics": "AIN-pa-ken / OWS-pa-ken",
+      "german": "ausschalten",
+      "english": "to switch off (a device)",
+      "phonetics": "OWS-shal-ten",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Hast du den Ausweis eingepackt?", "english": "Did you pack the ID?" },
-      "example2": { "german": "Ich habe die Koffer noch nicht ausgepackt.", "english": "I haven't unpacked the suitcases yet." },
-      "tags": ["prefix-pair", "packen", "separable", "a2"]
+      "example1": {
+        "german": "Schalte bitte das Licht aus.",
+        "english": "Please switch the light off."
+      },
+      "example2": {
+        "german": "Hast du den Ofen ausgeschaltet?",
+        "english": "Did you switch the oven off?"
+      },
+      "tags": [
+        "schalten",
+        "separable",
+        "aus",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-010",
-      "german": "anrufen ↔ auflegen",
-      "english": "to call (on the phone) ↔ to hang up",
-      "phonetics": "AN-roo-fen / OWF-lay-gen",
+      "german": "anschalten",
+      "english": "to switch on (everyday alternative to einschalten)",
+      "phonetics": "AN-shal-ten",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Ich rufe dich nach dem Termin an.", "english": "I'll call you after the appointment." },
-      "example2": { "german": "Sie hat einfach aufgelegt.", "english": "She simply hung up." },
-      "tags": ["prefix-pair", "phone", "separable", "a2"]
+      "example1": {
+        "german": "Kannst du den Drucker anschalten?",
+        "english": "Can you switch the printer on?"
+      },
+      "example2": {
+        "german": "Ich habe die Lampe angeschaltet.",
+        "english": "I switched the lamp on."
+      },
+      "tags": [
+        "schalten",
+        "separable",
+        "an",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-011",
-      "german": "anmelden ↔ abmelden",
-      "english": "to register ↔ to deregister / cancel a registration",
-      "phonetics": "AN-mel-den / AP-mel-den",
+      "german": "abschalten",
+      "english": "to shut down; also: to switch off mentally, to unwind",
+      "phonetics": "AP-shal-ten",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Ich muss mich beim Bürgeramt anmelden.", "english": "I have to register at the citizens' office." },
-      "example2": { "german": "Vergiss nicht, dich vor dem Umzug abzumelden.", "english": "Don't forget to deregister before you move." },
-      "tags": ["prefix-pair", "melden", "separable", "bureaucracy", "a2"]
+      "level": "B1",
+      "example1": {
+        "german": "Das Kraftwerk wird nächstes Jahr abgeschaltet.",
+        "english": "The power station will be shut down next year."
+      },
+      "example2": {
+        "german": "Im Urlaub kann ich endlich abschalten.",
+        "english": "On holiday I can finally unwind."
+      },
+      "tags": [
+        "schalten",
+        "separable",
+        "ab",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-012",
-      "german": "zunehmen ↔ abnehmen",
-      "english": "to gain weight / increase ↔ to lose weight / decrease",
-      "phonetics": "TSOO-nay-men / AP-nay-men",
+      "german": "umschalten",
+      "english": "to switch over, to change channel",
+      "phonetics": "UM-shal-ten",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich habe im Winter drei Kilo zugenommen.", "english": "I gained three kilos over the winter." },
-      "example2": { "german": "Der Verkehr hat in den letzten Jahren stark zugenommen.", "english": "Traffic has increased sharply in recent years." },
-      "tags": ["prefix-pair", "nehmen", "separable", "b1"]
+      "example1": {
+        "german": "Schalt bitte auf den anderen Kanal um.",
+        "english": "Please switch over to the other channel."
+      },
+      "example2": {
+        "german": "Er hat sofort umgeschaltet.",
+        "english": "He switched over straight away."
+      },
+      "tags": [
+        "schalten",
+        "separable",
+        "um",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-013",
-      "german": "aufbauen ↔ abbauen",
-      "english": "to build up / set up ↔ to dismantle / reduce",
-      "phonetics": "OWF-bau-en / AP-bau-en",
+      "german": "aufstehen",
+      "english": "to get up, to stand up",
+      "phonetics": "OWF-shtay-en",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Wir bauen den Stand am Freitag auf.", "english": "We'll set the stand up on Friday." },
-      "example2": { "german": "Die Firma baut leider Stellen ab.", "english": "Unfortunately the company is cutting jobs." },
-      "tags": ["prefix-pair", "bauen", "separable", "b1"]
+      "level": "A1",
+      "example1": {
+        "german": "Ich stehe jeden Tag um sechs Uhr auf.",
+        "english": "I get up at six every day."
+      },
+      "example2": {
+        "german": "Heute bin ich sehr früh aufgestanden.",
+        "english": "Today I got up very early."
+      },
+      "tags": [
+        "stehen",
+        "separable",
+        "auf",
+        "sein",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-014",
-      "german": "einatmen ↔ ausatmen",
-      "english": "to breathe in ↔ to breathe out",
-      "phonetics": "AIN-aat-men / OWS-aat-men",
+      "german": "verstehen",
+      "english": "to understand",
+      "phonetics": "fer-SHTAY-en",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Bitte tief einatmen und langsam ausatmen.", "english": "Please breathe in deeply and breathe out slowly." },
-      "example2": { "german": "Der Arzt sagte: „Einatmen — und nicht atmen.“", "english": "The doctor said: 'Breathe in — and hold your breath.'" },
-      "tags": ["prefix-pair", "atmen", "separable", "health", "a2"]
+      "level": "A1",
+      "example1": {
+        "german": "Ich verstehe die Frage leider nicht.",
+        "english": "Unfortunately I don't understand the question."
+      },
+      "example2": {
+        "german": "Hast du alles verstanden?",
+        "english": "Did you understand everything?"
+      },
+      "tags": [
+        "stehen",
+        "inseparable",
+        "ver",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-015",
-      "german": "einzahlen ↔ auszahlen / abheben",
-      "english": "to pay in ↔ to pay out / to withdraw",
-      "phonetics": "AIN-tsaa-len / OWS-tsaa-len / AP-hay-ben",
+      "german": "bestehen",
+      "english": "to pass (an exam); also: to consist of (aus)",
+      "phonetics": "be-SHTAY-en",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich möchte 200 Euro auf mein Konto einzahlen.", "english": "I'd like to pay 200 euros into my account." },
-      "example2": { "german": "Am Automaten kann man nur Bargeld abheben.", "english": "You can only withdraw cash at the machine." },
-      "tags": ["prefix-pair", "zahlen", "separable", "bank", "b1"]
+      "example1": {
+        "german": "Sie hat die Prüfung mit gutem Ergebnis bestanden.",
+        "english": "She passed the exam with a good result."
+      },
+      "example2": {
+        "german": "Das Team besteht aus fünf Personen.",
+        "english": "The team consists of five people."
+      },
+      "tags": [
+        "stehen",
+        "inseparable",
+        "be",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-016",
-      "german": "aufdrehen ↔ zudrehen",
-      "english": "to turn on ↔ to turn off (a tap)",
-      "phonetics": "OWF-dray-en / TSOO-dray-en",
+      "german": "entstehen",
+      "english": "to arise, to come into being",
+      "phonetics": "ent-SHTAY-en",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Dreh den Wasserhahn bitte ganz zu.", "english": "Please turn the tap off completely." },
-      "example2": { "german": "Er dreht die Heizung auf, wenn es kalt wird.", "english": "He turns the heating up when it gets cold." },
-      "tags": ["prefix-pair", "drehen", "separable", "a2"]
+      "level": "B2",
+      "example1": {
+        "german": "Durch die Verzögerung entstehen zusätzliche Kosten.",
+        "english": "The delay creates additional costs."
+      },
+      "example2": {
+        "german": "So ist ein völlig neues Konzept entstanden.",
+        "english": "That's how a completely new concept came about."
+      },
+      "tags": [
+        "stehen",
+        "inseparable",
+        "ent",
+        "sein",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-017",
-      "german": "hochladen ↔ herunterladen",
-      "english": "to upload ↔ to download",
-      "phonetics": "HOCH-laa-den / hair-UN-ter-laa-den",
+      "german": "gestehen",
+      "english": "to confess, to admit",
+      "phonetics": "ge-SHTAY-en",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Laden Sie bitte die Unterlagen hoch.", "english": "Please upload the documents." },
-      "example2": { "german": "Ich habe das Formular schon heruntergeladen.", "english": "I've already downloaded the form." },
-      "tags": ["prefix-pair", "laden", "separable", "digital", "a2"]
+      "level": "B2",
+      "example1": {
+        "german": "Er gestand den Diebstahl noch am selben Abend.",
+        "english": "He confessed to the theft the same evening."
+      },
+      "example2": {
+        "german": "Ich muss gestehen, dass ich das vergessen habe.",
+        "english": "I have to admit I forgot that."
+      },
+      "tags": [
+        "stehen",
+        "inseparable",
+        "ge",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-018",
-      "german": "ankommen ↔ abfahren",
-      "english": "to arrive ↔ to depart",
-      "phonetics": "AN-ko-men / AP-faa-ren",
+      "german": "feststehen",
+      "english": "to be certain, to be settled",
+      "phonetics": "FEST-shtay-en",
       "partOfSpeech": "verb",
-      "level": "A1",
-      "example1": { "german": "Der Zug fährt um acht ab und kommt um zehn an.", "english": "The train departs at eight and arrives at ten." },
-      "example2": { "german": "Wann seid ihr gestern angekommen?", "english": "When did you arrive yesterday?" },
-      "tags": ["prefix-pair", "separable", "travel", "a1"]
+      "level": "B2",
+      "example1": {
+        "german": "Der Termin steht noch nicht fest.",
+        "english": "The date isn't fixed yet."
+      },
+      "example2": {
+        "german": "Eines steht fest: So geht es nicht weiter.",
+        "english": "One thing is certain: it can't go on like this."
+      },
+      "tags": [
+        "stehen",
+        "separable",
+        "fest",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-019",
-      "german": "machen: auf- · zu- · an- · aus- · ab- · mit-",
-      "english": "open · close · switch on · switch off · detach/agree · join in",
-      "phonetics": "MA-chen — stress always on the prefix",
+      "german": "ankommen",
+      "english": "to arrive",
+      "phonetics": "AN-ko-men",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Mach das Fenster auf, mach die Tür zu, mach das Licht an.", "english": "Open the window, close the door, switch the light on." },
-      "example2": { "german": "Machst du beim Kurs mit? — Ja, das haben wir so abgemacht.", "english": "Are you joining the course? — Yes, that's what we agreed." },
-      "tags": ["word-family", "machen", "separable", "a2"]
+      "level": "A1",
+      "example1": {
+        "german": "Der Zug kommt um 18 Uhr an.",
+        "english": "The train arrives at 6 p.m."
+      },
+      "example2": {
+        "german": "Wir sind gestern spät angekommen.",
+        "english": "We arrived late yesterday."
+      },
+      "tags": [
+        "kommen",
+        "separable",
+        "an",
+        "sein",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-020",
-      "german": "schalten: ein- · aus- · an- · ab- · um-",
-      "english": "switch on · switch off · switch on (casual) · shut down/switch off mentally · switch over",
-      "phonetics": "SHAL-ten — note: aufschalten exists but is technical",
+      "german": "mitkommen",
+      "english": "to come along",
+      "phonetics": "MIT-ko-men",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Nach der Arbeit schalte ich einfach ab.", "english": "After work I just switch off (mentally)." },
-      "example2": { "german": "Kannst du bitte auf einen anderen Sender umschalten?", "english": "Could you switch over to a different channel?" },
-      "tags": ["word-family", "schalten", "separable", "a2"]
+      "level": "A1",
+      "example1": {
+        "german": "Kommst du heute Abend mit?",
+        "english": "Are you coming along tonight?"
+      },
+      "example2": {
+        "german": "Meine Schwester ist auch mitgekommen.",
+        "english": "My sister came along too."
+      },
+      "tags": [
+        "kommen",
+        "separable",
+        "mit",
+        "sein",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-021",
-      "german": "ziehen: an- · aus- · ein- · um- · vor- · er-",
-      "english": "put on/attract · take off, move out · move in · move house · prefer · raise (a child)",
-      "phonetics": "TSEE-en — er·ziehen is inseparable (stress on the stem)",
+      "german": "zurückkommen",
+      "english": "to come back, to return",
+      "phonetics": "tsu-RUEK-ko-men",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Ich ziehe den frühen Termin vor.", "english": "I prefer the early appointment." },
-      "example2": { "german": "Sie erziehen ihre Kinder zweisprachig.", "english": "They are raising their children bilingually." },
-      "tags": ["word-family", "ziehen", "mixed", "b1"]
+      "level": "A2",
+      "example1": {
+        "german": "Wann kommst du zurück?",
+        "english": "When are you coming back?"
+      },
+      "example2": {
+        "german": "Er ist erst gestern zurückgekommen.",
+        "english": "He only came back yesterday."
+      },
+      "tags": [
+        "kommen",
+        "separable",
+        "zurück",
+        "sein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-022",
-      "german": "kommen: an- · mit- · zurück- · vorbei- · be-",
-      "english": "arrive · come along · come back · drop by · receive (bekommen, inseparable)",
-      "phonetics": "KO-men — be·kommen is inseparable",
+      "german": "vorbeikommen",
+      "english": "to drop by, to come round",
+      "phonetics": "for-BAI-ko-men",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Kommst du mit oder kommst du später vorbei?", "english": "Are you coming along or dropping by later?" },
-      "example2": { "german": "Ich habe deine Nachricht leider nicht bekommen.", "english": "Unfortunately I didn't get your message." },
-      "tags": ["word-family", "kommen", "mixed", "a2"]
+      "example1": {
+        "german": "Komm doch morgen kurz vorbei!",
+        "english": "Why don't you drop by tomorrow!"
+      },
+      "example2": {
+        "german": "Sie ist gestern kurz vorbeigekommen.",
+        "english": "She dropped by briefly yesterday."
+      },
+      "tags": [
+        "kommen",
+        "separable",
+        "vorbei",
+        "sein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-023",
-      "german": "stehen: auf- · ver- · be- · ent- · fest-",
-      "english": "get up · understand · pass/consist of · arise · be certain",
-      "phonetics": "SHTAY-en — AUFstehen but verSTEHen, beSTEHen, entSTEHen",
+      "german": "bekommen",
+      "english": "to receive, to get — NOT 'to become'",
+      "phonetics": "be-KO-men",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Ich stehe um sechs auf, aber ich verstehe morgens noch nichts.", "english": "I get up at six, but I don't understand anything in the mornings." },
-      "example2": { "german": "Die Prüfung besteht aus drei Teilen.", "english": "The exam consists of three parts." },
-      "tags": ["word-family", "stehen", "mixed", "b1"]
+      "level": "A1",
+      "example1": {
+        "german": "Ich bekomme morgen die Schlüssel.",
+        "english": "I'm getting the keys tomorrow."
+      },
+      "example2": {
+        "german": "Hast du meine Nachricht bekommen?",
+        "english": "Did you get my message?"
+      },
+      "tags": [
+        "kommen",
+        "inseparable",
+        "be",
+        "trap",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-024",
-      "german": "nehmen: an- · mit- · ab- · zu- · teil- · über-",
-      "english": "accept/assume · take along · lose weight/pick up · gain · take part · take over",
-      "phonetics": "NAY-men — über·nehmen is inseparable",
+      "german": "entkommen",
+      "english": "to escape, to get away",
+      "phonetics": "ent-KO-men",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Nimmst du an dem Kurs teil?", "english": "Are you taking part in the course?" },
-      "example2": { "german": "Sie hat das Projekt letzte Woche übernommen.", "english": "She took over the project last week." },
-      "tags": ["word-family", "nehmen", "mixed", "b1"]
+      "level": "B2",
+      "example1": {
+        "german": "Der Täter konnte der Polizei entkommen.",
+        "english": "The offender managed to escape from the police."
+      },
+      "example2": {
+        "german": "Dem Stress bin ich im Urlaub kurz entkommen.",
+        "english": "I briefly escaped the stress on holiday."
+      },
+      "tags": [
+        "kommen",
+        "inseparable",
+        "ent",
+        "sein",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-025",
-      "german": "geben: ab- · an- · auf- · aus- · zu- · ver-",
-      "english": "hand in · state/show off · give up/post · spend · admit · forgive (inseparable)",
-      "phonetics": "GAY-ben — ver·geben is inseparable",
+      "german": "auskommen",
+      "english": "to get by (mit); to get on with someone",
+      "phonetics": "OWS-ko-men",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich gebe den Antrag morgen ab.", "english": "I'll hand the application in tomorrow." },
-      "example2": { "german": "Er gibt zu viel Geld aus, aber das gibt er nie zu.", "english": "He spends too much money, but he never admits it." },
-      "tags": ["word-family", "geben", "mixed", "b1"]
+      "example1": {
+        "german": "Mit dem Geld komme ich gut aus.",
+        "english": "I get by fine on that money."
+      },
+      "example2": {
+        "german": "Sie ist mit allen Kollegen gut ausgekommen.",
+        "english": "She got on well with all her colleagues."
+      },
+      "tags": [
+        "kommen",
+        "separable",
+        "aus",
+        "sein",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-026",
-      "german": "stellen: auf- · ab- · ein- · vor- · her- · be-",
-      "english": "set up · put down · hire/adjust · introduce · manufacture · order (inseparable)",
-      "phonetics": "SHTE-len — be·stellen is inseparable",
+      "german": "nachkommen",
+      "english": "to follow later; to comply with",
+      "phonetics": "NAAKH-ko-men",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Darf ich mich kurz vorstellen?", "english": "May I introduce myself briefly?" },
-      "example2": { "german": "Die Firma stellt zehn neue Leute ein.", "english": "The company is hiring ten new people." },
-      "tags": ["word-family", "stellen", "mixed", "b1"]
+      "level": "B2",
+      "example1": {
+        "german": "Geh schon vor, ich komme gleich nach.",
+        "english": "Go on ahead, I'll follow shortly."
+      },
+      "example2": {
+        "german": "Die Firma ist ihren Pflichten nicht nachgekommen.",
+        "english": "The company did not meet its obligations."
+      },
+      "tags": [
+        "kommen",
+        "separable",
+        "nach",
+        "sein",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-027",
-      "german": "halten: an- · auf- · ein- · be- · er- · unter-",
-      "english": "stop · delay · keep (a deadline) · keep · receive · entertain/converse",
-      "phonetics": "HAL-ten — be·halten, er·halten, unter·halten are inseparable",
+      "german": "ausgehen",
+      "english": "to go out (socially); to run out",
+      "phonetics": "OWS-gay-en",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Der Bus hält hier nicht an.", "english": "The bus doesn't stop here." },
-      "example2": { "german": "Wir haben uns gestern lange unterhalten.", "english": "We had a long conversation yesterday." },
-      "tags": ["word-family", "halten", "mixed", "b1"]
+      "level": "A2",
+      "example1": {
+        "german": "Am Samstag gehen wir meistens aus.",
+        "english": "We usually go out on Saturdays."
+      },
+      "example2": {
+        "german": "Uns ist das Benzin ausgegangen.",
+        "english": "We ran out of petrol."
+      },
+      "tags": [
+        "gehen",
+        "separable",
+        "aus",
+        "sein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-028",
-      "german": "sprechen: an- · aus- · ab- · be- · ver- · ent-",
-      "english": "address · pronounce · coordinate · discuss · promise · correspond to",
-      "phonetics": "SHPRE-chen — be·sprechen, ver·sprechen, ent·sprechen are inseparable",
+      "german": "weggehen",
+      "english": "to leave, to go away",
+      "phonetics": "VEK-gay-en",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Wie spricht man dieses Wort aus?", "english": "How do you pronounce this word?" },
-      "example2": { "german": "Das besprechen wir morgen, das verspreche ich dir.", "english": "We'll discuss that tomorrow, I promise you." },
-      "tags": ["word-family", "sprechen", "mixed", "b1"]
+      "level": "A2",
+      "example1": {
+        "german": "Wann gehst du weg?",
+        "english": "When are you leaving?"
+      },
+      "example2": {
+        "german": "Sie ist ohne ein Wort weggegangen.",
+        "english": "She left without a word."
+      },
+      "tags": [
+        "gehen",
+        "separable",
+        "weg",
+        "sein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-029",
-      "german": "schreiben: auf- · ab- · unter- · be- · ver-",
-      "english": "write down · copy · sign · describe · prescribe",
-      "phonetics": "SHRAI-ben — unter·schreiben, be·schreiben, ver·schreiben are inseparable",
+      "german": "vorgehen",
+      "english": "to proceed, to act; (of a clock) to be fast",
+      "phonetics": "FOR-gay-en",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Schreib dir die Nummer auf, sonst vergisst du sie.", "english": "Write the number down or you'll forget it." },
-      "example2": { "german": "Bitte unterschreiben Sie hier unten.", "english": "Please sign at the bottom here." },
-      "tags": ["word-family", "schreiben", "mixed", "b1"]
+      "level": "B2",
+      "example1": {
+        "german": "Wie sollen wir bei dem Problem vorgehen?",
+        "english": "How should we proceed with the problem?"
+      },
+      "example2": {
+        "german": "Meine Uhr geht zwei Minuten vor.",
+        "english": "My watch is two minutes fast."
+      },
+      "tags": [
+        "gehen",
+        "separable",
+        "vor",
+        "sein",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-030",
-      "german": "fallen: auf- · aus- · ein- · ge- · zer-",
-      "english": "be noticeable · be cancelled · occur to sb · please/like · disintegrate",
-      "phonetics": "FA-len — ge·fallen and zer·fallen are inseparable",
+      "german": "eingehen",
+      "english": "to arrive (of post); to shrink; eingehen auf = to address",
+      "phonetics": "AIN-gay-en",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Der Unterricht fällt heute aus.", "english": "Class is cancelled today." },
-      "example2": { "german": "Mir fällt gerade der Name nicht ein.", "english": "I can't think of the name right now." },
-      "tags": ["word-family", "fallen", "mixed", "b1"]
+      "level": "B2",
+      "example1": {
+        "german": "Ihre Bewerbung ist gestern bei uns eingegangen.",
+        "english": "Your application reached us yesterday."
+      },
+      "example2": {
+        "german": "Er ist auf meine Frage gar nicht eingegangen.",
+        "english": "He didn't address my question at all."
+      },
+      "tags": [
+        "gehen",
+        "separable",
+        "ein",
+        "sein",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-031",
-      "german": "gehen: aus- · weg- · zurück- · los- · ver- · um- (mit)",
-      "english": "go out/run out · leave · go back · set off · pass (time) · deal with",
-      "phonetics": "GAY-en — ver·gehen is inseparable",
+      "german": "umgehen mit",
+      "english": "to deal with, to handle (something or someone)",
+      "phonetics": "UM-gay-en mit",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Das Brot ist ausgegangen, ich gehe schnell einkaufen.", "english": "We've run out of bread, I'll quickly go shopping." },
-      "example2": { "german": "Wie gehst du mit so viel Stress um?", "english": "How do you deal with that much stress?" },
-      "tags": ["word-family", "gehen", "mixed", "b1"]
+      "level": "B2",
+      "example1": {
+        "german": "Sie geht sehr professionell mit Kritik um.",
+        "english": "She handles criticism very professionally."
+      },
+      "example2": {
+        "german": "Mit diesem Gerät muss man vorsichtig umgehen.",
+        "english": "You have to handle this device carefully."
+      },
+      "tags": [
+        "gehen",
+        "separable",
+        "um",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-032",
-      "german": "fahren: ab- · mit- · weg- · er- · ver- (sich)",
-      "english": "depart · ride along · drive away · find out/experience · get lost driving",
-      "phonetics": "FAA-ren — er·fahren and ver·fahren are inseparable",
+      "german": "vergehen",
+      "english": "to pass (of time)",
+      "phonetics": "fer-GAY-en",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich habe erst gestern davon erfahren.", "english": "I only found out about it yesterday." },
-      "example2": { "german": "Wir haben uns im Dunkeln völlig verfahren.", "english": "We got completely lost driving in the dark." },
-      "tags": ["word-family", "fahren", "mixed", "b1"]
+      "example1": {
+        "german": "Die Zeit vergeht im Urlaub viel zu schnell.",
+        "english": "Time passes far too quickly on holiday."
+      },
+      "example2": {
+        "german": "Es sind schon drei Jahre vergangen.",
+        "english": "Three years have already passed."
+      },
+      "tags": [
+        "gehen",
+        "inseparable",
+        "ver",
+        "sein",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-033",
-      "german": "sehen: aus- · an- · zu- · ein- · über-",
-      "english": "look/appear · look at · watch · realise · overlook (inseparable)",
-      "phonetics": "ZAY-en — über·sehen is inseparable",
+      "german": "begehen",
+      "english": "to commit (an offence, a mistake)",
+      "phonetics": "be-GAY-en",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Du siehst heute müde aus.", "english": "You look tired today." },
-      "example2": { "german": "Entschuldigung, ich habe Ihre Mail übersehen.", "english": "Sorry, I overlooked your email." },
-      "tags": ["word-family", "sehen", "mixed", "b1"]
+      "level": "C1",
+      "example1": {
+        "german": "Dabei hat er einen schweren Fehler begangen.",
+        "english": "In doing so he made a serious mistake."
+      },
+      "example2": {
+        "german": "Die Tat wurde vor zwei Jahren begangen.",
+        "english": "The act was committed two years ago."
+      },
+      "tags": [
+        "gehen",
+        "inseparable",
+        "be",
+        "c1"
+      ]
     },
     {
       "id": "vorsilben-034",
-      "german": "hören: zu- · auf- · an- · ge- · ver-",
-      "english": "listen · stop · listen to · belong (inseparable) · interrogate",
-      "phonetics": "HOE-ren — ge·hören is inseparable",
+      "german": "nachgehen",
+      "english": "to look into, to pursue; (of a clock) to be slow",
+      "phonetics": "NAAKH-gay-en",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Hör mir bitte kurz zu.", "english": "Please listen to me for a moment." },
-      "example2": { "german": "Wem gehört dieser Schlüssel?", "english": "Whose key is this?" },
-      "tags": ["word-family", "hoeren", "mixed", "a2"]
+      "level": "B2",
+      "example1": {
+        "german": "Wir gehen dem Hinweis auf jeden Fall nach.",
+        "english": "We'll definitely look into the tip-off."
+      },
+      "example2": {
+        "german": "Meine Uhr geht fünf Minuten nach.",
+        "english": "My watch is five minutes slow."
+      },
+      "tags": [
+        "gehen",
+        "separable",
+        "nach",
+        "sein",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-035",
-      "german": "finden: statt- · heraus- · er- · be- (sich) · emp-",
-      "english": "take place · find out · invent · be located · feel/perceive",
-      "phonetics": "FIN-den — er·finden, be·finden, emp·finden are inseparable",
+      "german": "abfahren",
+      "english": "to depart, to set off",
+      "phonetics": "AP-faa-ren",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Der Kurs findet jeden Dienstag statt.", "english": "The course takes place every Tuesday." },
-      "example2": { "german": "Ich muss herausfinden, wann das Amt geöffnet hat.", "english": "I need to find out when the office is open." },
-      "tags": ["word-family", "finden", "mixed", "b1"]
+      "level": "A2",
+      "example1": {
+        "german": "Der Bus fährt in fünf Minuten ab.",
+        "english": "The bus departs in five minutes."
+      },
+      "example2": {
+        "german": "Wir sind um sechs Uhr abgefahren.",
+        "english": "We set off at six."
+      },
+      "tags": [
+        "fahren",
+        "separable",
+        "ab",
+        "sein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-036",
-      "german": "laden: ein- · auf- · ab- · ent- · herunter-",
-      "english": "invite · charge (a battery) · unload · unload/discharge · download",
-      "phonetics": "LAA-den — ent·laden is inseparable",
+      "german": "mitfahren",
+      "english": "to ride along, to get a lift",
+      "phonetics": "MIT-faa-ren",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Ich lade dich zum Essen ein.", "english": "I'm inviting you to dinner." },
-      "example2": { "german": "Mein Handy ist leer — ich muss es aufladen.", "english": "My phone is dead — I have to charge it." },
-      "tags": ["word-family", "laden", "mixed", "a2"]
+      "example1": {
+        "german": "Kann ich bei dir mitfahren?",
+        "english": "Can I get a lift with you?"
+      },
+      "example2": {
+        "german": "Sie ist bis Köln mitgefahren.",
+        "english": "She rode along as far as Cologne."
+      },
+      "tags": [
+        "fahren",
+        "separable",
+        "mit",
+        "sein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-037",
-      "german": "legen: an- · auf- · über- · ver- · hin-",
-      "english": "invest/put on · hang up · think about · misplace/postpone · lay down",
-      "phonetics": "LAY-gen — über·legen and ver·legen are inseparable",
+      "german": "wegfahren",
+      "english": "to drive away, to go away",
+      "phonetics": "VEK-faa-ren",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Ich überlege noch, ob ich mitkomme.", "english": "I'm still thinking about whether to come along." },
-      "example2": { "german": "Ich habe meinen Ausweis irgendwo verlegt.", "english": "I've misplaced my ID somewhere." },
-      "tags": ["word-family", "legen", "mixed", "b1"]
+      "level": "A2",
+      "example1": {
+        "german": "Wir fahren am Wochenende weg.",
+        "english": "We're going away at the weekend."
+      },
+      "example2": {
+        "german": "Er ist gestern früh weggefahren.",
+        "english": "He drove off early yesterday."
+      },
+      "tags": [
+        "fahren",
+        "separable",
+        "weg",
+        "sein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-038",
-      "german": "bringen: mit- · bei- · um- · ver- · unter-",
-      "english": "bring along · teach · kill (!) · spend (time) · accommodate",
-      "phonetics": "BRIN-gen — ver·bringen is inseparable; UMbringen is separable",
+      "german": "zurückfahren",
+      "english": "to drive back, to travel back",
+      "phonetics": "tsu-RUEK-faa-ren",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Bring bitte die Unterlagen mit.", "english": "Please bring the documents along." },
-      "example2": { "german": "Wir haben den Sommer in Italien verbracht.", "english": "We spent the summer in Italy." },
-      "tags": ["word-family", "bringen", "mixed", "b1"]
+      "level": "A2",
+      "example1": {
+        "german": "Wann fahrt ihr wieder zurück?",
+        "english": "When are you travelling back?"
+      },
+      "example2": {
+        "german": "Wir sind am Sonntag zurückgefahren.",
+        "english": "We travelled back on Sunday."
+      },
+      "tags": [
+        "fahren",
+        "separable",
+        "zurück",
+        "sein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-039",
-      "german": "tragen: bei- · ein- · vor- · über- · er-",
-      "english": "contribute · enter/register · present · transmit · endure",
-      "phonetics": "TRAA-gen — über·tragen and er·tragen are inseparable",
+      "german": "anfahren",
+      "english": "to pull away, to move off; also: to hit (with a vehicle)",
+      "phonetics": "AN-faa-ren",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Jeder kann etwas zum Umweltschutz beitragen.", "english": "Everyone can contribute something to protecting the environment." },
-      "example2": { "german": "Das Spiel wird live übertragen.", "english": "The match is being broadcast live." },
-      "tags": ["word-family", "tragen", "mixed", "b2"]
+      "example1": {
+        "german": "Der Zug fährt langsam an.",
+        "english": "The train slowly pulls away."
+      },
+      "example2": {
+        "german": "Ein Auto hat den Radfahrer angefahren.",
+        "english": "A car hit the cyclist."
+      },
+      "tags": [
+        "fahren",
+        "separable",
+        "an",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-040",
-      "german": "suchen: aus- · be- · unter- · ver- · durch-",
-      "english": "choose · visit · examine · try · search through",
-      "phonetics": "ZOO-chen — be·suchen, unter·suchen, ver·suchen are inseparable",
+      "german": "erfahren",
+      "english": "to find out, to learn (of news)",
+      "phonetics": "er-FAA-ren",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Such dir ein Stück Kuchen aus.", "english": "Choose a piece of cake." },
-      "example2": { "german": "Der Arzt hat mich gründlich untersucht.", "english": "The doctor examined me thoroughly." },
-      "tags": ["word-family", "suchen", "mixed", "b1"]
+      "example1": {
+        "german": "Ich habe erst gestern davon erfahren.",
+        "english": "I only found out about it yesterday."
+      },
+      "example2": {
+        "german": "Wie hast du das erfahren?",
+        "english": "How did you find that out?"
+      },
+      "tags": [
+        "fahren",
+        "inseparable",
+        "er",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-041",
-      "german": "lassen: zu- · weg- · ver- · ent- · über-",
-      "english": "permit · omit · leave (a place) · dismiss · leave to somebody",
-      "phonetics": "LA-sen — ver·lassen, ent·lassen, über·lassen are inseparable",
+      "german": "sich verfahren",
+      "english": "to get lost (while driving)",
+      "phonetics": "fer-FAA-ren",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Er hat das Haus früh verlassen.", "english": "He left the house early." },
-      "example2": { "german": "Lass den letzten Satz einfach weg.", "english": "Just leave the last sentence out." },
-      "tags": ["word-family", "lassen", "mixed", "b1"]
+      "level": "B2",
+      "example1": {
+        "german": "Wir haben uns im Zentrum verfahren.",
+        "english": "We got lost in the centre."
+      },
+      "example2": {
+        "german": "Ohne Navi verfahre ich mich sofort.",
+        "english": "Without sat nav I get lost immediately."
+      },
+      "tags": [
+        "fahren",
+        "inseparable",
+        "ver",
+        "reflexiv",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-042",
-      "german": "treten: ein- · auf- · zurück- · ver- · be-",
-      "english": "enter/occur · appear/perform · resign · represent · step onto",
-      "phonetics": "TRAY-ten — ver·treten and be·treten are inseparable",
+      "german": "anziehen",
+      "english": "to put on (clothes); to attract",
+      "phonetics": "AN-tsee-en",
       "partOfSpeech": "verb",
-      "level": "B2",
-      "example1": { "german": "Der Minister ist gestern zurückgetreten.", "english": "The minister resigned yesterday." },
-      "example2": { "german": "Betreten der Baustelle verboten!", "english": "No entry to the building site!" },
-      "tags": ["word-family", "treten", "mixed", "b2"]
+      "level": "A1",
+      "example1": {
+        "german": "Zieh dir bitte eine Jacke an.",
+        "english": "Please put a jacket on."
+      },
+      "example2": {
+        "german": "Ich habe mich warm angezogen.",
+        "english": "I dressed warmly."
+      },
+      "tags": [
+        "ziehen",
+        "separable",
+        "an",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-043",
-      "german": "denken: nach- · um- · be- · aus- (sich)",
-      "english": "think about · rethink · consider · think up",
-      "phonetics": "DEN-ken — be·denken is inseparable",
+      "german": "ausziehen",
+      "english": "to take off (clothes); to move out",
+      "phonetics": "OWS-tsee-en",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Ich muss noch einmal darüber nachdenken.", "english": "I need to think about it again." },
-      "example2": { "german": "Wer hat sich diese Regel ausgedacht?", "english": "Who thought up this rule?" },
-      "tags": ["word-family", "denken", "mixed", "b1"]
+      "level": "A2",
+      "example1": {
+        "german": "Zieh bitte die Schuhe aus.",
+        "english": "Please take your shoes off."
+      },
+      "example2": {
+        "german": "Sie ist letzten Monat ausgezogen.",
+        "english": "She moved out last month."
+      },
+      "tags": [
+        "ziehen",
+        "separable",
+        "aus",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-044",
-      "german": "werfen: weg- · vor- · ein- · ent-",
-      "english": "throw away · reproach · post (a letter) · design",
-      "phonetics": "VER-fen — ent·werfen is inseparable",
+      "german": "einziehen",
+      "english": "to move in",
+      "phonetics": "AIN-tsee-en",
       "partOfSpeech": "verb",
-      "level": "B2",
-      "example1": { "german": "Wirf das bitte nicht weg, das brauche ich noch.", "english": "Please don't throw that away, I still need it." },
-      "example2": { "german": "Sie hat das neue Logo entworfen.", "english": "She designed the new logo." },
-      "tags": ["word-family", "werfen", "mixed", "b2"]
+      "level": "A2",
+      "example1": {
+        "german": "Wir ziehen am ersten Mai ein.",
+        "english": "We're moving in on the first of May."
+      },
+      "example2": {
+        "german": "Die neuen Nachbarn sind gestern eingezogen.",
+        "english": "The new neighbours moved in yesterday."
+      },
+      "tags": [
+        "ziehen",
+        "separable",
+        "ein",
+        "sein",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-045",
-      "german": "führen: aus- · ein- · durch- · auf- · ver-",
-      "english": "carry out/export · introduce/import · carry out · perform · seduce/tempt",
-      "phonetics": "FUE-ren — ver·führen is inseparable; durchführen is separable",
+      "german": "umziehen",
+      "english": "to move house; sich umziehen = to get changed",
+      "phonetics": "UM-tsee-en",
       "partOfSpeech": "verb",
-      "level": "B2",
-      "example1": { "german": "Die Firma führt jedes Jahr eine Umfrage durch.", "english": "The company carries out a survey every year." },
-      "example2": { "german": "Wann wurde diese Regel eingeführt?", "english": "When was this rule introduced?" },
-      "tags": ["word-family", "fuehren", "mixed", "b2"]
+      "level": "A2",
+      "example1": {
+        "german": "Nächsten Monat ziehen wir nach Hamburg um.",
+        "english": "Next month we're moving to Hamburg."
+      },
+      "example2": {
+        "german": "Ich muss mich noch schnell umziehen.",
+        "english": "I still need to get changed quickly."
+      },
+      "tags": [
+        "ziehen",
+        "separable",
+        "um",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-046",
-      "german": "rufen: an- · zurück- · auf- · aus- · hervor-",
-      "english": "call (phone) · call back · call up · exclaim · cause",
-      "phonetics": "ROO-fen — all of these are separable",
+      "german": "vorziehen",
+      "english": "to prefer; to bring forward (a date)",
+      "phonetics": "FOR-tsee-en",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Rufen Sie mich bitte morgen zurück.", "english": "Please call me back tomorrow." },
-      "example2": { "german": "Die Entscheidung hat viel Kritik hervorgerufen.", "english": "The decision caused a lot of criticism." },
-      "tags": ["word-family", "rufen", "separable", "a2"]
+      "level": "B2",
+      "example1": {
+        "german": "Ich ziehe einen früheren Termin vor.",
+        "english": "I'd prefer an earlier appointment."
+      },
+      "example2": {
+        "german": "Die Sitzung wurde auf Montag vorgezogen.",
+        "english": "The meeting was brought forward to Monday."
+      },
+      "tags": [
+        "ziehen",
+        "separable",
+        "vor",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-047",
-      "german": "ab- (Vorsilbe)",
-      "english": "off, away, down, or finished: abfahren, abnehmen, abgeben, abschließen",
-      "phonetics": "AP — always stressed, always separable",
-      "partOfSpeech": "prefix",
-      "level": "A2",
-      "example1": { "german": "Der Zug fährt gleich ab.", "english": "The train is about to depart." },
-      "example2": { "german": "Schließ bitte die Tür ab, wenn du gehst.", "english": "Please lock the door when you leave." },
-      "tags": ["prefix-meaning", "separable", "a2"]
+      "german": "abziehen",
+      "english": "to subtract, to deduct; to pull off",
+      "phonetics": "AP-tsee-en",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Die Gebühren werden vom Betrag abgezogen.",
+        "english": "The fees are deducted from the amount."
+      },
+      "example2": {
+        "german": "Zieh bitte die Folie ab.",
+        "english": "Please pull the film off."
+      },
+      "tags": [
+        "ziehen",
+        "separable",
+        "ab",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-048",
-      "german": "an- (Vorsilbe)",
-      "english": "on, at, towards, or the start of something: anmachen, anrufen, anfangen, ankommen",
-      "phonetics": "AN — always stressed, always separable",
-      "partOfSpeech": "prefix",
-      "level": "A1",
-      "example1": { "german": "Mach bitte das Radio an.", "english": "Please switch the radio on." },
-      "example2": { "german": "Der Film fängt gleich an.", "english": "The film is about to start." },
-      "tags": ["prefix-meaning", "separable", "a1"]
+      "german": "erziehen",
+      "english": "to bring up, to raise (a child)",
+      "phonetics": "er-TSEE-en",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Sie erzieht ihre Kinder sehr konsequent.",
+        "english": "She brings her children up very consistently."
+      },
+      "example2": {
+        "german": "Er wurde bei den Großeltern erzogen.",
+        "english": "He was brought up by his grandparents."
+      },
+      "tags": [
+        "ziehen",
+        "inseparable",
+        "er",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-049",
-      "german": "auf- (Vorsilbe)",
-      "english": "open, upward, onto, or a sudden start: aufmachen, aufstehen, aufwachen, aufhören",
-      "phonetics": "OWF — always stressed, always separable",
-      "partOfSpeech": "prefix",
-      "level": "A1",
-      "example1": { "german": "Machen Sie bitte das Buch auf Seite 20 auf.", "english": "Please open the book at page 20." },
-      "example2": { "german": "Ich stehe jeden Tag um sechs auf.", "english": "I get up at six every day." },
-      "tags": ["prefix-meaning", "separable", "a1"]
+      "german": "beziehen",
+      "english": "to obtain, to draw; sich beziehen auf = to refer to",
+      "phonetics": "be-TSEE-en",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Die Firma bezieht ihre Ware aus Italien.",
+        "english": "The company sources its goods from Italy."
+      },
+      "example2": {
+        "german": "Ich beziehe mich auf Ihr Schreiben vom 3. Mai.",
+        "english": "I refer to your letter of 3 May."
+      },
+      "tags": [
+        "ziehen",
+        "inseparable",
+        "be",
+        "c1"
+      ]
     },
     {
       "id": "vorsilben-050",
-      "german": "aus- (Vorsilbe)",
-      "english": "out, off, or all the way to the end: ausmachen, aussteigen, ausfüllen, austrinken",
-      "phonetics": "OWS — always stressed, always separable",
-      "partOfSpeech": "prefix",
-      "level": "A1",
-      "example1": { "german": "Füllen Sie bitte das Formular aus.", "english": "Please fill in the form." },
-      "example2": { "german": "Trink bitte deinen Kaffee aus, wir müssen los.", "english": "Please finish your coffee, we have to go." },
-      "tags": ["prefix-meaning", "separable", "a1"]
+      "german": "annehmen",
+      "english": "to accept; also: to assume",
+      "phonetics": "AN-nay-men",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Ich nehme das Angebot gerne an.",
+        "english": "I'm happy to accept the offer."
+      },
+      "example2": {
+        "german": "Ich nehme an, dass er zu spät kommt.",
+        "english": "I assume he'll be late."
+      },
+      "tags": [
+        "nehmen",
+        "separable",
+        "an",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-051",
-      "german": "ein- (Vorsilbe)",
-      "english": "in, into: einsteigen, einziehen, einkaufen, einschlafen, einpacken",
-      "phonetics": "AIN — always stressed, always separable",
-      "partOfSpeech": "prefix",
+      "german": "mitnehmen",
+      "english": "to take along, to take with you",
+      "phonetics": "MIT-nay-men",
+      "partOfSpeech": "verb",
       "level": "A1",
-      "example1": { "german": "Wir kaufen samstags immer ein.", "english": "We always do the shopping on Saturdays." },
-      "example2": { "german": "Steigen Sie bitte vorne ein.", "english": "Please board at the front." },
-      "tags": ["prefix-meaning", "separable", "a1"]
+      "example1": {
+        "german": "Nimmst du bitte die Unterlagen mit?",
+        "english": "Could you take the documents with you?"
+      },
+      "example2": {
+        "german": "Ich habe einen Schirm mitgenommen.",
+        "english": "I took an umbrella with me."
+      },
+      "tags": [
+        "nehmen",
+        "separable",
+        "mit",
+        "a1"
+      ]
     },
     {
       "id": "vorsilben-052",
-      "german": "mit- (Vorsilbe)",
-      "english": "along, together with: mitkommen, mitbringen, mitmachen, mitnehmen, mitteilen",
-      "phonetics": "MIT — always stressed, always separable",
-      "partOfSpeech": "prefix",
+      "german": "abnehmen",
+      "english": "to lose weight; to take off; to answer the phone",
+      "phonetics": "AP-nay-men",
+      "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Kommst du heute Abend mit?", "english": "Are you coming along tonight?" },
-      "example2": { "german": "Nimm bitte einen Regenschirm mit.", "english": "Please take an umbrella with you." },
-      "tags": ["prefix-meaning", "separable", "a2"]
+      "example1": {
+        "german": "Ich habe fünf Kilo abgenommen.",
+        "english": "I've lost five kilos."
+      },
+      "example2": {
+        "german": "Niemand nimmt den Hörer ab.",
+        "english": "Nobody is answering the phone."
+      },
+      "tags": [
+        "nehmen",
+        "separable",
+        "ab",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-053",
-      "german": "nach- (Vorsilbe)",
-      "english": "after, again, or copying: nachdenken, nachmachen, nachfragen, nachschlagen",
-      "phonetics": "NAACH — always stressed, always separable",
-      "partOfSpeech": "prefix",
-      "level": "B1",
-      "example1": { "german": "Wenn du das Wort nicht kennst, schlag es nach.", "english": "If you don't know the word, look it up." },
-      "example2": { "german": "Ich frage im Büro noch einmal nach.", "english": "I'll ask again at the office." },
-      "tags": ["prefix-meaning", "separable", "b1"]
+      "german": "zunehmen",
+      "english": "to put on weight; to increase",
+      "phonetics": "TSOO-nay-men",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "example1": {
+        "german": "Im Winter nehme ich immer etwas zu.",
+        "english": "I always put on a bit of weight in winter."
+      },
+      "example2": {
+        "german": "Der Verkehr hat deutlich zugenommen.",
+        "english": "Traffic has increased noticeably."
+      },
+      "tags": [
+        "nehmen",
+        "separable",
+        "zu",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-054",
-      "german": "vor- (Vorsilbe)",
-      "english": "before, forward, or presenting: vorstellen, vorbereiten, vorschlagen, vorhaben",
-      "phonetics": "FOR — always stressed, always separable",
-      "partOfSpeech": "prefix",
-      "level": "A2",
-      "example1": { "german": "Ich schlage vor, wir treffen uns um acht.", "english": "I suggest we meet at eight." },
-      "example2": { "german": "Was hast du am Wochenende vor?", "english": "What are you planning for the weekend?" },
-      "tags": ["prefix-meaning", "separable", "a2"]
+      "german": "teilnehmen",
+      "english": "to take part, to participate (an + Dativ)",
+      "phonetics": "TAIL-nay-men",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Nimmst du an dem Kurs teil?",
+        "english": "Are you taking part in the course?"
+      },
+      "example2": {
+        "german": "Über 200 Personen haben teilgenommen.",
+        "english": "Over 200 people took part."
+      },
+      "tags": [
+        "nehmen",
+        "separable",
+        "teil",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-055",
-      "german": "zu- (Vorsilbe)",
-      "english": "closed, towards, or in addition: zumachen, zuhören, zunehmen, zugeben",
-      "phonetics": "TSOO — always stressed, always separable",
-      "partOfSpeech": "prefix",
-      "level": "A2",
-      "example1": { "german": "Mach bitte das Fenster zu.", "english": "Please close the window." },
-      "example2": { "german": "Hör mir bitte einen Moment zu.", "english": "Please listen to me for a moment." },
-      "tags": ["prefix-meaning", "separable", "a2"]
+      "german": "aufnehmen",
+      "english": "to record; to take in, to admit",
+      "phonetics": "OWF-nay-men",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Das Gespräch wurde aufgenommen.",
+        "english": "The conversation was recorded."
+      },
+      "example2": {
+        "german": "Das Krankenhaus nimmt keine Patienten mehr auf.",
+        "english": "The hospital isn't admitting any more patients."
+      },
+      "tags": [
+        "nehmen",
+        "separable",
+        "auf",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-056",
-      "german": "zurück- / weg- (Vorsilben)",
-      "english": "back / away: zurückkommen, zurückrufen, weggehen, wegwerfen",
-      "phonetics": "tsoo-RUECK / VEK — both stressed and separable",
-      "partOfSpeech": "prefix",
-      "level": "A2",
-      "example1": { "german": "Ich rufe Sie in zehn Minuten zurück.", "english": "I'll call you back in ten minutes." },
-      "example2": { "german": "Wirf die alten Zeitungen bitte weg.", "english": "Please throw the old newspapers away." },
-      "tags": ["prefix-meaning", "separable", "a2"]
+      "german": "übernehmen",
+      "english": "to take over, to take on",
+      "phonetics": "ue-ber-NAY-men",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Sie übernimmt ab Juli die Abteilung.",
+        "english": "She's taking over the department in July."
+      },
+      "example2": {
+        "german": "Wer hat die Kosten übernommen?",
+        "english": "Who covered the costs?"
+      },
+      "tags": [
+        "nehmen",
+        "inseparable",
+        "über",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-057",
-      "german": "hin- ↔ her- (Richtung)",
-      "english": "hin- = away from the speaker · her- = towards the speaker",
-      "phonetics": "HIN / HAIR — both stressed and separable",
-      "partOfSpeech": "prefix",
-      "level": "B1",
-      "example1": { "german": "Komm mal her! — Geh da bitte nicht hin.", "english": "Come here! — Please don't go there." },
-      "example2": { "german": "Kommen Sie bitte herein und legen Sie ab.", "english": "Please come in and take your coat off." },
-      "tags": ["prefix-meaning", "separable", "direction", "b1"]
+      "german": "unternehmen",
+      "english": "to undertake, to do (something about it)",
+      "phonetics": "un-ter-NAY-men",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Wir müssen endlich etwas dagegen unternehmen.",
+        "english": "We finally have to do something about it."
+      },
+      "example2": {
+        "german": "Am Wochenende haben wir viel unternommen.",
+        "english": "We did a lot at the weekend."
+      },
+      "tags": [
+        "nehmen",
+        "inseparable",
+        "unter",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-058",
-      "german": "be- (Vorsilbe)",
-      "english": "never separates; usually gives the verb a direct object: besuchen, bekommen, bestellen, bezahlen",
-      "phonetics": "be-SUU-chen — stress on the stem, no ge- in the participle",
-      "partOfSpeech": "prefix",
+      "german": "abgeben",
+      "english": "to hand in, to drop off",
+      "phonetics": "AP-gay-ben",
+      "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Ich habe meine Eltern am Wochenende besucht.", "english": "I visited my parents at the weekend." },
-      "example2": { "german": "Haben Sie die Rechnung schon bezahlt?", "english": "Have you already paid the bill?" },
-      "tags": ["prefix-meaning", "inseparable", "a2"]
+      "example1": {
+        "german": "Wo kann ich den Antrag abgeben?",
+        "english": "Where can I hand in the application?"
+      },
+      "example2": {
+        "german": "Ich habe die Schlüssel schon abgegeben.",
+        "english": "I've already handed the keys in."
+      },
+      "tags": [
+        "geben",
+        "separable",
+        "ab",
+        "a2"
+      ]
     },
     {
       "id": "vorsilben-059",
-      "german": "ver- (Vorsilbe)",
-      "english": "never separates; often 'wrong', 'away' or 'used up': verstehen, vergessen, verlieren, sich verlaufen",
-      "phonetics": "fer-SHTAY-en — stress on the stem, no ge- in the participle",
-      "partOfSpeech": "prefix",
-      "level": "A2",
-      "example1": { "german": "Ich habe den Termin leider vergessen.", "english": "Unfortunately I forgot the appointment." },
-      "example2": { "german": "Wir haben uns in der Altstadt verlaufen.", "english": "We got lost in the old town." },
-      "tags": ["prefix-meaning", "inseparable", "a2"]
+      "german": "angeben",
+      "english": "to state, to give (details); also: to show off",
+      "phonetics": "AN-gay-ben",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Bitte geben Sie Ihre Telefonnummer an.",
+        "english": "Please state your phone number."
+      },
+      "example2": {
+        "german": "Er gibt gern mit seinem Auto an.",
+        "english": "He likes showing off with his car."
+      },
+      "tags": [
+        "geben",
+        "separable",
+        "an",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-060",
-      "german": "er- (Vorsilbe)",
-      "english": "never separates; often reaching a result: erklären, erfahren, erreichen, erfinden",
-      "phonetics": "er-KLAE-ren — stress on the stem, no ge- in the participle",
-      "partOfSpeech": "prefix",
-      "level": "B1",
-      "example1": { "german": "Können Sie mir das bitte erklären?", "english": "Could you explain that to me please?" },
-      "example2": { "german": "Ich habe Sie telefonisch leider nicht erreicht.", "english": "Unfortunately I couldn't reach you by phone." },
-      "tags": ["prefix-meaning", "inseparable", "b1"]
-    },
-    {
-      "id": "vorsilben-061",
-      "german": "ent- (Vorsilbe)",
-      "english": "never separates; removal or moving away: entschuldigen, entstehen, entlassen, entscheiden",
-      "phonetics": "ent-SHUL-di-gen — stress on the stem, no ge- in the participle",
-      "partOfSpeech": "prefix",
-      "level": "B1",
-      "example1": { "german": "Entschuldigen Sie bitte die Verspätung.", "english": "Please excuse the delay." },
-      "example2": { "german": "Wir müssen uns heute entscheiden.", "english": "We have to decide today." },
-      "tags": ["prefix-meaning", "inseparable", "b1"]
-    },
-    {
-      "id": "vorsilben-062",
-      "german": "zer- / miss- (Vorsilben)",
-      "english": "zer- = to pieces (zerstören, zerbrechen) · miss- = wrongly (missverstehen, misslingen)",
-      "phonetics": "tser-SHTOE-ren / mis-fer-SHTAY-en — stress on the stem",
-      "partOfSpeech": "prefix",
-      "level": "B2",
-      "example1": { "german": "Das Glas ist beim Umzug zerbrochen.", "english": "The glass broke during the move." },
-      "example2": { "german": "Ich glaube, Sie haben mich missverstanden.", "english": "I think you have misunderstood me." },
-      "tags": ["prefix-meaning", "inseparable", "b2"]
-    },
-    {
-      "id": "vorsilben-063",
-      "german": "Der Betonungstest",
-      "english": "Stress on the prefix → separable (ÁNrufen). Stress on the stem → inseparable (verSTÉHen). This one test decides everything else.",
-      "phonetics": "ÁN-ru-fen vs fer-SHTAY-en",
-      "partOfSpeech": "rule",
-      "level": "A2",
-      "example1": { "german": "Ich rufe dich an. / Ich verstehe dich.", "english": "I'll call you. / I understand you." },
-      "example2": { "german": "Ich habe dich angerufen. / Ich habe dich verstanden.", "english": "I called you. / I understood you." },
-      "tags": ["rule", "stress", "a2"]
-    },
-    {
-      "id": "vorsilben-064",
-      "german": "be- · emp- · ent- · er- · ge- · miss- · ver- · zer-",
-      "english": "The eight prefixes that NEVER separate. None of them is a word on its own — that is how you spot them.",
-      "phonetics": "all unstressed",
-      "partOfSpeech": "rule",
-      "level": "A2",
-      "example1": { "german": "Ich empfehle Ihnen das Tagesmenü.", "english": "I recommend the set menu to you." },
-      "example2": { "german": "Die Wohnung gehört meiner Schwester.", "english": "The flat belongs to my sister." },
-      "tags": ["rule", "inseparable", "a2"]
-    },
-    {
-      "id": "vorsilben-065",
-      "german": "angerufen ↔ besucht",
-      "english": "Separable: ge- goes INSIDE (an-ge-rufen). Inseparable: no ge- at all (besucht).",
-      "phonetics": "AN-ge-ru-fen / be-SUUCHT",
-      "partOfSpeech": "rule",
-      "level": "A2",
-      "example1": { "german": "Ich habe gestern eingekauft und meine Mutter angerufen.", "english": "Yesterday I did the shopping and called my mother." },
-      "example2": { "german": "Ich habe den Text nicht verstanden.", "english": "I didn't understand the text." },
-      "tags": ["rule", "perfekt", "a2"]
-    },
-    {
-      "id": "vorsilben-066",
-      "german": "anzurufen · mitzubringen · auszufüllen",
-      "english": "With a zu-infinitive the zu goes inside a separable verb — never in front of it.",
-      "phonetics": "AN-tsoo-ru-fen",
-      "partOfSpeech": "rule",
-      "level": "B1",
-      "example1": { "german": "Ich habe vergessen, den Arzt anzurufen.", "english": "I forgot to call the doctor." },
-      "example2": { "german": "Es ist wichtig, alle Unterlagen mitzubringen.", "english": "It is important to bring all the documents." },
-      "tags": ["rule", "zu-infinitive", "b1"]
-    },
-    {
-      "id": "vorsilben-067",
-      "german": "Wann trennt sich die Vorsilbe NICHT?",
-      "english": "After a modal (Ich muss ihn anrufen) and in a subordinate clause (…, dass ich ihn anrufe). Only a conjugated separable verb splits.",
-      "phonetics": "",
-      "partOfSpeech": "rule",
-      "level": "A2",
-      "example1": { "german": "Ich muss ihn morgen früh anrufen.", "english": "I have to call him early tomorrow." },
-      "example2": { "german": "Ich hoffe, dass der Zug pünktlich ankommt.", "english": "I hope the train arrives on time." },
-      "tags": ["rule", "word-order", "a2"]
-    },
-    {
-      "id": "vorsilben-068",
-      "german": "ÚMfahren ↔ umFÁHREN",
-      "english": "Stress on um- = to run something over. Stress on the stem = to drive around it. Same spelling, opposite outcome.",
-      "phonetics": "UM-faa-ren / um-FAA-ren",
-      "partOfSpeech": "verb",
-      "level": "B2",
-      "example1": { "german": "Er hat das Schild umgefahren.", "english": "He knocked the sign over." },
-      "example2": { "german": "Er hat die Innenstadt umfahren.", "english": "He drove around the city centre." },
-      "tags": ["dual-prefix", "stress", "b2"]
-    },
-    {
-      "id": "vorsilben-069",
-      "german": "übersetzen ↔ übersetzen",
-      "english": "Inseparable = to translate. Separable = to ferry across. The stress is the only difference.",
-      "phonetics": "ue-ber-ZET-sen / UE-ber-zet-sen",
-      "partOfSpeech": "verb",
-      "level": "B2",
-      "example1": { "german": "Sie hat den Vertrag ins Deutsche übersetzt.", "english": "She translated the contract into German." },
-      "example2": { "german": "Der Fährmann setzt uns ans andere Ufer über.", "english": "The ferryman takes us across to the other bank." },
-      "tags": ["dual-prefix", "stress", "b2"]
-    },
-    {
-      "id": "vorsilben-070",
-      "german": "durchschauen ↔ durchschauen",
-      "english": "Inseparable = to see through somebody. Separable = to look through papers.",
-      "phonetics": "durch-SHAU-en / DURCH-shau-en",
-      "partOfSpeech": "verb",
-      "level": "B2",
-      "example1": { "german": "Ich habe ihn sofort durchschaut.", "english": "I saw through him immediately." },
-      "example2": { "german": "Ich schaue die Unterlagen noch einmal durch.", "english": "I'll look through the documents once more." },
-      "tags": ["dual-prefix", "stress", "b2"]
-    },
-    {
-      "id": "vorsilben-071",
-      "german": "wiederholen ↔ wiederkommen",
-      "english": "wiederHOLen (inseparable) = to repeat. WIEDERkommen (separable) = to come back.",
-      "phonetics": "vee-der-HOO-len / VEE-der-ko-men",
-      "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Können Sie das bitte wiederholen?", "english": "Could you repeat that please?" },
-      "example2": { "german": "Kommen Sie morgen bitte wieder.", "english": "Please come back tomorrow." },
-      "tags": ["dual-prefix", "stress", "b1"]
-    },
-    {
-      "id": "vorsilben-072",
-      "german": "bekommen ≠ werden",
-      "english": "bekommen = to receive. 'To become' is werden. The single most expensive false friend in German.",
-      "phonetics": "be-KO-men",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Ich bekomme morgen die Schlüssel.", "english": "I'm getting the keys tomorrow." },
-      "example2": { "german": "Meine Schwester ist Ärztin geworden.", "english": "My sister became a doctor." },
-      "tags": ["trap", "false-friend", "a2"]
-    },
-    {
-      "id": "vorsilben-073",
-      "german": "umbringen ≠ bringen",
-      "english": "umbringen = to kill. The prefix changes the meaning completely — and it is separable.",
-      "phonetics": "UM-brin-gen",
-      "partOfSpeech": "verb",
-      "level": "B2",
-      "example1": { "german": "In dem Film bringt er den Bösewicht um.", "english": "In the film he kills the villain." },
-      "example2": { "german": "Diese Arbeit bringt mich noch um!", "english": "This work is going to be the death of me!" },
-      "tags": ["trap", "bringen", "b2"]
-    },
-    {
-      "id": "vorsilben-074",
-      "german": "ausmachen — drei Bedeutungen",
-      "english": "1. switch off  2. arrange  3. matter (Macht es Ihnen etwas aus?)",
-      "phonetics": "OWS-ma-chen",
-      "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Wir haben einen Termin für Freitag ausgemacht.", "english": "We arranged an appointment for Friday." },
-      "example2": { "german": "Macht es Ihnen etwas aus, wenn ich das Fenster öffne?", "english": "Do you mind if I open the window?" },
-      "tags": ["trap", "machen", "b1"]
-    },
-    {
-      "id": "vorsilben-075",
-      "german": "Es kommt darauf an.",
-      "english": "ankommen auf = to depend on. Nothing to do with 'arriving'.",
-      "phonetics": "es komt da-RAUF an",
-      "partOfSpeech": "phrase",
-      "level": "B1",
-      "example1": { "german": "Es kommt darauf an, wie viel Zeit wir haben.", "english": "It depends on how much time we have." },
-      "example2": { "german": "Darauf kommt es wirklich an.", "english": "That's what really matters." },
-      "tags": ["trap", "kommen", "b1"]
-    },
-    {
-      "id": "vorsilben-076",
-      "german": "einfallen · auffallen · ausfallen",
-      "english": "to occur to somebody · to be noticeable · to be cancelled. Three prefixes, three unrelated meanings.",
-      "phonetics": "AIN-fa-len / OWF-fa-len / OWS-fa-len",
-      "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Mir fällt sein Name gerade nicht ein.", "english": "I can't think of his name right now." },
-      "example2": { "german": "Ist dir aufgefallen, dass der Kurs heute ausfällt?", "english": "Did you notice that the class is cancelled today?" },
-      "tags": ["trap", "fallen", "b1"]
-    },
-    {
-      "id": "vorsilben-077",
-      "german": "abnehmen — drei Bedeutungen",
-      "english": "1. to lose weight  2. to pick up (the phone)  3. to take off / take from somebody",
-      "phonetics": "AP-nay-men",
-      "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Nimmst du bitte ab? Das Telefon klingelt.", "english": "Could you pick up? The phone is ringing." },
-      "example2": { "german": "Darf ich Ihnen die Jacke abnehmen?", "english": "May I take your jacket?" },
-      "tags": ["trap", "nehmen", "b1"]
-    },
-    {
-      "id": "vorsilben-078",
-      "german": "aufgeben — zwei Bedeutungen",
-      "english": "1. to give up  2. to post / hand in (a letter, luggage, an ad)",
+      "german": "aufgeben",
+      "english": "to give up; to post (a letter)",
       "phonetics": "OWF-gay-ben",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Gib nicht auf, du schaffst das!", "english": "Don't give up, you can do it!" },
-      "example2": { "german": "Ich habe das Gepäck schon aufgegeben.", "english": "I've already checked in the luggage." },
-      "tags": ["trap", "geben", "b1"]
+      "example1": {
+        "german": "Gib nicht so schnell auf!",
+        "english": "Don't give up so quickly!"
+      },
+      "example2": {
+        "german": "Ich habe das Paket heute aufgegeben.",
+        "english": "I posted the parcel today."
+      },
+      "tags": [
+        "geben",
+        "separable",
+        "auf",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-061",
+      "german": "ausgeben",
+      "english": "to spend (money); to hand out",
+      "phonetics": "OWS-gay-ben",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "example1": {
+        "german": "Wie viel gibst du im Monat für Essen aus?",
+        "english": "How much do you spend on food a month?"
+      },
+      "example2": {
+        "german": "Wir haben zu viel Geld ausgegeben.",
+        "english": "We spent too much money."
+      },
+      "tags": [
+        "geben",
+        "separable",
+        "aus",
+        "a2"
+      ]
+    },
+    {
+      "id": "vorsilben-062",
+      "german": "zugeben",
+      "english": "to admit",
+      "phonetics": "TSOO-gay-ben",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Er gibt seinen Fehler nur ungern zu.",
+        "english": "He's reluctant to admit his mistake."
+      },
+      "example2": {
+        "german": "Ich muss zugeben, dass du recht hattest.",
+        "english": "I have to admit you were right."
+      },
+      "tags": [
+        "geben",
+        "separable",
+        "zu",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-063",
+      "german": "weitergeben",
+      "english": "to pass on",
+      "phonetics": "VAI-ter-gay-ben",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Ich gebe die Information gern weiter.",
+        "english": "I'll happily pass the information on."
+      },
+      "example2": {
+        "german": "Die Daten wurden nicht weitergegeben.",
+        "english": "The data was not passed on."
+      },
+      "tags": [
+        "geben",
+        "separable",
+        "weiter",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-064",
+      "german": "vergeben",
+      "english": "to award, to allocate; also: to forgive",
+      "phonetics": "fer-GAY-ben",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Der Auftrag wurde an eine kleine Firma vergeben.",
+        "english": "The contract was awarded to a small company."
+      },
+      "example2": {
+        "german": "Sie hat ihm längst vergeben.",
+        "english": "She forgave him long ago."
+      },
+      "tags": [
+        "geben",
+        "inseparable",
+        "ver",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-065",
+      "german": "aufstellen",
+      "english": "to set up, to put up; to draw up (a list)",
+      "phonetics": "OWF-shte-len",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Wir stellen die Stühle im Kreis auf.",
+        "english": "We're setting the chairs up in a circle."
+      },
+      "example2": {
+        "german": "Das Team hat neue Regeln aufgestellt.",
+        "english": "The team drew up new rules."
+      },
+      "tags": [
+        "stellen",
+        "separable",
+        "auf",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-066",
+      "german": "abstellen",
+      "english": "to put down, to park; to switch off",
+      "phonetics": "AP-shte-len",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Wo kann ich mein Fahrrad abstellen?",
+        "english": "Where can I park my bike?"
+      },
+      "example2": {
+        "german": "Bitte stellen Sie das Wasser ab.",
+        "english": "Please turn the water off."
+      },
+      "tags": [
+        "stellen",
+        "separable",
+        "ab",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-067",
+      "german": "einstellen",
+      "english": "to hire; to adjust; to stop (an activity)",
+      "phonetics": "AIN-shte-len",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Die Firma stellt zehn neue Leute ein.",
+        "english": "The company is hiring ten new people."
+      },
+      "example2": {
+        "german": "Der Betrieb wurde vorläufig eingestellt.",
+        "english": "Operations were suspended for the time being."
+      },
+      "tags": [
+        "stellen",
+        "separable",
+        "ein",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-068",
+      "german": "vorstellen",
+      "english": "to introduce; sich vorstellen = to imagine",
+      "phonetics": "FOR-shte-len",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "example1": {
+        "german": "Darf ich Ihnen meine Kollegin vorstellen?",
+        "english": "May I introduce my colleague to you?"
+      },
+      "example2": {
+        "german": "Das kann ich mir gut vorstellen.",
+        "english": "I can well imagine that."
+      },
+      "tags": [
+        "stellen",
+        "separable",
+        "vor",
+        "a2"
+      ]
+    },
+    {
+      "id": "vorsilben-069",
+      "german": "herstellen",
+      "english": "to manufacture, to produce",
+      "phonetics": "HAIR-shte-len",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Die Teile werden in Polen hergestellt.",
+        "english": "The parts are manufactured in Poland."
+      },
+      "example2": {
+        "german": "Wir stellen die Verbindung sofort her.",
+        "english": "We'll establish the connection right away."
+      },
+      "tags": [
+        "stellen",
+        "separable",
+        "her",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-070",
+      "german": "feststellen",
+      "english": "to determine, to establish, to notice",
+      "phonetics": "FEST-shte-len",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Wir haben einen Fehler im System festgestellt.",
+        "english": "We identified an error in the system."
+      },
+      "example2": {
+        "german": "Dabei stellte sie fest, dass Unterlagen fehlten.",
+        "english": "In doing so she noticed documents were missing."
+      },
+      "tags": [
+        "stellen",
+        "separable",
+        "fest",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-071",
+      "german": "umstellen",
+      "english": "to rearrange; to switch over to something new",
+      "phonetics": "UM-shte-len",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Wir haben die Möbel komplett umgestellt.",
+        "english": "We completely rearranged the furniture."
+      },
+      "example2": {
+        "german": "Die Firma stellt auf digitale Rechnungen um.",
+        "english": "The company is switching to digital invoices."
+      },
+      "tags": [
+        "stellen",
+        "separable",
+        "um",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-072",
+      "german": "bestellen",
+      "english": "to order",
+      "phonetics": "be-SHTE-len",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "example1": {
+        "german": "Ich bestelle einen Kaffee und ein Wasser.",
+        "english": "I'll order a coffee and a water."
+      },
+      "example2": {
+        "german": "Hast du das Buch schon bestellt?",
+        "english": "Have you ordered the book yet?"
+      },
+      "tags": [
+        "stellen",
+        "inseparable",
+        "be",
+        "a1"
+      ]
+    },
+    {
+      "id": "vorsilben-073",
+      "german": "eintragen",
+      "english": "to enter, to register (in a list or form)",
+      "phonetics": "AIN-traa-gen",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Bitte tragen Sie Ihren Namen in die Liste ein.",
+        "english": "Please enter your name in the list."
+      },
+      "example2": {
+        "german": "Ich habe den Termin schon eingetragen.",
+        "english": "I've already entered the appointment."
+      },
+      "tags": [
+        "tragen",
+        "separable",
+        "ein",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-074",
+      "german": "vortragen",
+      "english": "to present, to recite, to give a talk",
+      "phonetics": "FOR-traa-gen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Sie trägt die Ergebnisse morgen vor.",
+        "english": "She's presenting the results tomorrow."
+      },
+      "example2": {
+        "german": "Er hat sein Anliegen sachlich vorgetragen.",
+        "english": "He presented his case objectively."
+      },
+      "tags": [
+        "tragen",
+        "separable",
+        "vor",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-075",
+      "german": "beitragen",
+      "english": "to contribute (zu + Dativ)",
+      "phonetics": "BAI-traa-gen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Jeder kann etwas zum Erfolg beitragen.",
+        "english": "Everyone can contribute something to the success."
+      },
+      "example2": {
+        "german": "Das hat wesentlich zur Lösung beigetragen.",
+        "english": "That contributed significantly to the solution."
+      },
+      "tags": [
+        "tragen",
+        "separable",
+        "bei",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-076",
+      "german": "auftragen",
+      "english": "to apply (cream, paint); to instruct someone",
+      "phonetics": "OWF-traa-gen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Tragen Sie die Creme dünn auf.",
+        "english": "Apply the cream thinly."
+      },
+      "example2": {
+        "german": "Der Chef hat mir aufgetragen, den Bericht zu schreiben.",
+        "english": "The boss instructed me to write the report."
+      },
+      "tags": [
+        "tragen",
+        "separable",
+        "auf",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-077",
+      "german": "abtragen",
+      "english": "to clear away; to pay off (a debt)",
+      "phonetics": "AP-traa-gen",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Der Kellner trug die Teller ab.",
+        "english": "The waiter cleared the plates away."
+      },
+      "example2": {
+        "german": "Die Schulden wurden über Jahre abgetragen.",
+        "english": "The debts were paid off over years."
+      },
+      "tags": [
+        "tragen",
+        "separable",
+        "ab",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-078",
+      "german": "nachtragen",
+      "english": "to add later; to hold a grudge",
+      "phonetics": "NAAKH-traa-gen",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Die fehlenden Zahlen trage ich morgen nach.",
+        "english": "I'll add the missing figures tomorrow."
+      },
+      "example2": {
+        "german": "Sie trägt mir den Streit bis heute nach.",
+        "english": "She still holds the argument against me."
+      },
+      "tags": [
+        "tragen",
+        "separable",
+        "nach",
+        "c1"
+      ]
     },
     {
       "id": "vorsilben-079",
-      "german": "vorhaben · anhaben · mitteilen",
-      "english": "to plan · to be wearing · to inform. All separable, all extremely common in everyday German.",
-      "phonetics": "FOR-haa-ben / AN-haa-ben / MIT-tai-len",
+      "german": "übertragen",
+      "english": "to transmit, to broadcast; to transfer",
+      "phonetics": "ue-ber-TRAA-gen",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Was hast du heute Abend vor?", "english": "What are you doing this evening?" },
-      "example2": { "german": "Hiermit teile ich Ihnen mit, dass ich umgezogen bin.", "english": "I hereby inform you that I have moved." },
-      "tags": ["trap", "everyday", "b1"]
+      "level": "B2",
+      "example1": {
+        "german": "Das Spiel wird live im Fernsehen übertragen.",
+        "english": "The match is broadcast live on TV."
+      },
+      "example2": {
+        "german": "Ihm wurde die Leitung des Projekts übertragen.",
+        "english": "He was given responsibility for the project."
+      },
+      "tags": [
+        "tragen",
+        "inseparable",
+        "über",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-080",
-      "german": "sich unterhalten ≠ halten",
-      "english": "sich unterhalten = to have a conversation (inseparable). Also: to entertain somebody.",
-      "phonetics": "un-ter-HAL-ten",
+      "german": "ertragen",
+      "english": "to endure, to put up with",
+      "phonetics": "er-TRAA-gen",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Wir haben uns gestern lange unterhalten.", "english": "We had a long conversation yesterday." },
-      "example2": { "german": "Der Film hat uns gut unterhalten.", "english": "The film entertained us well." },
-      "tags": ["trap", "halten", "inseparable", "b1"]
+      "level": "B2",
+      "example1": {
+        "german": "Diese Hitze ertrage ich kaum.",
+        "english": "I can hardly bear this heat."
+      },
+      "example2": {
+        "german": "Sie hat den Lärm jahrelang ertragen.",
+        "english": "She put up with the noise for years."
+      },
+      "tags": [
+        "tragen",
+        "inseparable",
+        "er",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-081",
-      "german": "umgehen mit ↔ umgehen",
-      "english": "ÚMgehen mit (separable) = to deal with something. umGÉHen (inseparable) = to avoid or bypass.",
-      "phonetics": "UM-gay-en / um-GAY-en",
+      "german": "betragen",
+      "english": "to amount to, to come to (a figure)",
+      "phonetics": "be-TRAA-gen",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Wie gehst du mit Kritik um?", "english": "How do you deal with criticism?" },
-      "example2": { "german": "Er hat die Frage geschickt umgangen.", "english": "He skilfully avoided the question." },
-      "tags": ["dual-prefix", "gehen", "b2"]
+      "example1": {
+        "german": "Die Gebühr beträgt 45 Euro.",
+        "english": "The fee amounts to 45 euros."
+      },
+      "example2": {
+        "german": "Die Wartezeit hat drei Wochen betragen.",
+        "english": "The waiting time was three weeks."
+      },
+      "tags": [
+        "tragen",
+        "inseparable",
+        "be",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-082",
-      "german": "stattfinden",
-      "english": "to take place. Separable, and the only common verb built on the noun 'statt'.",
-      "phonetics": "SHTAT-fin-den",
+      "german": "aushalten",
+      "english": "to endure, to bear",
+      "phonetics": "OWS-hal-ten",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Die Prüfung findet am Montag statt.", "english": "The exam takes place on Monday." },
-      "example2": { "german": "Das Konzert hat leider nicht stattgefunden.", "english": "Unfortunately the concert did not take place." },
-      "tags": ["trap", "finden", "b1"]
+      "example1": {
+        "german": "Diesen Lärm halte ich nicht länger aus.",
+        "english": "I can't stand this noise any longer."
+      },
+      "example2": {
+        "german": "Sie hat viel ausgehalten.",
+        "english": "She endured a lot."
+      },
+      "tags": [
+        "halten",
+        "separable",
+        "aus",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-083",
-      "german": "sich vorstellen — zwei Bedeutungen",
-      "english": "With a dative pronoun = to imagine. Without one = to introduce yourself.",
-      "phonetics": "FOR-shte-len",
+      "german": "anhalten",
+      "english": "to stop (a vehicle); to continue, to last",
+      "phonetics": "AN-hal-ten",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Darf ich mich vorstellen? Mein Name ist Meyer.", "english": "May I introduce myself? My name is Meyer." },
-      "example2": { "german": "Das kann ich mir gut vorstellen.", "english": "I can well imagine that." },
-      "tags": ["trap", "stellen", "b1"]
+      "example1": {
+        "german": "Der Fahrer hielt sofort an.",
+        "english": "The driver stopped immediately."
+      },
+      "example2": {
+        "german": "Das gute Wetter hält noch an.",
+        "english": "The good weather is continuing."
+      },
+      "tags": [
+        "halten",
+        "separable",
+        "an",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-084",
-      "german": "einstellen — drei Bedeutungen",
-      "english": "1. to hire  2. to adjust/set  3. to stop (production, payments)",
-      "phonetics": "AIN-shte-len",
+      "german": "aufhalten",
+      "english": "to hold up, to delay; sich aufhalten = to stay",
+      "phonetics": "OWF-hal-ten",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Die Firma stellt zwanzig neue Mitarbeiter ein.", "english": "The company is hiring twenty new employees." },
-      "example2": { "german": "Kannst du die Heizung wärmer einstellen?", "english": "Can you set the heating warmer?" },
-      "tags": ["trap", "stellen", "b2"]
+      "example1": {
+        "german": "Ich will Sie nicht lange aufhalten.",
+        "english": "I don't want to keep you long."
+      },
+      "example2": {
+        "german": "Wir haben uns zwei Tage in Wien aufgehalten.",
+        "english": "We stayed in Vienna for two days."
+      },
+      "tags": [
+        "halten",
+        "separable",
+        "auf",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-085",
-      "german": "sich verlaufen ↔ sich verfahren",
-      "english": "to get lost on foot ↔ to get lost while driving. The ver- carries the idea of 'going wrong'.",
-      "phonetics": "fer-LAU-fen / fer-FAA-ren",
+      "german": "einhalten",
+      "english": "to keep to, to meet (a deadline, a rule)",
+      "phonetics": "AIN-hal-ten",
       "partOfSpeech": "verb",
-      "level": "B1",
-      "example1": { "german": "Wir haben uns im Wald verlaufen.", "english": "We got lost in the forest." },
-      "example2": { "german": "Ich habe mich verfahren und kam zu spät.", "english": "I got lost driving and arrived late." },
-      "tags": ["trap", "ver-", "inseparable", "b1"]
+      "level": "B2",
+      "example1": {
+        "german": "Wir halten die Frist auf jeden Fall ein.",
+        "english": "We'll definitely meet the deadline."
+      },
+      "example2": {
+        "german": "Die Vorgaben wurden nicht eingehalten.",
+        "english": "The requirements were not adhered to."
+      },
+      "tags": [
+        "halten",
+        "separable",
+        "ein",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-086",
-      "german": "verschlafen · versalzen · sich versprechen",
-      "english": "The ver- of failure: to oversleep · to over-salt · to misspeak. One prefix, one clear idea.",
-      "phonetics": "fer-SHLAA-fen",
+      "german": "festhalten",
+      "english": "to hold on to; to record, to note down",
+      "phonetics": "FEST-hal-ten",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Entschuldigung, ich habe verschlafen.", "english": "Sorry, I overslept." },
-      "example2": { "german": "Ich habe mich versprochen — ich meinte Dienstag.", "english": "I misspoke — I meant Tuesday." },
-      "tags": ["trap", "ver-", "inseparable", "b2"]
+      "example1": {
+        "german": "Halt dich bitte am Geländer fest.",
+        "english": "Please hold on to the railing."
+      },
+      "example2": {
+        "german": "Im Protokoll wurde festgehalten, dass alle zustimmten.",
+        "english": "The minutes recorded that everyone agreed."
+      },
+      "tags": [
+        "halten",
+        "separable",
+        "fest",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-087",
-      "german": "gefallen ≠ fallen",
-      "english": "gefallen = to please, to like (inseparable, dative person). Nothing to do with falling.",
-      "phonetics": "ge-FA-len",
+      "german": "behalten",
+      "english": "to keep, to retain",
+      "phonetics": "be-HAL-ten",
       "partOfSpeech": "verb",
-      "level": "A2",
-      "example1": { "german": "Die neue Wohnung gefällt mir sehr.", "english": "I really like the new flat." },
-      "example2": { "german": "Hat euch der Film gefallen?", "english": "Did you like the film?" },
-      "tags": ["trap", "fallen", "inseparable", "a2"]
+      "level": "B1",
+      "example1": {
+        "german": "Du kannst das Buch behalten.",
+        "english": "You can keep the book."
+      },
+      "example2": {
+        "german": "Ich habe den Namen leider nicht behalten.",
+        "english": "Unfortunately I didn't retain the name."
+      },
+      "tags": [
+        "halten",
+        "inseparable",
+        "be",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-088",
-      "german": "bestehen — zwei Bedeutungen",
-      "english": "bestehen = to pass (an exam) · bestehen aus = to consist of · bestehen auf = to insist on",
-      "phonetics": "be-SHTAY-en",
+      "german": "erhalten",
+      "english": "to receive; to preserve",
+      "phonetics": "er-HAL-ten",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Ich habe die Prüfung bestanden!", "english": "I passed the exam!" },
-      "example2": { "german": "Der Kurs besteht aus zwölf Einheiten.", "english": "The course consists of twelve units." },
-      "tags": ["trap", "stehen", "inseparable", "b2"]
+      "example1": {
+        "german": "Wir haben Ihre Anfrage erhalten.",
+        "english": "We have received your enquiry."
+      },
+      "example2": {
+        "german": "Das Gebäude ist gut erhalten.",
+        "english": "The building is well preserved."
+      },
+      "tags": [
+        "halten",
+        "inseparable",
+        "er",
+        "b2"
+      ]
     },
     {
       "id": "vorsilben-089",
-      "german": "sich anmelden · sich abmelden · sich ummelden",
-      "english": "register · deregister · change your registered address. The three words every new resident needs.",
-      "phonetics": "AN-mel-den / AP-mel-den / UM-mel-den",
+      "german": "unterhalten",
+      "english": "to entertain; sich unterhalten = to converse",
+      "phonetics": "un-ter-HAL-ten",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Sie müssen sich innerhalb von zwei Wochen anmelden.", "english": "You have to register within two weeks." },
-      "example2": { "german": "Nach dem Umzug muss man sich ummelden.", "english": "After moving you have to re-register your address." },
-      "tags": ["word-family", "melden", "bureaucracy", "b1"]
+      "example1": {
+        "german": "Wir haben uns lange über die Arbeit unterhalten.",
+        "english": "We talked about work for a long time."
+      },
+      "example2": {
+        "german": "Die Show hat das Publikum gut unterhalten.",
+        "english": "The show entertained the audience well."
+      },
+      "tags": [
+        "halten",
+        "inseparable",
+        "unter",
+        "b1"
+      ]
     },
     {
       "id": "vorsilben-090",
-      "german": "zumachen · aufmachen · zumachen lassen",
-      "english": "Everyday shop language: Wir machen um acht zu. Das Geschäft hat zugemacht (= closed down).",
-      "phonetics": "TSOO-ma-chen",
+      "german": "ansprechen",
+      "english": "to address, to approach; to appeal to",
+      "phonetics": "AN-shpre-chen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Sprich ihn ruhig auf das Problem an.",
+        "english": "Go ahead and raise the problem with him."
+      },
+      "example2": {
+        "german": "Die Werbung spricht vor allem junge Leute an.",
+        "english": "The advert appeals mainly to young people."
+      },
+      "tags": [
+        "sprechen",
+        "separable",
+        "an",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-091",
+      "german": "aussprechen",
+      "english": "to pronounce; to say out loud",
+      "phonetics": "OWS-shpre-chen",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Wie spricht man dieses Wort aus?",
+        "english": "How do you pronounce this word?"
+      },
+      "example2": {
+        "german": "Sie hat ihre Kritik deutlich ausgesprochen.",
+        "english": "She stated her criticism clearly."
+      },
+      "tags": [
+        "sprechen",
+        "separable",
+        "aus",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-092",
+      "german": "absprechen",
+      "english": "to agree on, to coordinate",
+      "phonetics": "AP-shpre-chen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Wir sprechen den Termin noch ab.",
+        "english": "We'll still coordinate the date."
+      },
+      "example2": {
+        "german": "Das war so nicht abgesprochen.",
+        "english": "That wasn't what we agreed."
+      },
+      "tags": [
+        "sprechen",
+        "separable",
+        "ab",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-093",
+      "german": "besprechen",
+      "english": "to discuss",
+      "phonetics": "be-SHPRE-chen",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Wir besprechen das morgen im Team.",
+        "english": "We'll discuss that in the team tomorrow."
+      },
+      "example2": {
+        "german": "Haben Sie das mit Ihrem Chef besprochen?",
+        "english": "Did you discuss that with your boss?"
+      },
+      "tags": [
+        "sprechen",
+        "inseparable",
+        "be",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-094",
+      "german": "versprechen",
+      "english": "to promise; sich versprechen = to misspeak",
+      "phonetics": "fer-SHPRE-chen",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Du hast mir versprochen zu helfen.",
+        "english": "You promised to help me."
+      },
+      "example2": {
+        "german": "Entschuldigung, ich habe mich versprochen.",
+        "english": "Sorry, I misspoke."
+      },
+      "tags": [
+        "sprechen",
+        "inseparable",
+        "ver",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-095",
+      "german": "entsprechen",
+      "english": "to correspond to, to match (+ Dativ)",
+      "phonetics": "ent-SHPRE-chen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Das Ergebnis entspricht nicht unseren Erwartungen.",
+        "english": "The result does not match our expectations."
+      },
+      "example2": {
+        "german": "Die Ware entsprach der Beschreibung.",
+        "english": "The goods corresponded to the description."
+      },
+      "tags": [
+        "sprechen",
+        "inseparable",
+        "ent",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-096",
+      "german": "widersprechen",
+      "english": "to contradict, to object (+ Dativ)",
+      "phonetics": "vee-der-SHPRE-chen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Da muss ich Ihnen leider widersprechen.",
+        "english": "I'm afraid I have to disagree with you there."
+      },
+      "example2": {
+        "german": "Niemand hat dem Vorschlag widersprochen.",
+        "english": "Nobody objected to the proposal."
+      },
+      "tags": [
+        "sprechen",
+        "inseparable",
+        "wider",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-097",
+      "german": "aufschreiben",
+      "english": "to write down, to note down",
+      "phonetics": "OWF-shrai-ben",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Wir machen heute um acht Uhr zu.", "english": "We close at eight today." },
-      "example2": { "german": "Der Laden an der Ecke hat leider zugemacht.", "english": "The shop on the corner has unfortunately closed down." },
-      "tags": ["word-family", "machen", "everyday", "a2"]
+      "example1": {
+        "german": "Schreib dir die Adresse lieber auf.",
+        "english": "You'd better write the address down."
+      },
+      "example2": {
+        "german": "Ich habe mir alles aufgeschrieben.",
+        "english": "I wrote everything down."
+      },
+      "tags": [
+        "schreiben",
+        "separable",
+        "auf",
+        "a2"
+      ]
+    },
+    {
+      "id": "vorsilben-098",
+      "german": "abschreiben",
+      "english": "to copy (from someone); to write off",
+      "phonetics": "AP-shrai-ben",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Er hat die Hausaufgabe einfach abgeschrieben.",
+        "english": "He simply copied the homework."
+      },
+      "example2": {
+        "german": "Die Kosten kann man steuerlich abschreiben.",
+        "english": "The costs can be written off against tax."
+      },
+      "tags": [
+        "schreiben",
+        "separable",
+        "ab",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-099",
+      "german": "einschreiben",
+      "english": "sich einschreiben = to enrol, to register",
+      "phonetics": "AIN-shrai-ben",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Ich schreibe mich für den Kurs ein.",
+        "english": "I'm enrolling for the course."
+      },
+      "example2": {
+        "german": "Sie hat sich an der Uni eingeschrieben.",
+        "english": "She enrolled at the university."
+      },
+      "tags": [
+        "schreiben",
+        "separable",
+        "ein",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-100",
+      "german": "ausschreiben",
+      "english": "to advertise (a post); to write out in full",
+      "phonetics": "OWS-shrai-ben",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Die Stelle wird nächste Woche ausgeschrieben.",
+        "english": "The position will be advertised next week."
+      },
+      "example2": {
+        "german": "Bitte schreiben Sie die Zahl aus.",
+        "english": "Please write the number out in full."
+      },
+      "tags": [
+        "schreiben",
+        "separable",
+        "aus",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-101",
+      "german": "beschreiben",
+      "english": "to describe",
+      "phonetics": "be-SHRAI-ben",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "example1": {
+        "german": "Können Sie den Mann genauer beschreiben?",
+        "english": "Can you describe the man more precisely?"
+      },
+      "example2": {
+        "german": "Das Problem wurde im Bericht beschrieben.",
+        "english": "The problem was described in the report."
+      },
+      "tags": [
+        "schreiben",
+        "inseparable",
+        "be",
+        "a2"
+      ]
+    },
+    {
+      "id": "vorsilben-102",
+      "german": "verschreiben",
+      "english": "to prescribe (medication)",
+      "phonetics": "fer-SHRAI-ben",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Der Arzt verschreibt mir ein Antibiotikum.",
+        "english": "The doctor is prescribing me an antibiotic."
+      },
+      "example2": {
+        "german": "Sie hat mir Physiotherapie verschrieben.",
+        "english": "She prescribed me physiotherapy."
+      },
+      "tags": [
+        "schreiben",
+        "inseparable",
+        "ver",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-103",
+      "german": "unterschreiben",
+      "english": "to sign",
+      "phonetics": "un-ter-SHRAI-ben",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Bitte unterschreiben Sie hier unten.",
+        "english": "Please sign at the bottom here."
+      },
+      "example2": {
+        "german": "Der Vertrag wurde gestern unterschrieben.",
+        "english": "The contract was signed yesterday."
+      },
+      "tags": [
+        "schreiben",
+        "inseparable",
+        "unter",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-104",
+      "german": "auffallen",
+      "english": "to stand out, to be noticeable",
+      "phonetics": "OWF-fa-len",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Ist dir an dem Text etwas aufgefallen?",
+        "english": "Did you notice anything about the text?"
+      },
+      "example2": {
+        "german": "Sie fällt durch ihre gute Aussprache auf.",
+        "english": "She stands out for her good pronunciation."
+      },
+      "tags": [
+        "fallen",
+        "separable",
+        "auf",
+        "sein",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-105",
+      "german": "ausfallen",
+      "english": "to be cancelled; to break down",
+      "phonetics": "OWS-fa-len",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Der Kurs fällt heute leider aus.",
+        "english": "Unfortunately the course is cancelled today."
+      },
+      "example2": {
+        "german": "Der Strom ist gestern kurz ausgefallen.",
+        "english": "The power went out briefly yesterday."
+      },
+      "tags": [
+        "fallen",
+        "separable",
+        "aus",
+        "sein",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-106",
+      "german": "einfallen",
+      "english": "to occur to someone (+ Dativ)",
+      "phonetics": "AIN-fa-len",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Mir fällt sein Name gerade nicht ein.",
+        "english": "His name escapes me right now."
+      },
+      "example2": {
+        "german": "Ist dir dazu etwas eingefallen?",
+        "english": "Did anything come to mind about that?"
+      },
+      "tags": [
+        "fallen",
+        "separable",
+        "ein",
+        "sein",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-107",
+      "german": "umfallen",
+      "english": "to fall over, to topple",
+      "phonetics": "UM-fa-len",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Pass auf, die Vase fällt gleich um!",
+        "english": "Careful, the vase is about to fall over!"
+      },
+      "example2": {
+        "german": "Der Stuhl ist einfach umgefallen.",
+        "english": "The chair simply toppled over."
+      },
+      "tags": [
+        "fallen",
+        "separable",
+        "um",
+        "sein",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-108",
+      "german": "abfallen",
+      "english": "to fall off; to drop, to decline",
+      "phonetics": "AP-fa-len",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Im Herbst fallen die Blätter ab.",
+        "english": "The leaves fall off in autumn."
+      },
+      "example2": {
+        "german": "Die Leistung ist zuletzt deutlich abgefallen.",
+        "english": "Performance has dropped noticeably lately."
+      },
+      "tags": [
+        "fallen",
+        "separable",
+        "ab",
+        "sein",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-109",
+      "german": "gefallen",
+      "english": "to please, to be liked (+ Dativ)",
+      "phonetics": "ge-FA-len",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "example1": {
+        "german": "Die neue Wohnung gefällt mir sehr gut.",
+        "english": "I really like the new flat."
+      },
+      "example2": {
+        "german": "Hat dir der Film gefallen?",
+        "english": "Did you like the film?"
+      },
+      "tags": [
+        "fallen",
+        "inseparable",
+        "ge",
+        "a1"
+      ]
+    },
+    {
+      "id": "vorsilben-110",
+      "german": "befallen",
+      "english": "to afflict, to strike (illness, doubt)",
+      "phonetics": "be-FA-len",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Die Pflanzen wurden von einem Pilz befallen.",
+        "english": "The plants were affected by a fungus."
+      },
+      "example2": {
+        "german": "Plötzlich befielen ihn Zweifel.",
+        "english": "Suddenly doubts overcame him."
+      },
+      "tags": [
+        "fallen",
+        "inseparable",
+        "be",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-111",
+      "german": "ansehen",
+      "english": "to look at, to watch; sich ansehen = to view",
+      "phonetics": "AN-zay-en",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "example1": {
+        "german": "Sieh dir bitte den Vertrag genau an.",
+        "english": "Please look at the contract carefully."
+      },
+      "example2": {
+        "german": "Wir haben uns gestern die Wohnung angesehen.",
+        "english": "We viewed the flat yesterday."
+      },
+      "tags": [
+        "sehen",
+        "separable",
+        "an",
+        "a2"
+      ]
+    },
+    {
+      "id": "vorsilben-112",
+      "german": "aussehen",
+      "english": "to look, to appear (a certain way)",
+      "phonetics": "OWS-zay-en",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "example1": {
+        "german": "Du siehst heute müde aus.",
+        "english": "You look tired today."
+      },
+      "example2": {
+        "german": "Das Zimmer hat sehr gemütlich ausgesehen.",
+        "english": "The room looked very cosy."
+      },
+      "tags": [
+        "sehen",
+        "separable",
+        "aus",
+        "a1"
+      ]
+    },
+    {
+      "id": "vorsilben-113",
+      "german": "fernsehen",
+      "english": "to watch television",
+      "phonetics": "FERN-zay-en",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "example1": {
+        "german": "Abends sehe ich meistens fern.",
+        "english": "In the evening I usually watch TV."
+      },
+      "example2": {
+        "german": "Wir haben gestern lange ferngesehen.",
+        "english": "We watched TV for a long time yesterday."
+      },
+      "tags": [
+        "sehen",
+        "separable",
+        "fern",
+        "a1"
+      ]
+    },
+    {
+      "id": "vorsilben-114",
+      "german": "zusehen",
+      "english": "to watch, to look on (+ Dativ)",
+      "phonetics": "TSOO-zay-en",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Er sieht den Kindern beim Spielen zu.",
+        "english": "He watches the children playing."
+      },
+      "example2": {
+        "german": "Ich habe nur zugesehen.",
+        "english": "I just looked on."
+      },
+      "tags": [
+        "sehen",
+        "separable",
+        "zu",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-115",
+      "german": "einsehen",
+      "english": "to realise, to accept (that something is so)",
+      "phonetics": "AIN-zay-en",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Ich sehe ein, dass das ein Fehler war.",
+        "english": "I accept that was a mistake."
+      },
+      "example2": {
+        "german": "Das hat er nie eingesehen.",
+        "english": "He never accepted that."
+      },
+      "tags": [
+        "sehen",
+        "separable",
+        "ein",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-116",
+      "german": "übersehen",
+      "english": "to overlook, to miss",
+      "phonetics": "ue-ber-ZAY-en",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Ich habe die Frist leider übersehen.",
+        "english": "Unfortunately I overlooked the deadline."
+      },
+      "example2": {
+        "german": "Dabei wurde ein wichtiger Punkt übersehen.",
+        "english": "In doing so an important point was missed."
+      },
+      "tags": [
+        "sehen",
+        "inseparable",
+        "über",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-117",
+      "german": "versehen",
+      "english": "to provide, to equip (mit); aus Versehen = by mistake",
+      "phonetics": "fer-ZAY-en",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Das Formular ist mit einem Stempel versehen.",
+        "english": "The form bears a stamp."
+      },
+      "example2": {
+        "german": "Ich habe die Datei aus Versehen gelöscht.",
+        "english": "I deleted the file by mistake."
+      },
+      "tags": [
+        "sehen",
+        "inseparable",
+        "ver",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-118",
+      "german": "einladen",
+      "english": "to invite",
+      "phonetics": "AIN-laa-den",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "example1": {
+        "german": "Ich lade dich zum Essen ein.",
+        "english": "I'm inviting you for a meal."
+      },
+      "example2": {
+        "german": "Sie hat uns zu ihrer Hochzeit eingeladen.",
+        "english": "She invited us to her wedding."
+      },
+      "tags": [
+        "laden",
+        "separable",
+        "ein",
+        "a1"
+      ]
+    },
+    {
+      "id": "vorsilben-119",
+      "german": "ausladen",
+      "english": "to unload; to cancel an invitation",
+      "phonetics": "OWS-laa-den",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Wir laden gerade den Wagen aus.",
+        "english": "We're unloading the car right now."
+      },
+      "example2": {
+        "german": "Er musste die Gäste wieder ausladen.",
+        "english": "He had to un-invite the guests."
+      },
+      "tags": [
+        "laden",
+        "separable",
+        "aus",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-120",
+      "german": "aufladen",
+      "english": "to charge (a battery); to load up",
+      "phonetics": "OWF-laa-den",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Ich muss mein Handy aufladen.",
+        "english": "I need to charge my phone."
+      },
+      "example2": {
+        "german": "Der Akku ist noch nicht aufgeladen.",
+        "english": "The battery isn't charged yet."
+      },
+      "tags": [
+        "laden",
+        "separable",
+        "auf",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-121",
+      "german": "herunterladen",
+      "english": "to download",
+      "phonetics": "he-RUN-ter-laa-den",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Laden Sie die App im Store herunter.",
+        "english": "Download the app from the store."
+      },
+      "example2": {
+        "german": "Ich habe die Datei schon heruntergeladen.",
+        "english": "I've already downloaded the file."
+      },
+      "tags": [
+        "laden",
+        "separable",
+        "herunter",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-122",
+      "german": "hochladen",
+      "english": "to upload",
+      "phonetics": "HOHKH-laa-den",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Bitte laden Sie die Nachweise hoch.",
+        "english": "Please upload the documents."
+      },
+      "example2": {
+        "german": "Ich habe die Fotos gestern hochgeladen.",
+        "english": "I uploaded the photos yesterday."
+      },
+      "tags": [
+        "laden",
+        "separable",
+        "hoch",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-123",
+      "german": "beladen",
+      "english": "to load (a vehicle)",
+      "phonetics": "be-LAA-den",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Der Lkw wird gerade beladen.",
+        "english": "The lorry is being loaded right now."
+      },
+      "example2": {
+        "german": "Der Wagen war schwer beladen.",
+        "english": "The vehicle was heavily loaded."
+      },
+      "tags": [
+        "laden",
+        "inseparable",
+        "be",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-124",
+      "german": "auflegen",
+      "english": "to hang up (the phone); to put on",
+      "phonetics": "OWF-lay-gen",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Er hat einfach aufgelegt.",
+        "english": "He simply hung up."
+      },
+      "example2": {
+        "german": "Bitte legen Sie nicht auf.",
+        "english": "Please don't hang up."
+      },
+      "tags": [
+        "legen",
+        "separable",
+        "auf",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-125",
+      "german": "ablegen",
+      "english": "to put down, to take off; to sit (an exam)",
+      "phonetics": "AP-lay-gen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Sie können Ihre Jacke hier ablegen.",
+        "english": "You can leave your jacket here."
+      },
+      "example2": {
+        "german": "Er hat die Prüfung erfolgreich abgelegt.",
+        "english": "He successfully sat the exam."
+      },
+      "tags": [
+        "legen",
+        "separable",
+        "ab",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-126",
+      "german": "hinlegen",
+      "english": "to put down; sich hinlegen = to lie down",
+      "phonetics": "HIN-lay-gen",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "example1": {
+        "german": "Leg das Paket bitte auf den Tisch hin.",
+        "english": "Please put the parcel on the table."
+      },
+      "example2": {
+        "german": "Ich lege mich kurz hin.",
+        "english": "I'm going to lie down for a bit."
+      },
+      "tags": [
+        "legen",
+        "separable",
+        "hin",
+        "a2"
+      ]
+    },
+    {
+      "id": "vorsilben-127",
+      "german": "anlegen",
+      "english": "to invest; to create; (of a ship) to dock",
+      "phonetics": "AN-lay-gen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Sie legt ihr Geld in Fonds an.",
+        "english": "She invests her money in funds."
+      },
+      "example2": {
+        "german": "Wir haben eine neue Datei angelegt.",
+        "english": "We created a new file."
+      },
+      "tags": [
+        "legen",
+        "separable",
+        "an",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-128",
+      "german": "festlegen",
+      "english": "to fix, to determine, to set (a date, a rule)",
+      "phonetics": "FEST-lay-gen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Wir legen den Termin heute fest.",
+        "english": "We'll fix the date today."
+      },
+      "example2": {
+        "german": "Die Regeln wurden klar festgelegt.",
+        "english": "The rules were clearly laid down."
+      },
+      "tags": [
+        "legen",
+        "separable",
+        "fest",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-129",
+      "german": "vorlegen",
+      "english": "to present, to submit (a document)",
+      "phonetics": "FOR-lay-gen",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Bitte legen Sie Ihren Ausweis vor.",
+        "english": "Please present your ID."
+      },
+      "example2": {
+        "german": "Der Bericht wurde dem Vorstand vorgelegt.",
+        "english": "The report was submitted to the board."
+      },
+      "tags": [
+        "legen",
+        "separable",
+        "vor",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-130",
+      "german": "überlegen",
+      "english": "to think over, to consider",
+      "phonetics": "ue-ber-LAY-gen",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Ich überlege noch, ob ich mitkomme.",
+        "english": "I'm still considering whether to come along."
+      },
+      "example2": {
+        "german": "Hast du dir das gut überlegt?",
+        "english": "Have you thought that through?"
+      },
+      "tags": [
+        "legen",
+        "inseparable",
+        "über",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-131",
+      "german": "mitbringen",
+      "english": "to bring along",
+      "phonetics": "MIT-brin-gen",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "example1": {
+        "german": "Bring bitte etwas zu trinken mit.",
+        "english": "Please bring something to drink."
+      },
+      "example2": {
+        "german": "Sie hat einen Kuchen mitgebracht.",
+        "english": "She brought a cake along."
+      },
+      "tags": [
+        "bringen",
+        "separable",
+        "mit",
+        "a1"
+      ]
+    },
+    {
+      "id": "vorsilben-132",
+      "german": "beibringen",
+      "english": "to teach (someone something)",
+      "phonetics": "BAI-brin-gen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Kannst du mir das Spiel beibringen?",
+        "english": "Can you teach me the game?"
+      },
+      "example2": {
+        "german": "Mein Vater hat mir das Schwimmen beigebracht.",
+        "english": "My father taught me to swim."
+      },
+      "tags": [
+        "bringen",
+        "separable",
+        "bei",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-133",
+      "german": "anbringen",
+      "english": "to attach, to fit; to raise (a point)",
+      "phonetics": "AN-brin-gen",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Der Handwerker bringt das Regal an.",
+        "english": "The workman is fitting the shelf."
+      },
+      "example2": {
+        "german": "Sie hat einen wichtigen Einwand angebracht.",
+        "english": "She raised an important objection."
+      },
+      "tags": [
+        "bringen",
+        "separable",
+        "an",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-134",
+      "german": "unterbringen",
+      "english": "to accommodate, to put up; to fit in",
+      "phonetics": "UN-ter-brin-gen",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Wir bringen die Gäste im Hotel unter.",
+        "english": "We're putting the guests up in a hotel."
+      },
+      "example2": {
+        "german": "Alle Kisten wurden im Keller untergebracht.",
+        "english": "All the boxes were stored in the cellar."
+      },
+      "tags": [
+        "bringen",
+        "separable",
+        "unter",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-135",
+      "german": "umbringen",
+      "english": "to kill",
+      "phonetics": "UM-brin-gen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Diese Hitze bringt mich noch um.",
+        "english": "This heat is going to kill me."
+      },
+      "example2": {
+        "german": "Die Figur wird am Ende umgebracht.",
+        "english": "The character is killed at the end."
+      },
+      "tags": [
+        "bringen",
+        "separable",
+        "um",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-136",
+      "german": "verbringen",
+      "english": "to spend (time)",
+      "phonetics": "fer-BRIN-gen",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Wir verbringen den Sommer meistens am Meer.",
+        "english": "We usually spend the summer by the sea."
+      },
+      "example2": {
+        "german": "Sie hat zwei Jahre im Ausland verbracht.",
+        "english": "She spent two years abroad."
+      },
+      "tags": [
+        "bringen",
+        "inseparable",
+        "ver",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-137",
+      "german": "weglassen",
+      "english": "to leave out, to omit",
+      "phonetics": "VEK-la-sen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Diesen Absatz kannst du weglassen.",
+        "english": "You can leave this paragraph out."
+      },
+      "example2": {
+        "german": "Er hat den wichtigsten Punkt weggelassen.",
+        "english": "He left out the most important point."
+      },
+      "tags": [
+        "lassen",
+        "separable",
+        "weg",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-138",
+      "german": "zulassen",
+      "english": "to permit, to allow; to license",
+      "phonetics": "TSOO-la-sen",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Die Regeln lassen keine Ausnahme zu.",
+        "english": "The rules allow no exception."
+      },
+      "example2": {
+        "german": "Das Fahrzeug ist noch nicht zugelassen.",
+        "english": "The vehicle isn't registered yet."
+      },
+      "tags": [
+        "lassen",
+        "separable",
+        "zu",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-139",
+      "german": "auslassen",
+      "english": "to skip, to miss out",
+      "phonetics": "OWS-la-sen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Lass diese Übung ruhig aus.",
+        "english": "Feel free to skip this exercise."
+      },
+      "example2": {
+        "german": "Ich habe das Frühstück ausgelassen.",
+        "english": "I skipped breakfast."
+      },
+      "tags": [
+        "lassen",
+        "separable",
+        "aus",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-140",
+      "german": "nachlassen",
+      "english": "to decrease, to let up, to deteriorate",
+      "phonetics": "NAAKH-la-sen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Der Regen lässt langsam nach.",
+        "english": "The rain is slowly letting up."
+      },
+      "example2": {
+        "german": "Seine Konzentration hat deutlich nachgelassen.",
+        "english": "His concentration has noticeably declined."
+      },
+      "tags": [
+        "lassen",
+        "separable",
+        "nach",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-141",
+      "german": "verlassen",
+      "english": "to leave (a place); sich verlassen auf = to rely on",
+      "phonetics": "fer-LA-sen",
+      "partOfSpeech": "verb",
+      "level": "B1",
+      "example1": {
+        "german": "Er hat das Haus um acht verlassen.",
+        "english": "He left the house at eight."
+      },
+      "example2": {
+        "german": "Auf sie kann man sich verlassen.",
+        "english": "You can rely on her."
+      },
+      "tags": [
+        "lassen",
+        "inseparable",
+        "ver",
+        "b1"
+      ]
+    },
+    {
+      "id": "vorsilben-142",
+      "german": "entlassen",
+      "english": "to dismiss, to let go; to discharge",
+      "phonetics": "ent-LA-sen",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Die Firma hat zwanzig Mitarbeiter entlassen.",
+        "english": "The company let twenty employees go."
+      },
+      "example2": {
+        "german": "Er wurde gestern aus dem Krankenhaus entlassen.",
+        "english": "He was discharged from hospital yesterday."
+      },
+      "tags": [
+        "lassen",
+        "inseparable",
+        "ent",
+        "b2"
+      ]
+    },
+    {
+      "id": "vorsilben-143",
+      "german": "überlassen",
+      "english": "to leave to someone, to hand over",
+      "phonetics": "ue-ber-LA-sen",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Diese Entscheidung überlasse ich dir.",
+        "english": "I'll leave this decision to you."
+      },
+      "example2": {
+        "german": "Er hat mir seine Wohnung überlassen.",
+        "english": "He let me have his flat."
+      },
+      "tags": [
+        "lassen",
+        "inseparable",
+        "über",
+        "c1"
+      ]
+    },
+    {
+      "id": "vorsilben-144",
+      "german": "hinterlassen",
+      "english": "to leave behind (a message, an impression)",
+      "phonetics": "hin-ter-LA-sen",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Bitte hinterlassen Sie eine Nachricht.",
+        "english": "Please leave a message."
+      },
+      "example2": {
+        "german": "Der Vortrag hat einen guten Eindruck hinterlassen.",
+        "english": "The talk left a good impression."
+      },
+      "tags": [
+        "lassen",
+        "inseparable",
+        "hinter",
+        "c1"
+      ]
     }
   ],
   "usageNotes": [
-    "The single most useful habit: never learn a prefix verb alone. Learn it with its opposite (aufmachen/zumachen) or with its whole family (machen: auf-, zu-, an-, aus-, ab-, mit-). One card then teaches six words.",
-    "Stress tells you everything. If the stress is on the prefix (ÁNrufen), the verb separates and takes ge- inside: angerufen. If the stress is on the stem (verSTEHen), it never separates and takes no ge-: verstanden.",
-    "The eight prefixes that are never separable: be-, emp-, ent-, er-, ge-, miss-, ver-, zer-. None of them is a word on its own — that is the giveaway.",
-    "Five prefixes go both ways and change meaning with the stress: um-, über-, unter-, durch-, wieder-. ÚMfahren = to run over; umFÁHREN = to drive around.",
-    "aufschalten is in the schalten family but is technical (connecting to a circuit or system). For everyday 'switch on' use einschalten or anmachen."
+    "One verb per card, but the deck is ordered by stem: every verb built on -machen sits together, then every -schalten, then every -stehen. Choose 'Deck order' when you build the deck to keep that grouping; 'Random' shuffles it.",
+    "Learning by stem is the point. You already know machen, so aufmachen, zumachen, anmachen and ausmachen cost you only the prefix — four verbs for the price of one.",
+    "Separable prefixes are words in their own right (auf, zu, an, aus, mit, nach, vor, ab, ein, weg, zurück, fest, her, teil, weiter). They leave the verb in a main clause and wait at the end: Ich mache das Fenster auf.",
+    "Inseparable prefixes are be-, emp-, ent-, er-, ge-, miss-, ver- and zer-. They never leave, and their participle has no ge-: verstanden, bekommen, bestellt.",
+    "Stress is the reliable test in speech: separable verbs stress the prefix (ANrufen), inseparable ones stress the stem (verSTEHen).",
+    "Some prefixes go both ways. umziehen (to move house) separates, while übernehmen and beziehen never do — the tag on each card tells you which."
   ]
 }

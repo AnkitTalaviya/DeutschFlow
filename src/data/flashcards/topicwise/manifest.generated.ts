@@ -403,8 +403,8 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
   {
     file: "topic_vorsilben_verben.json",
     theme: "Verb Prefixes (Vorsilben)",
-    levels: ["A1","A2","B1","B2"],
-    count: 90,
+    levels: ["A1","A2","B1","B2","C1"],
+    count: 144,
     load: () => import('./topic_vorsilben_verben.json'),
   },
   {

@@ -74,11 +74,43 @@ describe('the Vorsilben deck', () => {
     }
   });
 
-  it('teaches families and opposites, not just single words', () => {
-    // The whole point of the deck: one card carries a contrast or a family.
-    const grouped = deck.flashcards.filter((c) =>
-      (c.tags ?? []).some((t) => t === 'prefix-pair' || t === 'word-family'));
-    expect(grouped.length).toBeGreaterThanOrEqual(30);
+  it('puts exactly one verb on each card', () => {
+    // The deck used to carry pair cards (aufmachen ↔ zumachen) and family cards
+    // (machen: auf- · zu- · an-). Those are gone: a card is one word now, and a
+    // separator on the front means the old shape has crept back in.
+    const multi = deck.flashcards.filter((c) => /[↔·,]/.test(c.german));
+    expect(multi.map((c) => `${c.id}: ${c.german}`)).toEqual([]);
+    for (const card of deck.flashcards) {
+      // "sich verlassen" and "umgehen mit" are still one verb.
+      expect(`${card.id}: ${card.german.split(/\s+/).length <= 2}`).toBe(`${card.id}: true`);
+    }
+  });
+
+  it('keeps every stem family together in the deck order', () => {
+    // This is what makes the deck worth reading in order: eintragen, vortragen
+    // and beitragen sit next to each other, so only the prefix changes. If a
+    // family is split across the deck, that teaching effect is gone.
+    const stems = deck.flashcards.map((c) => (c.tags ?? [])[0]);
+    const seen = new Set<string>();
+    const interrupted: string[] = [];
+    let prev = '';
+    for (const stem of stems) {
+      if (stem !== prev) {
+        if (seen.has(stem)) interrupted.push(stem);
+        seen.add(stem);
+        prev = stem;
+      }
+    }
+    expect(interrupted).toEqual([]);
+    expect(seen.size).toBeGreaterThanOrEqual(15);
+  });
+
+  it('labels every card separable or inseparable', () => {
+    // With the prefix cards gone, this tag is the only thing telling the learner
+    // whether the verb splits — so it may never be missing.
+    const untagged = deck.flashcards.filter(
+      (c) => !(c.tags ?? []).includes('separable') && !(c.tags ?? []).includes('inseparable'));
+    expect(untagged.map((c) => `${c.id}: ${c.german}`)).toEqual([]);
   });
 
   it('covers the eight inseparable prefixes somewhere in the deck', () => {

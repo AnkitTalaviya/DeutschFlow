@@ -54,6 +54,12 @@ export function FlashcardThemeGenerator({
   });
   // 'ALL' = the complete theme (every card), instead of a fixed 5/10/15/20.
   const [count, setCount] = useState<CountChoice>(10);
+  // Curated decks are authored in a deliberate order — the Vorsilben deck, for
+  // instance, puts every verb built on one stem next to its siblings so
+  // eintragen, vortragen and beitragen are learned together. Shuffling by
+  // default threw that away, so deck order is now the default and randomising
+  // is an explicit choice.
+  const [order, setOrder] = useState<'deck' | 'random'>('deck');
 
   const [pickerOpen, setPickerOpen] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -150,9 +156,17 @@ export function FlashcardThemeGenerator({
         const alreadySavedWholeDeck = unseenCards.length === 0;
         const pool = alreadySavedWholeDeck ? contentCards : unseenCards;
 
-        const shuffled = [...pool].sort(() => Math.random() - 0.5);
+        // sort(() => Math.random() - 0.5) is not a uniform shuffle — it biases
+        // toward the original order. Fisher-Yates is, and costs nothing here.
+        const ordered = [...pool];
+        if (order === 'random') {
+          for (let i = ordered.length - 1; i > 0; i -= 1) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [ordered[i], ordered[j]] = [ordered[j], ordered[i]];
+          }
+        }
         // 'All cards' keeps the complete theme; otherwise cap at the chosen count.
-        const staticCards = count === ALL_CARDS ? shuffled : shuffled.slice(0, count);
+        const staticCards = count === ALL_CARDS ? ordered : ordered.slice(0, count);
 
         const mapped = staticCards.map((card) => convertContentFlashcardToSRSItem(card) as FlashcardDraft);
         setPreviewCards(mapped);
@@ -373,6 +387,21 @@ export function FlashcardThemeGenerator({
                   </option>
                 ))}
                 <option value={ALL_CARDS}>{t('srs.allCards')}</option>
+              </select>
+              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-df-tx4" />
+            </div>
+          </label>
+
+          <label className="space-y-2">
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('srs.cardOrder')}</span>
+            <div className="relative">
+              <select
+                value={order}
+                onChange={(event) => setOrder(event.target.value as 'deck' | 'random')}
+                className="w-full appearance-none rounded-2xl border border-df-line bg-df-s2 px-4 py-3 pr-10 text-sm font-semibold text-df-tx focus:border-df-coral focus:outline-none"
+              >
+                <option value="deck">{t('srs.cardOrderDeck')}</option>
+                <option value="random">{t('srs.cardOrderRandom')}</option>
               </select>
               <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-df-tx4" />
             </div>
