@@ -25,6 +25,10 @@ import {
 } from '../lib/srs/filters';
 import { isFlashcardEditable } from '../lib/srs/defaults';
 import { recordFlashcardStudyCompletion } from '../lib/progress/studyProgress';
+import {
+  clearResumePoint, readResumePoint, resolveResumeIndex, saveResumePoint,
+  type ResumePoint,
+} from '../lib/progress/resumeStore';
 import { flashcardRepository } from '../lib/content/flashcardRepository';
 import { learningPathRepository } from '../lib/content/learningPathRepository';
 import { mapAIFlashcardToDraft } from '../lib/ai/flashcards';
@@ -111,6 +115,14 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const sessionXpRef = useRef(0);
   const [sessionDisplayXp, setSessionDisplayXp] = useState(0);
 
+  // Resuming a part-finished deck. `pendingResume` holds a deck that is ready to
+  // start but is waiting on the learner's choice; `exitPrompt` asks before a
+  // half-finished deck is abandoned.
+  const [pendingResume, setPendingResume] =
+    useState<{ items: SRSItem[]; title: string; point: ResumePoint } | null>(null);
+  const [exitPrompt, setExitPrompt] = useState(false);
+
+
   // Helper — award XP silently (no toast) and add to session totals
   const addCardXp = useCallback((eventType: Parameters<typeof ls.trackEvent>[0]) => {
     const award = ls.trackEvent(eventType, undefined, true); // silent: no per-card toast
@@ -143,6 +155,51 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   });
 
   const currentItemEditable = session.currentItem ? isFlashcardEditable(session.currentItem) : false;
+
+  /**
+   * Open a deck, offering to resume if the learner left this same deck
+   * part-way through. The deck title is the key: it is what the learner sees,
+   * and it is stable for a given filter/theme combination.
+   */
+  const beginSession = useCallback((items: SRSItem[], title: string) => {
+    const saved = user ? readResumePoint(user.uid, 'flashcards', title) : null;
+    if (saved && items.length > 1) {
+      setPendingResume({ items, title, point: saved });
+      return;
+    }
+    session.startSession(items, { title });
+  }, [session, user]);
+
+  // Save the place on every card change, not only on exit: a closed tab or a
+  // killed app must not cost the learner their position.
+  useEffect(() => {
+    if (!user || !session.currentItem || session.completed) return;
+    saveResumePoint(user.uid, {
+      kind: 'flashcards',
+      key: session.sessionTitle,
+      label: session.sessionTitle,
+      index: session.currentIndex,
+      total: session.queue.length,
+      itemId: session.currentItem.id,
+    });
+  }, [
+    user, session.currentItem, session.completed, session.currentIndex,
+    session.queue.length, session.sessionTitle,
+  ]);
+
+  // A finished deck has nothing left to resume.
+  useEffect(() => {
+    if (session.completed && user) {
+      clearResumePoint(user.uid, 'flashcards', session.sessionTitle);
+    }
+  }, [session.completed, session.sessionTitle, user]);
+
+  const leaveSession = useCallback(() => {
+    learningDeckIntentRef.current = null;
+    session.resetSession();
+    setSessionError(null);
+    setExitPrompt(false);
+  }, [session]);
 
   const themes = useMemo(() => collectDeckThemes(items), [items]);
   const filteredDeck = useMemo(() => filterDeck(items, filters), [items, filters]);
@@ -246,7 +303,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     setSessionDisplayXp(0);
     completionKeyRef.current = '';
     learningDeckIntentRef.current = null;
-    session.startSession(nextDeck, { title: buildSessionTitle(nextFilters) });
+    beginSession(nextDeck, buildSessionTitle(nextFilters));
     return true;
   };
 
@@ -401,7 +458,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         setSessionError(null);
         completionKeyRef.current = '';
         learningDeckIntentRef.current = intent;
-        session.startSession(studyDeck, { title });
+        beginSession(studyDeck, title);
       })
       .catch((deckError) => {
         console.error('Learning path flashcard load failed:', deckError);
@@ -451,7 +508,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       const deck = existingItems.slice(0, 20);
       if (deck.length > 0) {
         setSessionError(null);
-        session.startSession(deck, { title });
+        beginSession(deck, title);
       }
       return;
     }
@@ -463,7 +520,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         setSessionError(null);
         completionKeyRef.current = '';
         learningDeckIntentRef.current = null;
-        session.startSession(deck, { title });
+        beginSession(deck, title);
       })
       .catch((err: Error) => {
         if (!cancelled) setSessionError(err.message);
@@ -592,7 +649,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     setSessionDisplayXp(0);
     completionKeyRef.current = '';
     learningDeckIntentRef.current = null;
-    session.startSession(filteredDeck, { title: buildSessionTitle(filters) });
+    beginSession(filteredDeck, buildSessionTitle(filters));
   };
 
   const handleSaveDraft = async (draft: FlashcardDraft) => {
@@ -624,8 +681,56 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     learningDeckIntentRef.current = null;
     const sessionTitle = `${drafts[0]?.theme ?? 'Generated Deck'} / ${drafts[0]?.level ?? profile?.level ?? 'A1'}`;
     const result = await bulkAddCards(preparedDrafts);
-    session.startSession(result.items, { title: sessionTitle });
+    beginSession(result.items, sessionTitle);
   };
+
+  // Asked before a part-finished deck reopens: carry on, or start clean.
+  if (pendingResume) {
+    const resumeAt = resolveResumeIndex(pendingResume.point, pendingResume.items.map((i) => i.id));
+    return (
+      <div className="mx-auto max-w-md px-4 py-10">
+        <div className="rounded-3xl border border-df-line bg-df-s1 p-6 text-center">
+          <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-df-coral/15 text-df-coral">
+            <RotateCcw size={22} />
+          </div>
+          <h2 className="text-lg font-black tracking-tight text-df-tx">{t('srs.resume.title')}</h2>
+          <p className="mt-2 text-sm font-medium leading-relaxed text-df-tx3">
+            {t('srs.resume.body', {
+              deck: pendingResume.title,
+              index: resumeAt + 1,
+              total: pendingResume.items.length,
+            })}
+          </p>
+          <div className="mt-6 space-y-2.5">
+            <button
+              type="button"
+              onClick={() => {
+                session.startSession(pendingResume.items, {
+                  title: pendingResume.title,
+                  startIndex: resumeAt,
+                });
+                setPendingResume(null);
+              }}
+              className="w-full rounded-2xl bg-df-coral px-4 py-3.5 text-[11px] font-black uppercase tracking-widest text-white transition-transform active:scale-95"
+            >
+              {t('srs.resume.continue', { index: resumeAt + 1 })}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                if (user) clearResumePoint(user.uid, 'flashcards', pendingResume.title);
+                session.startSession(pendingResume.items, { title: pendingResume.title });
+                setPendingResume(null);
+              }}
+              className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3.5 text-[11px] font-black uppercase tracking-widest text-df-tx2 transition-colors hover:bg-df-s3"
+            >
+              {t('srs.resume.restart')}
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   if (session.completed) {
     return (
@@ -649,6 +754,51 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   if (session.currentItem) {
     return (
       <div className="mx-auto max-w-md">
+        {exitPrompt && (
+          <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/60 p-4 sm:items-center">
+            <div className="w-full max-w-md rounded-3xl border border-df-line bg-df-s1 p-6">
+              <h3 className="text-base font-black tracking-tight text-df-tx">
+                {t('srs.exitSave.title')}
+              </h3>
+              <p className="mt-2 text-sm font-medium leading-relaxed text-df-tx3">
+                {t('srs.exitSave.body', {
+                  index: session.currentIndex + 1,
+                  total: session.queue.length,
+                })}
+              </p>
+              <div className="mt-5 space-y-2.5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    // The autosave effect has already written this position;
+                    // the button exists so leaving feels deliberate.
+                    leaveSession();
+                  }}
+                  className="w-full rounded-2xl bg-df-coral px-4 py-3.5 text-[11px] font-black uppercase tracking-widest text-white transition-transform active:scale-95"
+                >
+                  {t('srs.exitSave.save')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (user) clearResumePoint(user.uid, 'flashcards', session.sessionTitle);
+                    leaveSession();
+                  }}
+                  className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3.5 text-[11px] font-black uppercase tracking-widest text-df-tx2 transition-colors hover:bg-df-s3"
+                >
+                  {t('srs.exitSave.discard')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setExitPrompt(false)}
+                  className="w-full px-4 py-2 text-[11px] font-black uppercase tracking-widest text-df-tx4 transition-colors hover:text-df-tx2"
+                >
+                  {t('srs.exitSave.cancel')}
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
         <FlashcardStudy
           title={session.sessionTitle}
           item={session.currentItem}
@@ -662,9 +812,13 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           speechError={speechError}
           speechTip={mobileTip}
           onBack={() => {
-            learningDeckIntentRef.current = null;
-            session.resetSession();
-            setSessionError(null);
+            // Mid-deck: ask before the position is lost. At the very start
+            // there is nothing worth saving, so just leave.
+            if (session.currentIndex > 0 && !session.completed) {
+              setExitPrompt(true);
+              return;
+            }
+            leaveSession();
           }}
           onFlip={() => {
             triggerHaptic(10);

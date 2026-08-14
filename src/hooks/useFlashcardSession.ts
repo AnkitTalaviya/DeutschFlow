@@ -12,6 +12,11 @@ interface SessionReviewLog {
 
 interface SessionStartOptions {
   title: string;
+  /**
+   * Card to open on. Used to resume a deck the learner left part-way through;
+   * clamped into range so a stale saved position can never open an empty card.
+   */
+  startIndex?: number;
 }
 
 export function useFlashcardSession({
@@ -45,7 +50,8 @@ export function useFlashcardSession({
   const startSession = useCallback((items: SRSItem[], options?: SessionStartOptions) => {
     setQueue(items);
     setSessionTitle(options?.title ?? 'Review Session');
-    setCurrentIndex(0);
+    const start = options?.startIndex ?? 0;
+    setCurrentIndex(items.length === 0 ? 0 : Math.min(Math.max(start, 0), items.length - 1));
     setFlipped(false);
     setPending(false);
     setCompleted(false);

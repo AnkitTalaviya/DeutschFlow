@@ -388,6 +388,19 @@
     "buildFreshDeck": "Neues Deck erstellen",
     "cardCount": "Kartenanzahl",
     "cardOrder": "Reihenfolge",
+    "resume": {
+      "title": "Dort weitermachen, wo du aufgehört hast?",
+      "body": "Du warst bei Karte {{index}} von {{total}} in {{deck}}.",
+      "continue": "Weiter ab Karte {{index}}",
+      "restart": "Von vorn beginnen"
+    },
+    "exitSave": {
+      "title": "Fortschritt speichern?",
+      "body": "Du bist bei Karte {{index}} von {{total}}. Beim nächsten Mal geht es hier weiter.",
+      "save": "Speichern und beenden",
+      "discard": "Ohne Speichern beenden",
+      "cancel": "Weiterlernen"
+    },
     "cardOrderDeck": "Deck-Reihenfolge (gruppiert)",
     "cardOrderRandom": "Zufällig",
     "cardCountOption": "{{count}} Karten",

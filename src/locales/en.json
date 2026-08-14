@@ -388,6 +388,19 @@
     "buildFreshDeck": "Build a fresh deck",
     "cardCount": "Card Count",
     "cardOrder": "Card order",
+    "resume": {
+      "title": "Continue where you left off?",
+      "body": "You stopped at card {{index}} of {{total}} in {{deck}}.",
+      "continue": "Continue from card {{index}}",
+      "restart": "Start from the beginning"
+    },
+    "exitSave": {
+      "title": "Save your place?",
+      "body": "You're on card {{index}} of {{total}}. We'll bring you back here next time.",
+      "save": "Save & exit",
+      "discard": "Exit without saving",
+      "cancel": "Keep studying"
+    },
     "cardOrderDeck": "Deck order (grouped)",
     "cardOrderRandom": "Random",
     "cardCountOption": "{{count}} cards",

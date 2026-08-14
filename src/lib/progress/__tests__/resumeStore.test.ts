@@ -1,0 +1,127 @@
+import { beforeEach, describe, expect, it } from 'vitest';
+
+import {
+  clearResumePoint, listResumePoints, readResumePoint, resolveResumeIndex, saveResumePoint,
+  type ResumePoint,
+} from '../resumeStore';
+
+/**
+ * The resume store decides whether a learner gets their place back or silently
+ * starts a deck again from card one. The interesting cases are all the ones
+ * where the deck has changed since it was saved, so those get the most tests.
+ */
+
+const USER = 'user-1';
+const DECK = 'B1 Vocabulary / Due';
+
+beforeEach(() => {
+  window.localStorage.clear();
+});
+
+const point = (over: Partial<ResumePoint> = {}): Omit<ResumePoint, 'savedAt'> => ({
+  kind: 'flashcards',
+  key: DECK,
+  label: DECK,
+  index: 5,
+  total: 20,
+  itemId: 'card-5',
+  ...over,
+});
+
+describe('saving and reading a place', () => {
+  it('round-trips a mid-deck position', () => {
+    saveResumePoint(USER, point());
+    const read = readResumePoint(USER, 'flashcards', DECK);
+    expect(read?.index).toBe(5);
+    expect(read?.itemId).toBe('card-5');
+    expect(read?.savedAt).toBeTruthy();
+  });
+
+  it('keeps users apart', () => {
+    saveResumePoint(USER, point());
+    expect(readResumePoint('user-2', 'flashcards', DECK)).toBeNull();
+  });
+
+  it('keeps kinds apart, so a deck and a topic of the same name do not collide', () => {
+    saveResumePoint(USER, point());
+    expect(readResumePoint(USER, 'grammar', DECK)).toBeNull();
+  });
+
+  it('does not save the very first card', () => {
+    // Nothing has been studied yet — offering to "resume" at card 1 is noise.
+    saveResumePoint(USER, point({ index: 0 }));
+    expect(readResumePoint(USER, 'flashcards', DECK)).toBeNull();
+  });
+
+  it('does not save a finished deck', () => {
+    saveResumePoint(USER, point({ index: 20, total: 20 }));
+    expect(readResumePoint(USER, 'flashcards', DECK)).toBeNull();
+  });
+
+  it('clears an earlier point when the learner returns to the start', () => {
+    saveResumePoint(USER, point());
+    saveResumePoint(USER, point({ index: 0 }));
+    expect(readResumePoint(USER, 'flashcards', DECK)).toBeNull();
+  });
+
+  it('clears on request', () => {
+    saveResumePoint(USER, point());
+    clearResumePoint(USER, 'flashcards', DECK);
+    expect(readResumePoint(USER, 'flashcards', DECK)).toBeNull();
+  });
+
+  it('survives a corrupt entry without throwing', () => {
+    window.localStorage.setItem(`df:resume:${USER}:flashcards:${DECK}`, 'not json');
+    expect(readResumePoint(USER, 'flashcards', DECK)).toBeNull();
+  });
+
+  it('ignores an empty user or key', () => {
+    saveResumePoint('', point());
+    expect(readResumePoint('', 'flashcards', DECK)).toBeNull();
+    expect(readResumePoint(USER, 'flashcards', '')).toBeNull();
+  });
+});
+
+describe('resolving where to restart', () => {
+  const saved: ResumePoint = { ...point(), savedAt: new Date().toISOString() };
+
+  it('uses the saved index when the deck is unchanged', () => {
+    const ids = Array.from({ length: 20 }, (_, i) => `card-${i}`);
+    expect(resolveResumeIndex(saved, ids)).toBe(5);
+  });
+
+  it('follows the card when the deck has been reshuffled', () => {
+    // Deck order is now a user choice, so the same deck can come back shuffled.
+    const ids = ['card-9', 'card-2', 'card-5', 'card-1'];
+    expect(resolveResumeIndex(saved, ids)).toBe(2);
+  });
+
+  it('falls back to the index when the saved card is gone', () => {
+    const ids = Array.from({ length: 20 }, (_, i) => `other-${i}`);
+    expect(resolveResumeIndex(saved, ids)).toBe(5);
+  });
+
+  it('clamps when the deck has shrunk below the saved index', () => {
+    expect(resolveResumeIndex(saved, ['a', 'b'])).toBe(1);
+  });
+
+  it('returns 0 for an empty deck rather than a negative index', () => {
+    expect(resolveResumeIndex(saved, [])).toBe(0);
+  });
+});
+
+describe('listing saved points', () => {
+  it('returns every kind for a user, newest first', () => {
+    saveResumePoint(USER, point({ key: 'deck-a', label: 'Deck A' }));
+    saveResumePoint(USER, point({ kind: 'grammar', key: 'topic-b', label: 'Topic B' }));
+    saveResumePoint('user-2', point({ key: 'deck-c' }));
+
+    const list = listResumePoints(USER);
+    expect(list).toHaveLength(2);
+    expect(list.map((p) => p.key).sort()).toEqual(['deck-a', 'topic-b']);
+  });
+
+  it('is empty for a user with nothing saved', () => {
+    expect(listResumePoints('nobody')).toEqual([]);
+  });
+});
