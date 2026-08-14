@@ -63,6 +63,7 @@ import topicVorsilbenVerben from './topic_vorsilben_verben.json';
 import topicVerwechslungsgefahr from './topic_verwechslungsgefahr.json';
 import topicPronomen from './topic_pronomen.json';
 import topicVerbPraeposition from './topic_verb_praeposition.json';
+import topicWortschatzAufwerten from './topic_wortschatz_aufwerten.json';
 import chapter1Time from './chapter_1_time.json';
 import chapter2Learning from './chapter_2_learning.json';
 import chapter3Home from './chapter_3_home.json';
@@ -153,6 +154,7 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicVerwechslungsgefahr as unknown as TopicwiseDeck,
   topicPronomen as unknown as TopicwiseDeck,
   topicVerbPraeposition as unknown as TopicwiseDeck,
+  topicWortschatzAufwerten as unknown as TopicwiseDeck,
   chapter1Time as unknown as TopicwiseDeck,
   chapter2Learning as unknown as TopicwiseDeck,
   chapter3Home as unknown as TopicwiseDeck,

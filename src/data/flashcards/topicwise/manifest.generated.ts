@@ -415,6 +415,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_work_future_jobs.json'),
   },
   {
+    file: "topic_wortschatz_aufwerten.json",
+    theme: "Vocabulary Upgrade (Wortschatz aufwerten)",
+    levels: ["B1","B2","C1"],
+    count: 105,
+    load: () => import('./topic_wortschatz_aufwerten.json'),
+  },
+  {
     file: "topic_zahlen_sagen.json",
     theme: "Zahlen laut sagen — Numbers by Ear",
     levels: ["A1","A2","B1","B2","C1"],
