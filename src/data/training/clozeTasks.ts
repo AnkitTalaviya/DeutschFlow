@@ -378,6 +378,67 @@ Sonja`,
   },
 
   {
+    id: 'cloze-b1-09',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Welche Präposition gehört zum Verb?',
+    instruction: 'Lesen Sie die Nachricht. Welches Wort (a, b oder c) passt in die Lücken 1 bis 10?',
+    minutes: 10,
+    focus: 'Die Präposition wird vom Verb bestimmt — nicht von der Bedeutung und nicht vom Englischen.',
+    text: `Hallo Tobias,
+
+ich ärgere mich gerade ziemlich {{1}} unseren Vermieter.
+
+Seit drei Wochen warte ich {{2}} eine Antwort auf meine Mail. Ich habe mich
+inzwischen zweimal {{3}} ihm beschwert, aber er reagiert einfach nicht {{4}}
+meine Nachrichten.
+
+Gestern habe ich mich {{5}} der Hausverwaltung nach dem Termin erkundigt.
+Die Frau dort meinte, das hängt {{6}} der Handwerkerfirma ab.
+
+Ich habe ehrlich gesagt keine Lust mehr, mich {{7}} diese Sache zu kümmern.
+Aber ich bestehe {{8}} einer schriftlichen Antwort.
+
+Was hältst du {{9}} der Idee, einen Anwalt zu fragen? Ich denke schon länger
+{{10}} diese Möglichkeit.
+
+Viele Grüße
+Nina`,
+    gaps: [
+      { number: 1, options: ['über', 'auf', 'an'], correctIndex: 0,
+        tests: 'sich ärgern über + Akkusativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich ärgern über — und über nimmt in festen Verbindungen immer den Akkusativ.' },
+      { number: 2, options: ['für', 'auf', 'nach'], correctIndex: 1,
+        tests: 'warten auf + Akkusativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Im Englischen heißt es wait for, im Deutschen aber warten auf. Die Übersetzung hilft hier nicht.' },
+      { number: 3, options: ['bei', 'über', 'mit'], correctIndex: 0,
+        tests: 'sich beschweren bei + Dativ (Person)', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'Über eine Sache beschwert man sich, bei einer Person. Hier ist ihm die Person.' },
+      { number: 4, options: ['an', 'auf', 'über'], correctIndex: 1,
+        tests: 'reagieren auf + Akkusativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'reagieren auf — meine Nachrichten steht im Akkusativ Plural.' },
+      { number: 5, options: ['bei', 'nach', 'von'], correctIndex: 0,
+        tests: 'sich erkundigen bei + Dativ (Stelle)', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'nach steht schon im Satz (nach dem Termin). Die Stelle, bei der man fragt, bekommt bei.' },
+      { number: 6, options: ['auf', 'von', 'an'], correctIndex: 1,
+        tests: 'abhängen von + Dativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'abhängen von, immer mit Dativ: von der Handwerkerfirma.' },
+      { number: 7, options: ['für', 'über', 'um'], correctIndex: 2,
+        tests: 'sich kümmern um + Akkusativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich kümmern um — diese Sache steht im Akkusativ.' },
+      { number: 8, options: ['auf', 'an', 'für'], correctIndex: 0,
+        tests: 'bestehen auf + Dativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'bestehen auf ist die Ausnahme in der auf-Gruppe: es verlangt den Dativ, nicht den Akkusativ — einer schriftlichen Antwort.' },
+      { number: 9, options: ['für', 'von', 'über'], correctIndex: 1,
+        tests: 'halten von + Dativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'halten von fragt nach der Meinung. halten für hieße: etwas für etwas anderes halten.' },
+      { number: 10, options: ['über', 'an', 'auf'], correctIndex: 1,
+        tests: 'denken an + Akkusativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'denken an. Mit über bräuchte man nachdenken — und das steht hier nicht im Satz.' },
+    ],
+  },
+
+  {
     id: 'cloze-b2-01',
     skill: 'sprachbausteine',
     level: 'B2',

@@ -554,6 +554,103 @@ das {{8}} sich mehr, als das ganze Jahr über eines zu besitzen.`,
     ],
   },
   {
+    id: 'bank-b1-04',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B1',
+    title: 'Verben mit Präpositionen: eine Bewerbung',
+    instruction: 'Welche Präposition passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 10,
+    focus: 'Feste Verb-Präposition-Verbindungen — jede Präposition gehört zu genau einem Verb im Text.',
+    bank: [
+      'auf', 'für', 'über', 'an', 'mit', 'von',
+      'vor', 'um', 'nach', 'zu', 'bei', 'aus',
+    ],
+    text: `Liebe Frau Sander,
+
+vielen Dank für Ihre Nachricht. Ich freue mich sehr {{1}} das Gespräch am Montag.
+
+Ich interessiere mich schon lange {{2}} diese Stelle und habe mich gründlich
+{{3}} Ihre Firma informiert.
+
+In meiner jetzigen Stelle arbeite ich {{4}} einem größeren Projekt. Ich beschäftige
+mich dort vor allem {{5}} der Auswertung von Daten.
+
+Ob ich pünktlich ankomme, hängt {{6}} der Bahn ab. Ehrlich gesagt habe ich immer
+ein bisschen Angst {{7}} Verspätungen, deshalb fahre ich lieber früher los.
+
+Darf ich Sie noch {{8}} eine Information bitten? Ich habe mich zwar {{9}} dem Weg
+erkundigt, finde aber die Hausnummer nicht.
+
+Mit freundlichen Grüßen
+Jana Weber`,
+    gaps: [
+      {
+        number: 1,
+        answer: 'auf',
+        tests: 'sich freuen auf + Akkusativ',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Das Gespräch liegt noch vor ihr, also sich freuen auf. Bei etwas Vergangenem stünde über.',
+      },
+      {
+        number: 2,
+        answer: 'für',
+        tests: 'sich interessieren für + Akkusativ',
+        topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'Das Verb nimmt immer für. Das Nomen dagegen nimmt an: Interesse an dieser Stelle.',
+      },
+      {
+        number: 3,
+        answer: 'über',
+        tests: 'sich informieren über + Akkusativ',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'sich informieren über — und über steht in solchen Verbindungen immer mit dem Akkusativ.',
+      },
+      {
+        number: 4,
+        answer: 'an',
+        tests: 'arbeiten an + Dativ',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'arbeiten an gehört zur Dativgruppe von an — anders als denken an, das den Akkusativ nimmt.',
+      },
+      {
+        number: 5,
+        answer: 'mit',
+        tests: 'sich beschäftigen mit + Dativ',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'mit ist ohnehin eine Dativpräposition, deshalb gibt es hier keinen Fall zu entscheiden.',
+      },
+      {
+        number: 6,
+        answer: 'von',
+        tests: 'abhängen von + Dativ',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'abhängen von — im Englischen depend on, was hier keine Hilfe ist.',
+      },
+      {
+        number: 7,
+        answer: 'vor',
+        tests: 'Angst haben vor + Dativ',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Angst haben vor steht immer mit dem Dativ, obwohl vor sonst eine Wechselpräposition ist.',
+      },
+      {
+        number: 8,
+        answer: 'um',
+        tests: 'bitten um + Akkusativ',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'bitten um heißt, um etwas zu bitten. fragen dagegen nimmt die Person im Akkusativ.',
+      },
+      {
+        number: 9,
+        answer: 'nach',
+        tests: 'sich erkundigen nach + Dativ',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Man erkundigt sich nach einer Sache — und bei einer Person: Ich erkundige mich bei ihr nach dem Weg.',
+      },
+    ],
+  },
+  {
     id: 'bank-b2-01',
     skill: 'sprachbausteine',
     format: 'bank',
