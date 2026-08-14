@@ -1,4 +1,6 @@
 import type { GrammarTopic } from '../../../types/grammar';
+import { applyGrammarDepth } from '../grammarDepth';
+import { c1DepthCore } from './c1DepthCore';
 
 export const C1_CATEGORIES = [
   'B2 Review',
@@ -27,13 +29,21 @@ export async function loadC1GrammarTopics(): Promise<GrammarTopic[]> {
     import('./c1GrammarPart4')
   ]);
 
-  return [
+  const base = [
     ...part1.c1GrammarPart1,
     ...part2.c1GrammarPart2,
     ...part3.c1GrammarPart3,
     ...part4.c1GrammarPart4
   ];
+
+  // Depth patches are appended, never substituted — see ../grammarDepth.ts.
+  const { topics, unmatched } = applyGrammarDepth(base, c1DepthCore);
+  c1DepthUnmatchedIds = unmatched;
+  return topics;
 }
+
+/** Ids in the depth map that matched no topic; a test fails on a typo. */
+export let c1DepthUnmatchedIds: string[] = [];
 
 export async function loadC1GrammarExtras() {
   return import('./c1GrammarExtras');
