@@ -817,7 +817,15 @@
       "november": "November",
       "december": "Dezember"
     },
-    "dow": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+    "dow": [
+      "Mo",
+      "Di",
+      "Mi",
+      "Do",
+      "Fr",
+      "Sa",
+      "So"
+    ]
   },
   "weeklyChart": {
     "title": "Wöchentliche Aktivität",
@@ -1450,7 +1458,12 @@
     "draftSaved": "Wird beim Tippen auf diesem Gerät gespeichert.",
     "startSpeaking": "Sprechen starten",
     "stopSpeaking": "Stopp",
-    "speakAloudHint": "Sprich laut, nicht im Kopf. Starte die Zeit und mach weiter, auch wenn du stockst."
+    "speakAloudHint": "Sprich laut, nicht im Kopf. Starte die Zeit und mach weiter, auch wenn du stockst.",
+    "resume": {
+      "body": "Beim letzten Mal hast du hier {{count}} von {{total}} Antworten gespeichert.",
+      "continue": "Weitermachen",
+      "restart": "Neu beginnen"
+    }
   },
   "c1": {
     "chapter1": {
@@ -1465,5 +1478,8 @@
         "speaking": "Stell dich auf C1-Niveau vor — präzise, flüssig, ohne Lernermerkmale"
       }
     }
+  },
+  "resume": {
+    "hubTitle": "Mach dort weiter, wo du aufgehört hast"
   }
 }

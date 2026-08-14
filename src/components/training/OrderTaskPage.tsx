@@ -4,6 +4,8 @@ import { ArrowLeft, BookOpen, Check, Lightbulb, RotateCcw, Undo2, X } from 'luci
 
 import type { OrderTask } from '../../types/training';
 import { colors, fonts } from '../../lib/theme/tokens';
+import { useTaskResume } from '../../hooks/useTaskResume';
+import { ResumeBanner } from './ResumeBanner';
 
 /**
  * Satzbau und Reihenfolge — build the order yourself.
@@ -120,6 +122,17 @@ export function OrderTaskPage({ task, onBack, onOpenTopic, onComplete }: OrderTa
 
   const reset = () => { setBuilt({}); setChecked({}); setDone(false); setHinted(new Set()); };
 
+
+  const resume = useTaskResume({
+    taskId: task.id,
+    label: task.title,
+    answers: built,
+    answeredCount: Object.values(built).filter((v) => v !== undefined && v !== null && (Array.isArray(v) ? v.length > 0 : String(v).length > 0)).length,
+    total: task.items.length,
+    finished: Object.keys(checked).length === task.items.length,
+    onRestore: (saved) => setBuilt(saved),
+  });
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14, paddingBottom: 32 }}>
       {/* ── Header ───────────────────────────────────────────────────────── */}
@@ -151,6 +164,15 @@ export function OrderTaskPage({ task, onBack, onOpenTopic, onComplete }: OrderTa
           </h1>
         </div>
       </div>
+
+      {resume.hasSaved && (
+        <ResumeBanner
+          count={resume.savedCount}
+          total={task.items.length}
+          onRestore={resume.restore}
+          onDiscard={resume.discard}
+        />
+      )}
 
       {/* ── Instruction ──────────────────────────────────────────────────── */}
       <div style={{

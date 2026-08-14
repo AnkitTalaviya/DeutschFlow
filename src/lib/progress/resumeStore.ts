@@ -30,6 +30,12 @@ export interface ResumePoint {
    * lets `resolveResumeIndex` find the same card wherever it now sits.
    */
   itemId?: string;
+  /**
+   * Free-form state for kinds that are not a simple position. A training task
+   * shows all its gaps on one page, so what has to survive is the answers so
+   * far, not an index. Must stay JSON-serialisable.
+   */
+  data?: Record<string, unknown>;
   savedAt: string;
 }
 
@@ -49,10 +55,30 @@ function safe<T>(run: () => T, fallback: T): T {
   }
 }
 
+/**
+ * Does the payload actually hold anything?
+ *
+ * `{ answers: {} }` has a key but no content — an untouched task must not be
+ * offered as resumable, so the check has to look one level in rather than
+ * counting the wrapper's keys.
+ */
+function payloadHasContent(data?: Record<string, unknown>): boolean {
+  if (!data) return false;
+  return Object.values(data).some((value) => {
+    if (value === null || value === undefined) return false;
+    if (Array.isArray(value)) return value.length > 0;
+    if (typeof value === 'object') return Object.keys(value as object).length > 0;
+    return String(value).length > 0;
+  });
+}
+
 export function saveResumePoint(userId: string, point: Omit<ResumePoint, 'savedAt'>): void {
   if (!userId || !point.key) return;
-  // Nothing to resume at the very start or the very end.
-  if (point.index <= 0 || point.index >= point.total) {
+  // Nothing to resume at the very start or the very end. A point carrying
+  // `data` is exempt from the start check: a task where three gaps are filled
+  // is worth restoring even though its "index" never moves off zero.
+  const hasData = payloadHasContent(point.data);
+  if ((point.index <= 0 && !hasData) || (point.total > 0 && point.index >= point.total)) {
     clearResumePoint(userId, point.kind, point.key);
     return;
   }
@@ -69,7 +95,9 @@ export function readResumePoint(userId: string, kind: ResumeKind, key: string): 
     if (!raw) return null;
     const parsed = JSON.parse(raw) as ResumePoint;
     if (typeof parsed?.index !== 'number' || typeof parsed?.total !== 'number') return null;
-    if (parsed.index <= 0 || parsed.index >= parsed.total) return null;
+    const carriesData = payloadHasContent(parsed.data);
+    if (parsed.index <= 0 && !carriesData) return null;
+    if (parsed.total > 0 && parsed.index >= parsed.total) return null;
     return parsed;
   }, null);
 }

@@ -5,6 +5,8 @@ import { ArrowLeft, BookOpen, Check, RotateCcw, Volume2, X } from 'lucide-react'
 import type { DictationTask } from '../../types/training';
 import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import { colors, fonts } from '../../lib/theme/tokens';
+import { useTaskResume } from '../../hooks/useTaskResume';
+import { ResumeBanner } from './ResumeBanner';
 
 /**
  * Diktat — type what you hear.
@@ -85,6 +87,17 @@ export function DictationTaskPage({ task, onBack, onOpenTopic, onComplete }: Dic
 
   const reset = () => { setTyped({}); setChecked({}); setDone(false); void stop(); };
 
+
+  const resume = useTaskResume({
+    taskId: task.id,
+    label: task.title,
+    answers: typed,
+    answeredCount: Object.values(typed).filter((v) => v !== undefined && v !== null && (Array.isArray(v) ? v.length > 0 : String(v).length > 0)).length,
+    total: task.items.length,
+    finished: Object.keys(checked).length === task.items.length,
+    onRestore: (saved) => setTyped(saved),
+  });
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14, paddingBottom: 32 }}>
       {/* ── Header ───────────────────────────────────────────────────────── */}
@@ -116,6 +129,15 @@ export function DictationTaskPage({ task, onBack, onOpenTopic, onComplete }: Dic
           </h1>
         </div>
       </div>
+
+      {resume.hasSaved && (
+        <ResumeBanner
+          count={resume.savedCount}
+          total={task.items.length}
+          onRestore={resume.restore}
+          onDiscard={resume.discard}
+        />
+      )}
 
       {/* ── Instruction and speed ────────────────────────────────────────── */}
       <div style={{

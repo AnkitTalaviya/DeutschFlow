@@ -1,4 +1,9 @@
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+
+import { useAuth } from './useAuth';
+import {
+  clearResumePoint, readResumePoint, saveResumePoint,
+} from '../lib/progress/resumeStore';
 
 import type { GrammarQuizQuestionDefinition } from '../data/grammarTopics';
 import {
@@ -24,6 +29,54 @@ export function useGrammarQuiz({ questions, topicId, level }: UseGrammarQuizOpti
   const [currentUserAnswer, setCurrentUserAnswer] = useState('');
   const [startedAt] = useState(() => Date.now());
   const [completedAt, setCompletedAt] = useState<number | null>(null);
+
+  const { user } = useAuth();
+  const uid = user?.uid ?? '';
+  /** A saved position waiting on the learner's choice — null once decided. */
+  const [savedIndex, setSavedIndex] = useState<number | null>(null);
+  const checkedForSaved = useRef(false);
+
+  // Look for an unfinished attempt once, on the way in.
+  useEffect(() => {
+    if (checkedForSaved.current || !uid || !topicId || questions.length === 0) return;
+    checkedForSaved.current = true;
+    const point = readResumePoint(uid, 'grammar', topicId);
+    if (point && point.index > 0 && point.index < questions.length) setSavedIndex(point.index);
+  }, [questions.length, topicId, uid]);
+
+  // Save on every question change. A quiz abandoned mid-way is the common case,
+  // and it is rarely abandoned deliberately.
+  useEffect(() => {
+    if (!uid || !topicId || completedAt !== null) return;
+    saveResumePoint(uid, {
+      kind: 'grammar',
+      key: topicId,
+      label: topicId,
+      index: currentIndex,
+      total: questions.length,
+      itemId: questions[currentIndex]?.id,
+    });
+  }, [completedAt, currentIndex, questions, topicId, uid]);
+
+  // A finished quiz has nothing to resume.
+  useEffect(() => {
+    if (completedAt !== null && uid && topicId) clearResumePoint(uid, 'grammar', topicId);
+  }, [completedAt, topicId, uid]);
+
+  /** Jump to the saved question and dismiss the offer. */
+  const resumeFromSaved = useCallback(() => {
+    if (savedIndex === null) return;
+    setCurrentIndex(Math.min(Math.max(savedIndex, 0), Math.max(questions.length - 1, 0)));
+    setPhase('question');
+    setCurrentUserAnswer('');
+    setSavedIndex(null);
+  }, [questions.length, savedIndex]);
+
+  /** Start clean and forget the saved attempt. */
+  const discardSaved = useCallback(() => {
+    if (uid && topicId) clearResumePoint(uid, 'grammar', topicId);
+    setSavedIndex(null);
+  }, [topicId, uid]);
 
   const currentQuestion = questions[currentIndex] ?? null;
   const isLastQuestion = currentIndex === questions.length - 1;
@@ -141,5 +194,9 @@ export function useGrammarQuiz({ questions, topicId, level }: UseGrammarQuizOpti
     nextQuestion,
     finishQuiz,
     restart,
+    /** Index of an unfinished attempt, or null if there is nothing to offer. */
+    savedIndex,
+    resumeFromSaved,
+    discardSaved,
   };
 }

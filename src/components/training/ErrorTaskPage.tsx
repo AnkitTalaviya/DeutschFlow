@@ -6,6 +6,8 @@ import {
 
 import type { ErrorTask } from '../../types/training';
 import { colors, fonts } from '../../lib/theme/tokens';
+import { useTaskResume } from '../../hooks/useTaskResume';
+import { ResumeBanner } from './ResumeBanner';
 
 /**
  * Fehler finden — tap the one wrong word in each sentence.
@@ -87,6 +89,17 @@ export function ErrorTaskPage({ task, onBack, onOpenTopic, onComplete }: ErrorTa
 
   const reset = () => { setPicks({}); setDone(false); };
 
+
+  const resume = useTaskResume({
+    taskId: task.id,
+    label: task.title,
+    answers: picks,
+    answeredCount: answered,
+    total: task.items.length,
+    finished: allDone,
+    onRestore: (saved) => setPicks(saved),
+  });
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14, paddingBottom: 32 }}>
       {/* ── Header ───────────────────────────────────────────────────────── */}
@@ -118,6 +131,15 @@ export function ErrorTaskPage({ task, onBack, onOpenTopic, onComplete }: ErrorTa
           </h1>
         </div>
       </div>
+
+      {resume.hasSaved && (
+        <ResumeBanner
+          count={resume.savedCount}
+          total={task.items.length}
+          onRestore={resume.restore}
+          onDiscard={resume.discard}
+        />
+      )}
 
       {/* ── Instruction ──────────────────────────────────────────────────── */}
       <div style={{

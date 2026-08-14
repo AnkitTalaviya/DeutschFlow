@@ -7,6 +7,8 @@ import {
 import type { ReadingTask } from '../../types/training';
 import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import { colors, fonts } from '../../lib/theme/tokens';
+import { useTaskResume } from '../../hooks/useTaskResume';
+import { ResumeBanner } from './ResumeBanner';
 
 /**
  * Leseverstehen and Hörverstehen share this screen, because they are the same
@@ -107,8 +109,28 @@ export function ReadingTaskPage({ task, onBack, onComplete }: ReadingTaskPagePro
 
   const accent = listening ? colors.semantic.attention : colors.semantic.ai;
 
+
+  const resume = useTaskResume({
+    taskId: task.id,
+    label: task.title,
+    answers: answers,
+    answeredCount: Object.values(answers).filter((v) => v !== undefined && v !== null && (Array.isArray(v) ? v.length > 0 : String(v).length > 0)).length,
+    total: task.questions.length,
+    finished: submitted,
+    onRestore: (saved) => setAnswers(saved),
+  });
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14, paddingBottom: 32 }}>
+      {resume.hasSaved && (
+        <ResumeBanner
+          count={resume.savedCount}
+          total={task.questions.length}
+          onRestore={resume.restore}
+          onDiscard={resume.discard}
+        />
+      )}
+
       {/* ── Header ───────────────────────────────────────────────────────── */}
       <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
         <button

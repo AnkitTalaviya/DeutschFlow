@@ -4,6 +4,8 @@ import { ArrowLeft, Check, RotateCcw, X } from 'lucide-react';
 
 import type { MatchingTask } from '../../types/training';
 import { colors, fonts } from '../../lib/theme/tokens';
+import { useTaskResume } from '../../hooks/useTaskResume';
+import { ResumeBanner } from './ResumeBanner';
 
 /**
  * Zuordnung — match each person to the text that suits them.
@@ -60,6 +62,17 @@ export function MatchingTaskPage({ task, onBack, onComplete }: MatchingTaskPageP
     return used;
   }, [picks]);
 
+
+  const resume = useTaskResume({
+    taskId: task.id,
+    label: task.title,
+    answers: picks,
+    answeredCount: Object.values(picks).filter((v) => v !== undefined && v !== null && (Array.isArray(v) ? v.length > 0 : String(v).length > 0)).length,
+    total: task.items.length,
+    finished: submitted,
+    onRestore: (saved) => setPicks(saved),
+  });
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14, paddingBottom: 32 }}>
       {/* ── Header ───────────────────────────────────────────────────────── */}
@@ -91,6 +104,15 @@ export function MatchingTaskPage({ task, onBack, onComplete }: MatchingTaskPageP
           </h1>
         </div>
       </div>
+
+      {resume.hasSaved && (
+        <ResumeBanner
+          count={resume.savedCount}
+          total={task.items.length}
+          onRestore={resume.restore}
+          onDiscard={resume.discard}
+        />
+      )}
 
       {/* ── Instruction ──────────────────────────────────────────────────── */}
       <div style={{

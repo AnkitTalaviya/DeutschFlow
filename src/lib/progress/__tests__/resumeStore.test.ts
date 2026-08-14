@@ -125,3 +125,33 @@ describe('listing saved points', () => {
     expect(listResumePoints('nobody')).toEqual([]);
   });
 });
+
+describe('answer-payload points (training tasks)', () => {
+  // A training task shows every gap on one page, so its index never moves off
+  // zero — the answers are the thing worth keeping. Those points must survive
+  // the "nothing to resume at card 0" rule that protects the queue-based kinds.
+  it('saves a task whose index is 0 when it carries answers', () => {
+    saveResumePoint(USER, {
+      kind: 'training', key: 'cloze-b1-01', label: 'Sprachbausteine',
+      index: 3, total: 10, data: { answers: { 1: 0, 2: 1, 3: 2 } },
+    });
+    const read = readResumePoint(USER, 'training', 'cloze-b1-01');
+    expect(read?.data?.answers).toEqual({ 1: 0, 2: 1, 3: 2 });
+  });
+
+  it('still refuses a point with neither progress nor answers', () => {
+    saveResumePoint(USER, {
+      kind: 'training', key: 'cloze-b1-02', label: 'Sprachbausteine',
+      index: 0, total: 10, data: { answers: {} },
+    });
+    expect(readResumePoint(USER, 'training', 'cloze-b1-02')).toBeNull();
+  });
+
+  it('drops a finished task', () => {
+    saveResumePoint(USER, {
+      kind: 'training', key: 'cloze-b1-03', label: 'Sprachbausteine',
+      index: 10, total: 10, data: { answers: { 1: 0 } },
+    });
+    expect(readResumePoint(USER, 'training', 'cloze-b1-03')).toBeNull();
+  });
+});

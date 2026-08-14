@@ -817,7 +817,15 @@
       "november": "November",
       "december": "December"
     },
-    "dow": ["M", "T", "W", "T", "F", "S", "S"]
+    "dow": [
+      "M",
+      "T",
+      "W",
+      "T",
+      "F",
+      "S",
+      "S"
+    ]
   },
   "weeklyChart": {
     "title": "Weekly Activity",
@@ -1450,7 +1458,12 @@
     "draftSaved": "Saved on this device as you type.",
     "startSpeaking": "Start speaking",
     "stopSpeaking": "Stop",
-    "speakAloudHint": "Speak out loud, not in your head. Start the timer and keep going even if you stumble."
+    "speakAloudHint": "Speak out loud, not in your head. Start the timer and keep going even if you stumble.",
+    "resume": {
+      "body": "You left {{count}} of {{total}} answers here last time.",
+      "continue": "Continue",
+      "restart": "Start fresh"
+    }
   },
   "c1": {
     "chapter1": {
@@ -1465,5 +1478,8 @@
         "speaking": "Introduce yourself at C1 level — precise, fluent, no learner markers"
       }
     }
+  },
+  "resume": {
+    "hubTitle": "Continue where you left off"
   }
 }

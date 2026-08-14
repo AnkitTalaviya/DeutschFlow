@@ -12,6 +12,7 @@ import { getDailyVocabularyCacheKey, getLegacyDailyVocabularyCacheKey } from '..
 import { useAIProvider } from '../hooks/useAIProvider';
 import { VocabWidget } from '../plugins/VocabWidget';
 import { useAuth } from '../hooks/useAuth';
+import { listResumePoints, type ResumePoint } from '../lib/progress/resumeStore';
 import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
 import { useDailyPlan } from '../hooks/useDailyPlan';
 import { useGrammarTopics } from '../hooks/useGrammarTopics';
@@ -92,6 +93,18 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const [dailyWordIndex, setDailyWordIndex] = useState(0);
   const [streakCalendarOpen, setStreakCalendarOpen] = useState(false);
   const [vocabBrowseCount, setVocabBrowseCount] = useState(0);
+  // Anything the learner left unfinished, so the next visit can pick it up
+  // rather than making them remember where they were.
+  const [resumePoints, setResumePoints] = useState<ResumePoint[]>([]);
+  useEffect(() => {
+    setResumePoints(user ? listResumePoints(user.uid).slice(0, 3) : []);
+  }, [user]);
+
+  const resumeView: Record<ResumePoint['kind'], AppView> = {
+    flashcards: 'srs',
+    grammar: 'grammar-browser',
+    training: 'training',
+  };
 
   const dueCount = useMemo(
     () => items.filter((item) => new Date(item.nextReview) <= new Date()).length,
@@ -231,6 +244,54 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
       className="mx-auto max-w-lg px-1 pt-2 pb-28"
       style={{ display: 'flex', flexDirection: 'column', gap: 12 }}
     >
+
+      {/* ── Continue where you left off ──────────────────────────────── */}
+      {resumePoints.length > 0 && (
+        <motion.section
+          initial={{ opacity: 0, y: -6 }}
+          animate={{ opacity: 1, y: 0 }}
+          style={{
+            background: colors.surface.s1,
+            border: `1px solid ${colors.brand.coral}44`,
+            borderRadius: radius.lg,
+            padding: 14,
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 10,
+          }}
+        >
+          <span style={{
+            fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.12em',
+            textTransform: 'uppercase', color: colors.brand.coral,
+          }}>
+            {t('resume.hubTitle')}
+          </span>
+          {resumePoints.map((point) => (
+            <button
+              key={`${point.kind}:${point.key}`}
+              type="button"
+              onClick={() => setView(resumeView[point.kind])}
+              style={{
+                display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+                gap: 10, width: '100%', textAlign: 'left', cursor: 'pointer',
+                borderRadius: 12, padding: '10px 12px',
+                background: colors.surface.s2, border: `1px solid ${colors.line.soft}`,
+              }}
+            >
+              <span className="wrap-anywhere" style={{
+                color: colors.text.primary, fontSize: 13.5, fontWeight: 600, minWidth: 0,
+              }}>
+                {point.label}
+              </span>
+              <span style={{
+                fontFamily: fonts.mono, fontSize: 11, color: colors.text.tertiary, flexShrink: 0,
+              }}>
+                {point.index}/{point.total}
+              </span>
+            </button>
+          ))}
+        </motion.section>
+      )}
 
       {/* ── Hero ─────────────────────────────────────────────────────── */}
       <motion.section

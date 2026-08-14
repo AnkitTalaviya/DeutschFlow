@@ -7,6 +7,8 @@ import {
 
 import type { ClozeTask } from '../../types/training';
 import { colors, fonts } from '../../lib/theme/tokens';
+import { useTaskResume } from '../../hooks/useTaskResume';
+import { ResumeBanner } from './ResumeBanner';
 
 /**
  * A gapped text, in two modes.
@@ -227,9 +229,29 @@ export function ClozeTaskPage({ task, onBack, onOpenTopic, onComplete }: ClozeTa
 
   const practice = mode === 'practice';
 
+
+  const resume = useTaskResume({
+    taskId: task.id,
+    label: task.title,
+    answers: answers,
+    answeredCount: answered,
+    total: task.gaps.length,
+    finished: submitted,
+    onRestore: (saved) => setAnswers(saved),
+  });
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14, paddingBottom: 32 }}>
       <Header task={task} onBack={onBack} t={t} />
+
+      {resume.hasSaved && (
+        <ResumeBanner
+          count={resume.savedCount}
+          total={task.gaps.length}
+          onRestore={resume.restore}
+          onDiscard={resume.discard}
+        />
+      )}
 
       {/* ── Instruction bar ──────────────────────────────────────────────── */}
       <div style={{
