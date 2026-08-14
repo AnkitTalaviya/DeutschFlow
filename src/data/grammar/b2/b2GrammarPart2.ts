@@ -161,7 +161,7 @@ export const b2GrammarPart2: GrammarTopic[] = [
         { question: 'Wie sagt man „das kann man lösen“ mit „sich lassen“?', answer: 'Das lässt sich lösen.', explanation: '„sich lassen“ + Infinitiv = Möglichkeit, kann gemacht werden.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Das Gebäude ist seit letztem Jahr renoviert. Welche Passivform ist das?', answer: 'Zustandspassiv', explanation: 'Das Zustandspassiv braucht kein „worden“; es beschreibt den Zustand.' },
+        { sentence: 'Das Gebäude ist seit letztem Jahr renoviert. Diese Form heißt ___.', answer: 'Zustandspassiv', explanation: 'Das Zustandspassiv braucht kein „worden“; es beschreibt den Zustand.' },
         { sentence: 'Die Kosten ___ durch Einsparungen reduziert werden. (können)', answer: 'können', explanation: 'Modalverb „können“ + Partizip II + werden = Passiv mit Modalverb.' }
       ],
       multipleChoice: [

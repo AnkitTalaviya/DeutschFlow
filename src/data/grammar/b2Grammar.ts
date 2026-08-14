@@ -1,4 +1,6 @@
 import { GrammarIndex, GrammarTopic, GrammarTopicMeta } from '../../types/grammar';
+import { applyGrammarDepth } from './grammarDepth';
+import { b2DepthCore } from './b2/b2DepthCore';
 import { b2GrammarPart1 } from './b2/b2GrammarPart1';
 import { b2GrammarPart2 } from './b2/b2GrammarPart2';
 import { b2GrammarPart3 } from './b2/b2GrammarPart3';
@@ -21,11 +23,21 @@ export const B2_CATEGORIES = [
   'Meaning Differences',
 ];
 
-export const b2Grammar: GrammarTopic[] = [
+const b2GrammarBase: GrammarTopic[] = [
   ...b2GrammarPart1,
   ...b2GrammarPart2,
   ...b2GrammarPart3,
 ];
+
+/**
+ * Depth patches are appended to the base topics, never substituted for them —
+ * see ../grammarDepth.ts. `unmatched` is exported so a mistyped topic id fails
+ * a test instead of silently losing a topic's extra questions.
+ */
+const deepened = applyGrammarDepth(b2GrammarBase, b2DepthCore);
+
+export const b2Grammar: GrammarTopic[] = deepened.topics;
+export const b2DepthUnmatchedIds: string[] = deepened.unmatched;
 
 export const b2GrammarLearningOrder = b2Grammar.map((topic) => topic.id);
 
