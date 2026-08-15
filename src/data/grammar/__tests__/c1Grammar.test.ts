@@ -30,7 +30,19 @@ const ENGLISH_ONLY = [
   'because', 'something', 'nothing', 'always', 'never', 'only', 'they', 'them',
   'your', 'you', 'for', 'are', 'is', 'it', 'of', 'to', 'but', 'not', 'can',
 ];
-const ENGLISH_RE = new RegExp(`\\b(${ENGLISH_ONLY.join('|')})\\b`, 'i');
+/**
+ * Word boundaries that understand German.
+ *
+ * JavaScript's \b treats an umlaut as a non-word character, so a plain
+ * /\bit\b/ matches the "it" inside "-ität" and the checker reports perfectly
+ * good German as English. These lookarounds count the accented range as part
+ * of a word, which is what a boundary has to mean for German text.
+ */
+const WORD_CHAR = '[\\wÀ-ÿ]';
+const ENGLISH_RE = new RegExp(
+  `(?<!${WORD_CHAR})(${ENGLISH_ONLY.join('|')})(?!${WORD_CHAR})`,
+  'i',
+);
 
 function proseOf(id: string): string[] {
   const d = c1DepthCore[id];

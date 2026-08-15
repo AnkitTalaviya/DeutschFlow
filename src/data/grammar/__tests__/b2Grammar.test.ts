@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { b2DepthUnmatchedIds, b2Grammar } from '../b2Grammar';
 import { b2DepthCore } from '../b2/b2DepthCore';
+import { b2DepthStyle } from '../b2/b2DepthStyle';
 
 /**
  * B2 was the thinnest level in the app: 16 topics against B1's 74, and a median
@@ -14,7 +15,7 @@ import { b2DepthCore } from '../b2/b2DepthCore';
  * for that rule than a script nobody remembers to run.
  */
 
-const DEEPENED = Object.keys(b2DepthCore);
+const DEEPENED = [...Object.keys(b2DepthCore), ...Object.keys(b2DepthStyle)];
 const deepened = b2Grammar.filter((t) => DEEPENED.includes(t.id));
 
 /**
@@ -28,11 +29,23 @@ const ENGLISH_ONLY = [
   'because', 'something', 'nothing', 'always', 'never', 'only', 'they', 'them',
   'your', 'you', 'for', 'are', 'is', 'it', 'of', 'to', 'but', 'not', 'can',
 ];
-const ENGLISH_RE = new RegExp(`\\b(${ENGLISH_ONLY.join('|')})\\b`, 'i');
+/**
+ * Word boundaries that understand German.
+ *
+ * JavaScript's \b treats an umlaut as a non-word character, so a plain
+ * /\bit\b/ matches the "it" inside "-ität" and the checker reports perfectly
+ * good German as English. These lookarounds count the accented range as part
+ * of a word, which is what a boundary has to mean for German text.
+ */
+const WORD_CHAR = '[\\wÀ-ÿ]';
+const ENGLISH_RE = new RegExp(
+  `(?<!${WORD_CHAR})(${ENGLISH_ONLY.join('|')})(?!${WORD_CHAR})`,
+  'i',
+);
 
 /** Every piece of prose a B2 depth patch contributes. */
 function proseOf(id: string): string[] {
-  const d = b2DepthCore[id];
+  const d = b2DepthCore[id] ?? b2DepthStyle[id];
   const out: string[] = [
     ...(d.detail ?? []), ...(d.patterns ?? []), ...(d.tips ?? []), ...(d.summary ?? []),
   ];
@@ -94,7 +107,7 @@ describe('German-only rule (R3) for the B2 depth prose', () => {
     // teaching text, not the model sentences, so only detail/tips/summary count.
     const tooLong: string[] = [];
     for (const id of DEEPENED) {
-      const d = b2DepthCore[id];
+      const d = b2DepthCore[id] ?? b2DepthStyle[id];
       const prose = [...(d.detail ?? []), ...(d.tips ?? []), ...(d.summary ?? [])];
       for (const p of prose) {
         for (const sentence of p.split(/(?<=[.!?])\s+/)) {

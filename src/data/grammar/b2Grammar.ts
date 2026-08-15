@@ -1,6 +1,7 @@
 import { GrammarIndex, GrammarTopic, GrammarTopicMeta } from '../../types/grammar';
 import { applyGrammarDepth } from './grammarDepth';
 import { b2DepthCore } from './b2/b2DepthCore';
+import { b2DepthStyle } from './b2/b2DepthStyle';
 import { b2GrammarPart1 } from './b2/b2GrammarPart1';
 import { b2GrammarPart2 } from './b2/b2GrammarPart2';
 import { b2GrammarPart3 } from './b2/b2GrammarPart3';
@@ -34,7 +35,7 @@ const b2GrammarBase: GrammarTopic[] = [
  * see ../grammarDepth.ts. `unmatched` is exported so a mistyped topic id fails
  * a test instead of silently losing a topic's extra questions.
  */
-const deepened = applyGrammarDepth(b2GrammarBase, b2DepthCore);
+const deepened = applyGrammarDepth(b2GrammarBase, b2DepthCore, b2DepthStyle);
 
 export const b2Grammar: GrammarTopic[] = deepened.topics;
 export const b2DepthUnmatchedIds: string[] = deepened.unmatched;
