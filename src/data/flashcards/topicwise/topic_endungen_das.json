@@ -10,7 +10,7 @@
     {
       "id": "end-das-chen-00",
       "german": "-chen",
-      "english": "RULE — -chen makes anything neuter, whatever it was before. die Magd became das Mädchen. Plural: unchanged.",
+      "english": "RULE — -chen makes anything neuter, whatever it was before. die Magd became das Mädchen. Plural: unchanged. Careful with words that merely end in those letters without ever being a diminutive: der Kuchen, der Knochen, der Drachen.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "das",
@@ -18,7 +18,7 @@
       "level": "A1",
       "example1": {
         "german": "das Mädchen, das Brötchen, das Märchen",
-        "english": "It overrides the original gender."
+        "english": "But der Kuchen was never a small Ku."
       },
       "tags": [
         "endung",
@@ -411,7 +411,7 @@
     {
       "id": "end-das-ment-00",
       "german": "-ment",
-      "english": "RULE — -ment is das. Plural: -e. Nearly all of these exist in English too, so the ending is the only thing you have to learn.",
+      "english": "RULE — -ment is das. Plural: -e. Nearly all of these exist in English too, so the ending is the only thing you have to learn. Two common exceptions are masculine: der Moment, meaning a moment in time, and der Zement.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "das",
@@ -419,7 +419,7 @@
       "level": "B1",
       "example1": {
         "german": "das Dokument, das Argument, das Instrument",
-        "english": "English word, German neuter."
+        "english": "Exceptions: der Moment und der Zement."
       },
       "tags": [
         "endung",
@@ -678,7 +678,7 @@
     {
       "id": "end-das-um-00",
       "german": "-um",
-      "english": "RULE — -um is das. Plural: drop the -um and add -en or -a. das Museum, die Museen. das Praktikum, die Praktika.",
+      "english": "RULE — the Latin ending -um is das. Plural: drop the -um and add -en or -a. das Museum, die Museen. das Praktikum, die Praktika. Native German words that happen to end in -um are der and take an Umlaut in the plural: der Raum, der Traum, der Baum.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "das",
@@ -686,7 +686,7 @@
       "level": "B1",
       "example1": {
         "german": "das Museum, das Datum, das Praktikum",
-        "english": "The plural drops the -um."
+        "english": "But der Raum, der Traum, der Baum, der Konsum."
       },
       "tags": [
         "endung",
@@ -1346,7 +1346,7 @@
     {
       "id": "end-das-ma-00",
       "german": "-ma",
-      "english": "RULE — -ma is das. These come from Greek, and so do their plurals: das Thema, die Themen. One exception matters: die Firma.",
+      "english": "RULE — -ma is das. These come from Greek, and so do their plurals: das Thema, die Themen. Two words are not Greek and keep their own gender: die Firma and der Puma.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "das",
@@ -1354,7 +1354,7 @@
       "level": "B2",
       "example1": {
         "german": "das Thema, das Klima, das Drama",
-        "english": "Exception: die Firma."
+        "english": "Exceptions: die Firma und der Puma."
       },
       "tags": [
         "endung",
@@ -1556,7 +1556,7 @@
     {
       "id": "end-das-ge-00",
       "german": "Ge-",
-      "english": "RULE — this one is a prefix, not an ending: Ge- collects many things into one, and the result is das. Three common words break it, and they are on the next card.",
+      "english": "RULE — this one is a prefix, not an ending: Ge- collects many things into one, and the result is das. Where Ge- collects nothing it is simply part of the stem and the rule does not apply — der Geschmack, die Geschichte, die Gefahr and a good handful more, all on the next card.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "das",
@@ -1564,7 +1564,7 @@
       "level": "A2",
       "example1": {
         "german": "das Gebäude, das Gemüse, das Gespräch",
-        "english": "Exceptions: der Geschmack, die Geschichte, der Gedanke."
+        "english": "Exceptions: der Geschmack, die Geschichte, die Gefahr."
       },
       "tags": [
         "endung",
@@ -2033,7 +2033,7 @@
     {
       "id": "end-das-o-00",
       "german": "-o",
-      "english": "RULE — short borrowed words ending in -o are das. Plural: -s. Two everyday exceptions: die Disko and der Euro.",
+      "english": "RULE — short borrowed words ending in -o are das. Plural: -s. Words shortened from a longer one keep that word's gender instead — die Diskothek gives die Disko, die Information gives die Info — and der Euro and der Kakao simply have to be learned.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "das",
@@ -2041,7 +2041,7 @@
       "level": "A1",
       "example1": {
         "german": "das Auto, das Büro, das Kino",
-        "english": "Exceptions: die Disko und der Euro."
+        "english": "Exceptions: die Disko, die Info, der Euro, der Kakao."
       },
       "tags": [
         "endung",
@@ -2396,7 +2396,7 @@
     {
       "id": "end-das-at-00",
       "german": "-at (Sache, kein Mensch)",
-      "english": "RULE — -at is das when it means a thing or an idea rather than a person: das Zitat, das Referat, das Plakat. The very same ending on a person or a machine gives der — der Kandidat, der Automat. This is one of the few places where meaning beats ending.",
+      "english": "RULE — -at is das when the word is abstract or a document: das Zitat, das Referat, das Plakat, das Zertifikat. The same ending on a person or a machine gives der — der Kandidat, der Automat — and on a couple of concrete things too, like der Salat. On -at, look at the word rather than the ending.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "das",
@@ -2404,7 +2404,7 @@
       "level": "B1",
       "example1": {
         "german": "das Zitat, das Referat, das Plakat",
-        "english": "But der Kandidat, der Soldat, der Automat."
+        "english": "But der Kandidat, der Automat, der Salat."
       },
       "tags": [
         "endung",
@@ -2549,7 +2549,7 @@
     {
       "id": "end-das-tel-00",
       "german": "-tel",
-      "english": "RULE — -tel is das. Plural: unchanged. It builds fractions out of numbers: vier gives das Viertel, drei gives das Drittel, zehn gives das Zehntel.",
+      "english": "RULE — -tel is das whenever it builds a fraction out of a number: vier gives das Viertel, drei gives das Drittel, zehn gives das Zehntel. That part is watertight. Beyond fractions the ending guarantees nothing: das Mittel and das Hotel are neuter, but der Zettel, der Gürtel and der Titel are not.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "das",
@@ -2557,7 +2557,7 @@
       "level": "A2",
       "example1": {
         "german": "das Viertel, das Drittel, das Mittel",
-        "english": "Fractions, and a few everyday words."
+        "english": "Fractions always. Otherwise: der Zettel, der Gürtel, der Titel."
       },
       "tags": [
         "endung",

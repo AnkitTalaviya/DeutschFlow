@@ -31,13 +31,14 @@ export const b2GrammarPart4: GrammarTopic[] = [
       overview: 'Eine kleine Gruppe maskuliner Nomen bekommt in allen Fällen außer dem Nominativ Singular ein -n oder -en.',
       coreRule: 'Nur maskuline Nomen gehören dazu. Im Nominativ Singular stehen sie ohne Endung, überall sonst mit -n oder -en.',
       detailedExplanation: [
-        'Die Regel betrifft ausschließlich maskuline Nomen. Feminine und neutrale Nomen sind nie dabei.',
+        'Die Regel betrifft fast nur maskuline Nomen. Feminine Nomen sind nie dabei.',
         'Zur ersten Gruppe gehören maskuline Nomen auf -e, die Menschen oder Tiere bezeichnen: der Kollege, der Kunde, der Junge, der Löwe.',
         'Zur zweiten Gruppe gehören Nomen auf -ent, -ant, -ist, -at, -oge und -graf: der Student, der Praktikant, der Journalist, der Kandidat, der Biologe.',
         'Dazu kommen einzelne alte Wörter: der Mensch, der Nachbar, der Bauer, der Held, der Herr.',
         'der Herr ist unregelmäßig: im Singular dem Herrn, im Plural den Herren.',
         'Eine kleine Sondergruppe bekommt zusätzlich ein -s im Genitiv: der Name → des Namens. Genauso Gedanke, Wille, Glaube und Buchstabe.',
         'Achtung: Im Nominativ Singular steht nie ein -n. Der Kollege ist da, aber Ich frage den Kollegen.',
+        'Ein einziges neutrales Nomen gehört dazu: das Herz. Es heißt dem Herzen und des Herzens, im Akkusativ aber das Herz.',
       ],
       structurePatterns: [
         'Nominativ: der Kollege — Akkusativ: den Kollegen',
@@ -91,7 +92,7 @@ export const b2GrammarPart4: GrammarTopic[] = [
     },
     practice: {
       quickChecks: [
-        { question: 'Welches Genus haben n-Deklinations-Nomen?', answer: 'Maskulin', explanation: 'Feminine und neutrale Nomen gehören nie dazu.' },
+        { question: 'Welches Genus haben n-Deklinations-Nomen?', answer: 'Maskulin', explanation: 'Feminine nie; neutral nur das Herz.' },
         { question: 'Wie heißt der Genitiv von „der Name"?', answer: 'des Namens', explanation: 'Sondergruppe mit zusätzlichem -s.' },
         { question: 'Wie heißt der Dativ Singular von „der Herr"?', answer: 'dem Herrn', explanation: 'Im Plural dagegen den Herren.' },
       ],
@@ -230,7 +231,7 @@ export const b2GrammarPart4: GrammarTopic[] = [
     reviewCards: [
       { front: 'Genitiv maskulin und neutral', back: 'des + Nomen mit -(e)s: des Vertrags, des Kindes.' },
       { front: 'Genitiv feminin und Plural', back: 'der, und das Nomen bleibt unverändert.' },
-      { front: 'Namen im Genitiv', back: 'Annas Auto — nie mit Apostroph.' },
+      { front: 'Namen im Genitiv', back: 'Annas Auto, ohne Apostroph. Nur nach s, ß, x, z: Klaus\' Auto.' },
     ],
     relatedTopics: ['b2-n-deklination', 'b2-prepositions-advanced'],
   }),

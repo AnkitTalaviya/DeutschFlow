@@ -339,17 +339,18 @@ export const c1GrammarPart5: GrammarTopic[] = [
         'Die Vorsilbe ur- verstärkt: uralt, die Urfassung, ursprünglich.',
         'Die Nachsilbe -wesen fasst einen ganzen Bereich zusammen: das Bankwesen, das Bildungswesen.',
         'Die Nachsilbe -heit steht nach einfachen Wörtern, -keit nach Wörtern auf -ig, -lich und -bar: die Freiheit, aber die Möglichkeit.',
-        'Fremdwörter folgen eigenen Mustern: -ion, -ität, -ismus, -ur. Alle auf -ion und -ität sind feminin, alle auf -ismus maskulin.',
+        'Fremdwörter folgen eigenen Mustern: -ion, -ität, -ismus. Wörter auf -ität sind ohne Ausnahme feminin, Wörter auf -ismus ohne Ausnahme maskulin.',
+        'Bei -ion gilt das nur für die Nachsilbe, also für abstrakte Nomen wie die Reaktion. Wörter, die zufällig so enden, machen nicht mit: der Spion, das Stadion.',
         'Achtung: Zwei Wörter mit derselben Wurzel können weit auseinanderliegen. Nachsilben sind Bedeutungsträger, keine Dekoration.',
       ],
       structurePatterns: [
         '-bar = möglich · -lich = zugehörig · -haft = ähnlich · -sam = mit Neigung',
         '-heit nach einfachen Wörtern · -keit nach -ig, -lich, -bar',
-        'Fremdwort: -ion und -ität feminin · -ismus maskulin',
+        'Fremdwort: -ität feminin · -ismus maskulin · -ion feminin als Nachsilbe',
       ],
       memoryTips: [
         'kindlich und kindisch merkt man sich als Paar. Es ist das klarste Beispiel dafür, dass eine Silbe die Wertung kippt.',
-        'Endet ein Wort auf -ion oder -ität, ist es feminin. Das gilt ausnahmslos.',
+        'Bei -ität kannst du dich blind auf feminin verlassen. Bei -ion prüfe kurz, ob das Wort abstrakt ist: die Position ja, der Spion nein.',
       ],
       commonMistakes: [
         {
@@ -370,7 +371,7 @@ export const c1GrammarPart5: GrammarTopic[] = [
         { german: 'Das gesamte Bildungswesen steht vor einem Umbruch.', english: '-wesen fasst einen Bereich zusammen.', breakdown: 'Bildung + wesen.' },
         { german: 'Die Diskussion verlief erstaunlich sachlich.', english: '-lich bildet ein Adverb.', breakdown: 'Sache + lich.' },
         { german: 'Der Text ist in seiner Urfassung deutlich schärfer.', english: 'ur- verstärkt.', breakdown: 'Ur + Fassung.' },
-        { german: 'Die Konzentration auf ein einziges Ziel war entscheidend.', english: 'Fremdwort auf -ion, feminin.', breakdown: 'die Konzentration.' },
+        { german: 'Die Konzentration auf ein einziges Ziel war entscheidend.', english: 'Nachsilbe -ion, also feminin.', breakdown: 'Abstrakt, deshalb die.' },
         { german: 'Die Kontinuität der Betreuung ist entscheidend.', english: 'Fremdwort auf -ität, feminin.', breakdown: 'die Kontinuität.' },
       ],
       comparisons: [
@@ -382,7 +383,7 @@ export const c1GrammarPart5: GrammarTopic[] = [
       quickSummary: [
         'Nachsilben verschieben die Bedeutung, nicht nur die Wortart.',
         '-heit nach einfachen Wörtern, -keit nach -ig, -lich und -bar.',
-        '-ion und -ität sind immer feminin, -ismus immer maskulin.',
+        '-ität immer feminin, -ismus immer maskulin, -ion nur als Nachsilbe.',
       ],
     },
     practice: {
@@ -394,7 +395,7 @@ export const c1GrammarPart5: GrammarTopic[] = [
       multipleChoice: [
         { question: 'Welche Form ist positiv gemeint?', options: ['kindische Freude', 'kindliche Freude', 'beide gleich'], correctIndex: 1, explanation: 'kindisch ist abwertend.' },
         { question: 'Welche Form ist richtig?', options: ['die Möglichheit', 'die Möglichkeit', 'die Möglichnis'], correctIndex: 1, explanation: 'Nach -lich folgt -keit.' },
-        { question: 'Welches Genus hat „die Konzentration"?', options: ['maskulin', 'feminin', 'neutral'], correctIndex: 1, explanation: 'Alle Wörter auf -ion sind feminin.' },
+        { question: 'Welches Genus hat „die Konzentration"?', options: ['maskulin', 'feminin', 'neutral'], correctIndex: 1, explanation: 'Die Nachsilbe -ion ist feminin.' },
         { question: 'Was bedeutet die Vorsilbe ur-?', options: ['Verneinung', 'Verstärkung oder Ursprung', 'Wiederholung'], correctIndex: 1, explanation: 'uralt, Urfassung.' },
         { question: 'Was fasst die Nachsilbe -wesen zusammen?', options: ['Eine Person', 'Einen ganzen Bereich', 'Eine Eigenschaft'], correctIndex: 1, explanation: 'das Bildungswesen, das Bankwesen.' },
         { question: 'Welches Genus haben Wörter auf -ismus?', options: ['maskulin', 'feminin', 'neutral'], correctIndex: 0, explanation: 'der Kapitalismus, der Journalismus.' },
@@ -417,7 +418,7 @@ export const c1GrammarPart5: GrammarTopic[] = [
     reviewCards: [
       { front: 'kindlich gegen kindisch', back: 'kindlich neutral bis positiv · kindisch abwertend.' },
       { front: '-heit oder -keit?', back: '-keit nach -ig, -lich und -bar, sonst -heit.' },
-      { front: 'Fremdwortgenus', back: '-ion und -ität feminin · -ismus maskulin.' },
+      { front: 'Fremdwortgenus', back: '-ität feminin · -ismus maskulin · -ion feminin nur als Nachsilbe (der Spion nicht).' },
     ],
     relatedTopics: ['b2-wortbildung', 'c1-meaning-differences'],
   }),

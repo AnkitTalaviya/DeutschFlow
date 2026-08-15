@@ -258,7 +258,7 @@
     {
       "id": "end-der-ling-00",
       "german": "-ling",
-      "english": "RULE — every -ling noun is der, and it always means a person or a living thing. Plural: -linge.",
+      "english": "RULE — every -ling noun is der, with no exceptions. Most name a person or a living thing (der Lehrling, der Schmetterling), though der Frühling shows that the meaning can be anything. Plural: -linge.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "der",
@@ -266,7 +266,7 @@
       "level": "B1",
       "example1": {
         "german": "der Frühling, der Lehrling, der Zwilling",
-        "english": "A person, an animal, a season."
+        "english": "No gender exceptions — but der Frühling is no living thing."
       },
       "tags": [
         "endung",
@@ -716,7 +716,7 @@
     {
       "id": "end-der-ant-00",
       "german": "-ant / -ent",
-      "english": "RULE — a person ending in -ant or -ent is der, and takes -en in every case except the nominative singular. That is the n-Deklination: der Student, den Studenten.",
+      "english": "RULE — -ant and -ent are der, and nearly all of them join the n-Deklination: den Studenten, den Elefanten, den Diamanten. Persons, animals and things all behave the same way here. The exceptions are neuter and abstract: das Talent, das Prozent, das Patent.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "der",
@@ -724,7 +724,7 @@
       "level": "B1",
       "example1": {
         "german": "der Student, der Patient, der Praktikant",
-        "english": "Watch the -en outside the nominative."
+        "english": "Exceptions: das Talent, das Prozent, das Patent."
       },
       "tags": [
         "endung",
@@ -945,7 +945,7 @@
     {
       "id": "end-der-or-00",
       "german": "-or",
-      "english": "RULE — -or is der. Plural: -oren, and the stress moves onto the o: der MOtor, die MoTOren.",
+      "english": "RULE — -or is der. Plural: -oren, and the stress moves onto the o: der MOtor, die MoTOren. Two everyday words break it, both neuter: das Labor and das Tor.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "der",
@@ -953,7 +953,7 @@
       "level": "B1",
       "example1": {
         "german": "der Motor, der Professor, der Autor",
-        "english": "The stress shifts in the plural."
+        "english": "Exceptions: das Labor und das Tor."
       },
       "tags": [
         "endung",
@@ -1384,7 +1384,7 @@
     {
       "id": "end-der-ich-00",
       "german": "-ich / -ig",
-      "english": "RULE — nouns in -ich and -ig are der. There are not many of them, which makes them easy to learn as a set.",
+      "english": "RULE — nouns in -ich and -ig are der. There are not many of them, which makes them easy to learn as a set. One word breaks it and takes all its compounds with it: das Reich, and every compound built on it — das Königreich, das Kaiserreich.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "der",
@@ -1392,7 +1392,7 @@
       "level": "B1",
       "example1": {
         "german": "der Teppich, der Honig, der König",
-        "english": "A short, closed list."
+        "english": "Exception: das Reich, and every compound of it."
       },
       "tags": [
         "endung",
@@ -1537,7 +1537,7 @@
     {
       "id": "end-der-us-00",
       "german": "-us",
-      "english": "RULE — -us is der. The plural is where these get interesting: it usually drops the -us and takes a Latin ending.",
+      "english": "RULE — -us is der. The plural is where these get interesting: it usually drops the -us and takes a Latin ending. The grammar and science terms borrowed straight from Latin are neuter, though: das Genus, das Tempus, das Virus.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "der",
@@ -1545,7 +1545,7 @@
       "level": "B2",
       "example1": {
         "german": "der Zirkus, der Rhythmus, der Kaktus",
-        "english": "Latin words keep Latin plurals."
+        "english": "Exceptions: das Genus, das Tempus, das Virus."
       },
       "tags": [
         "endung",
@@ -1957,7 +1957,7 @@
     {
       "id": "end-der-en-00",
       "german": "-en (kein Verb)",
-      "english": "RULE — a noun in -en that did NOT come from a verb is usually der: der Wagen, der Garten, der Kuchen. Hold the contrast: das Essen comes straight from essen, but there is no verb \"kuchen\" — so der Kuchen is simply a word that happens to end in -en.",
+      "english": "RULE — a noun in -en that did NOT come from a verb is usually der: der Wagen, der Garten, der Kuchen. Hold the contrast: das Essen comes straight from essen, but there is no verb \"kuchen\". A handful are neuter anyway and have to be learned: das Becken, das Kissen, das Zeichen.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "der",
@@ -1965,7 +1965,7 @@
       "level": "A2",
       "example1": {
         "german": "der Wagen, der Garten, der Kuchen",
-        "english": "But das Essen and das Lernen come from verbs."
+        "english": "But das Essen from a verb, and das Becken from nowhere."
       },
       "tags": [
         "endung",
@@ -2110,7 +2110,7 @@
     {
       "id": "end-der-at-00",
       "german": "-at / -är (Mensch, Maschine)",
-      "english": "RULE — -at and -är are der when the word means a person or a machine: der Kandidat, der Automat, der Sekretär. Persons also take -en in every case but the nominative: den Kandidaten. When -at means a thing or an idea instead, it flips to das — das Zitat, das Referat. Here the meaning decides, not the ending.",
+      "english": "RULE — on -at the ending alone will not decide it, so check the word. People and machines are der and take -en outside the nominative: den Kandidaten, den Automaten. Abstract nouns and documents are das: das Zitat, das Referat, das Plakat. A few concrete things are der anyway (der Salat, der Apparat), and two native German words are die: die Heirat, die Tat. -är is reliably der.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "der",
@@ -2118,7 +2118,7 @@
       "level": "B1",
       "example1": {
         "german": "der Kandidat, der Automat, der Sekretär",
-        "english": "But das Zitat, das Referat, das Plakat."
+        "english": "der Kandidat · das Zitat · die Heirat — check the word."
       },
       "tags": [
         "endung",

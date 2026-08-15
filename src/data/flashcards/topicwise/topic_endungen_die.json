@@ -10,7 +10,7 @@
     {
       "id": "end-die-ung-00",
       "german": "-ung",
-      "english": "RULE — every noun ending in -ung is die. No exceptions at all. Plural: -ungen. Most are built straight off a verb: bewegen → die Bewegung.",
+      "english": "RULE — the suffix -ung has no exceptions: every noun that carries it is die. Plural: -ungen. It is glued onto a verb and never changes the stem, which is also how you spot the look-alikes: der Sprung and der Schwung end in the same letters but take an Umlaut in the plural (die Sprünge), while a real -ung noun never does (die Bewegungen).",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "die",
@@ -18,7 +18,7 @@
       "level": "A2",
       "example1": {
         "german": "die Bewegung, die Meinung, die Wohnung",
-        "english": "Three -ung nouns, all feminine."
+        "english": "Look-alikes: der Sprung, der Schwung — Umlaut in the plural."
       },
       "tags": [
         "endung",
@@ -1078,7 +1078,7 @@
     {
       "id": "end-die-ion-00",
       "german": "-ion",
-      "english": "RULE — every -ion noun is die. Plural: -ionen. Almost all are international words, so you often know the meaning already — you only need the article.",
+      "english": "RULE — the suffix -ion is die, and it is nearly always an international word, so you often know the meaning already and only need the article. Plural: -ionen. A few nouns merely end in those letters without carrying the suffix: der Spion, der Skorpion, das Stadion.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "die",
@@ -1086,7 +1086,7 @@
       "level": "B1",
       "example1": {
         "german": "die Information, die Diskussion, die Situation",
-        "english": "If English has it too, it is still die."
+        "english": "Exceptions: der Spion, der Skorpion, das Stadion."
       },
       "tags": [
         "endung",
@@ -1555,7 +1555,7 @@
     {
       "id": "end-die-ie-00",
       "german": "-ie",
-      "english": "RULE — -ie is die. Plural: -ien, and the stress falls on the -ie: die IndustRIE. Almost every field of study ends this way.",
+      "english": "RULE — -ie is die. Plural: -ien, and the stress falls on the -ie: die IndustRIE. Almost every field of study ends this way. Two neuters break it, and both are short: das Knie and das Genie.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "die",
@@ -1563,7 +1563,7 @@
       "level": "B1",
       "example1": {
         "german": "die Familie, die Energie, die Biologie",
-        "english": "Fields of study are all die."
+        "english": "Exceptions: das Knie und das Genie."
       },
       "tags": [
         "endung",
@@ -1784,7 +1784,7 @@
     {
       "id": "end-die-ik-00",
       "german": "-ik",
-      "english": "RULE — -ik is die. Plural: -iken where one exists. Many of these look like English -ic or -ics: Musik, Politik, Technik.",
+      "english": "RULE — -ik is die. Plural: -iken where one exists. Many of these look like English -ic or -ics: Musik, Politik, Technik. The oceans go the other way — der Atlantik, der Pazifik — and das Mosaik is neuter.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "die",
@@ -1792,7 +1792,7 @@
       "level": "B1",
       "example1": {
         "german": "die Musik, die Politik, die Technik",
-        "english": "Fields and disciplines again."
+        "english": "Exceptions: der Atlantik, der Pazifik, das Mosaik."
       },
       "tags": [
         "endung",
@@ -2242,7 +2242,7 @@
     {
       "id": "end-die-anz-00",
       "german": "-anz / -enz",
-      "english": "RULE — both -anz and -enz are die. Plural: -anzen, -enzen. They match English -ance and -ence: distance → die Distanz, conference → die Konferenz.",
+      "english": "RULE — the Latin suffixes -anz and -enz are die, matching English -ance and -ence: distance gives die Distanz, conference gives die Konferenz. Plural: -anzen, -enzen. Short native German words that merely end in those letters are der: der Tanz, der Kranz, der Glanz.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "die",
@@ -2250,7 +2250,7 @@
       "level": "B2",
       "example1": {
         "german": "die Distanz, die Konferenz, die Tendenz",
-        "english": "English -ance and -ence, one to one."
+        "english": "Exceptions: der Tanz, der Kranz, der Glanz."
       },
       "tags": [
         "endung",
@@ -2490,7 +2490,7 @@
     {
       "id": "end-die-ei-00",
       "german": "-ei",
-      "english": "RULE — -ei is die, with the stress on the end: die BäckeREI. Plural: -eien. Very often it is the place where a trade happens.",
+      "english": "RULE — -ei is die when it is a suffix, which you can hear: the stress lands on the ending, die BäckeREI. Plural: -eien. Very often it names the place where a trade happens. One-syllable words are not the suffix at all: das Ei, der Brei, das Blei.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "die",
@@ -2498,7 +2498,7 @@
       "level": "A2",
       "example1": {
         "german": "die Bäckerei, die Metzgerei, die Polizei",
-        "english": "The shop, the trade, the place."
+        "english": "Exceptions: das Ei, der Brei, das Blei."
       },
       "tags": [
         "endung",
@@ -3196,7 +3196,7 @@
     {
       "id": "end-die-age-00",
       "german": "-age",
-      "english": "RULE — -age comes from French and is die. Plural: -n. The stress falls on the ending and the g sounds like the s in \"measure\": die GaRAsche.",
+      "english": "RULE — -age comes from French and is die. Plural: -n. The stress falls on the ending and the g sounds like the s in \"measure\": die GaRAsche. One exception, borrowed later and from English: das Image.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "die",
@@ -3204,7 +3204,7 @@
       "level": "B1",
       "example1": {
         "german": "die Garage, die Etage, die Passage",
-        "english": "French in, feminine out."
+        "english": "Exception: das Image."
       },
       "tags": [
         "endung",
@@ -3330,7 +3330,7 @@
     {
       "id": "end-die-ade-00",
       "german": "-ade / -ette / -üre",
-      "english": "RULE — three more French endings, all die: -ade, -ette and -üre. Plural: -n. They name everyday things and drinks rather than abstract ideas, which is a useful hint when you meet a new one.",
+      "english": "RULE — three more French endings, all die: -ade, -ette and -üre. Plural: -n. They name everyday things and drinks rather than abstract ideas, which is a useful hint when you meet a new one. der Nomade is a person and goes with the masculine -e nouns instead.",
       "phonetics": "",
       "partOfSpeech": "other",
       "gender": "die",
@@ -3338,7 +3338,7 @@
       "level": "B1",
       "example1": {
         "german": "die Limonade, die Tablette, die Broschüre",
-        "english": "Three endings, one gender."
+        "english": "Exception: der Nomade, a person."
       },
       "tags": [
         "endung",

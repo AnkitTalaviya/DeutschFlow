@@ -5,7 +5,7 @@
   "level": "B1",
   "category": "core",
   "icon": "⚠️",
-  "description": "Every word that breaks one of the ending rules, grouped by the rule it breaks — plus the two traps where the ending was never a suffix at all (der Kuchen, der Sprung) and the one ending with no rule behind it (-el). Each card carries the contrast pair (A2–B2).",
+  "description": "Every word that breaks an ending rule, grouped by the rule it breaks — die Mutter, das Abitur, die Firma, der Moment — plus the traps where the ending was never a suffix at all (der Kuchen, der Sprung, der Raum) and the one ending with no rule behind it, -el. Each card carries its contrast pair (A2–B2).",
   "flashcards": [
     {
       "id": "ausn-e-00",
@@ -241,6 +241,30 @@
         "ausnahme",
         "e",
         "das"
+      ]
+    },
+    {
+      "id": "ausn-e-10",
+      "german": "Nomade",
+      "english": "nomad",
+      "phonetics": "no-MA-de",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Nomaden",
+      "level": "A2",
+      "example1": {
+        "german": "Der Nomade zieht mit den Jahreszeiten weiter.",
+        "english": "The nomad moves on with the seasons."
+      },
+      "example2": {
+        "german": "die Limonade, aber der Nomade",
+        "english": "A male person, so der and n-Deklination."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "e",
+        "der"
       ]
     },
     {
@@ -1032,6 +1056,30 @@
       ]
     },
     {
+      "id": "ausn-ma-02",
+      "german": "Puma",
+      "english": "puma, cougar",
+      "phonetics": "PU-ma",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Pumas",
+      "level": "B2",
+      "example1": {
+        "german": "Der Puma jagt fast ausschließlich nachts.",
+        "english": "The puma hunts almost exclusively at night."
+      },
+      "example2": {
+        "german": "das Thema, aber der Puma",
+        "english": "Not a Greek word, so not neuter."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ma",
+        "der"
+      ]
+    },
+    {
       "id": "ausn-ge-00",
       "german": "Ge- → nicht das",
       "english": "RULE BROKEN — Ge- makes a neuter noun when it collects things together: das Gebirge is many mountains, das Gemüse many vegetables. In these words Ge- collects nothing; it is simply part of the stem, so the noun keeps whatever gender it would otherwise have.",
@@ -1455,7 +1503,7 @@
       "id": "ausn-o-04",
       "german": "Kakao",
       "english": "cocoa",
-      "phonetics": "ka-KAU",
+      "phonetics": "ka-KA-o",
       "partOfSpeech": "noun",
       "gender": "der",
       "plural": "",
@@ -1729,6 +1777,30 @@
         "ausnahme",
         "at",
         "das"
+      ]
+    },
+    {
+      "id": "ausn-at-05",
+      "german": "Heirat",
+      "english": "marriage, wedding",
+      "phonetics": "HAI-rat",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Heiraten",
+      "level": "B1",
+      "example1": {
+        "german": "Die Heirat war schon lange geplant.",
+        "english": "The marriage had been planned for a long time."
+      },
+      "example2": {
+        "german": "das Zitat, aber die Heirat",
+        "english": "A native German word, so neither der nor das."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "at",
+        "die"
       ]
     },
     {
@@ -2124,6 +2196,990 @@
         "endung",
         "ausnahme",
         "enneutral",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-ment-00",
+      "german": "-ment → der",
+      "english": "RULE BROKEN — -ment is otherwise reliably neuter. Two masculines break it, and one of them is a word you will use daily. Note that das Moment also exists, meaning a factor or an aspect: der Moment is the point in time, das Moment is what tips the balance.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "der Moment, der Zement",
+        "english": "Two words, one of them everywhere."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ment",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-ment-01",
+      "german": "Moment",
+      "english": "moment, instant",
+      "phonetics": "mo-MENT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Momente",
+      "level": "B1",
+      "example1": {
+        "german": "Einen Moment bitte, ich bin gleich da.",
+        "english": "One moment please, I will be right there."
+      },
+      "example2": {
+        "german": "das Dokument, aber der Moment",
+        "english": "das Moment exists too, meaning a factor."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ment",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-ment-02",
+      "german": "Zement",
+      "english": "cement",
+      "phonetics": "tse-MENT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Der Zement muss über Nacht aushärten.",
+        "english": "The cement has to set overnight."
+      },
+      "example2": {
+        "german": "das Fundament, aber der Zement",
+        "english": "Same building site, different genders."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ment",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-um-00",
+      "german": "-um → der",
+      "english": "RULE BROKEN — or never applied. The Latin ending -um is neuter (das Museum, das Datum), but a native German word that happens to end in -um was never Latin at all. The giveaway is the plural: these take an Umlaut, which no Latin -um noun ever does.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "der Raum, der Traum, der Baum",
+        "english": "Umlaut plural, so never Latin."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "um",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-um-01",
+      "german": "Raum",
+      "english": "room, space",
+      "phonetics": "RAUM",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Räume",
+      "level": "B1",
+      "example1": {
+        "german": "Der Raum ist für zwanzig Personen zugelassen.",
+        "english": "The room is approved for twenty people."
+      },
+      "example2": {
+        "german": "das Zentrum, aber der Raum",
+        "english": "Zentren has no Umlaut, Räume does."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "um",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-um-02",
+      "german": "Traum",
+      "english": "dream",
+      "phonetics": "TRAUM",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Träume",
+      "level": "B1",
+      "example1": {
+        "german": "Der Traum war so klar, dass ich ihn aufgeschrieben habe.",
+        "english": "The dream was so vivid that I wrote it down."
+      },
+      "example2": {
+        "german": "das Studium, aber der Traum",
+        "english": "Same test, same answer."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "um",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-um-03",
+      "german": "Baum",
+      "english": "tree",
+      "phonetics": "BAUM",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bäume",
+      "level": "B1",
+      "example1": {
+        "german": "Der Baum vor dem Haus muss gefällt werden.",
+        "english": "The tree in front of the house has to come down."
+      },
+      "example2": {
+        "german": "das Album, aber der Baum",
+        "english": "Alben against Bäume."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "um",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-um-04",
+      "german": "Konsum",
+      "english": "consumption",
+      "phonetics": "kon-ZUM",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Der Konsum ist im letzten Quartal gesunken.",
+        "english": "Consumption fell in the last quarter."
+      },
+      "example2": {
+        "german": "das Publikum, aber der Konsum",
+        "english": "No Umlaut here, but still not Latin -um."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "um",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-or-00",
+      "german": "-or → das",
+      "english": "RULE BROKEN — -or is masculine almost everywhere (der Motor, der Professor). These two are neuter and both are everyday words, which is the only reason they need a card.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "das Labor, das Tor",
+        "english": "The complete everyday list."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "or",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-or-01",
+      "german": "Labor",
+      "english": "laboratory",
+      "phonetics": "la-BOR",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Labore",
+      "level": "B1",
+      "example1": {
+        "german": "Das Labor hat die Probe bereits ausgewertet.",
+        "english": "The laboratory has already analysed the sample."
+      },
+      "example2": {
+        "german": "der Doktor, aber das Labor",
+        "english": "They work in the same building."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "or",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-or-02",
+      "german": "Tor",
+      "english": "gate; goal",
+      "phonetics": "TOR",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Tore",
+      "level": "B1",
+      "example1": {
+        "german": "Das Tor fiel in der letzten Minute.",
+        "english": "The goal was scored in the last minute."
+      },
+      "example2": {
+        "german": "der Motor, aber das Tor",
+        "english": "One letter apart, different genders."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "or",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-ich-00",
+      "german": "-ich → das",
+      "english": "RULE BROKEN — one word, but it drags every compound with it. der Teppich and der König follow the rule; das Reich does not, and neither does anything built on it.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "das Reich, das Königreich",
+        "english": "One word and all its compounds."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ich",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-ich-01",
+      "german": "Reich",
+      "english": "empire, realm",
+      "phonetics": "RAICH",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Reiche",
+      "level": "B1",
+      "example1": {
+        "german": "Das Reich zerfiel innerhalb weniger Jahre.",
+        "english": "The empire collapsed within a few years."
+      },
+      "example2": {
+        "german": "der Teppich, aber das Reich",
+        "english": "Same ending, opposite gender."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ich",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-ich-02",
+      "german": "Königreich",
+      "english": "kingdom",
+      "phonetics": "KÖ-nich-raich",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Königreiche",
+      "level": "B1",
+      "example1": {
+        "german": "Das Königreich besteht aus vier Landesteilen.",
+        "english": "The kingdom consists of four constituent parts."
+      },
+      "example2": {
+        "german": "der König, aber das Königreich",
+        "english": "The king is der, his kingdom is das."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ich",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-anz-00",
+      "german": "-anz → der",
+      "english": "RULE BROKEN — or never applied. -anz is feminine when it is the Latin suffix matching English -ance: die Distanz, die Toleranz. These are short native German words that merely end in the same three letters, and they take an Umlaut in the plural, which the Latin ones never do.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "der Tanz, der Kranz, der Glanz",
+        "english": "Native words, Umlaut plural."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "anz",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-anz-01",
+      "german": "Tanz",
+      "english": "dance",
+      "phonetics": "TANTS",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tänze",
+      "level": "B2",
+      "example1": {
+        "german": "Der erste Tanz gehört traditionell dem Brautpaar.",
+        "english": "The first dance traditionally belongs to the couple."
+      },
+      "example2": {
+        "german": "die Distanz, aber der Tanz",
+        "english": "Distanzen against Tänze."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "anz",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-anz-02",
+      "german": "Kranz",
+      "english": "wreath",
+      "phonetics": "KRANTS",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kränze",
+      "level": "B2",
+      "example1": {
+        "german": "Der Kranz hängt schon seit Anfang Dezember an der Tür.",
+        "english": "The wreath has been on the door since early December."
+      },
+      "example2": {
+        "german": "die Bilanz, aber der Kranz",
+        "english": "Latin suffix against native word."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "anz",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-anz-03",
+      "german": "Glanz",
+      "english": "shine, gleam",
+      "phonetics": "GLANTS",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Der Glanz des Bodens hält leider nicht lange.",
+        "english": "The shine on the floor sadly does not last."
+      },
+      "example2": {
+        "german": "die Toleranz, aber der Glanz",
+        "english": "Nothing Latin about it."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "anz",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-ei-00",
+      "german": "-ei → nicht die",
+      "english": "RULE BROKEN — or never applied. -ei is feminine when it is a suffix, and a suffix always carries the stress: die BäckeREI. A one-syllable word has no stress pattern to carry, so the rule never reaches it.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "das Ei, der Brei, das Blei",
+        "english": "One syllable, so no suffix."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ei",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-ei-01",
+      "german": "Ei",
+      "english": "egg",
+      "phonetics": "AI",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Eier",
+      "level": "A2",
+      "example1": {
+        "german": "Das Ei ist noch weich, so wie ich es mag.",
+        "english": "The egg is still soft, just how I like it."
+      },
+      "example2": {
+        "german": "die Bäckerei, aber das Ei",
+        "english": "Stress on the ending against one syllable."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ei",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-ei-02",
+      "german": "Brei",
+      "english": "purée, porridge",
+      "phonetics": "BRAI",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Breie",
+      "level": "A2",
+      "example1": {
+        "german": "Der Brei ist für das Kind noch zu heiß.",
+        "english": "The purée is still too hot for the child."
+      },
+      "example2": {
+        "german": "die Partei, aber der Brei",
+        "english": "Partei is stressed on the end, Brei cannot be."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ei",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-ei-03",
+      "german": "Blei",
+      "english": "lead (the metal)",
+      "phonetics": "BLAI",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "Das Blei in alten Rohren ist ein Problem.",
+        "english": "The lead in old pipes is a problem."
+      },
+      "example2": {
+        "german": "die Datei, aber das Blei",
+        "english": "Same letters, no suffix."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ei",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-ie-00",
+      "german": "-ie → das",
+      "english": "RULE BROKEN — -ie is feminine when the stress falls on the ending: die IndustRIE, die BioloGIE. Neither of these two is stressed that way, and neither is feminine. Listening for the stress will usually tell you which kind you have.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "das Knie, das Genie",
+        "english": "Not stressed on the -ie."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ie",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-ie-01",
+      "german": "Knie",
+      "english": "knee",
+      "phonetics": "KNEE",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Knie",
+      "level": "B1",
+      "example1": {
+        "german": "Das Knie macht ihm beim Treppensteigen zu schaffen.",
+        "english": "His knee gives him trouble on stairs."
+      },
+      "example2": {
+        "german": "die Chemie, aber das Knie",
+        "english": "Stress on the ending against one syllable."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ie",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-ie-02",
+      "german": "Genie",
+      "english": "genius",
+      "phonetics": "zhe-NIE",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Genies",
+      "level": "B1",
+      "example1": {
+        "german": "Das Genie hinter dem Entwurf blieb lange unbekannt.",
+        "english": "The genius behind the design stayed unknown for a long time."
+      },
+      "example2": {
+        "german": "die Theorie, aber das Genie",
+        "english": "A person, and still neuter."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ie",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-ik-00",
+      "german": "-ik → nicht die",
+      "english": "RULE BROKEN — -ik is otherwise dependable (die Musik, die Politik, die Technik). The two oceans are masculine and das Mosaik is neuter, which is the whole exception.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "der Atlantik, der Pazifik, das Mosaik",
+        "english": "Two oceans and one neuter."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ik",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-ik-01",
+      "german": "Atlantik",
+      "english": "the Atlantic",
+      "phonetics": "at-LAN-tik",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Der Atlantik ist an dieser Stelle sehr tief.",
+        "english": "The Atlantic is very deep at this point."
+      },
+      "example2": {
+        "german": "die Musik, aber der Atlantik",
+        "english": "Oceans go their own way."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ik",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-ik-02",
+      "german": "Pazifik",
+      "english": "the Pacific",
+      "phonetics": "pa-TSI-fik",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Der Pazifik ist der größte Ozean der Erde.",
+        "english": "The Pacific is the largest ocean on earth."
+      },
+      "example2": {
+        "german": "die Technik, aber der Pazifik",
+        "english": "The other ocean, same gender."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ik",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-ik-03",
+      "german": "Mosaik",
+      "english": "mosaic",
+      "phonetics": "mo-za-IK",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Mosaike",
+      "level": "B2",
+      "example1": {
+        "german": "Das Mosaik im Boden ist fast vollständig erhalten.",
+        "english": "The mosaic in the floor is almost fully preserved."
+      },
+      "example2": {
+        "german": "die Fabrik, aber das Mosaik",
+        "english": "Same ending, neuter."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ik",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-ion-00",
+      "german": "-ion → nicht die",
+      "english": "RULE BROKEN — or never applied. The suffix -ion turns a verb into an abstract noun and is always feminine: die Reaktion, die Diskussion. These words are not abstract nouns at all — they are a person, an animal and a place, and the letters -ion are just where they happen to end.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "der Spion, der Skorpion, das Stadion",
+        "english": "Not abstract, so not the suffix."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ion",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-ion-01",
+      "german": "Spion",
+      "english": "spy",
+      "phonetics": "shpi-ON",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Spione",
+      "level": "B1",
+      "example1": {
+        "german": "Der Spion wurde nach Jahren enttarnt.",
+        "english": "The spy was exposed after years."
+      },
+      "example2": {
+        "german": "die Information, aber der Spion",
+        "english": "A person, not an abstract noun."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ion",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-ion-02",
+      "german": "Skorpion",
+      "english": "scorpion",
+      "phonetics": "skor-pi-ON",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Skorpione",
+      "level": "B1",
+      "example1": {
+        "german": "Der Skorpion versteckt sich tagsüber im Schatten.",
+        "english": "The scorpion hides in the shade during the day."
+      },
+      "example2": {
+        "german": "die Region, aber der Skorpion",
+        "english": "An animal, not an abstract noun."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ion",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-ion-03",
+      "german": "Stadion",
+      "english": "stadium",
+      "phonetics": "SHTA-di-on",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Stadien",
+      "level": "B1",
+      "example1": {
+        "german": "Das Stadion fasst über fünfzigtausend Menschen.",
+        "english": "The stadium holds over fifty thousand people."
+      },
+      "example2": {
+        "german": "die Position, aber das Stadion",
+        "english": "A place, and neuter."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "ion",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-tel-00",
+      "german": "-tel → nicht das",
+      "english": "RULE BROKEN — -tel is neuter whenever it makes a fraction from a number: das Viertel, das Drittel, das Zehntel. Beyond fractions the ending decides nothing, and these three everyday words are all masculine.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "der Zettel, der Gürtel, der Titel",
+        "english": "No fraction, no rule."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "tel",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-tel-01",
+      "german": "Zettel",
+      "english": "note, slip of paper",
+      "phonetics": "TSE-tel",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zettel",
+      "level": "A2",
+      "example1": {
+        "german": "Der Zettel hing die ganze Woche am Kühlschrank.",
+        "english": "The note was on the fridge all week."
+      },
+      "example2": {
+        "german": "das Viertel, aber der Zettel",
+        "english": "A fraction against an object."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "tel",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-tel-02",
+      "german": "Gürtel",
+      "english": "belt",
+      "phonetics": "GÜR-tel",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gürtel",
+      "level": "A2",
+      "example1": {
+        "german": "Der Gürtel ist mir ein Loch zu weit.",
+        "english": "The belt is one hole too loose for me."
+      },
+      "example2": {
+        "german": "das Mittel, aber der Gürtel",
+        "english": "Same ending, opposite gender."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "tel",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-tel-03",
+      "german": "Titel",
+      "english": "title",
+      "phonetics": "TI-tel",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Titel",
+      "level": "A2",
+      "example1": {
+        "german": "Der Titel des Buches verrät noch nichts.",
+        "english": "The title of the book gives nothing away."
+      },
+      "example2": {
+        "german": "das Hotel, aber der Titel",
+        "english": "Neither one is a fraction."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "tel",
+        "der"
+      ]
+    },
+    {
+      "id": "ausn-wetter-00",
+      "german": "Wetter → das",
+      "english": "RULE BROKEN — the der deck teaches that weather is masculine, and for the phenomena that is right: der Regen, der Schnee, der Wind, der Nebel, der Sturm. The word for weather itself is not a phenomenon but a category, and it is neuter — as are two more everyday weather words.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "das Wetter, das Eis, das Gewitter",
+        "english": "The category, not the phenomenon."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "wetter",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-wetter-01",
+      "german": "Wetter",
+      "english": "weather",
+      "phonetics": "VE-ter",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "Das Wetter soll ab Donnerstag besser werden.",
+        "english": "The weather is supposed to improve from Thursday."
+      },
+      "example2": {
+        "german": "der Regen, aber das Wetter",
+        "english": "The rain is der, the weather is das."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "wetter",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-wetter-02",
+      "german": "Eis",
+      "english": "ice; ice cream",
+      "phonetics": "AIS",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "Das Eis auf dem Weg ist noch nicht getaut.",
+        "english": "The ice on the path has not melted yet."
+      },
+      "example2": {
+        "german": "der Schnee, aber das Eis",
+        "english": "Snow and ice, two genders."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "wetter",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-wetter-03",
+      "german": "Gewitter",
+      "english": "thunderstorm",
+      "phonetics": "ge-VI-ter",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gewitter",
+      "level": "A1",
+      "example1": {
+        "german": "Das Gewitter zieht in einer Stunde durch.",
+        "english": "The thunderstorm will pass in an hour."
+      },
+      "example2": {
+        "german": "der Sturm, aber das Gewitter",
+        "english": "Also a Ge- word, which fits."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "wetter",
+        "das"
+      ]
+    },
+    {
+      "id": "ausn-age-00",
+      "german": "-age → das",
+      "english": "RULE BROKEN — -age is otherwise dependably feminine, because it comes from French: die Garage, die Etage. This one came from English much later and kept a neuter article, along with the English pronunciation.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "das Image",
+        "english": "Borrowed from English, not French."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "age",
+        "regel"
+      ]
+    },
+    {
+      "id": "ausn-age-01",
+      "german": "Image",
+      "english": "image, public perception",
+      "phonetics": "I-midsh",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Images",
+      "level": "B1",
+      "example1": {
+        "german": "Das Image der Marke hat sich völlig gewandelt.",
+        "english": "The brand’s image has changed completely."
+      },
+      "example2": {
+        "german": "die Garage, aber das Image",
+        "english": "French ending, English word."
+      },
+      "tags": [
+        "endung",
+        "ausnahme",
+        "age",
         "das"
       ]
     }

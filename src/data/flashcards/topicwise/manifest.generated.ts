@@ -263,8 +263,8 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
   {
     file: "topic_endungen_ausnahmen.json",
     theme: "Noun Endings: the Exceptions (Ausnahmen)",
-    levels: ["A2","B1","B2"],
-    count: 91,
+    levels: ["A1","A2","B1","B2"],
+    count: 137,
     load: () => import('./topic_endungen_ausnahmen.json'),
   },
   {

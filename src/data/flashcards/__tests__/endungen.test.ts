@@ -288,12 +288,53 @@ describe('all four Endungen decks together', () => {
   it('backs every exception named on a rule card with a card of its own', () => {
     // The three rule decks name their exceptions in prose. Naming is not
     // teaching, so each named word must also exist as a real card somewhere.
+    // Harvested from the rule cards by the regex below rather than hand-listed,
+    // so adding an exception to a rule card without writing its card fails.
     const known = new Set(all.map((c) => c.german.toLocaleLowerCase('de-DE')));
-    const named = [
-      'abitur', 'reichtum', 'irrtum', 'firma', 'geschmack', 'geschichte',
-      'erlaubnis', 'kenntnis', 'name', 'junge', 'disko', 'euro', 'mutter',
-      'tochter', 'fenster', 'wasser',
-    ];
-    expect(named.filter((w) => !known.has(w))).toEqual([]);
+    const ruleCards = [
+      ...ARTICLES.flatMap((a) => decks[a].flashcards),
+      ...exceptions.flashcards,
+    ].filter(isRule);
+
+    // Only the sample line, not the whole rule text: the prose legitimately
+    // mentions plurals (die Museen), sources (die Magd) and derivations
+    // (der Freund → die Freundschaft), none of which need a card. The sample
+    // line is where exceptions actually get named.
+    const missing: string[] = [];
+    for (const card of ruleCards) {
+      const line = card.example1?.english ?? '';
+      for (const [, word] of line.matchAll(/\b(?:der|die|das)\s+([A-ZÄÖÜ][a-zäöüß]+)/g)) {
+        if (!known.has(word.toLocaleLowerCase('de-DE'))) missing.push(`${card.id}: ${word}`);
+      }
+    }
+    expect(missing).toEqual([]);
+  });
+
+  it('names an exception on every rule card that has one', () => {
+    // The -ling card once claimed every -ling is "a person or a living thing"
+    // while its own first word was der Frühling; the -ant card claimed "a
+    // person" over a list holding der Elefant and der Diamant; and the -tel
+    // card flatly asserted "-tel is das", which der Zettel disproves. A rule
+    // card that stops at the rule teaches a false absolute, so every family
+    // that HAS exceptions must name at least one where the learner will see it.
+    const EXCEPTIONLESS = new Set([
+      'ismus',  // der: no counter-example exists
+      'zeug',   // das: likewise
+      'verb',   // das: any infinitive, the one watertight rule in the set
+      'heit', 'keit', 'schaft', 'taet', // die: all four are absolute
+      'eur',    // der: reliable for the persons this family lists
+      'lein',   // das: the -chen twin, equally absolute
+      'in',     // die: scoped to female persons, so true by definition
+    ]);
+    const silent: string[] = [];
+    for (const article of ARTICLES) {
+      for (const card of decks[article].flashcards.filter(isRule)) {
+        const fam = familyOf(card);
+        if (EXCEPTIONLESS.has(fam)) continue;
+        const names = /\b(?:der|die|das)\s+[A-ZÄÖÜ]/.test(card.example1?.english ?? '');
+        if (!names) silent.push(`${article}/${fam}: has exceptions but names none`);
+      }
+    }
+    expect(silent).toEqual([]);
   });
 });
