@@ -2,6 +2,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 
 import type { GrammarTopic } from '../../../types/grammar';
 import { c1DepthCore } from '../c1/c1DepthCore';
+import { c1DepthStyle } from '../c1/c1DepthStyle';
 import { loadC1GrammarTopics } from '../c1/index';
 
 /**
@@ -13,7 +14,7 @@ import { loadC1GrammarTopics } from '../c1/index';
  * C1 loads lazily, so everything here awaits the loader once.
  */
 
-const DEEPENED = Object.keys(c1DepthCore);
+const DEEPENED = [...Object.keys(c1DepthCore), ...Object.keys(c1DepthStyle)];
 
 let all: GrammarTopic[] = [];
 let deepened: GrammarTopic[] = [];
@@ -45,7 +46,7 @@ const ENGLISH_RE = new RegExp(
 );
 
 function proseOf(id: string): string[] {
-  const d = c1DepthCore[id];
+  const d = c1DepthCore[id] ?? c1DepthStyle[id];
   const out: string[] = [
     ...(d.detail ?? []), ...(d.patterns ?? []), ...(d.tips ?? []), ...(d.summary ?? []),
   ];
@@ -107,7 +108,7 @@ describe('German-only rule (R3) for the C1 depth prose', () => {
     // §0a: C1 explanation prose averages ≤ 16 words, max ≤ 26.
     const tooLong: string[] = [];
     for (const id of DEEPENED) {
-      const d = c1DepthCore[id];
+      const d = c1DepthCore[id] ?? c1DepthStyle[id];
       for (const p of [...(d.detail ?? []), ...(d.tips ?? []), ...(d.summary ?? [])]) {
         for (const sentence of p.split(/(?<=[.!?])\s+/)) {
           const words = sentence.trim().split(/\s+/).filter(Boolean).length;
