@@ -37,6 +37,13 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'pronouns', label: 'Pronouns at a Glance (Pronomen)', description: 'Personal, possessive and reflexive pronouns in one place — plus where English misleads you: her is three German words (A1–B2).', category: 'core', curated: true },
   { id: 'verb-prepositions', label: 'Verb + Preposition (Rektion)', description: 'Which verb takes which preposition and which case — grouped by preposition so each group is one thing to remember (A2–C1).', category: 'core', curated: true },
   { id: 'vocab-upgrade', label: 'Vocabulary Upgrade (Wortschatz aufwerten)', description: 'The word you know beside the precise one an examiner waits for — A2 zeigen → B2 vorführen, each shown in the same sentence twice (B1–C1).', category: 'core', curated: true },
+  // One deck per article rather than one per ending: ~30 suffix decks would bury
+  // the picker. Inside each deck the endings are contiguous families, each
+  // opening with its rule card — and every card in a deck is the same colour,
+  // because the renderer tints by article.
+  { id: 'endungen-der', label: 'Noun Endings: der (Endungen)', description: 'The endings that are always masculine — der -er, -ling, -ismus, -ant/-ent, -or, -eur, -ich/-ig, -us, plus days, months and weather. Rule card first, then the words (A1–B2).', category: 'core', curated: true },
+  { id: 'endungen-die', label: 'Noun Endings: die (Endungen)', description: 'The endings that are always feminine — die -ung, -heit, -keit, -schaft, -ion, -tät, -ie, -ik, -ur, -anz/-enz, -ei, -in, -e. Thirteen families, rule card first (A1–B2).', category: 'core', curated: true },
+  { id: 'endungen-das', label: 'Noun Endings: das (Endungen)', description: 'The endings that are always neuter — das -chen, -lein, -ment, -um, -tum, -nis, -ma, Ge-, -o, and any verb used as a noun. Rule card first, exceptions named (A1–B2).', category: 'core', curated: true },
   { id: 'rhetoric-argumentation', label: 'Rhetoric & Argumentation', description: 'Opinions, arguments, agreement, and structuring ideas (B2).', category: 'core', curated: true },
   { id: 'formal-informal-address', label: 'Formal & Informal Address', description: 'Register, salutations, polite requests, and etiquette (B2).', category: 'core', curated: true },
 

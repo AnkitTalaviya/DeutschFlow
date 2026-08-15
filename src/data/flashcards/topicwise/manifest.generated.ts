@@ -261,6 +261,27 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_eltern_schule.json'),
   },
   {
+    file: "topic_endungen_das.json",
+    theme: "Noun Endings: das (Endungen)",
+    levels: ["A1","A2","B1","B2"],
+    count: 77,
+    load: () => import('./topic_endungen_das.json'),
+  },
+  {
+    file: "topic_endungen_der.json",
+    theme: "Noun Endings: der (Endungen)",
+    levels: ["A1","B1","B2"],
+    count: 71,
+    load: () => import('./topic_endungen_der.json'),
+  },
+  {
+    file: "topic_endungen_die.json",
+    theme: "Noun Endings: die (Endungen)",
+    levels: ["A1","A2","B1","B2"],
+    count: 109,
+    load: () => import('./topic_endungen_die.json'),
+  },
+  {
     file: "topic_environment_society.json",
     theme: "Environment, Culture & Social Issues",
     levels: ["A2","B1"],

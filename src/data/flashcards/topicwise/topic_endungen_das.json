@@ -1,0 +1,1484 @@
+{
+  "topicId": "endungen-das",
+  "topicTitle": "Noun Endings: das (Endungen)",
+  "theme": "Noun Endings: das (Endungen)",
+  "level": "A2",
+  "category": "core",
+  "icon": "🟢",
+  "description": "Ten groups that are always neuter, rule card first: das -chen, das -lein, das -ment, das -um, das -tum, das -nis, das -ma, das Ge-, any verb used as a noun, and das -o (A1–B2).",
+  "flashcards": [
+    {
+      "id": "end-das-chen-00",
+      "german": "-chen",
+      "english": "RULE — -chen makes anything neuter, whatever it was before. die Magd became das Mädchen. Plural: unchanged.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "unverändert",
+      "level": "A1",
+      "example1": {
+        "german": "das Mädchen, das Brötchen, das Märchen",
+        "english": "It overrides the original gender."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "chen",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-chen-01",
+      "german": "Mädchen",
+      "english": "girl",
+      "phonetics": "MÄT-chen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Mädchen",
+      "level": "A1",
+      "example1": {
+        "german": "Das Mädchen wartet vor der Schule.",
+        "english": "The girl is waiting in front of the school."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "chen"
+      ]
+    },
+    {
+      "id": "end-das-chen-02",
+      "german": "Brötchen",
+      "english": "bread roll",
+      "phonetics": "BRÖT-chen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Brötchen",
+      "level": "A1",
+      "example1": {
+        "german": "Zum Frühstück esse ich meistens zwei Brötchen.",
+        "english": "I usually eat two rolls for breakfast."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "chen"
+      ]
+    },
+    {
+      "id": "end-das-chen-03",
+      "german": "Märchen",
+      "english": "fairy tale",
+      "phonetics": "MÄR-chen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Märchen",
+      "level": "A1",
+      "example1": {
+        "german": "Das Märchen kennt hier wirklich jedes Kind.",
+        "english": "Every child here knows that fairy tale."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "chen"
+      ]
+    },
+    {
+      "id": "end-das-chen-04",
+      "german": "Hähnchen",
+      "english": "chicken (to eat)",
+      "phonetics": "HÄN-chen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Hähnchen",
+      "level": "A1",
+      "example1": {
+        "german": "Das Hähnchen braucht noch zehn Minuten.",
+        "english": "The chicken needs another ten minutes."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "chen"
+      ]
+    },
+    {
+      "id": "end-das-chen-05",
+      "german": "Päckchen",
+      "english": "small parcel",
+      "phonetics": "PÄK-chen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Päckchen",
+      "level": "A1",
+      "example1": {
+        "german": "Das Päckchen ist heute Morgen angekommen.",
+        "english": "The parcel arrived this morning."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "chen"
+      ]
+    },
+    {
+      "id": "end-das-chen-06",
+      "german": "Kaninchen",
+      "english": "rabbit",
+      "phonetics": "ka-NIN-chen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kaninchen",
+      "level": "A1",
+      "example1": {
+        "german": "Das Kaninchen frisst am liebsten Möhren.",
+        "english": "The rabbit likes carrots best."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "chen"
+      ]
+    },
+    {
+      "id": "end-das-chen-07",
+      "german": "Plätzchen",
+      "english": "biscuit, cookie",
+      "phonetics": "PLÄTS-chen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Plätzchen",
+      "level": "A1",
+      "example1": {
+        "german": "Im Dezember backen wir jedes Jahr Plätzchen.",
+        "english": "Every December we bake biscuits."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "chen"
+      ]
+    },
+    {
+      "id": "end-das-lein-00",
+      "german": "-lein",
+      "english": "RULE — -lein does the same job as -chen and is also always das. It sounds older and more literary, so you meet it mostly in books and fixed phrases.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "unverändert",
+      "level": "B1",
+      "example1": {
+        "german": "das Büchlein, das Vöglein, das Fräulein",
+        "english": "The literary twin of -chen."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "lein",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-lein-01",
+      "german": "Fräulein",
+      "english": "young lady (dated)",
+      "phonetics": "FROI-lain",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Fräulein",
+      "level": "B1",
+      "example1": {
+        "german": "Das Wort Fräulein benutzt heute kaum noch jemand.",
+        "english": "Hardly anyone uses the word Fräulein today."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "lein"
+      ]
+    },
+    {
+      "id": "end-das-lein-02",
+      "german": "Büchlein",
+      "english": "little book",
+      "phonetics": "BÜCH-lain",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Büchlein",
+      "level": "B1",
+      "example1": {
+        "german": "Das Büchlein passt in jede Jackentasche.",
+        "english": "The little book fits in any jacket pocket."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "lein"
+      ]
+    },
+    {
+      "id": "end-das-lein-03",
+      "german": "Tischlein",
+      "english": "little table",
+      "phonetics": "TISH-lain",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Tischlein",
+      "level": "B1",
+      "example1": {
+        "german": "Tischlein deck dich ist ein bekanntes Märchen.",
+        "english": "The Wishing Table is a well-known fairy tale."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "lein"
+      ]
+    },
+    {
+      "id": "end-das-lein-04",
+      "german": "Vöglein",
+      "english": "little bird",
+      "phonetics": "FÖG-lain",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Vöglein",
+      "level": "B1",
+      "example1": {
+        "german": "Das Vöglein sitzt schon den ganzen Morgen auf dem Zaun.",
+        "english": "The little bird has been on the fence all morning."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "lein"
+      ]
+    },
+    {
+      "id": "end-das-lein-05",
+      "german": "Blümlein",
+      "english": "little flower",
+      "phonetics": "BLÜM-lain",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Blümlein",
+      "level": "B1",
+      "example1": {
+        "german": "Ein Blümlein wuchs zwischen den Steinen.",
+        "english": "A little flower grew between the stones."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "lein"
+      ]
+    },
+    {
+      "id": "end-das-ment-00",
+      "german": "-ment",
+      "english": "RULE — -ment is das. Plural: -e. Nearly all of these exist in English too, so the ending is the only thing you have to learn.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "-e",
+      "level": "B1",
+      "example1": {
+        "german": "das Dokument, das Argument, das Instrument",
+        "english": "English word, German neuter."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ment",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-ment-01",
+      "german": "Dokument",
+      "english": "document",
+      "phonetics": "do-ku-MENT",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Dokumente",
+      "level": "B1",
+      "example1": {
+        "german": "Das Dokument liegt unterschrieben auf dem Tisch.",
+        "english": "The signed document is on the table."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ment"
+      ]
+    },
+    {
+      "id": "end-das-ment-02",
+      "german": "Instrument",
+      "english": "instrument",
+      "phonetics": "in-stru-MENT",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Instrumente",
+      "level": "B1",
+      "example1": {
+        "german": "Welches Instrument spielst du eigentlich?",
+        "english": "Which instrument do you actually play?"
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ment"
+      ]
+    },
+    {
+      "id": "end-das-ment-03",
+      "german": "Argument",
+      "english": "argument, point",
+      "phonetics": "ar-gu-MENT",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Argumente",
+      "level": "B1",
+      "example1": {
+        "german": "Das Argument überzeugt mich ehrlich gesagt nicht.",
+        "english": "Honestly, that argument does not convince me."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ment"
+      ]
+    },
+    {
+      "id": "end-das-ment-04",
+      "german": "Experiment",
+      "english": "experiment",
+      "phonetics": "eks-pe-ri-MENT",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Experimente",
+      "level": "B1",
+      "example1": {
+        "german": "Das Experiment wurde mehrfach wiederholt.",
+        "english": "The experiment was repeated several times."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ment"
+      ]
+    },
+    {
+      "id": "end-das-ment-05",
+      "german": "Medikament",
+      "english": "medicine, drug",
+      "phonetics": "me-di-ka-MENT",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Medikamente",
+      "level": "B1",
+      "example1": {
+        "german": "Das Medikament nimmt man am besten morgens.",
+        "english": "The medicine is best taken in the morning."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ment"
+      ]
+    },
+    {
+      "id": "end-das-ment-06",
+      "german": "Parlament",
+      "english": "parliament",
+      "phonetics": "par-la-MENT",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Parlamente",
+      "level": "B1",
+      "example1": {
+        "german": "Das Parlament tagt seit gestern Abend.",
+        "english": "Parliament has been in session since last night."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ment"
+      ]
+    },
+    {
+      "id": "end-das-ment-07",
+      "german": "Element",
+      "english": "element",
+      "phonetics": "e-le-MENT",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Elemente",
+      "level": "B1",
+      "example1": {
+        "german": "Ein Element fehlt noch im Aufbau.",
+        "english": "One element is still missing from the setup."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ment"
+      ]
+    },
+    {
+      "id": "end-das-ment-08",
+      "german": "Kompliment",
+      "english": "compliment",
+      "phonetics": "kom-pli-MENT",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Komplimente",
+      "level": "B1",
+      "example1": {
+        "german": "Das war ein ehrlich gemeintes Kompliment.",
+        "english": "That was a genuinely meant compliment."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ment"
+      ]
+    },
+    {
+      "id": "end-das-um-00",
+      "german": "-um",
+      "english": "RULE — -um is das. Plural: drop the -um and add -en or -a. das Museum, die Museen. das Praktikum, die Praktika.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "-en / -a",
+      "level": "B1",
+      "example1": {
+        "german": "das Museum, das Datum, das Praktikum",
+        "english": "The plural drops the -um."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "um",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-um-01",
+      "german": "Datum",
+      "english": "date",
+      "phonetics": "DA-tum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Daten",
+      "level": "B1",
+      "example1": {
+        "german": "Das Datum steht oben rechts auf dem Formular.",
+        "english": "The date is at the top right of the form."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "um"
+      ]
+    },
+    {
+      "id": "end-das-um-02",
+      "german": "Museum",
+      "english": "museum",
+      "phonetics": "mu-ZE-um",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Museen",
+      "level": "B1",
+      "example1": {
+        "german": "Das Museum hat montags geschlossen.",
+        "english": "The museum is closed on Mondays."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "um"
+      ]
+    },
+    {
+      "id": "end-das-um-03",
+      "german": "Zentrum",
+      "english": "centre",
+      "phonetics": "TSEN-trum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Zentren",
+      "level": "B1",
+      "example1": {
+        "german": "Das Zentrum ist am Wochenende ziemlich voll.",
+        "english": "The centre is quite crowded at the weekend."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "um"
+      ]
+    },
+    {
+      "id": "end-das-um-04",
+      "german": "Studium",
+      "english": "degree course, studies",
+      "phonetics": "SHTU-di-um",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Studien",
+      "level": "B1",
+      "example1": {
+        "german": "Das Studium dauert insgesamt zehn Semester.",
+        "english": "The degree takes ten semesters in total."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "um"
+      ]
+    },
+    {
+      "id": "end-das-um-05",
+      "german": "Publikum",
+      "english": "audience",
+      "phonetics": "PU-bli-kum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Das Publikum war am Ende sichtlich begeistert.",
+        "english": "The audience was visibly delighted at the end."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "um"
+      ]
+    },
+    {
+      "id": "end-das-um-06",
+      "german": "Praktikum",
+      "english": "internship, work placement",
+      "phonetics": "PRAK-ti-kum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Praktika",
+      "level": "B1",
+      "example1": {
+        "german": "Das Praktikum dauert drei Monate.",
+        "english": "The internship lasts three months."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "um"
+      ]
+    },
+    {
+      "id": "end-das-um-07",
+      "german": "Visum",
+      "english": "visa",
+      "phonetics": "VI-zum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Visa",
+      "level": "B1",
+      "example1": {
+        "german": "Das Visum ist noch drei Monate gültig.",
+        "english": "The visa is valid for another three months."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "um"
+      ]
+    },
+    {
+      "id": "end-das-um-08",
+      "german": "Album",
+      "english": "album",
+      "phonetics": "AL-bum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Alben",
+      "level": "B1",
+      "example1": {
+        "german": "Das Album erscheint erst im Herbst.",
+        "english": "The album is not out until autumn."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "um"
+      ]
+    },
+    {
+      "id": "end-das-tum-00",
+      "german": "-tum",
+      "english": "RULE — -tum is das, with exactly two exceptions worth memorising: der Reichtum and der Irrtum. Learn the pair and the rest is safe.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "-tümer",
+      "level": "B2",
+      "example1": {
+        "german": "das Eigentum, das Wachstum, das Christentum",
+        "english": "Exceptions: der Reichtum und der Irrtum."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "tum",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-tum-01",
+      "german": "Eigentum",
+      "english": "property, ownership",
+      "phonetics": "AI-gen-tum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Das Eigentum ist im Grundgesetz geschützt.",
+        "english": "Property is protected in the constitution."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "tum"
+      ]
+    },
+    {
+      "id": "end-das-tum-02",
+      "german": "Wachstum",
+      "english": "growth",
+      "phonetics": "VAKS-tum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Das Wachstum hat sich zuletzt verlangsamt.",
+        "english": "Growth has slowed recently."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "tum"
+      ]
+    },
+    {
+      "id": "end-das-tum-03",
+      "german": "Christentum",
+      "english": "Christianity",
+      "phonetics": "KRIS-ten-tum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Das Christentum kam erst später in die Region.",
+        "english": "Christianity only came to the region later."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "tum"
+      ]
+    },
+    {
+      "id": "end-das-tum-04",
+      "german": "Altertum",
+      "english": "antiquity",
+      "phonetics": "AL-ter-tum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Schon im Altertum war der Ort besiedelt.",
+        "english": "The place was already settled in antiquity."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "tum"
+      ]
+    },
+    {
+      "id": "end-das-tum-05",
+      "german": "Brauchtum",
+      "english": "customs, folk tradition",
+      "phonetics": "BRAUCH-tum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Das Brauchtum wird hier bis heute gepflegt.",
+        "english": "The old customs are still kept up here."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "tum"
+      ]
+    },
+    {
+      "id": "end-das-nis-00",
+      "german": "-nis",
+      "english": "RULE — -nis is das about two times in three. Plural: -nisse, with a double s. The feminine ones are few enough to list, and they are on the next card.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "-nisse",
+      "level": "B2",
+      "example1": {
+        "german": "das Ergebnis, das Erlebnis, das Verhältnis",
+        "english": "Feminine: die Erlaubnis, die Kenntnis, die Finsternis."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "nis",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-nis-01",
+      "german": "Ergebnis",
+      "english": "result, outcome",
+      "phonetics": "er-GEP-nis",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ergebnisse",
+      "level": "B2",
+      "example1": {
+        "german": "Das Ergebnis liegt spätestens morgen vor.",
+        "english": "The result will be available tomorrow at the latest."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "nis"
+      ]
+    },
+    {
+      "id": "end-das-nis-02",
+      "german": "Ereignis",
+      "english": "event, occurrence",
+      "phonetics": "er-AIG-nis",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ereignisse",
+      "level": "B2",
+      "example1": {
+        "german": "Das Ereignis war monatelang vorbereitet.",
+        "english": "The event had been prepared for months."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "nis"
+      ]
+    },
+    {
+      "id": "end-das-nis-03",
+      "german": "Erlebnis",
+      "english": "experience (a memorable one)",
+      "phonetics": "er-LEEP-nis",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Erlebnisse",
+      "level": "B2",
+      "example1": {
+        "german": "Das war ein Erlebnis für die ganze Familie.",
+        "english": "That was an experience for the whole family."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "nis"
+      ]
+    },
+    {
+      "id": "end-das-nis-04",
+      "german": "Verhältnis",
+      "english": "relationship, ratio",
+      "phonetics": "fer-HÄLT-nis",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Verhältnisse",
+      "level": "B2",
+      "example1": {
+        "german": "Das Verhältnis zwischen den beiden ist angespannt.",
+        "english": "The relationship between the two is tense."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "nis"
+      ]
+    },
+    {
+      "id": "end-das-nis-05",
+      "german": "Zeugnis",
+      "english": "school report; certificate",
+      "phonetics": "TSOIG-nis",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Zeugnisse",
+      "level": "B2",
+      "example1": {
+        "german": "Das Zeugnis kommt am letzten Schultag.",
+        "english": "The report comes on the last day of school."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "nis"
+      ]
+    },
+    {
+      "id": "end-das-nis-06",
+      "german": "Gedächtnis",
+      "english": "memory (the faculty)",
+      "phonetics": "ge-DÄCHT-nis",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Sein Gedächtnis ist erstaunlich gut.",
+        "english": "His memory is astonishingly good."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "nis"
+      ]
+    },
+    {
+      "id": "end-das-nis-07",
+      "german": "Hindernis",
+      "english": "obstacle",
+      "phonetics": "HIN-der-nis",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Hindernisse",
+      "level": "B2",
+      "example1": {
+        "german": "Das größte Hindernis ist im Moment die Finanzierung.",
+        "english": "The biggest obstacle at the moment is the funding."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "nis"
+      ]
+    },
+    {
+      "id": "end-das-ma-00",
+      "german": "-ma",
+      "english": "RULE — -ma is das. These come from Greek, and so do their plurals: das Thema, die Themen. One exception matters: die Firma.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "-en / -ata",
+      "level": "B2",
+      "example1": {
+        "german": "das Thema, das Klima, das Drama",
+        "english": "Exception: die Firma."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ma",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-ma-01",
+      "german": "Thema",
+      "english": "topic, subject",
+      "phonetics": "TE-ma",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Themen",
+      "level": "B2",
+      "example1": {
+        "german": "Das Thema kam gestern in der Sitzung zur Sprache.",
+        "english": "The topic came up in yesterday’s meeting."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ma"
+      ]
+    },
+    {
+      "id": "end-das-ma-02",
+      "german": "Klima",
+      "english": "climate; atmosphere",
+      "phonetics": "KLI-ma",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Das Klima im Team ist zurzeit richtig gut.",
+        "english": "The atmosphere in the team is really good at the moment."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ma"
+      ]
+    },
+    {
+      "id": "end-das-ma-03",
+      "german": "Drama",
+      "english": "drama",
+      "phonetics": "DRA-ma",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Dramen",
+      "level": "B2",
+      "example1": {
+        "german": "Das Drama wird heute nur noch selten gespielt.",
+        "english": "The drama is rarely performed nowadays."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ma"
+      ]
+    },
+    {
+      "id": "end-das-ma-04",
+      "german": "Komma",
+      "english": "comma",
+      "phonetics": "KO-ma",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kommas",
+      "level": "B2",
+      "example1": {
+        "german": "Hier fehlt eindeutig ein Komma.",
+        "english": "A comma is clearly missing here."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ma"
+      ]
+    },
+    {
+      "id": "end-das-ma-05",
+      "german": "Schema",
+      "english": "scheme, diagram, pattern",
+      "phonetics": "SHE-ma",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Schemata",
+      "level": "B2",
+      "example1": {
+        "german": "Das Schema erklärt den Ablauf in vier Schritten.",
+        "english": "The diagram explains the process in four steps."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ma"
+      ]
+    },
+    {
+      "id": "end-das-ma-06",
+      "german": "Dogma",
+      "english": "dogma",
+      "phonetics": "DOG-ma",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Dogmen",
+      "level": "B2",
+      "example1": {
+        "german": "Das ist kein Dogma, sondern ein Vorschlag.",
+        "english": "That is not dogma, it is a proposal."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ma"
+      ]
+    },
+    {
+      "id": "end-das-ge-00",
+      "german": "Ge-",
+      "english": "RULE — this one is a prefix, not an ending: Ge- collects many things into one, and the result is das. Three common words break it, and they are on the next card.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "-e / unverändert",
+      "level": "A2",
+      "example1": {
+        "german": "das Gebäude, das Gemüse, das Gespräch",
+        "english": "Exceptions: der Geschmack, die Geschichte, der Gedanke."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ge",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-ge-01",
+      "german": "Gebäude",
+      "english": "building",
+      "phonetics": "ge-BOI-de",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gebäude",
+      "level": "A2",
+      "example1": {
+        "german": "Das Gebäude steht seit 1990 unter Denkmalschutz.",
+        "english": "The building has been listed since 1990."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ge"
+      ]
+    },
+    {
+      "id": "end-das-ge-02",
+      "german": "Gemüse",
+      "english": "vegetables",
+      "phonetics": "ge-MÜ-ze",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "Das Gemüse kommt bei uns vom Markt.",
+        "english": "We get our vegetables from the market."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ge"
+      ]
+    },
+    {
+      "id": "end-das-ge-03",
+      "german": "Geschenk",
+      "english": "present, gift",
+      "phonetics": "ge-SHENK",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Geschenke",
+      "level": "A2",
+      "example1": {
+        "german": "Das Geschenk ist noch nicht eingepackt.",
+        "english": "The present is not wrapped yet."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ge"
+      ]
+    },
+    {
+      "id": "end-das-ge-04",
+      "german": "Gespräch",
+      "english": "conversation, talk",
+      "phonetics": "ge-SHPRÄCH",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gespräche",
+      "level": "A2",
+      "example1": {
+        "german": "Das Gespräch dauerte keine zehn Minuten.",
+        "english": "The conversation lasted less than ten minutes."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ge"
+      ]
+    },
+    {
+      "id": "end-das-ge-05",
+      "german": "Gesicht",
+      "english": "face",
+      "phonetics": "ge-ZICHT",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gesichter",
+      "level": "A2",
+      "example1": {
+        "german": "Sein Gesicht sagte eigentlich schon alles.",
+        "english": "His face pretty much said it all."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ge"
+      ]
+    },
+    {
+      "id": "end-das-ge-06",
+      "german": "Gepäck",
+      "english": "luggage",
+      "phonetics": "ge-PÄK",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "Das Gepäck kommt mit dem nächsten Flug nach.",
+        "english": "The luggage is coming on the next flight."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ge"
+      ]
+    },
+    {
+      "id": "end-das-ge-07",
+      "german": "Getränk",
+      "english": "drink, beverage",
+      "phonetics": "ge-TRÄNK",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Getränke",
+      "level": "A2",
+      "example1": {
+        "german": "Das Getränk ist im Preis schon enthalten.",
+        "english": "The drink is already included in the price."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ge"
+      ]
+    },
+    {
+      "id": "end-das-ge-08",
+      "german": "Gebirge",
+      "english": "mountain range",
+      "phonetics": "ge-BIR-ge",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gebirge",
+      "level": "A2",
+      "example1": {
+        "german": "Das Gebirge liegt ganz im Süden des Landes.",
+        "english": "The mountain range lies in the far south of the country."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "ge"
+      ]
+    },
+    {
+      "id": "end-das-verb-00",
+      "german": "-en (Infinitiv)",
+      "english": "RULE — take any infinitive, capitalise it, and you have a neuter noun. essen → das Essen. This works with every verb in the language and never fails, which makes it the single most reliable rule on this list.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "das Essen, das Lernen, das Schwimmen",
+        "english": "Any infinitive at all, always das."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "verb",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-verb-01",
+      "german": "Essen",
+      "english": "food; the eating; meal",
+      "phonetics": "E-sen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Essen",
+      "level": "A2",
+      "example1": {
+        "german": "Das Essen war gestern wirklich ausgezeichnet.",
+        "english": "The food was really excellent yesterday."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "verb"
+      ]
+    },
+    {
+      "id": "end-das-verb-02",
+      "german": "Lernen",
+      "english": "learning, studying",
+      "phonetics": "LER-nen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "Das Lernen fällt ihm erstaunlich leicht.",
+        "english": "Learning comes surprisingly easily to him."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "verb"
+      ]
+    },
+    {
+      "id": "end-das-verb-03",
+      "german": "Lesen",
+      "english": "reading",
+      "phonetics": "LE-zen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "Das Lesen entspannt mich am Abend.",
+        "english": "Reading relaxes me in the evening."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "verb"
+      ]
+    },
+    {
+      "id": "end-das-verb-04",
+      "german": "Schwimmen",
+      "english": "swimming",
+      "phonetics": "SHVI-men",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "Das Schwimmen im See ist hier erlaubt.",
+        "english": "Swimming in the lake is allowed here."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "verb"
+      ]
+    },
+    {
+      "id": "end-das-verb-05",
+      "german": "Rauchen",
+      "english": "smoking",
+      "phonetics": "RAU-chen",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "Das Rauchen ist im ganzen Gebäude verboten.",
+        "english": "Smoking is banned throughout the building."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "verb"
+      ]
+    },
+    {
+      "id": "end-das-verb-06",
+      "german": "Wandern",
+      "english": "hiking",
+      "phonetics": "VAN-dern",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "A2",
+      "example1": {
+        "german": "Das Wandern hält sie bis heute fit.",
+        "english": "Hiking keeps her fit to this day."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "verb"
+      ]
+    },
+    {
+      "id": "end-das-o-00",
+      "german": "-o",
+      "english": "RULE — short borrowed words ending in -o are das. Plural: -s. Two everyday exceptions: die Disko and der Euro.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "das",
+      "plural": "-s",
+      "level": "A1",
+      "example1": {
+        "german": "das Auto, das Büro, das Kino",
+        "english": "Exceptions: die Disko und der Euro."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "o",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-das-o-01",
+      "german": "Auto",
+      "english": "car",
+      "phonetics": "AU-to",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Autos",
+      "level": "A1",
+      "example1": {
+        "german": "Das Auto steht schon wieder in zweiter Reihe.",
+        "english": "The car is double-parked again."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "o"
+      ]
+    },
+    {
+      "id": "end-das-o-02",
+      "german": "Büro",
+      "english": "office",
+      "phonetics": "bü-RO",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Büros",
+      "level": "A1",
+      "example1": {
+        "german": "Das Büro ist ab acht Uhr besetzt.",
+        "english": "The office is staffed from eight."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "o"
+      ]
+    },
+    {
+      "id": "end-das-o-03",
+      "german": "Kino",
+      "english": "cinema",
+      "phonetics": "KI-no",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kinos",
+      "level": "A1",
+      "example1": {
+        "german": "Das Kino zeigt den Film im Original.",
+        "english": "The cinema shows the film in the original."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "o"
+      ]
+    },
+    {
+      "id": "end-das-o-04",
+      "german": "Konto",
+      "english": "bank account",
+      "phonetics": "KON-to",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Konten",
+      "level": "A1",
+      "example1": {
+        "german": "Das Konto ist seit gestern gesperrt.",
+        "english": "The account has been blocked since yesterday."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "o"
+      ]
+    },
+    {
+      "id": "end-das-o-05",
+      "german": "Foto",
+      "english": "photo",
+      "phonetics": "FO-to",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Fotos",
+      "level": "A1",
+      "example1": {
+        "german": "Das Foto hängt bei uns im Flur.",
+        "english": "The photo hangs in our hallway."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "o"
+      ]
+    },
+    {
+      "id": "end-das-o-06",
+      "german": "Radio",
+      "english": "radio",
+      "phonetics": "RA-dio",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Radios",
+      "level": "A1",
+      "example1": {
+        "german": "Das Radio läuft bei ihm den ganzen Tag.",
+        "english": "His radio is on all day."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "o"
+      ]
+    },
+    {
+      "id": "end-das-o-07",
+      "german": "Video",
+      "english": "video",
+      "phonetics": "VI-de-o",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Videos",
+      "level": "A1",
+      "example1": {
+        "german": "Das Video hat über eine Million Aufrufe.",
+        "english": "The video has over a million views."
+      },
+      "tags": [
+        "endung",
+        "das",
+        "o"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1369 @@
+{
+  "topicId": "endungen-der",
+  "topicTitle": "Noun Endings: der (Endungen)",
+  "theme": "Noun Endings: der (Endungen)",
+  "level": "A2",
+  "category": "core",
+  "icon": "🔵",
+  "description": "Nine groups that are always masculine, rule card first: der -er, der -ling, der -ismus, der -ant/-ent, der -or, der -eur, der -ich/-ig, der -us, plus days, months and weather (A1–B2).",
+  "flashcards": [
+    {
+      "id": "end-der-er-00",
+      "german": "-er",
+      "english": "RULE — a noun in -er built from a verb is der: the person or the device that does it. fahren → der Fahrer, drucken → der Drucker. Plural: usually unchanged.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "der",
+      "plural": "meist unverändert",
+      "level": "A1",
+      "example1": {
+        "german": "der Lehrer, der Fahrer, der Drucker",
+        "english": "Exceptions: die Mutter, die Tochter, das Fenster, das Wasser."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "er",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-der-er-01",
+      "german": "Lehrer",
+      "english": "teacher",
+      "phonetics": "LE-rer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Lehrer",
+      "level": "A1",
+      "example1": {
+        "german": "Der Lehrer erklärt die Regel noch einmal.",
+        "english": "The teacher explains the rule once more."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "er"
+      ]
+    },
+    {
+      "id": "end-der-er-02",
+      "german": "Fahrer",
+      "english": "driver",
+      "phonetics": "FA-rer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fahrer",
+      "level": "A1",
+      "example1": {
+        "german": "Der Fahrer wartet schon seit zehn Minuten draußen.",
+        "english": "The driver has been waiting outside for ten minutes."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "er"
+      ]
+    },
+    {
+      "id": "end-der-er-03",
+      "german": "Verkäufer",
+      "english": "salesperson, shop assistant",
+      "phonetics": "fer-KOI-fer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Verkäufer",
+      "level": "A1",
+      "example1": {
+        "german": "Der Verkäufer war ausgesprochen freundlich.",
+        "english": "The salesperson was extremely friendly."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "er"
+      ]
+    },
+    {
+      "id": "end-der-er-04",
+      "german": "Computer",
+      "english": "computer",
+      "phonetics": "kom-PYU-ter",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Computer",
+      "level": "A1",
+      "example1": {
+        "german": "Mein Computer ist heute schon zweimal abgestürzt.",
+        "english": "My computer has crashed twice today."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "er"
+      ]
+    },
+    {
+      "id": "end-der-er-05",
+      "german": "Drucker",
+      "english": "printer",
+      "phonetics": "DRU-ker",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Drucker",
+      "level": "A1",
+      "example1": {
+        "german": "Der Drucker hat schon wieder kein Papier.",
+        "english": "The printer is out of paper again."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "er"
+      ]
+    },
+    {
+      "id": "end-der-er-06",
+      "german": "Wecker",
+      "english": "alarm clock",
+      "phonetics": "VE-ker",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wecker",
+      "level": "A1",
+      "example1": {
+        "german": "Mein Wecker klingelt jeden Tag um halb sieben.",
+        "english": "My alarm goes off at half past six every day."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "er"
+      ]
+    },
+    {
+      "id": "end-der-er-07",
+      "german": "Fehler",
+      "english": "mistake, error",
+      "phonetics": "FE-ler",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fehler",
+      "level": "A1",
+      "example1": {
+        "german": "Das war mein Fehler, nicht deiner.",
+        "english": "That was my mistake, not yours."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "er"
+      ]
+    },
+    {
+      "id": "end-der-er-08",
+      "german": "Fernseher",
+      "english": "television set",
+      "phonetics": "FERN-ze-er",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fernseher",
+      "level": "A1",
+      "example1": {
+        "german": "Der Fernseher ist inzwischen zehn Jahre alt.",
+        "english": "The television is ten years old by now."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "er"
+      ]
+    },
+    {
+      "id": "end-der-ling-00",
+      "german": "-ling",
+      "english": "RULE — every -ling noun is der, and it always means a person or a living thing. Plural: -linge.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "der",
+      "plural": "-linge",
+      "level": "B1",
+      "example1": {
+        "german": "der Frühling, der Lehrling, der Zwilling",
+        "english": "A person, an animal, a season."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ling",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-der-ling-01",
+      "german": "Frühling",
+      "english": "spring",
+      "phonetics": "FRÜ-ling",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Frühlinge",
+      "level": "B1",
+      "example1": {
+        "german": "Im Frühling wird es endlich wieder früher hell.",
+        "english": "In spring it finally gets light earlier again."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ling"
+      ]
+    },
+    {
+      "id": "end-der-ling-02",
+      "german": "Lehrling",
+      "english": "apprentice, trainee",
+      "phonetics": "LER-ling",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Lehrlinge",
+      "level": "B1",
+      "example1": {
+        "german": "Der Lehrling ist schon im zweiten Jahr.",
+        "english": "The apprentice is already in his second year."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ling"
+      ]
+    },
+    {
+      "id": "end-der-ling-03",
+      "german": "Schmetterling",
+      "english": "butterfly",
+      "phonetics": "SHME-ter-ling",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schmetterlinge",
+      "level": "B1",
+      "example1": {
+        "german": "Ein Schmetterling saß lange am offenen Fenster.",
+        "english": "A butterfly sat at the open window for a long time."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ling"
+      ]
+    },
+    {
+      "id": "end-der-ling-04",
+      "german": "Liebling",
+      "english": "favourite, darling",
+      "phonetics": "LEEP-ling",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Lieblinge",
+      "level": "B1",
+      "example1": {
+        "german": "Der Kleine ist eindeutig der Liebling der Familie.",
+        "english": "The little one is clearly the family favourite."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ling"
+      ]
+    },
+    {
+      "id": "end-der-ling-05",
+      "german": "Flüchtling",
+      "english": "refugee",
+      "phonetics": "FLÜCHT-ling",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Flüchtlinge",
+      "level": "B1",
+      "example1": {
+        "german": "Der Flüchtling wartet noch auf seinen Bescheid.",
+        "english": "The refugee is still waiting for his decision."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ling"
+      ]
+    },
+    {
+      "id": "end-der-ling-06",
+      "german": "Zwilling",
+      "english": "twin",
+      "phonetics": "TSVI-ling",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zwillinge",
+      "level": "B1",
+      "example1": {
+        "german": "Mein Bruder und ich sind Zwillinge.",
+        "english": "My brother and I are twins."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ling"
+      ]
+    },
+    {
+      "id": "end-der-ling-07",
+      "german": "Säugling",
+      "english": "infant, baby",
+      "phonetics": "ZOIG-ling",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Säuglinge",
+      "level": "B1",
+      "example1": {
+        "german": "Der Säugling schläft fast den ganzen Tag.",
+        "english": "The infant sleeps almost all day."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ling"
+      ]
+    },
+    {
+      "id": "end-der-ismus-00",
+      "german": "-ismus",
+      "english": "RULE — -ismus is der, without exception. Plural: -ismen, dropping the -us. These are the words for movements, systems and attitudes.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "der",
+      "plural": "-ismen",
+      "level": "B2",
+      "example1": {
+        "german": "der Kapitalismus, der Tourismus, der Optimismus",
+        "english": "A system, a movement, an attitude."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ismus",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-der-ismus-01",
+      "german": "Kapitalismus",
+      "english": "capitalism",
+      "phonetics": "ka-pi-ta-LIS-mus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Über den Kapitalismus wird seit Jahren gestritten.",
+        "english": "Capitalism has been argued about for years."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ismus"
+      ]
+    },
+    {
+      "id": "end-der-ismus-02",
+      "german": "Journalismus",
+      "english": "journalism",
+      "phonetics": "zhur-na-LIS-mus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Guter Journalismus kostet Geld.",
+        "english": "Good journalism costs money."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ismus"
+      ]
+    },
+    {
+      "id": "end-der-ismus-03",
+      "german": "Tourismus",
+      "english": "tourism",
+      "phonetics": "tu-RIS-mus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Der Tourismus ist nach der Krise zurück.",
+        "english": "Tourism is back after the crisis."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ismus"
+      ]
+    },
+    {
+      "id": "end-der-ismus-04",
+      "german": "Optimismus",
+      "english": "optimism",
+      "phonetics": "op-ti-MIS-mus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Ein bisschen Optimismus schadet hier nicht.",
+        "english": "A bit of optimism does no harm here."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ismus"
+      ]
+    },
+    {
+      "id": "end-der-ismus-05",
+      "german": "Realismus",
+      "english": "realism",
+      "phonetics": "re-a-LIS-mus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Dem Plan fehlt es an Realismus.",
+        "english": "The plan lacks realism."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ismus"
+      ]
+    },
+    {
+      "id": "end-der-ismus-06",
+      "german": "Mechanismus",
+      "english": "mechanism",
+      "phonetics": "me-cha-NIS-mus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Mechanismen",
+      "level": "B2",
+      "example1": {
+        "german": "Der Mechanismus klemmt seit gestern.",
+        "english": "The mechanism has been jamming since yesterday."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ismus"
+      ]
+    },
+    {
+      "id": "end-der-ismus-07",
+      "german": "Rassismus",
+      "english": "racism",
+      "phonetics": "ra-SIS-mus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Gegen Rassismus muss man früh vorgehen.",
+        "english": "Racism has to be tackled early."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ismus"
+      ]
+    },
+    {
+      "id": "end-der-ant-00",
+      "german": "-ant / -ent",
+      "english": "RULE — a person ending in -ant or -ent is der, and takes -en in every case except the nominative singular. That is the n-Deklination: der Student, den Studenten.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "der",
+      "plural": "-en",
+      "level": "B1",
+      "example1": {
+        "german": "der Student, der Patient, der Praktikant",
+        "english": "Watch the -en outside the nominative."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ant",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-der-ant-01",
+      "german": "Student",
+      "english": "student",
+      "phonetics": "shtu-DENT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Studenten",
+      "level": "B1",
+      "example1": {
+        "german": "Der Student wohnt noch bei seinen Eltern.",
+        "english": "The student still lives with his parents."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ant"
+      ]
+    },
+    {
+      "id": "end-der-ant-02",
+      "german": "Praktikant",
+      "english": "intern",
+      "phonetics": "prak-ti-KANT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Praktikanten",
+      "level": "B1",
+      "example1": {
+        "german": "Wir haben den Praktikanten gut eingearbeitet.",
+        "english": "We trained the intern well."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ant"
+      ]
+    },
+    {
+      "id": "end-der-ant-03",
+      "german": "Patient",
+      "english": "patient",
+      "phonetics": "pa-TSIENT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Patienten",
+      "level": "B1",
+      "example1": {
+        "german": "Der Patient wartet schon seit einer Stunde.",
+        "english": "The patient has been waiting for an hour."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ant"
+      ]
+    },
+    {
+      "id": "end-der-ant-04",
+      "german": "Präsident",
+      "english": "president",
+      "phonetics": "prä-zi-DENT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Präsidenten",
+      "level": "B1",
+      "example1": {
+        "german": "Der Präsident hält morgen früh eine Rede.",
+        "english": "The president is giving a speech tomorrow morning."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ant"
+      ]
+    },
+    {
+      "id": "end-der-ant-05",
+      "german": "Assistent",
+      "english": "assistant",
+      "phonetics": "a-sis-TENT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Assistenten",
+      "level": "B1",
+      "example1": {
+        "german": "Fragen Sie dazu bitte den Assistenten.",
+        "english": "Please ask the assistant about that."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ant"
+      ]
+    },
+    {
+      "id": "end-der-ant-06",
+      "german": "Produzent",
+      "english": "producer",
+      "phonetics": "pro-du-TSENT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Produzenten",
+      "level": "B1",
+      "example1": {
+        "german": "Der Produzent hat das Projekt gestoppt.",
+        "english": "The producer stopped the project."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ant"
+      ]
+    },
+    {
+      "id": "end-der-ant-07",
+      "german": "Konkurrent",
+      "english": "competitor, rival",
+      "phonetics": "kon-ku-RENT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Konkurrenten",
+      "level": "B1",
+      "example1": {
+        "german": "Unser größter Konkurrent sitzt in München.",
+        "english": "Our biggest competitor is based in Munich."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ant"
+      ]
+    },
+    {
+      "id": "end-der-or-00",
+      "german": "-or",
+      "english": "RULE — -or is der. Plural: -oren, and the stress moves onto the o: der MOtor, die MoTOren.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "der",
+      "plural": "-oren",
+      "level": "B1",
+      "example1": {
+        "german": "der Motor, der Professor, der Autor",
+        "english": "The stress shifts in the plural."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "or",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-der-or-01",
+      "german": "Motor",
+      "english": "engine, motor",
+      "phonetics": "MO-tor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Motoren",
+      "level": "B1",
+      "example1": {
+        "german": "Der Motor springt bei Kälte schlecht an.",
+        "english": "The engine starts badly in the cold."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "or"
+      ]
+    },
+    {
+      "id": "end-der-or-02",
+      "german": "Direktor",
+      "english": "director, principal",
+      "phonetics": "di-REK-tor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Direktoren",
+      "level": "B1",
+      "example1": {
+        "german": "Der Direktor kommt gleich noch dazu.",
+        "english": "The director will join us shortly."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "or"
+      ]
+    },
+    {
+      "id": "end-der-or-03",
+      "german": "Professor",
+      "english": "professor",
+      "phonetics": "pro-FE-sor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Professoren",
+      "level": "B1",
+      "example1": {
+        "german": "Der Professor ist diese Woche nicht erreichbar.",
+        "english": "The professor is unavailable this week."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "or"
+      ]
+    },
+    {
+      "id": "end-der-or-04",
+      "german": "Autor",
+      "english": "author",
+      "phonetics": "AU-tor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Autoren",
+      "level": "B1",
+      "example1": {
+        "german": "Der Autor liest morgen aus seinem neuen Buch.",
+        "english": "The author is reading from his new book tomorrow."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "or"
+      ]
+    },
+    {
+      "id": "end-der-or-05",
+      "german": "Doktor",
+      "english": "doctor",
+      "phonetics": "DOK-tor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Doktoren",
+      "level": "B1",
+      "example1": {
+        "german": "Der Doktor hat gleich Sprechstunde.",
+        "english": "The doctor has consulting hours shortly."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "or"
+      ]
+    },
+    {
+      "id": "end-der-or-06",
+      "german": "Faktor",
+      "english": "factor",
+      "phonetics": "FAK-tor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Faktoren",
+      "level": "B1",
+      "example1": {
+        "german": "Zeit ist hier der wichtigste Faktor.",
+        "english": "Time is the most important factor here."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "or"
+      ]
+    },
+    {
+      "id": "end-der-or-07",
+      "german": "Reaktor",
+      "english": "reactor",
+      "phonetics": "re-AK-tor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Reaktoren",
+      "level": "B1",
+      "example1": {
+        "german": "Der Reaktor wurde vor Jahren abgeschaltet.",
+        "english": "The reactor was shut down years ago."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "or"
+      ]
+    },
+    {
+      "id": "end-der-eur-00",
+      "german": "-eur",
+      "english": "RULE — -eur is der. Plural: -eure. These are French borrowings, so the ending sounds like \"ör\" and the stress lands on it.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "der",
+      "plural": "-eure",
+      "level": "B2",
+      "example1": {
+        "german": "der Ingenieur, der Friseur, der Redakteur",
+        "english": "French in origin, German in gender."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "eur",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-der-eur-01",
+      "german": "Ingenieur",
+      "english": "engineer",
+      "phonetics": "in-zhe-NIÖR",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ingenieure",
+      "level": "B2",
+      "example1": {
+        "german": "Der Ingenieur prüft die Anlage am Montag.",
+        "english": "The engineer is inspecting the plant on Monday."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "eur"
+      ]
+    },
+    {
+      "id": "end-der-eur-02",
+      "german": "Friseur",
+      "english": "hairdresser",
+      "phonetics": "fri-ZÖR",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Friseure",
+      "level": "B2",
+      "example1": {
+        "german": "Mein Friseur hat samstags geschlossen.",
+        "english": "My hairdresser is closed on Saturdays."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "eur"
+      ]
+    },
+    {
+      "id": "end-der-eur-03",
+      "german": "Regisseur",
+      "english": "director (film, theatre)",
+      "phonetics": "re-zhi-SÖR",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Regisseure",
+      "level": "B2",
+      "example1": {
+        "german": "Der Regisseur war bei der Premiere selbst dabei.",
+        "english": "The director attended the premiere himself."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "eur"
+      ]
+    },
+    {
+      "id": "end-der-eur-04",
+      "german": "Redakteur",
+      "english": "editor",
+      "phonetics": "re-dak-TÖR",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Redakteure",
+      "level": "B2",
+      "example1": {
+        "german": "Der Redakteur kürzt den Text auf die Hälfte.",
+        "english": "The editor is cutting the text in half."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "eur"
+      ]
+    },
+    {
+      "id": "end-der-eur-05",
+      "german": "Masseur",
+      "english": "masseur",
+      "phonetics": "ma-SÖR",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Masseure",
+      "level": "B2",
+      "example1": {
+        "german": "Der Masseur hat morgen noch einen Termin frei.",
+        "english": "The masseur has one appointment free tomorrow."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "eur"
+      ]
+    },
+    {
+      "id": "end-der-eur-06",
+      "german": "Monteur",
+      "english": "fitter, service technician",
+      "phonetics": "mon-TÖR",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Monteure",
+      "level": "B2",
+      "example1": {
+        "german": "Der Monteur kommt am Dienstag zwischen acht und zwölf.",
+        "english": "The technician is coming on Tuesday between eight and twelve."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "eur"
+      ]
+    },
+    {
+      "id": "end-der-ich-00",
+      "german": "-ich / -ig",
+      "english": "RULE — nouns in -ich and -ig are der. There are not many of them, which makes them easy to learn as a set.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "der",
+      "plural": "-e / —",
+      "level": "B1",
+      "example1": {
+        "german": "der Teppich, der Honig, der König",
+        "english": "A short, closed list."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ich",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-der-ich-01",
+      "german": "Teppich",
+      "english": "carpet, rug",
+      "phonetics": "TE-pich",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Teppiche",
+      "level": "B1",
+      "example1": {
+        "german": "Der Teppich im Flur ist neu.",
+        "english": "The carpet in the hallway is new."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ich"
+      ]
+    },
+    {
+      "id": "end-der-ich-02",
+      "german": "Honig",
+      "english": "honey",
+      "phonetics": "HO-nich",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Honig ist mir morgens lieber als Marmelade.",
+        "english": "I prefer honey to jam in the morning."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ich"
+      ]
+    },
+    {
+      "id": "end-der-ich-03",
+      "german": "König",
+      "english": "king",
+      "phonetics": "KÖ-nich",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Könige",
+      "level": "B1",
+      "example1": {
+        "german": "Der König regierte über vierzig Jahre.",
+        "english": "The king reigned for over forty years."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ich"
+      ]
+    },
+    {
+      "id": "end-der-ich-04",
+      "german": "Essig",
+      "english": "vinegar",
+      "phonetics": "E-sich",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Im Salat fehlt noch ein Löffel Essig.",
+        "english": "The salad still needs a spoonful of vinegar."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ich"
+      ]
+    },
+    {
+      "id": "end-der-ich-05",
+      "german": "Käfig",
+      "english": "cage",
+      "phonetics": "KÄ-fich",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Käfige",
+      "level": "B1",
+      "example1": {
+        "german": "Der Käfig steht direkt am Fenster.",
+        "english": "The cage stands right by the window."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ich"
+      ]
+    },
+    {
+      "id": "end-der-ich-06",
+      "german": "Pfirsich",
+      "english": "peach",
+      "phonetics": "PFIR-zich",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Pfirsiche",
+      "level": "B1",
+      "example1": {
+        "german": "Der Pfirsich ist noch nicht ganz reif.",
+        "english": "The peach is not quite ripe yet."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ich"
+      ]
+    },
+    {
+      "id": "end-der-ich-07",
+      "german": "Rettich",
+      "english": "radish",
+      "phonetics": "RE-tich",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rettiche",
+      "level": "B1",
+      "example1": {
+        "german": "Der Rettich schmeckt ziemlich scharf.",
+        "english": "The radish tastes quite sharp."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "ich"
+      ]
+    },
+    {
+      "id": "end-der-us-00",
+      "german": "-us",
+      "english": "RULE — -us is der. The plural is where these get interesting: it usually drops the -us and takes a Latin ending.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "der",
+      "plural": "-en / -i / -een",
+      "level": "B2",
+      "example1": {
+        "german": "der Zirkus, der Rhythmus, der Kaktus",
+        "english": "Latin words keep Latin plurals."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "us",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-der-us-01",
+      "german": "Zirkus",
+      "english": "circus",
+      "phonetics": "TSIR-kus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zirkusse",
+      "level": "B2",
+      "example1": {
+        "german": "Der Zirkus gastiert nur eine Woche in der Stadt.",
+        "english": "The circus is only in town for a week."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "us"
+      ]
+    },
+    {
+      "id": "end-der-us-02",
+      "german": "Rhythmus",
+      "english": "rhythm",
+      "phonetics": "RÜT-mus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rhythmen",
+      "level": "B2",
+      "example1": {
+        "german": "Der Rhythmus des Stücks ist ungewöhnlich.",
+        "english": "The rhythm of the piece is unusual."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "us"
+      ]
+    },
+    {
+      "id": "end-der-us-03",
+      "german": "Zyklus",
+      "english": "cycle",
+      "phonetics": "TSÜ-klus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zyklen",
+      "level": "B2",
+      "example1": {
+        "german": "Der Zyklus wiederholt sich alle vier Jahre.",
+        "english": "The cycle repeats every four years."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "us"
+      ]
+    },
+    {
+      "id": "end-der-us-04",
+      "german": "Bonus",
+      "english": "bonus",
+      "phonetics": "BO-nus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Boni",
+      "level": "B2",
+      "example1": {
+        "german": "Der Bonus wird im Dezember ausgezahlt.",
+        "english": "The bonus is paid out in December."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "us"
+      ]
+    },
+    {
+      "id": "end-der-us-05",
+      "german": "Modus",
+      "english": "mode, setting",
+      "phonetics": "MO-dus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Modi",
+      "level": "B2",
+      "example1": {
+        "german": "Der Modus lässt sich in den Einstellungen ändern.",
+        "english": "The mode can be changed in the settings."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "us"
+      ]
+    },
+    {
+      "id": "end-der-us-06",
+      "german": "Kaktus",
+      "english": "cactus",
+      "phonetics": "KAK-tus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kakteen",
+      "level": "B2",
+      "example1": {
+        "german": "Der Kaktus braucht kaum Wasser.",
+        "english": "The cactus needs hardly any water."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "us"
+      ]
+    },
+    {
+      "id": "end-der-zeit-00",
+      "german": "Tag · Monat · Wind",
+      "english": "RULE — this one is about meaning, not endings: days, months, seasons, compass points and weather phenomena are all der. One rule covers about forty words. Careful, though: das Wetter itself is neuter, and so are das Eis and das Gewitter — the rule is about the phenomena, not the word Wetter.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "der",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "der Montag, der Januar, der Regen, der Norden",
+        "english": "But: das Wetter, das Eis, das Gewitter."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "zeit",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-der-zeit-01",
+      "german": "Montag",
+      "english": "Monday",
+      "phonetics": "MON-tak",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Montage",
+      "level": "A1",
+      "example1": {
+        "german": "Am Montag habe ich einen Termin beim Amt.",
+        "english": "On Monday I have an appointment at the council office."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "zeit"
+      ]
+    },
+    {
+      "id": "end-der-zeit-02",
+      "german": "Januar",
+      "english": "January",
+      "phonetics": "YA-nu-ar",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "Im Januar ist es hier meistens grau.",
+        "english": "In January it is usually grey here."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "zeit"
+      ]
+    },
+    {
+      "id": "end-der-zeit-03",
+      "german": "Herbst",
+      "english": "autumn",
+      "phonetics": "HERPST",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "Der Herbst ist eindeutig meine liebste Jahreszeit.",
+        "english": "Autumn is clearly my favourite season."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "zeit"
+      ]
+    },
+    {
+      "id": "end-der-zeit-04",
+      "german": "Regen",
+      "english": "rain",
+      "phonetics": "RE-gen",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "Der Regen hört heute wohl nicht mehr auf.",
+        "english": "The rain probably will not stop today."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "zeit"
+      ]
+    },
+    {
+      "id": "end-der-zeit-05",
+      "german": "Schnee",
+      "english": "snow",
+      "phonetics": "SHNE",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "Der Schnee bleibt dieses Jahr nicht liegen.",
+        "english": "The snow is not settling this year."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "zeit"
+      ]
+    },
+    {
+      "id": "end-der-zeit-06",
+      "german": "Wind",
+      "english": "wind",
+      "phonetics": "VINT",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Winde",
+      "level": "A1",
+      "example1": {
+        "german": "Der Wind kommt heute von Norden.",
+        "english": "The wind is coming from the north today."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "zeit"
+      ]
+    },
+    {
+      "id": "end-der-zeit-07",
+      "german": "Norden",
+      "english": "north",
+      "phonetics": "NOR-den",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "Der Norden ist deutlich flacher als der Süden.",
+        "english": "The north is much flatter than the south."
+      },
+      "tags": [
+        "endung",
+        "der",
+        "zeit"
+      ]
+    }
+  ]
+}
