@@ -1,4 +1,7 @@
 import type { GrammarTopic } from '../../../types/grammar';
+import { applyGrammarDepth } from '../grammarDepth';
+import { b2DepthCore } from './b2DepthCore';
+import { b2DepthStyle } from './b2DepthStyle';
 
 export const B2_CATEGORIES = [
   'B1 Review',
@@ -15,22 +18,34 @@ export const B2_CATEGORIES = [
   'Verb Patterns',
   'Relative Clauses',
   'Formal German',
-  'Meaning Differences'
+  'Meaning Differences',
+  'Cases',
+  'Tenses'
 ];
 
 export async function loadB2GrammarTopics(): Promise<GrammarTopic[]> {
-  const [part1, part2, part3] = await Promise.all([
+  const [part1, part2, part3, part4] = await Promise.all([
     import('./b2GrammarPart1'),
     import('./b2GrammarPart2'),
-    import('./b2GrammarPart3')
+    import('./b2GrammarPart3'),
+    import('./b2GrammarPart4')
   ]);
 
-  return [
+  const base = [
     ...part1.b2GrammarPart1,
     ...part2.b2GrammarPart2,
-    ...part3.b2GrammarPart3
+    ...part3.b2GrammarPart3,
+    ...part4.b2GrammarPart4
   ];
+
+  // Depth patches are appended, never substituted — see ../grammarDepth.ts.
+  const { topics, unmatched } = applyGrammarDepth(base, b2DepthCore, b2DepthStyle);
+  b2DepthUnmatchedIds = unmatched;
+  return topics;
 }
+
+/** Ids in the depth maps that matched no topic; a test fails on a typo. */
+export let b2DepthUnmatchedIds: string[] = [];
 
 export async function loadB2GrammarExtras() {
   return import('./b2GrammarExtras');

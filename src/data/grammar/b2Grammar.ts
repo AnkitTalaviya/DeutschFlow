@@ -1,3 +1,19 @@
+/**
+ * ⚠️ NOT THE SHIPPING PATH — nothing imports this file.
+ *
+ * B2 is lazy-loaded, and the app reaches it through `loadB2GrammarTopics()` in
+ * `./b2/index.ts`. This module is a second, synchronous assembly of the same
+ * parts that no longer has any consumer.
+ *
+ * That duplication has already cost once: the depth layer was added here and
+ * nowhere else, so two commits' worth of B2 content never reached a learner
+ * while the tests — which also imported this file — stayed green. The test now
+ * loads through `b2/index.ts` instead.
+ *
+ * If you are adding or deepening B2 content, edit `./b2/index.ts`. This file is
+ * kept only because deleting it is a separate decision; it should probably go.
+ */
+
 import { GrammarIndex, GrammarTopic, GrammarTopicMeta } from '../../types/grammar';
 import { applyGrammarDepth } from './grammarDepth';
 import { b2DepthCore } from './b2/b2DepthCore';
@@ -5,6 +21,7 @@ import { b2DepthStyle } from './b2/b2DepthStyle';
 import { b2GrammarPart1 } from './b2/b2GrammarPart1';
 import { b2GrammarPart2 } from './b2/b2GrammarPart2';
 import { b2GrammarPart3 } from './b2/b2GrammarPart3';
+import { b2GrammarPart4 } from './b2/b2GrammarPart4';
 
 export const B2_CATEGORIES = [
   'B1 Review',
@@ -22,12 +39,15 @@ export const B2_CATEGORIES = [
   'Relative Clauses',
   'Formal German',
   'Meaning Differences',
+  'Cases',
+  'Tenses',
 ];
 
 const b2GrammarBase: GrammarTopic[] = [
   ...b2GrammarPart1,
   ...b2GrammarPart2,
   ...b2GrammarPart3,
+  ...b2GrammarPart4,
 ];
 
 /**

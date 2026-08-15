@@ -1,8 +1,9 @@
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
 
-import { b2DepthUnmatchedIds, b2Grammar } from '../b2Grammar';
+import type { GrammarTopic } from '../../../types/grammar';
 import { b2DepthCore } from '../b2/b2DepthCore';
 import { b2DepthStyle } from '../b2/b2DepthStyle';
+import { loadB2GrammarTopics } from '../b2/index';
 
 /**
  * B2 was the thinnest level in the app: 16 topics against B1's 74, and a median
@@ -16,7 +17,22 @@ import { b2DepthStyle } from '../b2/b2DepthStyle';
  */
 
 const DEEPENED = [...Object.keys(b2DepthCore), ...Object.keys(b2DepthStyle)];
-const deepened = b2Grammar.filter((t) => DEEPENED.includes(t.id));
+
+/**
+ * Loaded through loadB2GrammarTopics — the same path the app uses.
+ *
+ * This test used to import b2Grammar.ts, which nothing in the app imports. The
+ * depth layer was applied there and nowhere else, so every assertion passed
+ * while the shipping B2 content stayed at four questions a topic. A test has to
+ * exercise the code that actually runs.
+ */
+let b2Grammar: GrammarTopic[] = [];
+let deepened: GrammarTopic[] = [];
+
+beforeAll(async () => {
+  b2Grammar = await loadB2GrammarTopics();
+  deepened = b2Grammar.filter((t) => DEEPENED.includes(t.id));
+});
 
 /**
  * Function words that exist in English and not in German. Deliberately short
@@ -61,7 +77,8 @@ function proseOf(id: string): string[] {
 }
 
 describe('the B2 depth layer', () => {
-  it('matches every patch to a real topic', () => {
+  it('matches every patch to a real topic', async () => {
+    const { b2DepthUnmatchedIds } = await import('../b2/index');
     expect(b2DepthUnmatchedIds).toEqual([]);
   });
 
