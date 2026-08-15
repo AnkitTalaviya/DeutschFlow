@@ -155,3 +155,37 @@ describe('answer-payload points (training tasks)', () => {
     expect(readResumePoint(USER, 'training', 'cloze-b1-03')).toBeNull();
   });
 });
+
+describe('deep-link payloads', () => {
+  // The dashboard reopens the exact deck or task, not just the screen. That
+  // depends on the extra identifier travelling with the point.
+  it('keeps a deck theme so the dashboard can target the deck', () => {
+    saveResumePoint(USER, {
+      kind: 'flashcards', key: 'Verb Prefixes / B1', label: 'Verb Prefixes / B1',
+      index: 4, total: 20, itemId: 'c4', data: { theme: 'Verb Prefixes (Vorsilben)' },
+    });
+    const read = readResumePoint(USER, 'flashcards', 'Verb Prefixes / B1');
+    expect(read?.data?.theme).toBe('Verb Prefixes (Vorsilben)');
+  });
+
+  it('keeps quiz answers so a resumed run is scored over the whole quiz', () => {
+    const answers = [
+      { questionId: 'q1', isCorrect: true },
+      { questionId: 'q2', isCorrect: false },
+    ];
+    saveResumePoint(USER, {
+      kind: 'grammar', key: 'b2-passive-advanced', label: 'Passiv',
+      index: 2, total: 16, data: { answers },
+    });
+    const read = readResumePoint(USER, 'grammar', 'b2-passive-advanced');
+    expect(read?.data?.answers).toEqual(answers);
+  });
+
+  it('survives a point whose payload is an empty array', () => {
+    saveResumePoint(USER, {
+      kind: 'grammar', key: 'topic-x', label: 'X', index: 0, total: 10,
+      data: { answers: [] },
+    });
+    expect(readResumePoint(USER, 'grammar', 'topic-x')).toBeNull();
+  });
+});

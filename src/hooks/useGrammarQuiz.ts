@@ -40,13 +40,18 @@ export function useGrammarQuiz({ questions, topicId, level, title }: UseGrammarQ
   /** A saved position waiting on the learner's choice — null once decided. */
   const [savedIndex, setSavedIndex] = useState<number | null>(null);
   const checkedForSaved = useRef(false);
+  const savedAnswers = useRef<QuizAnswerRecord[]>([]);
 
   // Look for an unfinished attempt once, on the way in.
   useEffect(() => {
     if (checkedForSaved.current || !uid || !topicId || questions.length === 0) return;
     checkedForSaved.current = true;
     const point = readResumePoint(uid, 'grammar', topicId);
-    if (point && point.index > 0 && point.index < questions.length) setSavedIndex(point.index);
+    if (point && point.index > 0 && point.index < questions.length) {
+      setSavedIndex(point.index);
+      const stored = point.data?.answers;
+      if (Array.isArray(stored)) savedAnswers.current = stored as QuizAnswerRecord[];
+    }
   }, [questions.length, topicId, uid]);
 
   // Save on every question change. A quiz abandoned mid-way is the common case,
@@ -60,8 +65,12 @@ export function useGrammarQuiz({ questions, topicId, level, title }: UseGrammarQ
       index: currentIndex,
       total: questions.length,
       itemId: questions[currentIndex]?.id,
+      // The answers so far, not just the position: resuming at question 12 with
+      // an empty answer list would score the run out of the four questions the
+      // learner happened to answer after coming back.
+      data: { answers },
     });
-  }, [completedAt, currentIndex, questions, title, topicId, uid]);
+  }, [answers, completedAt, currentIndex, questions, title, topicId, uid]);
 
   // A finished quiz has nothing to resume.
   useEffect(() => {
@@ -71,6 +80,7 @@ export function useGrammarQuiz({ questions, topicId, level, title }: UseGrammarQ
   /** Jump to the saved question and dismiss the offer. */
   const resumeFromSaved = useCallback(() => {
     if (savedIndex === null) return;
+    if (savedAnswers.current.length > 0) setAnswers(savedAnswers.current);
     setCurrentIndex(Math.min(Math.max(savedIndex, 0), Math.max(questions.length - 1, 0)));
     setPhase('question');
     setCurrentUserAnswer('');
@@ -80,6 +90,7 @@ export function useGrammarQuiz({ questions, topicId, level, title }: UseGrammarQ
   /** Start clean and forget the saved attempt. */
   const discardSaved = useCallback(() => {
     if (uid && topicId) clearResumePoint(uid, 'grammar', topicId);
+    savedAnswers.current = [];
     setSavedIndex(null);
   }, [topicId, uid]);
 

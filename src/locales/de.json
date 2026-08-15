@@ -1480,6 +1480,7 @@
     }
   },
   "resume": {
-    "hubTitle": "Mach dort weiter, wo du aufgehört hast"
+    "hubTitle": "Mach dort weiter, wo du aufgehört hast",
+    "dismiss": "Ausblenden"
   }
 }

@@ -3,7 +3,7 @@ import type { CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   ArrowRight, BookOpen, Brain, ChevronRight,
-  Gamepad2, GraduationCap, Mic2, Sparkles, Star, MessageSquare,
+  Gamepad2, GraduationCap, Mic2, Sparkles, Star, MessageSquare, X,
 } from 'lucide-react';
 import { motion } from 'motion/react';
 
@@ -13,6 +13,9 @@ import { useAIProvider } from '../hooks/useAIProvider';
 import { VocabWidget } from '../plugins/VocabWidget';
 import { useAuth } from '../hooks/useAuth';
 import { listResumePoints, type ResumePoint } from '../lib/progress/resumeStore';
+import { clearResumePoint } from '../lib/progress/resumeStore';
+import { FLASHCARD_THEME_KEY, TRAINING_TASK_ID_KEY } from '../lib/search/keys';
+import { GRAMMAR_TOPIC_ID_KEY } from './grammar/GrammarTopicPage';
 import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
 import { useDailyPlan } from '../hooks/useDailyPlan';
 import { useGrammarTopics } from '../hooks/useGrammarTopics';
@@ -100,10 +103,36 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     setResumePoints(user ? listResumePoints(user.uid).slice(0, 3) : []);
   }, [user]);
 
-  const resumeView: Record<ResumePoint['kind'], AppView> = {
-    flashcards: 'srs',
-    grammar: 'grammar-browser',
-    training: 'training',
+  /**
+   * Reopen the exact thing, not just the screen it lives on. Each target
+   * already reads a hand-off key on arrival — the same mechanism search uses —
+   * so this needs no new routing.
+   */
+  const openResumePoint = (point: ResumePoint) => {
+    try {
+      if (point.kind === 'training') {
+        window.sessionStorage.setItem(TRAINING_TASK_ID_KEY, point.key);
+        setView('training');
+        return;
+      }
+      if (point.kind === 'grammar') {
+        window.sessionStorage.setItem(GRAMMAR_TOPIC_ID_KEY, point.key);
+        setView('grammar-quiz');
+        return;
+      }
+      const theme = typeof point.data?.theme === 'string' ? point.data.theme : '';
+      // A deck built from filters alone (e.g. "everything due") has no theme to
+      // reopen, so the study screen is the closest honest destination.
+      if (theme) window.sessionStorage.setItem(FLASHCARD_THEME_KEY, theme);
+      setView('srs');
+    } catch {
+      setView(point.kind === 'training' ? 'training' : 'srs');
+    }
+  };
+
+  const dismissResumePoint = (point: ResumePoint) => {
+    if (user) clearResumePoint(user.uid, point.kind, point.key);
+    setResumePoints((prev) => prev.filter((p) => !(p.kind === point.kind && p.key === point.key)));
   };
 
   const dueCount = useMemo(
@@ -267,28 +296,48 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
             {t('resume.hubTitle')}
           </span>
           {resumePoints.map((point) => (
-            <button
+            <div
               key={`${point.kind}:${point.key}`}
-              type="button"
-              onClick={() => setView(resumeView[point.kind])}
               style={{
-                display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-                gap: 10, width: '100%', textAlign: 'left', cursor: 'pointer',
-                borderRadius: 12, padding: '10px 12px',
+                display: 'flex', alignItems: 'center', gap: 6,
+                borderRadius: 12, padding: '4px 6px 4px 12px',
                 background: colors.surface.s2, border: `1px solid ${colors.line.soft}`,
               }}
             >
-              <span className="wrap-anywhere" style={{
-                color: colors.text.primary, fontSize: 13.5, fontWeight: 600, minWidth: 0,
-              }}>
-                {point.label}
-              </span>
-              <span style={{
-                fontFamily: fonts.mono, fontSize: 11, color: colors.text.tertiary, flexShrink: 0,
-              }}>
-                {point.index}/{point.total}
-              </span>
-            </button>
+              <button
+                type="button"
+                onClick={() => openResumePoint(point)}
+                style={{
+                  display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+                  gap: 10, flex: 1, minWidth: 0, textAlign: 'left', cursor: 'pointer',
+                  background: 'transparent', border: 'none', padding: '6px 0',
+                }}
+              >
+                <span className="wrap-anywhere" style={{
+                  color: colors.text.primary, fontSize: 13.5, fontWeight: 600, minWidth: 0,
+                }}>
+                  {point.label}
+                </span>
+                <span style={{
+                  fontFamily: fonts.mono, fontSize: 11, color: colors.text.tertiary, flexShrink: 0,
+                }}>
+                  {point.index}/{point.total}
+                </span>
+              </button>
+              <button
+                type="button"
+                onClick={() => dismissResumePoint(point)}
+                aria-label={t('resume.dismiss')}
+                title={t('resume.dismiss')}
+                style={{
+                  flexShrink: 0, cursor: 'pointer', borderRadius: 8, padding: 6,
+                  background: 'transparent', border: 'none', color: colors.text.tertiary,
+                  display: 'flex',
+                }}
+              >
+                <X size={13} />
+              </button>
+            </div>
           ))}
         </motion.section>
       )}

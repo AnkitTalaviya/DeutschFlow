@@ -181,8 +181,10 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       index: session.currentIndex,
       total: session.queue.length,
       itemId: session.currentItem.id,
+      // Lets the dashboard reopen this exact deck rather than just the screen.
+      data: filters.theme ? { theme: filters.theme } : undefined,
     });
-  }, [
+  }, [filters.theme,
     user, session.currentItem, session.completed, session.currentIndex,
     session.queue.length, session.sessionTitle,
   ]);
