@@ -1,0 +1,737 @@
+import { GrammarTopic } from '../../../types/grammar';
+import { createB2Topic } from './b2GrammarHelpers';
+
+/**
+ * B2, part 5 — the rest of the syllabus gaps.
+ *
+ * Modalpartikeln, temporale Nebensätze, Vergleichssätze, Negation, Adjektive
+ * mit Präpositionen, Wortbildung und Artikelwörter. All standard B2 material
+ * that had no topic at all.
+ *
+ * German only, explanation prose in B1 German with examples at B2, per §0a.
+ */
+export const b2GrammarPart5: GrammarTopic[] = [
+  createB2Topic({
+    id: 'b2-modalpartikeln',
+    category: 'Everyday Structures',
+    title: 'Modalpartikeln — doch, mal, ja, denn',
+    shortDescription: 'Die kleinen Wörter, die den Ton eines Satzes ändern.',
+    whyItMatters: 'Ohne diese Wörter klingt korrektes Deutsch trotzdem fremd. Mit ihnen klingt schon ein einfacher Satz wie von einer Muttersprachlerin.',
+    difficulty: 'hard',
+    estimatedMinutes: 22,
+    prerequisites: ['a2-main-clause-v2'],
+    tags: ['modalpartikeln', 'gesprochen', 'ton'],
+    lesson: {
+      overview: 'Modalpartikeln sind kurze, unbetonte Wörter. Sie ändern nichts am Inhalt, aber viel an der Haltung des Sprechers.',
+      coreRule: 'Sie stehen im Mittelfeld, nie auf Position 1, und sie werden nie betont.',
+      detailedExplanation: [
+        'doch widerspricht oder erinnert: Das habe ich dir doch gesagt. Im Imperativ macht es die Bitte dringlicher: Komm doch mit!',
+        'mal macht eine Aufforderung leichter und beiläufiger: Schau mal. Ohne mal klingt der Imperativ hart.',
+        'ja zeigt, dass etwas beiden bekannt ist, oder drückt Überraschung aus: Das ist ja großartig!',
+        'denn steht in Fragen und macht sie freundlicher: Was machst du denn hier?',
+        'eben und halt drücken aus, dass sich nichts ändern lässt: Das ist eben so.',
+        'wohl markiert eine Vermutung: Er ist wohl schon gegangen.',
+        'schon beruhigt: Das wird schon klappen.',
+        'Achtung: Dieselben Wörter gibt es auch als normale Wörter. Als Partikel sind sie immer unbetont.',
+      ],
+      structurePatterns: [
+        'Stellung: im Mittelfeld, nach Pronomen — Ich habe dir das doch gesagt.',
+        'Bitte weicher: Komm mal her. · Bitte dringlicher: Komm doch her.',
+        'Frage freundlicher: Wo warst du denn?',
+      ],
+      memoryTips: [
+        'Lass die Partikel testweise weg. Bleibt der Inhalt gleich und ändert sich nur der Ton, war es eine Modalpartikel.',
+        'Lerne sie in ganzen Sätzen. Eine Liste hilft hier weniger als anderswo.',
+      ],
+      commonMistakes: [
+        {
+          mistake: 'Doch komm mit!',
+          whyWrong: 'Modalpartikeln stehen nie auf Position 1.',
+          correctForm: 'Komm doch mit!',
+        },
+        {
+          mistake: 'Was machst du hier?',
+          whyWrong: 'Ohne denn wirkt die Frage je nach Ton wie ein Vorwurf.',
+          correctForm: 'Was machst du denn hier?',
+        },
+      ],
+      examples: [
+        { german: 'Das habe ich dir doch schon letzte Woche geschrieben.', english: 'doch erinnert an etwas Bekanntes.', breakdown: 'Steht nach dem Pronomen dir.' },
+        { german: 'Schauen Sie mal, ob die Datei angekommen ist.', english: 'mal macht die Bitte beiläufig.', breakdown: 'Ohne mal klingt es wie ein Befehl.' },
+        { german: 'Das ist ja eine großartige Nachricht!', english: 'ja drückt Überraschung aus.', breakdown: 'Unbetont, im Mittelfeld.' },
+        { german: 'Warum hast du denn nichts gesagt?', english: 'denn nimmt der Frage die Schärfe.', breakdown: 'Typisch in W-Fragen.' },
+        { german: 'Da kann man eben nichts machen.', english: 'eben zeigt Resignation.', breakdown: 'halt wäre gleichbedeutend.' },
+        { german: 'Er ist wohl schon nach Hause gegangen.', english: 'wohl markiert eine Vermutung.', breakdown: 'Vergleichbar mit vermutlich.' },
+        { german: 'Mach dir keine Sorgen, das wird schon klappen.', english: 'schon beruhigt.', breakdown: 'Nicht die Zeitangabe schon.' },
+        { german: 'Frag ruhig, wenn etwas unklar ist.', english: 'ruhig erlaubt und ermutigt.', breakdown: 'Nimmt der Bitte die Hemmung.' },
+      ],
+      comparisons: [
+        {
+          concept: 'doch oder mal?',
+          explanation: 'Komm mal her ist beiläufig und freundlich. Komm doch her drängt ein wenig und setzt voraus, dass der andere eigentlich schon kommen wollte. Beide sind höflicher als der nackte Imperativ.',
+        },
+      ],
+      quickSummary: [
+        'Modalpartikeln ändern den Ton, nicht den Inhalt.',
+        'Sie stehen im Mittelfeld und werden nie betont.',
+        'Ohne sie klingt Deutsch schnell schroff.',
+      ],
+    },
+    practice: {
+      quickChecks: [
+        { question: 'Wo stehen Modalpartikeln?', answer: 'Im Mittelfeld, nie auf Position 1', explanation: 'Komm doch mit, nicht Doch komm mit.' },
+        { question: 'Welche Partikel macht eine W-Frage freundlicher?', answer: 'denn', explanation: 'Was machst du denn hier?' },
+        { question: 'Welche Partikel drückt Resignation aus?', answer: 'eben oder halt', explanation: 'Das ist eben so.' },
+      ],
+      multipleChoice: [
+        { question: 'Welcher Satz ist richtig gebaut?', options: ['Doch komm mit!', 'Komm doch mit!', 'Komm mit doch!'], correctIndex: 1, explanation: 'Die Partikel steht im Mittelfeld.' },
+        { question: 'Welche Partikel macht einen Imperativ beiläufig?', options: ['ja', 'mal', 'wohl'], correctIndex: 1, explanation: 'mal nimmt dem Imperativ die Härte: Schau mal.' },
+        { question: 'Was drückt „Das ist ja toll!" aus?', options: ['Eine Vermutung', 'Überraschung', 'Eine Bitte'], correctIndex: 1, explanation: 'ja zeigt hier Überraschung.' },
+        { question: 'Ergänze: Warum hast du ___ nichts gesagt?', options: ['denn', 'mal', 'schon'], correctIndex: 0, explanation: 'denn nimmt der Frage die Schärfe.' },
+        { question: 'Welche Partikel markiert eine Vermutung?', options: ['eben', 'wohl', 'ruhig'], correctIndex: 1, explanation: 'Er ist wohl schon gegangen.' },
+        { question: 'Was ändert eine Modalpartikel?', options: ['Den Inhalt', 'Den Ton', 'Die Zeitform'], correctIndex: 1, explanation: 'Der Inhalt bleibt gleich.' },
+        { question: 'Welche Partikel beruhigt?', options: ['schon', 'denn', 'ja'], correctIndex: 0, explanation: 'Das wird schon klappen.' },
+      ],
+      fillInTheBlank: [
+        { sentence: 'Das habe ich dir ___ schon gesagt. (Erinnerung)', answer: 'doch', explanation: 'doch erinnert an Bekanntes.' },
+        { sentence: 'Schau ___, ob die Mail angekommen ist. (beiläufig)', answer: 'mal', explanation: 'mal macht die Bitte leichter.' },
+        { sentence: 'Was machst du ___ hier? (freundliche Frage)', answer: 'denn', explanation: 'denn in der W-Frage.' },
+        { sentence: 'Da kann man ___ nichts machen. (Resignation)', answer: 'eben', explanation: 'eben oder halt.' },
+        { sentence: 'Er ist ___ schon gegangen. (Vermutung)', answer: 'wohl', explanation: 'wohl entspricht vermutlich.' },
+        { sentence: 'Frag ___, wenn etwas unklar ist. (ermutigend)', answer: 'ruhig', explanation: 'ruhig nimmt die Hemmung.' },
+      ],
+      sentenceBuild: [
+        { prompt: 'Bitte beiläufig: Schau, ob die Datei da ist.', correctAnswer: 'Schau mal, ob die Datei da ist.', explanation: 'mal macht die Bitte weicher.' },
+        { prompt: 'Erinnere: Ich habe dir das gesagt.', correctAnswer: 'Ich habe dir das doch gesagt.', explanation: 'doch erinnert an Bekanntes.' },
+        { prompt: 'Freundliche Frage: Warum hast du nichts gesagt?', correctAnswer: 'Warum hast du denn nichts gesagt?', explanation: 'denn nimmt die Schärfe.' },
+      ],
+    },
+    reviewCards: [
+      { front: 'Wo steht eine Modalpartikel?', back: 'Im Mittelfeld, unbetont, nie auf Position 1.' },
+      { front: 'doch, mal, denn', back: 'doch erinnert · mal macht beiläufig · denn macht Fragen freundlich.' },
+      { front: 'eben und halt', back: 'Beide drücken aus: Daran lässt sich nichts ändern.' },
+    ],
+    relatedTopics: ['a2-main-clause-v2', 'b2-formal-german'],
+  }),
+
+  createB2Topic({
+    id: 'b2-temporale-nebensaetze',
+    category: 'Subordinate Clauses',
+    title: 'Temporale Nebensätze im Überblick',
+    shortDescription: 'als, wenn, während, bevor, nachdem, seit, bis und sobald.',
+    whyItMatters: 'Jede Erzählung und jeder Bericht ordnet Ereignisse in der Zeit. Der falsche Konnektor verschiebt die ganze Reihenfolge.',
+    difficulty: 'medium',
+    estimatedMinutes: 22,
+    prerequisites: ['a2-subordinate-clauses'],
+    tags: ['temporal', 'nebensatz', 'konnektoren'],
+    lesson: {
+      overview: 'Temporale Konnektoren sagen, wann etwas passiert — davor, danach oder gleichzeitig. Das Verb steht immer am Ende.',
+      coreRule: 'Die Wortstellung ist bei allen gleich. Nur die Zeitbeziehung und manchmal die Zeitform ändern sich.',
+      detailedExplanation: [
+        'als steht für ein einmaliges Ereignis in der Vergangenheit: Als ich ankam, regnete es.',
+        'wenn steht für Gegenwart, Zukunft und für Wiederholungen in der Vergangenheit: Immer wenn ich dort war, regnete es.',
+        'während beschreibt Gleichzeitigkeit: Während sie telefonierte, schrieb ich die Mail.',
+        'bevor nennt das spätere Ereignis im Nebensatz: Bevor ich gehe, räume ich auf.',
+        'nachdem nennt das frühere Ereignis und verlangt eine Zeitstufe zurück: Nachdem ich gegessen hatte, ging ich.',
+        'seit und seitdem nennen den Startpunkt: Seit ich hier wohne, fahre ich Rad.',
+        'bis nennt den Endpunkt, sobald den unmittelbaren Anschluss, solange die Dauer.',
+        'Achtung: als und wenn sind der häufigste Fehler. Einmalig in der Vergangenheit heißt immer als.',
+      ],
+      structurePatterns: [
+        'als = einmalig in der Vergangenheit · wenn = wiederholt, Gegenwart, Zukunft',
+        'während = gleichzeitig · bevor = danach · nachdem = davor',
+        'seit = Startpunkt · bis = Endpunkt · sobald = direkt danach',
+      ],
+      memoryTips: [
+        'Frag: Wie oft? Einmal in der Vergangenheit → als. Mehrmals oder heute → wenn.',
+        'nachdem und das Plusquamperfekt gehören zusammen.',
+      ],
+      commonMistakes: [
+        {
+          mistake: 'Wenn ich letztes Jahr in Berlin war, habe ich sie besucht.',
+          whyWrong: 'Ein einmaliges Ereignis in der Vergangenheit verlangt als.',
+          correctForm: 'Als ich letztes Jahr in Berlin war, habe ich sie besucht.',
+        },
+        {
+          mistake: 'Nachdem ich gegessen habe, ging ich spazieren.',
+          whyWrong: 'nachdem nennt das frühere Ereignis, also eine Zeitstufe zurück.',
+          correctForm: 'Nachdem ich gegessen hatte, ging ich spazieren.',
+        },
+      ],
+      examples: [
+        { german: 'Als der Vertrag unterschrieben wurde, war ich nicht anwesend.', english: 'Einmaliges Ereignis: als.', breakdown: 'Verb am Ende des als-Satzes.' },
+        { german: 'Immer wenn die Frist knapp wird, entstehen Fehler.', english: 'Wiederholung: wenn.', breakdown: 'immer verstärkt die Wiederholung.' },
+        { german: 'Während die Kommission tagte, wurden die Zahlen geprüft.', english: 'Gleichzeitigkeit.', breakdown: 'während + Verb am Ende.' },
+        { german: 'Bevor Sie das Formular abschicken, prüfen Sie bitte die Angaben.', english: 'Das Spätere steht im bevor-Satz.', breakdown: 'Kein Plusquamperfekt.' },
+        { german: 'Nachdem die Unterlagen eingegangen waren, begann die Bearbeitung.', english: 'Das Frühere im Plusquamperfekt.', breakdown: 'waren eingegangen.' },
+        { german: 'Seitdem die Regel gilt, sind die Zahlen deutlich gesunken.', english: 'Startpunkt.', breakdown: 'seitdem + Präsens im Hauptsatz.' },
+        { german: 'Sobald der Bescheid vorliegt, informieren wir Sie.', english: 'Unmittelbarer Anschluss.', breakdown: 'sobald + Verb am Ende.' },
+        { german: 'Solange die Prüfung läuft, dürfen keine Änderungen erfolgen.', english: 'Dauer.', breakdown: 'solange nennt den ganzen Zeitraum.' },
+      ],
+      comparisons: [
+        {
+          concept: 'bevor oder nachdem?',
+          explanation: 'Bevor ich gehe, räume ich auf — das Aufräumen kommt zuerst, obwohl bevor im Nebensatz steht. Nachdem ich aufgeräumt hatte, ging ich — hier steht das Frühere im Nebensatz. Der Konnektor dreht die Reihenfolge, nicht die Satzstellung.',
+        },
+      ],
+      quickSummary: [
+        'Alle temporalen Konnektoren stellen das Verb ans Ende.',
+        'als für einmalig in der Vergangenheit, wenn für alles andere.',
+        'nachdem verlangt eine Zeitstufe zurück.',
+      ],
+    },
+    practice: {
+      quickChecks: [
+        { question: 'Welcher Konnektor steht bei einem einmaligen Ereignis in der Vergangenheit?', answer: 'als', explanation: 'Als ich ankam, regnete es.' },
+        { question: 'Welcher Konnektor verlangt das Plusquamperfekt?', answer: 'nachdem', explanation: 'Nachdem ich gegessen hatte, …' },
+        { question: 'Welcher Konnektor nennt den Endpunkt?', answer: 'bis', explanation: 'Wir warten, bis der Bescheid kommt.' },
+      ],
+      multipleChoice: [
+        { question: 'Ergänze: ___ ich letztes Jahr in Berlin war, habe ich sie besucht.', options: ['Wenn', 'Als', 'Während'], correctIndex: 1, explanation: 'Einmalig in der Vergangenheit.' },
+        { question: 'Ergänze: Immer ___ die Frist knapp wird, entstehen Fehler.', options: ['als', 'wenn', 'nachdem'], correctIndex: 1, explanation: 'Wiederholung verlangt wenn.' },
+        { question: 'Welcher Konnektor zeigt Gleichzeitigkeit?', options: ['bevor', 'während', 'sobald'], correctIndex: 1, explanation: 'Beide Handlungen laufen zugleich.' },
+        { question: 'Welcher Satz ist richtig?', options: ['Nachdem ich gegessen habe, ging ich.', 'Nachdem ich gegessen hatte, ging ich.', 'Nachdem ich esse, ging ich.'], correctIndex: 1, explanation: 'nachdem verlangt das Plusquamperfekt.' },
+        { question: 'Welcher Konnektor nennt den unmittelbaren Anschluss?', options: ['solange', 'sobald', 'seitdem'], correctIndex: 1, explanation: 'Sobald der Bescheid da ist, …' },
+        { question: 'Wo steht das Verb im temporalen Nebensatz?', options: ['Auf Position 2', 'Am Ende', 'Direkt nach dem Konnektor'], correctIndex: 1, explanation: 'Wie in jedem Nebensatz.' },
+        { question: 'Welcher Konnektor nennt einen Startpunkt?', options: ['bis', 'seitdem', 'bevor'], correctIndex: 1, explanation: 'Seitdem die Regel gilt, …' },
+      ],
+      fillInTheBlank: [
+        { sentence: '___ der Vertrag unterschrieben wurde, war ich nicht da. (einmalig)', answer: 'Als', explanation: 'Einmaliges Ereignis in der Vergangenheit.' },
+        { sentence: '___ die Kommission tagte, wurden die Zahlen geprüft. (gleichzeitig)', answer: 'Während', explanation: 'während zeigt Gleichzeitigkeit.' },
+        { sentence: '___ die Unterlagen eingegangen waren, begann die Prüfung.', answer: 'Nachdem', explanation: 'Das Frühere im Plusquamperfekt.' },
+        { sentence: '___ der Bescheid vorliegt, informieren wir Sie. (direkt danach)', answer: 'Sobald', explanation: 'sobald nennt den Anschluss.' },
+        { sentence: '___ die Prüfung läuft, sind Änderungen gesperrt. (Dauer)', answer: 'Solange', explanation: 'solange nennt den Zeitraum.' },
+        { sentence: '___ Sie abschicken, prüfen Sie bitte die Angaben. (davor)', answer: 'Bevor', explanation: 'Das Spätere steht im bevor-Satz.' },
+      ],
+      sentenceBuild: [
+        { prompt: 'Einmalig: Ich kam an. Es regnete.', correctAnswer: 'Als ich ankam, regnete es.', explanation: 'als für ein einmaliges Ereignis.' },
+        { prompt: 'Ordne: Die Unterlagen kamen an. Danach begann die Prüfung.', correctAnswer: 'Nachdem die Unterlagen eingegangen waren, begann die Prüfung.', explanation: 'nachdem plus Plusquamperfekt.' },
+        { prompt: 'Gleichzeitig: Sie telefonierte. Ich schrieb die Mail.', correctAnswer: 'Während sie telefonierte, schrieb ich die Mail.', explanation: 'während zeigt Gleichzeitigkeit.' },
+      ],
+    },
+    reviewCards: [
+      { front: 'als oder wenn?', back: 'als = einmalig in der Vergangenheit · wenn = wiederholt, Gegenwart, Zukunft.' },
+      { front: 'nachdem', back: 'Das Frühere im Nebensatz, eine Zeitstufe zurück.' },
+      { front: 'sobald, solange, seitdem', back: 'Anschluss · Dauer · Startpunkt.' },
+    ],
+    relatedTopics: ['a2-subordinate-clauses', 'b2-plusquamperfekt'],
+  }),
+
+  createB2Topic({
+    id: 'b2-vergleichssaetze',
+    category: 'Subordinate Clauses',
+    title: 'Vergleichssätze — wie, als, je … desto, als ob',
+    shortDescription: 'Gleichheit, Unterschied, Entwicklung und der irreale Vergleich.',
+    whyItMatters: 'Vergleiche tragen jede Argumentation. Und als ob ist die Struktur, an der man B2 von B1 hört.',
+    difficulty: 'medium',
+    estimatedMinutes: 20,
+    prerequisites: ['a2-comparative-superlative-irregular'],
+    tags: ['vergleich', 'als ob', 'konjunktiv'],
+    lesson: {
+      overview: 'Für Vergleiche gibt es vier Muster: Gleichheit, Unterschied, parallele Entwicklung und den irrealen Vergleich.',
+      coreRule: 'wie vergleicht Gleiches, als vergleicht Verschiedenes, je … desto verbindet zwei Entwicklungen, als ob nennt etwas Unwirkliches.',
+      detailedExplanation: [
+        'Gleichheit: so + Adjektiv + wie. Der Kurs ist so gut wie der alte.',
+        'Unterschied: Komparativ + als. Der Zug ist schneller als der Bus.',
+        'wie und als zu vertauschen ist der häufigste Fehler überhaupt.',
+        'je … desto verbindet zwei Entwicklungen. Nach je steht der Nebensatz mit Verb am Ende, nach desto folgt sofort das Verb.',
+        'als ob und als wenn nennen einen Vergleich mit etwas Unwirklichem. Danach steht der Konjunktiv II und das Verb am Ende.',
+        'Nach als allein steht der Konjunktiv II direkt danach: Er tut so, als wüsste er alles.',
+        'Achtung: Nach als ob ist der Indikativ zwar hörbar, aber im geschriebenen Deutsch gilt der Konjunktiv II.',
+      ],
+      structurePatterns: [
+        'Gleichheit: so + Adjektiv + wie',
+        'Unterschied: Komparativ + als',
+        'Entwicklung: je + Komparativ …, desto + Komparativ + Verb',
+        'Irreal: als ob + Konjunktiv II (Verb am Ende) · als + Konjunktiv II (Verb sofort)',
+      ],
+      memoryTips: [
+        'wie heißt gleich, als heißt anders. Zwei Wörter, eine Entscheidung.',
+        'Nach als ob steht immer eine Konjunktiv-II-Form — das ist das Signal für den irrealen Vergleich.',
+      ],
+      commonMistakes: [
+        {
+          mistake: 'Der Zug ist schneller wie der Bus.',
+          whyWrong: 'Bei einem Unterschied steht als.',
+          correctForm: 'Der Zug ist schneller als der Bus.',
+        },
+        {
+          mistake: 'Er tut so, als ob er alles weiß.',
+          whyWrong: 'Nach als ob steht der Konjunktiv II.',
+          correctForm: 'Er tut so, als ob er alles wüsste.',
+        },
+      ],
+      examples: [
+        { german: 'Das neue Verfahren ist genauso zuverlässig wie das bisherige.', english: 'Gleichheit mit so … wie.', breakdown: 'genauso verstärkt die Gleichheit.' },
+        { german: 'Die Kosten sind deutlich höher als ursprünglich geplant.', english: 'Unterschied mit als.', breakdown: 'Komparativ höher + als.' },
+        { german: 'Je genauer die Angaben sind, desto schneller geht die Bearbeitung.', english: 'Zwei Entwicklungen.', breakdown: 'je + Verb am Ende, desto + Verb sofort.' },
+        { german: 'Sie tat so, als ob sie von nichts gewusst hätte.', english: 'Irrealer Vergleich in der Vergangenheit.', breakdown: 'als ob + Konjunktiv II am Ende.' },
+        { german: 'Er spricht Deutsch, als wäre er hier aufgewachsen.', english: 'als allein, Verb direkt danach.', breakdown: 'Kein ob, deshalb keine Endstellung.' },
+        { german: 'Der Aufwand ist größer, als wir erwartet hatten.', english: 'Vergleich mit einem ganzen Satz.', breakdown: 'als leitet einen Nebensatz ein.' },
+        { german: 'Je mehr Beteiligte es gibt, umso länger dauert die Abstimmung.', english: 'umso ist gleichbedeutend mit desto.', breakdown: 'Beide Wörter sind austauschbar.' },
+        { german: 'Das Ergebnis war nicht so gut, wie wir gehofft hatten.', english: 'Verneinte Gleichheit.', breakdown: 'nicht so … wie.' },
+      ],
+      comparisons: [
+        {
+          concept: 'als ob oder als?',
+          explanation: 'Er tut so, als ob er alles wüsste — mit ob steht das Verb am Ende. Er tut so, als wüsste er alles — ohne ob folgt das Verb sofort. Die Bedeutung ist identisch, nur der Satzbau nicht.',
+        },
+      ],
+      quickSummary: [
+        'wie = gleich, als = anders.',
+        'je … desto verbindet zwei Entwicklungen.',
+        'Nach als ob steht der Konjunktiv II.',
+      ],
+    },
+    practice: {
+      quickChecks: [
+        { question: 'wie oder als bei einem Unterschied?', answer: 'als', explanation: 'schneller als der Bus.' },
+        { question: 'Welcher Modus folgt auf „als ob"?', answer: 'Der Konjunktiv II', explanation: 'als ob er alles wüsste.' },
+        { question: 'Was folgt direkt nach „desto" und dem Komparativ?', answer: 'Das Verb', explanation: '…, desto schneller geht es.' },
+      ],
+      multipleChoice: [
+        { question: 'Ergänze: Der Zug ist schneller ___ der Bus.', options: ['wie', 'als', 'so wie'], correctIndex: 1, explanation: 'Unterschied verlangt als.' },
+        { question: 'Ergänze: Das Verfahren ist genauso zuverlässig ___ das alte.', options: ['als', 'wie', 'denn'], correctIndex: 1, explanation: 'Gleichheit verlangt wie.' },
+        { question: 'Ergänze: Er tut so, als ob er alles ___.', options: ['weiß', 'wüsste', 'gewusst'], correctIndex: 1, explanation: 'Nach als ob steht der Konjunktiv II.' },
+        { question: 'Welcher Satz ist richtig?', options: ['Er spricht, als wäre er hier aufgewachsen.', 'Er spricht, als er hier aufgewachsen wäre.', 'Er spricht, als ob wäre er hier aufgewachsen.'], correctIndex: 0, explanation: 'Nach als allein folgt das Verb sofort.' },
+        { question: 'Welches Wort ist mit „desto" austauschbar?', options: ['umso', 'sowie', 'genauso'], correctIndex: 0, explanation: 'je … umso ist gleichbedeutend.' },
+        { question: 'Ergänze: Je genauer die Angaben, ___ schneller geht es.', options: ['desto', 'als', 'wie'], correctIndex: 0, explanation: 'je … desto verbindet Entwicklungen.' },
+        { question: 'Wie verneint man eine Gleichheit?', options: ['nicht so … wie', 'nicht … als', 'kein … wie'], correctIndex: 0, explanation: 'Nicht so gut, wie wir gehofft hatten.' },
+      ],
+      fillInTheBlank: [
+        { sentence: 'Die Kosten sind höher ___ geplant. (Unterschied)', answer: 'als', explanation: 'Komparativ plus als.' },
+        { sentence: 'Das Ergebnis ist genauso gut ___ erwartet. (Gleichheit)', answer: 'wie', explanation: 'Bei Gleichheit steht so … wie.' },
+        { sentence: 'Je genauer die Angaben sind, ___ schneller geht es.', answer: 'desto', explanation: 'je … desto verbindet zwei Entwicklungen.' },
+        { sentence: 'Sie tat so, als ob sie nichts gewusst ___. (haben, Konjunktiv II)', answer: 'hätte', explanation: 'Irrealer Vergleich in der Vergangenheit.' },
+        { sentence: 'Er spricht Deutsch, als ___ er hier aufgewachsen. (sein, Konjunktiv II)', answer: 'wäre', explanation: 'Nach als folgt das Verb sofort.' },
+        { sentence: 'Das war nicht so einfach, ___ wir dachten.', answer: 'wie', explanation: 'Verneinte Gleichheit mit nicht so … wie.' },
+      ],
+      sentenceBuild: [
+        { prompt: 'Unterschied: Der Zug ist schnell. Der Bus ist langsamer.', correctAnswer: 'Der Zug ist schneller als der Bus.', explanation: 'Komparativ plus als.' },
+        { prompt: 'Irreal: Er weiß nichts, tut aber so.', correctAnswer: 'Er tut so, als ob er alles wüsste.', explanation: 'als ob plus Konjunktiv II.' },
+        { prompt: 'Entwicklung: Genauere Angaben führen zu schnellerer Bearbeitung.', correctAnswer: 'Je genauer die Angaben sind, desto schneller geht die Bearbeitung.', explanation: 'Nach je steht das Verb am Ende, nach desto sofort.' },
+      ],
+    },
+    reviewCards: [
+      { front: 'wie oder als?', back: 'wie = gleich (so gut wie) · als = anders (besser als).' },
+      { front: 'als ob', back: 'Konjunktiv II, Verb am Ende. Ohne ob: Verb sofort.' },
+      { front: 'je … desto', back: 'Nach je Verb am Ende, nach desto Verb sofort. umso geht auch.' },
+    ],
+    relatedTopics: ['a2-comparative-superlative-irregular', 'b2-konjunktiv2-advanced'],
+  }),
+
+  createB2Topic({
+    id: 'b2-negation-advanced',
+    category: 'Negation',
+    title: 'Negation auf B2 — nicht, kein und die Stellung',
+    shortDescription: 'Welches Wort verneint, was genau verneint wird und wo es steht.',
+    whyItMatters: 'Eine falsch gestellte Verneinung ändert die Aussage, nicht nur den Klang. Das ist einer der wenigen Fehler, die wirklich Missverständnisse erzeugen.',
+    difficulty: 'medium',
+    estimatedMinutes: 20,
+    prerequisites: ['a2-nicht-position', 'a2-kein-cases'],
+    tags: ['negation', 'nicht', 'kein'],
+    lesson: {
+      overview: 'Zuerst entscheidet man das Wort — nicht oder kein. Danach entscheidet man die Stelle, denn sie bestimmt, was genau verneint wird.',
+      coreRule: 'kein verneint Nomen mit unbestimmtem Artikel oder ohne Artikel. nicht verneint alles andere.',
+      detailedExplanation: [
+        'Steht im positiven Satz ein oder gar kein Artikel, verneint man mit kein: Ich habe keinen Termin.',
+        'Steht dort der, die, das, ein Possessivartikel oder ein Name, verneint man mit nicht: Das ist nicht mein Schlüssel.',
+        'Für die Satznegation rückt nicht so weit nach rechts wie möglich, aber immer vor das Ende der Satzklammer.',
+        'Das Ende der Klammer ist ein Infinitiv, ein Partizip, ein trennbares Präfix oder ein Prädikatsadjektiv.',
+        'Für die Teilnegation steht nicht direkt vor dem Teil, der verneint wird — oft gefolgt von sondern.',
+        'Nach einem bestimmten Akkusativobjekt steht nicht dahinter: Ich kenne den Mann nicht.',
+        'Die doppelte Verneinung hebt sich auf und wirkt vorsichtig: nicht unwahrscheinlich heißt eher wahrscheinlich.',
+        'Achtung: Deutsch verneint nur einmal. nichts und nicht zusammen ist ein Fehler.',
+      ],
+      structurePatterns: [
+        'ein / kein Artikel → kein · der, mein, Name → nicht',
+        'Satznegation: … nicht + Infinitiv / Partizip / Präfix / Adjektiv',
+        'Teilnegation: nicht + verneinter Teil, sondern …',
+        'Doppelt: nicht unwahrscheinlich = eher wahrscheinlich',
+      ],
+      memoryTips: [
+        'Bilde den Satz erst positiv und schau auf den Artikel. Der entscheidet zwischen nicht und kein.',
+        'Wandert nicht nach links, wird die Verneinung enger. Ganz rechts verneint sie den ganzen Satz.',
+      ],
+      commonMistakes: [
+        {
+          mistake: 'Ich habe nicht einen Termin.',
+          whyWrong: 'Ein Nomen mit unbestimmtem Artikel wird mit kein verneint.',
+          correctForm: 'Ich habe keinen Termin.',
+        },
+        {
+          mistake: 'Ich habe nichts nicht verstanden.',
+          whyWrong: 'Deutsch verneint nur einmal.',
+          correctForm: 'Ich habe nichts verstanden.',
+        },
+      ],
+      examples: [
+        { german: 'Der Antrag konnte aus formalen Gründen nicht bearbeitet werden.', english: 'Satznegation vor dem Klammerende.', breakdown: 'nicht vor bearbeitet werden.' },
+        { german: 'Wir haben keine Rückmeldung erhalten.', english: 'Nomen ohne Artikel → kein.', breakdown: 'keine Rückmeldung.' },
+        { german: 'Nicht der Preis war entscheidend, sondern die Qualität.', english: 'Teilnegation mit sondern.', breakdown: 'nicht direkt vor dem verneinten Teil.' },
+        { german: 'Ich kenne die zuständige Kollegin leider nicht.', english: 'Nach dem bestimmten Objekt.', breakdown: 'nicht steht hinten.' },
+        { german: 'Das Ergebnis ist nicht unerfreulich.', english: 'Doppelte Verneinung, vorsichtig positiv.', breakdown: 'nicht + un-.' },
+        { german: 'Sie hat den Termin nicht abgesagt.', english: 'nicht vor dem trennbaren Präfix.', breakdown: 'abgesagt schließt die Klammer.' },
+        { german: 'Er ist nicht besonders zufrieden mit dem Ergebnis.', english: 'nicht vor dem Prädikatsadjektiv.', breakdown: 'zufrieden ist Teil des Prädikats.' },
+        { german: 'Wir haben nie eine Antwort bekommen.', english: 'nie ersetzt nicht als Zeitangabe.', breakdown: 'Kein zusätzliches nicht.' },
+      ],
+      comparisons: [
+        {
+          concept: 'Satznegation oder Teilnegation?',
+          explanation: 'Ich fahre nicht mit dem Auto nach Köln kann beides heißen. Ich fahre nicht mit dem Auto, sondern mit dem Zug verneint nur das Verkehrsmittel. Das Wort sondern macht die Teilnegation eindeutig.',
+        },
+      ],
+      quickSummary: [
+        'Der Artikel im positiven Satz entscheidet zwischen nicht und kein.',
+        'nicht steht immer vor dem Ende der Satzklammer.',
+        'Deutsch verneint nur einmal.',
+      ],
+    },
+    practice: {
+      quickChecks: [
+        { question: 'Was entscheidet zwischen nicht und kein?', answer: 'Der Artikel im positiven Satz', explanation: 'ein oder kein Artikel → kein.' },
+        { question: 'Wo steht nicht bei der Satznegation?', answer: 'So weit rechts wie möglich, aber vor dem Klammerende', explanation: 'Vor Infinitiv, Partizip oder Präfix.' },
+        { question: 'Was bedeutet „nicht unwahrscheinlich"?', answer: 'Eher wahrscheinlich', explanation: 'Doppelte Verneinung wirkt vorsichtig.' },
+      ],
+      multipleChoice: [
+        { question: 'Ergänze: Ich habe ___ Termin.', options: ['nicht einen', 'keinen', 'nicht den'], correctIndex: 1, explanation: 'Unbestimmter Artikel → kein.' },
+        { question: 'Welcher Satz verneint nur das Verkehrsmittel?', options: ['Ich fahre nicht nach Köln.', 'Ich fahre nicht mit dem Auto, sondern mit dem Zug.', 'Ich fahre mit dem Auto nicht.'], correctIndex: 1, explanation: 'sondern macht die Teilnegation eindeutig.' },
+        { question: 'Wo steht nicht in „Sie hat den Termin abgesagt"?', options: ['Vor den Termin', 'Vor abgesagt', 'Am Satzanfang'], correctIndex: 1, explanation: 'Vor dem Klammerende.' },
+        { question: 'Welcher Satz ist falsch?', options: ['Ich habe nichts verstanden.', 'Ich habe nichts nicht verstanden.', 'Ich habe nicht viel verstanden.'], correctIndex: 1, explanation: 'Deutsch verneint nur einmal.' },
+        { question: 'Wie verneint man „Das ist mein Schlüssel"?', options: ['Das ist kein mein Schlüssel.', 'Das ist nicht mein Schlüssel.', 'Das ist keinen Schlüssel.'], correctIndex: 1, explanation: 'Possessivartikel → nicht.' },
+        { question: 'Was drückt „nicht unerfreulich" aus?', options: ['Sehr schlecht', 'Vorsichtig positiv', 'Neutral'], correctIndex: 1, explanation: 'Doppelte Verneinung mildert ab.' },
+        { question: 'Ergänze: Wir haben ___ Rückmeldung erhalten.', options: ['nicht', 'keine', 'nichts'], correctIndex: 1, explanation: 'Nomen ohne Artikel → kein.' },
+      ],
+      fillInTheBlank: [
+        { sentence: 'Ich habe leider ___ Zeit für das Treffen.', answer: 'keine', explanation: 'Nomen ohne Artikel → kein.' },
+        { sentence: 'Das ist ___ mein Schlüssel.', answer: 'nicht', explanation: 'Possessivartikel → nicht.' },
+        { sentence: 'Der Antrag konnte ___ bearbeitet werden.', answer: 'nicht', explanation: 'Vor dem Klammerende.' },
+        { sentence: '___ der Preis war entscheidend, sondern die Qualität.', answer: 'Nicht', explanation: 'Teilnegation vor dem verneinten Teil.' },
+        { sentence: 'Ich kenne die Kollegin leider ___.', answer: 'nicht', explanation: 'Nach dem bestimmten Objekt.' },
+        { sentence: 'Wir haben ___ eine Antwort bekommen. (zeitlich)', answer: 'nie', explanation: 'nie ersetzt nicht als Zeitangabe.' },
+      ],
+      sentenceBuild: [
+        { prompt: 'Verneine: Ich habe einen Termin.', correctAnswer: 'Ich habe keinen Termin.', explanation: 'Unbestimmter Artikel → kein.' },
+        { prompt: 'Teilnegation: Nicht der Preis war wichtig, die Qualität war es.', correctAnswer: 'Nicht der Preis war entscheidend, sondern die Qualität.', explanation: 'nicht … sondern.' },
+        { prompt: 'Verneine: Sie hat den Termin abgesagt.', correctAnswer: 'Sie hat den Termin nicht abgesagt.', explanation: 'nicht vor dem Partizip.' },
+      ],
+    },
+    reviewCards: [
+      { front: 'nicht oder kein?', back: 'ein/kein Artikel → kein · der/mein/Name → nicht.' },
+      { front: 'Stellung bei Satznegation', back: 'So weit rechts wie möglich, aber vor dem Klammerende.' },
+      { front: 'Doppelte Verneinung', back: 'nicht unwahrscheinlich = eher wahrscheinlich.' },
+    ],
+    relatedTopics: ['a2-nicht-position', 'a2-kein-cases'],
+  }),
+
+  createB2Topic({
+    id: 'b2-adjektive-mit-praepositionen',
+    category: 'Prepositions',
+    title: 'Adjektive mit festen Präpositionen',
+    shortDescription: 'stolz auf, zufrieden mit, interessiert an — Adjektiv, Präposition und Fall als eine Einheit.',
+    whyItMatters: 'Adjektive verhalten sich wie Verben: Sie bringen ihre eigene Präposition mit. Wer sie nicht mitlernt, baut jeden zweiten Satz falsch.',
+    difficulty: 'medium',
+    estimatedMinutes: 20,
+    prerequisites: ['a2-verbs-with-prepositions'],
+    tags: ['adjektive', 'praepositionen', 'rektion'],
+    lesson: {
+      overview: 'Viele Adjektive verlangen eine feste Präposition mit einem festen Fall. Die Präposition hat mit ihrer normalen Bedeutung nichts zu tun.',
+      coreRule: 'Lerne Adjektiv, Präposition und Fall zusammen als eine Einheit, genau wie bei Verben.',
+      detailedExplanation: [
+        'Mit auf und Akkusativ: stolz auf, neugierig auf, gespannt auf, böse auf, angewiesen auf.',
+        'Mit für und Akkusativ: verantwortlich für, dankbar für, typisch für, bekannt für, geeignet für.',
+        'Mit mit und Dativ: zufrieden mit, einverstanden mit, verheiratet mit, beschäftigt mit, fertig mit.',
+        'Mit an und Dativ: interessiert an, beteiligt an, schuld an, reich an, arm an.',
+        'Mit von und Dativ: abhängig von, überzeugt von, begeistert von, enttäuscht von, frei von.',
+        'Mit zu und Dativ: bereit zu, fähig zu, entschlossen zu, freundlich zu, nett zu.',
+        'Fragen und Antworten folgen derselben Regel wie bei Verben: wo(r)- für Sachen, Präposition plus Pronomen für Personen.',
+        'Achtung: Das zugehörige Nomen kann eine andere Präposition haben. interessiert an, aber Interesse an — hier stimmen sie ausnahmsweise überein.',
+      ],
+      structurePatterns: [
+        'auf + Akkusativ: stolz, neugierig, gespannt, angewiesen',
+        'für + Akkusativ: verantwortlich, dankbar, typisch, bekannt',
+        'mit + Dativ: zufrieden, einverstanden, fertig, beschäftigt',
+        'an + Dativ: interessiert, beteiligt, schuld · von + Dativ: abhängig, überzeugt',
+      ],
+      memoryTips: [
+        'Gruppiere nach Präposition, nicht alphabetisch. Vier Blöcke decken fast alles ab.',
+        'mit, an, von und zu sind Dativpräpositionen — dort gibt es keinen Fall zu entscheiden.',
+      ],
+      commonMistakes: [
+        {
+          mistake: 'Ich bin zufrieden über das Ergebnis.',
+          whyWrong: 'zufrieden verlangt mit, nicht über.',
+          correctForm: 'Ich bin zufrieden mit dem Ergebnis.',
+        },
+        {
+          mistake: 'Sie ist stolz über ihre Tochter.',
+          whyWrong: 'stolz verlangt auf mit dem Akkusativ.',
+          correctForm: 'Sie ist stolz auf ihre Tochter.',
+        },
+      ],
+      examples: [
+        { german: 'Die Abteilung ist für die Prüfung der Anträge verantwortlich.', english: 'verantwortlich für + Akkusativ.', breakdown: 'Das Adjektiv steht am Satzende.' },
+        { german: 'Wir sind mit dem bisherigen Verlauf sehr zufrieden.', english: 'zufrieden mit + Dativ.', breakdown: 'mit ist ohnehin Dativ.' },
+        { german: 'Viele Betriebe sind von wenigen Lieferanten abhängig.', english: 'abhängig von + Dativ.', breakdown: 'Häufig in Fachtexten.' },
+        { german: 'Sie ist seit Jahren an dem Projekt beteiligt.', english: 'beteiligt an + Dativ.', breakdown: 'an gehört hier zur Dativgruppe.' },
+        { german: 'Er ist auf die Unterstützung seiner Familie angewiesen.', english: 'angewiesen auf + Akkusativ.', breakdown: 'auf verlangt hier den Akkusativ.' },
+        { german: 'Diese Reaktion ist typisch für ihn.', english: 'typisch für + Akkusativ.', breakdown: 'Bei Personen bleibt die Präposition.' },
+        { german: 'Sind Sie mit diesem Vorschlag einverstanden?', english: 'einverstanden mit + Dativ.', breakdown: 'Sehr häufig in Besprechungen.' },
+        { german: 'Worauf bist du eigentlich so stolz?', english: 'Frage nach einer Sache: wo(r)-.', breakdown: 'stolz auf → worauf.' },
+      ],
+      comparisons: [
+        {
+          concept: 'zufrieden mit oder froh über?',
+          explanation: 'Beide drücken Zufriedenheit aus und nehmen verschiedene Präpositionen: zufrieden mit dem Ergebnis, aber froh über das Ergebnis. Die Bedeutung hilft nicht — nur das Adjektiv entscheidet.',
+        },
+      ],
+      quickSummary: [
+        'Adjektiv, Präposition und Fall gehören zusammen.',
+        'Vier Blöcke: auf und für mit Akkusativ, mit, an, von und zu mit Dativ.',
+        'wo(r)- für Sachen, Präposition plus Pronomen für Personen.',
+      ],
+    },
+    practice: {
+      quickChecks: [
+        { question: 'Welche Präposition verlangt „stolz"?', answer: 'auf + Akkusativ', explanation: 'stolz auf ihre Tochter.' },
+        { question: 'Welche Präposition verlangt „zufrieden"?', answer: 'mit + Dativ', explanation: 'zufrieden mit dem Ergebnis.' },
+        { question: 'Wie fragt man nach einer Sache?', answer: 'Mit wo(r)- : worauf, womit, woran', explanation: 'Worauf bist du stolz?' },
+      ],
+      multipleChoice: [
+        { question: 'Ergänze: Ich bin zufrieden ___ dem Ergebnis.', options: ['über', 'mit', 'auf'], correctIndex: 1, explanation: 'zufrieden mit + Dativ.' },
+        { question: 'Ergänze: Sie ist stolz ___ ihre Tochter.', options: ['über', 'auf', 'für'], correctIndex: 1, explanation: 'stolz auf + Akkusativ.' },
+        { question: 'Ergänze: Die Abteilung ist ___ die Prüfung verantwortlich.', options: ['für', 'an', 'von'], correctIndex: 0, explanation: 'verantwortlich für + Akkusativ.' },
+        { question: 'Ergänze: Viele Betriebe sind ___ wenigen Lieferanten abhängig.', options: ['an', 'von', 'auf'], correctIndex: 1, explanation: 'abhängig von + Dativ.' },
+        { question: 'Ergänze: Sie ist ___ dem Projekt beteiligt.', options: ['an', 'auf', 'für'], correctIndex: 0, explanation: 'beteiligt an + Dativ.' },
+        { question: 'Welches Adjektiv nimmt „auf" mit dem Akkusativ?', options: ['einverstanden', 'angewiesen', 'interessiert'], correctIndex: 1, explanation: 'angewiesen auf die Unterstützung.' },
+        { question: 'Wie fragt man: Er ist stolz auf etwas?', options: ['Auf was ist er stolz?', 'Worauf ist er stolz?', 'Woran ist er stolz?'], correctIndex: 1, explanation: 'Sache plus vokalische Präposition → worauf.' },
+      ],
+      fillInTheBlank: [
+        { sentence: 'Wir sind ___ dem Verlauf sehr zufrieden.', answer: 'mit', explanation: 'zufrieden mit + Dativ.' },
+        { sentence: 'Sie ist sehr stolz ___ ihre Arbeit.', answer: 'auf', explanation: 'stolz auf + Akkusativ.' },
+        { sentence: 'Die Firma ist ___ wenigen Kunden abhängig.', answer: 'von', explanation: 'abhängig von + Dativ.' },
+        { sentence: 'Ich bin ___ diesem Thema sehr interessiert.', answer: 'an', explanation: 'interessiert an + Dativ.' },
+        { sentence: 'Diese Reaktion ist typisch ___ ihn.', answer: 'für', explanation: 'typisch für + Akkusativ.' },
+        { sentence: 'Sind Sie ___ dem Vorschlag einverstanden?', answer: 'mit', explanation: 'einverstanden mit + Dativ.' },
+      ],
+      sentenceBuild: [
+        { prompt: 'Sag: Ich bin mit dem Ergebnis zufrieden.', correctAnswer: 'Ich bin mit dem Ergebnis zufrieden.', explanation: 'zufrieden mit + Dativ.' },
+        { prompt: 'Sag: Sie ist stolz auf ihre Tochter.', correctAnswer: 'Sie ist stolz auf ihre Tochter.', explanation: 'stolz auf + Akkusativ.' },
+        { prompt: 'Frag nach einer Sache: Er ist stolz auf etwas.', correctAnswer: 'Worauf ist er stolz?', explanation: 'wo(r)- für Sachen.' },
+      ],
+    },
+    reviewCards: [
+      { front: 'Die vier Blöcke', back: 'auf/für + Akkusativ · mit/an/von/zu + Dativ.' },
+      { front: 'stolz, zufrieden, abhängig', back: 'stolz auf · zufrieden mit · abhängig von.' },
+      { front: 'Fragen', back: 'Sache: worauf · Person: auf wen.' },
+    ],
+    relatedTopics: ['a2-verbs-with-prepositions', 'b2-prepositions-advanced'],
+  }),
+
+  createB2Topic({
+    id: 'b2-wortbildung',
+    category: 'Meaning Differences',
+    title: 'Wortbildung — Komposita, Vorsilben und Nachsilben',
+    shortDescription: 'Wie man unbekannte Wörter aus ihren Teilen erschließt.',
+    whyItMatters: 'Deutsch baut ständig neue Wörter. Wer die Bausteine kennt, versteht auch Wörter, die er nie gelernt hat.',
+    difficulty: 'medium',
+    estimatedMinutes: 20,
+    prerequisites: ['a2-inseparable-verbs-basics'],
+    tags: ['wortbildung', 'komposita', 'suffixe'],
+    lesson: {
+      overview: 'Deutsche Wörter entstehen durch Zusammensetzung und durch Vor- und Nachsilben. Beide Wege lassen sich lesen wie eine Rechnung.',
+      coreRule: 'Bei einem zusammengesetzten Nomen bestimmt das letzte Wort Genus und Grundbedeutung. Alles davor beschreibt es nur genauer.',
+      detailedExplanation: [
+        'die Haustür ist eine Tür, nicht ein Haus. Das letzte Wort trägt die Bedeutung und das Genus.',
+        'Zwischen den Teilen steht oft ein Fugenzeichen: das Arbeitszimmer, die Sonnenbrille, das Kinderbuch.',
+        'Die Vorsilbe un- verneint: unklar, unmöglich, die Unruhe.',
+        'Die Vorsilbe miss- zeigt, dass etwas schiefgeht: missverstehen, der Misserfolg.',
+        'Die Nachsilbe -bar sagt, dass etwas möglich ist: machbar, lesbar, unlösbar.',
+        'Die Nachsilbe -los sagt, dass etwas fehlt: arbeitslos, kostenlos, hoffnungslos.',
+        'Weitere häufige Nachsilben bei Adjektiven sind -ig, -lich, -haft, -sam, -reich und -arm.',
+        'Achtung: Das Genus richtet sich immer nach dem letzten Teil, nie nach dem ersten.',
+      ],
+      structurePatterns: [
+        'Bestimmungswort + Grundwort: Haus + Tür → die Haustür',
+        'Fugenzeichen: Arbeit-s-zimmer · Sonne-n-brille',
+        'un- verneint · miss- geht schief',
+        '-bar = möglich · -los = ohne · -reich = viel · -arm = wenig',
+      ],
+      memoryTips: [
+        'Lies ein langes Wort von hinten. Das letzte Wort sagt dir, worum es überhaupt geht.',
+        'Kennst du -bar und -los, erschließt du Hunderte von Adjektiven ohne Wörterbuch.',
+      ],
+      commonMistakes: [
+        {
+          mistake: 'der Haustür',
+          whyWrong: 'Das Genus kommt vom letzten Teil: die Tür.',
+          correctForm: 'die Haustür',
+        },
+        {
+          mistake: 'Das Problem ist unlösbarlich.',
+          whyWrong: 'Es wird nur eine Nachsilbe angehängt.',
+          correctForm: 'Das Problem ist unlösbar.',
+        },
+      ],
+      examples: [
+        { german: 'Die Bearbeitungszeit beträgt derzeit etwa vier Wochen.', english: 'Drei Teile, Genus von Zeit.', breakdown: 'Bearbeitung + s + Zeit.' },
+        { german: 'Der Vorschlag ist grundsätzlich machbar.', english: '-bar zeigt Möglichkeit.', breakdown: 'machen + bar.' },
+        { german: 'Die Teilnahme ist für Mitglieder kostenlos.', english: '-los zeigt das Fehlen.', breakdown: 'Kosten + los.' },
+        { german: 'Das Verfahren erwies sich als unnötig kompliziert.', english: 'un- verneint.', breakdown: 'nötig → unnötig.' },
+        { german: 'Ein Missverständnis lässt sich schnell klären.', english: 'miss- zeigt, dass etwas schiefging.', breakdown: 'Verständnis → Missverständnis.' },
+        { german: 'Die Region ist besonders wasserarm.', english: '-arm zeigt wenig.', breakdown: 'Wasser + arm.' },
+        { german: 'Das Angebot ist erfahrungsgemäß im Herbst günstiger.', english: 'Zusammensetzung als Adverb.', breakdown: 'Erfahrung + s + gemäß.' },
+        { german: 'Die Arbeitslosenquote ist leicht gesunken.', english: 'Vier Teile, Genus von Quote.', breakdown: 'Arbeit + s + los + en + Quote.' },
+      ],
+      comparisons: [
+        {
+          concept: '-reich oder -arm?',
+          explanation: 'erfolgreich heißt: viel Erfolg. wasserarm heißt: wenig Wasser. Dieselbe Rechnung mit umgekehrtem Vorzeichen — und beide Nachsilben hängen an einem Nomen.',
+        },
+      ],
+      quickSummary: [
+        'Das letzte Wort bestimmt Genus und Bedeutung.',
+        'un- verneint, miss- zeigt einen Fehlschlag.',
+        '-bar heißt möglich, -los heißt ohne.',
+      ],
+    },
+    practice: {
+      quickChecks: [
+        { question: 'Welches Wort bestimmt das Genus einer Zusammensetzung?', answer: 'Das letzte', explanation: 'die Haustür, weil die Tür.' },
+        { question: 'Was bedeutet die Nachsilbe -bar?', answer: 'Dass etwas möglich ist', explanation: 'machbar = man kann es machen.' },
+        { question: 'Was bedeutet miss-?', answer: 'Dass etwas schiefgeht', explanation: 'missverstehen, Misserfolg.' },
+      ],
+      multipleChoice: [
+        { question: 'Welches Genus hat „Haustür"?', options: ['der', 'die', 'das'], correctIndex: 1, explanation: 'Das letzte Wort ist die Tür.' },
+        { question: 'Was bedeutet „machbar"?', options: ['Schon gemacht', 'Man kann es machen', 'Man muss es machen'], correctIndex: 1, explanation: '-bar zeigt Möglichkeit.' },
+        { question: 'Was bedeutet „kostenlos"?', options: ['Sehr teuer', 'Ohne Kosten', 'Mit hohen Kosten'], correctIndex: 1, explanation: '-los zeigt das Fehlen.' },
+        { question: 'Welches Genus hat „Bearbeitungszeit"?', options: ['der', 'die', 'das'], correctIndex: 1, explanation: 'die Zeit steht am Ende.' },
+        { question: 'Welche Vorsilbe verneint?', options: ['un-', 'ur-', 'ver-'], correctIndex: 0, explanation: 'unklar, unmöglich.' },
+        { question: 'Was bedeutet „wasserarm"?', options: ['Viel Wasser', 'Wenig Wasser', 'Sauberes Wasser'], correctIndex: 1, explanation: '-arm zeigt wenig.' },
+        { question: 'Von welcher Seite liest man ein langes Kompositum am besten?', options: ['Von vorn', 'Von hinten', 'Von der Mitte'], correctIndex: 1, explanation: 'Das letzte Wort trägt die Bedeutung.' },
+      ],
+      fillInTheBlank: [
+        { sentence: 'Der Vorschlag ist grundsätzlich mach___. (möglich)', answer: 'bar', explanation: '-bar zeigt Möglichkeit.' },
+        { sentence: 'Die Teilnahme ist für Mitglieder kosten___. (ohne)', answer: 'los', explanation: '-los zeigt das Fehlen.' },
+        { sentence: '___ Verständnis führt oft zu Streit. (Fehlschlag)', answer: 'Miss', explanation: 'miss- zeigt, dass etwas schiefgeht.' },
+        { sentence: 'Das Verfahren war ___nötig kompliziert. (Verneinung)', answer: 'un', explanation: 'Die Vorsilbe un- verneint das Adjektiv.' },
+        { sentence: '___ Haustür ist neu gestrichen. (Artikel)', answer: 'Die', explanation: 'Genus vom letzten Wort: die Tür.' },
+        { sentence: 'Die Region ist besonders wasser___. (wenig)', answer: 'arm', explanation: '-arm zeigt wenig.' },
+      ],
+      sentenceBuild: [
+        { prompt: 'Bilde ein Wort: eine Tür am Haus', correctAnswer: 'die Haustür', explanation: 'Genus vom letzten Wort.' },
+        { prompt: 'Sag mit -bar: Man kann den Vorschlag umsetzen.', correctAnswer: 'Der Vorschlag ist umsetzbar.', explanation: '-bar zeigt Möglichkeit.' },
+        { prompt: 'Sag mit -los: Die Teilnahme kostet nichts.', correctAnswer: 'Die Teilnahme ist kostenlos.', explanation: '-los zeigt das Fehlen.' },
+      ],
+    },
+    reviewCards: [
+      { front: 'Genus bei Komposita', back: 'Immer vom letzten Wort: die Haustür, weil die Tür.' },
+      { front: '-bar und -los', back: '-bar = möglich (machbar) · -los = ohne (kostenlos).' },
+      { front: 'un- und miss-', back: 'un- verneint · miss- zeigt einen Fehlschlag.' },
+    ],
+    relatedTopics: ['a2-inseparable-verbs-basics', 'b2-nominalization'],
+  }),
+
+  createB2Topic({
+    id: 'b2-artikelwoerter-pronomen',
+    category: 'Pronouns',
+    title: 'Artikelwörter und Pronomen — derselbe, derjenige, irgend-',
+    shortDescription: 'Die Wörter zwischen Artikel und Pronomen, und wie man sie dekliniert.',
+    whyItMatters: 'derselbe und der gleiche bedeuten nicht dasselbe, und irgend- rettet jeden Satz, in dem man etwas nicht genau weiß.',
+    difficulty: 'medium',
+    estimatedMinutes: 20,
+    prerequisites: ['a2-demonstratives-dieser'],
+    tags: ['pronomen', 'artikelwoerter', 'deklination'],
+    lesson: {
+      overview: 'Artikelwörter stehen vor einem Nomen und werden wie der, die, das dekliniert. Als Pronomen stehen sie allein.',
+      coreRule: 'dieser, jeder, mancher, welcher und alle folgen dem Muster von der, die, das.',
+      detailedExplanation: [
+        'derselbe schreibt man zusammen und dekliniert beide Teile: derselbe, denselben, demselben, desselben.',
+        'derselbe meint genau dasselbe Exemplar. der gleiche meint ein anderes Exemplar derselben Art.',
+        'Wir fahren mit demselben Auto heißt: ein Auto. Wir haben das gleiche Auto heißt: zwei Autos.',
+        'derjenige kündigt einen Relativsatz an: derjenige, der die Frist versäumt, verliert den Anspruch.',
+        'irgend- macht ein Wort unbestimmt: irgendein, irgendwelche, irgendwo, irgendwann, irgendwie.',
+        'jeder steht nur im Singular. Für den Plural nimmt man alle.',
+        'Achtung: Nach jeder, dieser und alle bekommt ein Adjektiv die schwachen Endungen wie nach der.',
+      ],
+      structurePatterns: [
+        'dieser, jeder, mancher, welcher → wie der, die, das',
+        'derselbe: beide Teile dekliniert — mit demselben Auto',
+        'derjenige + Relativsatz',
+        'irgendein (Singular) · irgendwelche (Plural)',
+      ],
+      memoryTips: [
+        'derselbe = ein Ding. der gleiche = zwei Dinge, die sich ähneln.',
+        'jeder ist immer Singular. Sobald du Plural meinst, brauchst du alle.',
+      ],
+      commonMistakes: [
+        {
+          mistake: 'Wir haben denselben Laptop gekauft, jeder einen.',
+          whyWrong: 'Zwei Geräte sind gemeint, also der gleiche.',
+          correctForm: 'Wir haben den gleichen Laptop gekauft.',
+        },
+        {
+          mistake: 'Jede Mitarbeiter bekommt eine Kopie.',
+          whyWrong: 'jeder steht im Singular und richtet sich nach dem Nomen.',
+          correctForm: 'Jeder Mitarbeiter bekommt eine Kopie.',
+        },
+      ],
+      examples: [
+        { german: 'Wir sind beide mit demselben Zug gefahren.', english: 'Ein Zug, beide darin.', breakdown: 'demselben: beide Teile dekliniert.' },
+        { german: 'Sie trägt das gleiche Modell wie ich, nur in Blau.', english: 'Zwei Exemplare derselben Art.', breakdown: 'der gleiche, getrennt geschrieben.' },
+        { german: 'Diejenigen, die sich angemeldet haben, erhalten eine Bestätigung.', english: 'derjenige kündigt den Relativsatz an.', breakdown: 'Plural: diejenigen.' },
+        { german: 'Falls Sie irgendwelche Fragen haben, melden Sie sich.', english: 'irgend- im Plural.', breakdown: 'irgendwelche vor Plural.' },
+        { german: 'Jeder Antrag wird einzeln geprüft.', english: 'jeder nur im Singular.', breakdown: 'Für den Plural: alle Anträge.' },
+        { german: 'Manche Kolleginnen arbeiten inzwischen ganz im Homeoffice.', english: 'mancher im Plural.', breakdown: 'Adjektivendung wie nach der.' },
+        { german: 'Welche Unterlagen fehlen denn noch?', english: 'welcher als Fragewort.', breakdown: 'Dekliniert wie der.' },
+        { german: 'Er hat irgendwann letzte Woche angerufen.', english: 'irgend- bei einer Zeitangabe.', breakdown: 'Unbestimmt, aber nicht unhöflich.' },
+      ],
+      comparisons: [
+        {
+          concept: 'derselbe oder der gleiche?',
+          explanation: 'Wir wohnen im selben Haus heißt: ein Haus, wir beide darin. Wir haben die gleichen Möbel heißt: zwei Wohnungen, ähnliche Möbel. Im Gespräch wird das oft vermischt, im Schreiben nicht.',
+        },
+      ],
+      quickSummary: [
+        'dieser, jeder, mancher und welcher folgen dem Muster von der.',
+        'derselbe = ein Exemplar · der gleiche = zwei ähnliche.',
+        'jeder ist Singular, alle ist Plural.',
+      ],
+    },
+    practice: {
+      quickChecks: [
+        { question: 'Was ist der Unterschied zwischen derselbe und der gleiche?', answer: 'derselbe = ein Exemplar, der gleiche = zwei ähnliche', explanation: 'Ein Auto gegen zwei Autos.' },
+        { question: 'In welcher Zahl steht jeder?', answer: 'Nur im Singular', explanation: 'Für den Plural nimmt man alle.' },
+        { question: 'Wozu dient derjenige?', answer: 'Es kündigt einen Relativsatz an', explanation: 'Derjenige, der …' },
+      ],
+      multipleChoice: [
+        { question: 'Ergänze: Wir sind beide mit ___ Zug gefahren. (ein Zug)', options: ['dem gleichen', 'demselben', 'demselber'], correctIndex: 1, explanation: 'Ein Zug, also derselbe.' },
+        { question: 'Ergänze: Wir haben ___ Laptop gekauft, jeder einen.', options: ['denselben', 'den gleichen', 'dieselben'], correctIndex: 1, explanation: 'Zwei Geräte, also der gleiche.' },
+        { question: 'Welche Form ist richtig?', options: ['Jede Mitarbeiter', 'Jeder Mitarbeiter', 'Jeden Mitarbeiter bekommt'], correctIndex: 1, explanation: 'jeder richtet sich nach dem Nomen.' },
+        { question: 'Ergänze: Falls Sie ___ Fragen haben, melden Sie sich.', options: ['irgendein', 'irgendwelche', 'irgendwas'], correctIndex: 1, explanation: 'Plural verlangt irgendwelche.' },
+        { question: 'Wie dekliniert man derselbe?', options: ['Nur den ersten Teil', 'Nur den zweiten Teil', 'Beide Teile'], correctIndex: 2, explanation: 'demselben, denselben, desselben.' },
+        { question: 'Welches Wort steht nur im Singular?', options: ['alle', 'jeder', 'manche'], correctIndex: 1, explanation: 'Für den Plural nimmt man alle.' },
+        { question: 'Ergänze: ___, die sich angemeldet haben, bekommen eine Mail.', options: ['Diejenigen', 'Dieselben', 'Diese'], correctIndex: 0, explanation: 'derjenige kündigt den Relativsatz an.' },
+      ],
+      fillInTheBlank: [
+        { sentence: 'Wir waren beide in ___ Kurs. (ein Kurs, Dativ)', answer: 'demselben', explanation: 'Ein Kurs, also derselbe.' },
+        { sentence: 'Sie hat ___ Modell wie ich. (zwei Exemplare)', answer: 'das gleiche', explanation: 'Zwei ähnliche Dinge.' },
+        { sentence: '___ Antrag wird einzeln geprüft. (Singular)', answer: 'Jeder', explanation: 'jeder steht im Singular.' },
+        { sentence: 'Falls Sie ___ Fragen haben, rufen Sie an. (Plural, unbestimmt)', answer: 'irgendwelche', explanation: 'irgend- im Plural.' },
+        { sentence: '___ Unterlagen fehlen noch? (Frage)', answer: 'Welche', explanation: 'welcher dekliniert wie der.' },
+        { sentence: '___, die zu spät kommen, müssen warten. (Relativsatz)', answer: 'Diejenigen', explanation: 'Kündigt den Relativsatz an.' },
+      ],
+      sentenceBuild: [
+        { prompt: 'Ein Zug, beide darin: Wir sind zusammen gefahren.', correctAnswer: 'Wir sind beide mit demselben Zug gefahren.', explanation: 'derselbe für ein Exemplar.' },
+        { prompt: 'Zwei Geräte: Wir haben beide dieses Modell gekauft.', correctAnswer: 'Wir haben den gleichen Laptop gekauft.', explanation: 'der gleiche für zwei ähnliche.' },
+        { prompt: 'Mit Relativsatz: Wer sich anmeldet, bekommt eine Bestätigung.', correctAnswer: 'Diejenigen, die sich anmelden, bekommen eine Bestätigung.', explanation: 'derjenige plus Relativsatz.' },
+      ],
+    },
+    reviewCards: [
+      { front: 'derselbe oder der gleiche?', back: 'derselbe = ein Exemplar · der gleiche = zwei ähnliche.' },
+      { front: 'jeder und alle', back: 'jeder nur Singular, alle für den Plural.' },
+      { front: 'derjenige', back: 'Kündigt immer einen Relativsatz an.' },
+    ],
+    relatedTopics: ['a2-demonstratives-dieser', 'b2-adjective-declension-quantifiers'],
+  }),
+];

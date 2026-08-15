@@ -20,22 +20,27 @@ export const B2_CATEGORIES = [
   'Formal German',
   'Meaning Differences',
   'Cases',
-  'Tenses'
+  'Tenses',
+  'Everyday Structures',
+  'Negation',
+  'Pronouns'
 ];
 
 export async function loadB2GrammarTopics(): Promise<GrammarTopic[]> {
-  const [part1, part2, part3, part4] = await Promise.all([
+  const [part1, part2, part3, part4, part5] = await Promise.all([
     import('./b2GrammarPart1'),
     import('./b2GrammarPart2'),
     import('./b2GrammarPart3'),
-    import('./b2GrammarPart4')
+    import('./b2GrammarPart4'),
+    import('./b2GrammarPart5')
   ]);
 
   const base = [
     ...part1.b2GrammarPart1,
     ...part2.b2GrammarPart2,
     ...part3.b2GrammarPart3,
-    ...part4.b2GrammarPart4
+    ...part4.b2GrammarPart4,
+    ...part5.b2GrammarPart5
   ];
 
   // Depth patches are appended, never substituted — see ../grammarDepth.ts.

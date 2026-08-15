@@ -23,18 +23,20 @@ export const C1_CATEGORIES = [
 ];
 
 export async function loadC1GrammarTopics(): Promise<GrammarTopic[]> {
-  const [part1, part2, part3, part4] = await Promise.all([
+  const [part1, part2, part3, part4, part5] = await Promise.all([
     import('./c1GrammarPart1'),
     import('./c1GrammarPart2'),
     import('./c1GrammarPart3'),
-    import('./c1GrammarPart4')
+    import('./c1GrammarPart4'),
+    import('./c1GrammarPart5')
   ]);
 
   const base = [
     ...part1.c1GrammarPart1,
     ...part2.c1GrammarPart2,
     ...part3.c1GrammarPart3,
-    ...part4.c1GrammarPart4
+    ...part4.c1GrammarPart4,
+    ...part5.c1GrammarPart5
   ];
 
   // Depth patches are appended, never substituted — see ../grammarDepth.ts.
