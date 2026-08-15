@@ -35,6 +35,8 @@ interface Card {
   partOfSpeech?: string;
   tags?: string[];
   example1?: { german: string; english: string };
+  /** Only the exceptions deck uses this, for the contrast pair. */
+  example2?: { german: string; english: string };
 }
 
 interface Deck {
@@ -53,23 +55,34 @@ const decks: Record<Article, Deck> = {
 };
 
 /**
- * What each family's words must actually end in. Three families teach a rule
- * that is not an ending at all — Ge- is a prefix, the calendar/weather group is
- * a meaning, and a nominalised infinitive is a whole word form — so they are
- * exempt from the ending check and listed here as null on purpose, rather than
- * silently missing.
+ * What each family's words must actually look like. Most families are a plain
+ * suffix. Three are not, and rather than exempt them into a blind spot they get
+ * their own predicate: Ge- is a prefix, a nominalised infinitive is a whole word
+ * form ending in -n, and the calendar/weather group is a meaning with no shape
+ * at all — that one, and only that one, is genuinely unconstrained.
  */
-const FAMILY_ENDINGS: Record<string, string[] | null> = {
+type FamilyCheck = { endings: string[] } | { predicate: (word: string) => boolean } | null;
+
+const FAMILY_ENDINGS: Record<string, FamilyCheck> = {
   // die
-  ung: ['ung'], heit: ['heit'], keit: ['keit'], schaft: ['schaft'], ion: ['ion'],
-  taet: ['tät'], ie: ['ie'], ik: ['ik'], ur: ['ur'], anz: ['anz', 'enz'],
-  ei: ['ei'], in: ['in'], e: ['e'],
+  ung: { endings: ['ung'] }, heit: { endings: ['heit'] }, keit: { endings: ['keit'] },
+  schaft: { endings: ['schaft'] }, ion: { endings: ['ion'] }, taet: { endings: ['tät'] },
+  ie: { endings: ['ie'] }, ik: { endings: ['ik'] }, ur: { endings: ['ur'] },
+  anz: { endings: ['anz', 'enz'] }, ei: { endings: ['ei'] }, in: { endings: ['in'] },
+  e: { endings: ['e'] }, age: { endings: ['age'] }, ade: { endings: ['ade', 'ette', 'üre'] },
   // der
-  er: ['er'], ling: ['ling'], ismus: ['ismus'], ant: ['ant', 'ent'], or: ['or'],
-  eur: ['eur'], ich: ['ich', 'ig'], us: ['us'], zeit: null,
+  er: { endings: ['er'] }, ling: { endings: ['ling'] }, ismus: { endings: ['ismus'] },
+  ant: { endings: ['ant', 'ent'] }, or: { endings: ['or'] }, eur: { endings: ['eur'] },
+  ich: { endings: ['ich', 'ig'] }, us: { endings: ['us'] }, en: { endings: ['en'] },
+  at: { endings: ['at', 'är'] },
+  zeit: null,
   // das
-  chen: ['chen'], lein: ['lein'], ment: ['ment'], um: ['um'], tum: ['tum'],
-  nis: ['nis'], ma: ['ma'], ge: null, verb: null, o: ['o'],
+  chen: { endings: ['chen'] }, lein: { endings: ['lein'] }, ment: { endings: ['ment'] },
+  um: { endings: ['um'] }, tum: { endings: ['tum'] }, nis: { endings: ['nis'] },
+  ma: { endings: ['ma'] }, o: { endings: ['o'] }, zeug: { endings: ['zeug'] },
+  tel: { endings: ['tel'] },
+  ge: { predicate: (w) => w.startsWith('ge') },
+  verb: { predicate: (w) => w.endsWith('n') },
 };
 
 const familyOf = (card: Card) => card.id.split('-')[2];
@@ -122,13 +135,15 @@ describe.each(ARTICLES)('the Endungen deck for "%s"', (article) => {
     const misfiled: string[] = [];
     for (const card of deck.flashcards) {
       if (isRule(card)) continue;
-      const endings = FAMILY_ENDINGS[familyOf(card)];
-      if (endings === null) continue;
-      expect(endings, `unknown family ${familyOf(card)}`).toBeTruthy();
+      const fam = familyOf(card);
+      expect(fam in FAMILY_ENDINGS, `unknown family ${fam}`).toBe(true);
+      const check = FAMILY_ENDINGS[fam];
+      if (check === null) continue;
       const word = card.german.toLocaleLowerCase('de-DE');
-      if (!endings!.some((e) => word.endsWith(e))) {
-        misfiled.push(`${card.id}: ${card.german} is not -${endings!.join(' / -')}`);
-      }
+      const ok = 'endings' in check
+        ? check.endings.some((e) => word.endsWith(e))
+        : check.predicate(word);
+      if (!ok) misfiled.push(`${card.id}: ${card.german} does not fit family ${fam}`);
     }
     expect(misfiled).toEqual([]);
   });
@@ -171,16 +186,6 @@ describe.each(ARTICLES)('the Endungen deck for "%s"', (article) => {
 describe('the three Endungen decks together', () => {
   const all = ARTICLES.flatMap((a) => decks[a].flashcards.map((c) => ({ ...c, article: a })));
 
-  it('never claims two different articles for the same noun', () => {
-    const byWord = new Map<string, string[]>();
-    for (const card of all) {
-      const key = card.german.toLocaleLowerCase('de-DE');
-      byWord.set(key, [...(byWord.get(key) ?? []), `${card.article} ${card.german}`]);
-    }
-    const clashes = [...byWord.values()].filter((v) => v.length > 1);
-    expect(clashes.map((v) => v.join(' vs '))).toEqual([]);
-  });
-
   it('covers every family listed in the ending table, and no others', () => {
     const used = new Set(all.map(familyOf));
     expect([...used].sort()).toEqual(Object.keys(FAMILY_ENDINGS).sort());
@@ -191,5 +196,104 @@ describe('the three Endungen decks together', () => {
     for (const level of ['A1', 'A2', 'B1', 'B2']) {
       expect(`${level}: ${levels.has(level)}`).toBe(`${level}: true`);
     }
+  });
+});
+
+// ─── The exceptions deck ─────────────────────────────────────────────────────
+
+const exceptions = JSON.parse(
+  readFileSync(join(DIR, 'topic_endungen_ausnahmen.json'), 'utf-8'),
+) as Deck & { usageNotes?: string[] };
+
+const exFamilyOf = (card: Card) => card.id.split('-')[1];
+
+describe('the Ausnahmen deck', () => {
+  it('is reachable from the theme dropdown and the manifest', () => {
+    expect(FLASHCARD_THEMES.map((t) => t.label)).toContain(exceptions.theme);
+    const entry = TOPICWISE_MANIFEST.find((e) => e.file === 'topic_endungen_ausnahmen.json');
+    expect(entry).toBeTruthy();
+    expect(entry!.count).toBe(exceptions.flashcards.length);
+  });
+
+  it('is deliberately mixed — no single article owns it', () => {
+    // The point of the deck. If every card here were one gender, it would be a
+    // fourth rule deck rather than the place where the rules break down.
+    const genders = new Set(exceptions.flashcards.filter((c) => c.gender).map((c) => c.gender));
+    expect([...genders].sort()).toEqual(['das', 'der', 'die']);
+  });
+
+  it('leaves the rule cards without an article', () => {
+    // A rule card standing over der, die and das words cannot claim one of them.
+    for (const card of exceptions.flashcards.filter(isRule)) {
+      expect(`${card.id}: ${card.gender || '(none)'}`).toBe(`${card.id}: (none)`);
+    }
+  });
+
+  it('names the broken rule at the top of every rule card', () => {
+    for (const card of exceptions.flashcards.filter(isRule)) {
+      expect(/^(RULE BROKEN|NO RULE AT ALL)/.test(card.english), `${card.id}: ${card.english.slice(0, 30)}`).toBe(true);
+    }
+  });
+
+  it('gives every exception its contrast pair', () => {
+    // "der Lehrer, aber die Mutter" is the teaching unit here — the lone word
+    // is just vocabulary, the pair is the lesson.
+    const missing = exceptions.flashcards
+      .filter((c) => !isRule(c))
+      .filter((c) => !c.example2?.german.trim());
+    expect(missing.map((c) => `${c.id}: ${c.german}`)).toEqual([]);
+  });
+
+  it('opens every family with exactly one rule card and keeps families contiguous', () => {
+    const seen: string[] = [];
+    for (const card of exceptions.flashcards) {
+      const fam = exFamilyOf(card);
+      if (seen[seen.length - 1] !== fam) seen.push(fam);
+    }
+    expect(seen.length).toBe(new Set(seen).size);
+    for (const fam of seen) {
+      const cards = exceptions.flashcards.filter((c) => exFamilyOf(c) === fam);
+      expect(`${fam}: ${cards.filter(isRule).length}`).toBe(`${fam}: 1`);
+      expect(`${fam}: ${isRule(cards[0])}`).toBe(`${fam}: true`);
+    }
+  });
+
+  it('tells the learner to do the rule decks first', () => {
+    const notes = (exceptions.usageNotes ?? []).join(' ').toLowerCase();
+    expect(notes).toContain('rule');
+  });
+});
+
+describe('all four Endungen decks together', () => {
+  const all = [
+    ...ARTICLES.flatMap((a) => decks[a].flashcards),
+    ...exceptions.flashcards,
+  ].filter((c) => c.gender);
+
+  it('never claims two different articles for the same noun', () => {
+    // A noun has exactly one gender, so the same headword appearing under two
+    // articles anywhere in this family of decks is a factual error. Repeating a
+    // word with the SAME article is fine and sometimes deliberate: der Kuchen
+    // earns a card in the der deck as an -en noun and another in the exceptions
+    // deck as a fake diminutive.
+    const byWord = new Map<string, Set<string>>();
+    for (const card of all) {
+      const key = card.german.toLocaleLowerCase('de-DE');
+      byWord.set(key, (byWord.get(key) ?? new Set()).add(card.gender!));
+    }
+    const clashes = [...byWord.entries()].filter(([, arts]) => arts.size > 1);
+    expect(clashes.map(([w, arts]) => `${w}: ${[...arts].join(' / ')}`)).toEqual([]);
+  });
+
+  it('backs every exception named on a rule card with a card of its own', () => {
+    // The three rule decks name their exceptions in prose. Naming is not
+    // teaching, so each named word must also exist as a real card somewhere.
+    const known = new Set(all.map((c) => c.german.toLocaleLowerCase('de-DE')));
+    const named = [
+      'abitur', 'reichtum', 'irrtum', 'firma', 'geschmack', 'geschichte',
+      'erlaubnis', 'kenntnis', 'name', 'junge', 'disko', 'euro', 'mutter',
+      'tochter', 'fenster', 'wasser',
+    ];
+    expect(named.filter((w) => !known.has(w))).toEqual([]);
   });
 });

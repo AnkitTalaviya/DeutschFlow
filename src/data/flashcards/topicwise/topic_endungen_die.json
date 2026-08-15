@@ -218,6 +218,120 @@
       ]
     },
     {
+      "id": "end-die-ung-11",
+      "german": "Entscheidung",
+      "english": "decision",
+      "phonetics": "ent-SHAI-dung",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Entscheidungen",
+      "level": "A2",
+      "example1": {
+        "german": "Die Entscheidung fällt erst nächste Woche.",
+        "english": "The decision will not be made until next week."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ung"
+      ]
+    },
+    {
+      "id": "end-die-ung-12",
+      "german": "Erklärung",
+      "english": "explanation",
+      "phonetics": "er-KLÄ-rung",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Erklärungen",
+      "level": "A2",
+      "example1": {
+        "german": "Für sein Verhalten gibt es keine gute Erklärung.",
+        "english": "There is no good explanation for his behaviour."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ung"
+      ]
+    },
+    {
+      "id": "end-die-ung-13",
+      "german": "Übung",
+      "english": "exercise, practice",
+      "phonetics": "Ü-bung",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Übungen",
+      "level": "A2",
+      "example1": {
+        "german": "Übung macht bekanntlich den Meister.",
+        "english": "Practice makes perfect, as they say."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ung"
+      ]
+    },
+    {
+      "id": "end-die-ung-14",
+      "german": "Zeitung",
+      "english": "newspaper",
+      "phonetics": "TSAI-tung",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zeitungen",
+      "level": "A2",
+      "example1": {
+        "german": "Die Zeitung kommt bei uns morgens um sechs.",
+        "english": "The newspaper arrives at six in the morning."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ung"
+      ]
+    },
+    {
+      "id": "end-die-ung-15",
+      "german": "Versicherung",
+      "english": "insurance",
+      "phonetics": "fer-ZI-che-rung",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Versicherungen",
+      "level": "A2",
+      "example1": {
+        "german": "Die Versicherung zahlt den Schaden zum Glück.",
+        "english": "The insurance covers the damage, thankfully."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ung"
+      ]
+    },
+    {
+      "id": "end-die-ung-16",
+      "german": "Bedeutung",
+      "english": "meaning, significance",
+      "phonetics": "be-DOI-tung",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bedeutungen",
+      "level": "A2",
+      "example1": {
+        "german": "Das Wort hat im Deutschen zwei Bedeutungen.",
+        "english": "The word has two meanings in German."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ung"
+      ]
+    },
+    {
       "id": "end-die-heit-00",
       "german": "-heit",
       "english": "RULE — every -heit noun is die. Plural: -heiten. It turns an adjective into a thing: frei → die Freiheit, wahr → die Wahrheit.",
@@ -382,6 +496,82 @@
       "example1": {
         "german": "Diese Krankheit ist heute gut behandelbar.",
         "english": "This illness is easily treatable today."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "heit"
+      ]
+    },
+    {
+      "id": "end-die-heit-09",
+      "german": "Kindheit",
+      "english": "childhood",
+      "phonetics": "KINT-hait",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Seine Kindheit hat er auf dem Land verbracht.",
+        "english": "He spent his childhood in the countryside."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "heit"
+      ]
+    },
+    {
+      "id": "end-die-heit-10",
+      "german": "Mehrheit",
+      "english": "majority",
+      "phonetics": "MER-hait",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mehrheiten",
+      "level": "B1",
+      "example1": {
+        "german": "Die Mehrheit war am Ende eindeutig dagegen.",
+        "english": "The majority was clearly against it in the end."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "heit"
+      ]
+    },
+    {
+      "id": "end-die-heit-11",
+      "german": "Einheit",
+      "english": "unit; unity",
+      "phonetics": "AIN-hait",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Einheiten",
+      "level": "B1",
+      "example1": {
+        "german": "Die Einheit stimmt in der Tabelle nicht.",
+        "english": "The unit in the table is wrong."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "heit"
+      ]
+    },
+    {
+      "id": "end-die-heit-12",
+      "german": "Dummheit",
+      "english": "stupidity; a foolish act",
+      "phonetics": "DUM-hait",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Dummheiten",
+      "level": "B1",
+      "example1": {
+        "german": "Das war eine Dummheit, das gebe ich zu.",
+        "english": "That was a foolish thing to do, I admit."
       },
       "tags": [
         "endung",
@@ -562,6 +752,82 @@
       ]
     },
     {
+      "id": "end-die-keit-09",
+      "german": "Wirklichkeit",
+      "english": "reality",
+      "phonetics": "VIRK-lich-kait",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "In Wirklichkeit war alles halb so schlimm.",
+        "english": "In reality it was only half as bad."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "keit"
+      ]
+    },
+    {
+      "id": "end-die-keit-10",
+      "german": "Gerechtigkeit",
+      "english": "justice",
+      "phonetics": "ge-RECH-tich-kait",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Gerechtigkeit ist in diesem Fall schwer herzustellen.",
+        "english": "Justice is hard to achieve in this case."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "keit"
+      ]
+    },
+    {
+      "id": "end-die-keit-11",
+      "german": "Pünktlichkeit",
+      "english": "punctuality",
+      "phonetics": "PÜNKT-lich-kait",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Auf Pünktlichkeit legt er großen Wert.",
+        "english": "He places great value on punctuality."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "keit"
+      ]
+    },
+    {
+      "id": "end-die-keit-12",
+      "german": "Höflichkeit",
+      "english": "politeness",
+      "phonetics": "HÖF-lich-kait",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Höflichkeiten",
+      "level": "B1",
+      "example1": {
+        "german": "Das war reine Höflichkeit, nichts weiter.",
+        "english": "That was pure politeness, nothing more."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "keit"
+      ]
+    },
+    {
       "id": "end-die-schaft-00",
       "german": "-schaft",
       "english": "RULE — -schaft is die. Plural: -schaften. It makes a group or a state out of something: der Freund → die Freundschaft.",
@@ -726,6 +992,82 @@
       "example1": {
         "german": "Die Wirtschaft wächst langsamer als erwartet.",
         "english": "The economy is growing more slowly than expected."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "schaft"
+      ]
+    },
+    {
+      "id": "end-die-schaft-09",
+      "german": "Mitgliedschaft",
+      "english": "membership",
+      "phonetics": "MIT-gleet-shaft",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mitgliedschaften",
+      "level": "B1",
+      "example1": {
+        "german": "Die Mitgliedschaft verlängert sich automatisch.",
+        "english": "The membership renews automatically."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "schaft"
+      ]
+    },
+    {
+      "id": "end-die-schaft-10",
+      "german": "Nachbarschaft",
+      "english": "neighbourhood",
+      "phonetics": "NACH-bar-shaft",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nachbarschaften",
+      "level": "B1",
+      "example1": {
+        "german": "Die Nachbarschaft hat sich in zehn Jahren stark verändert.",
+        "english": "The neighbourhood has changed a lot in ten years."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "schaft"
+      ]
+    },
+    {
+      "id": "end-die-schaft-11",
+      "german": "Herrschaft",
+      "english": "rule, dominion",
+      "phonetics": "HER-shaft",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Herrschaften",
+      "level": "B1",
+      "example1": {
+        "german": "Die Herrschaft der Familie dauerte zwei Jahrhunderte.",
+        "english": "The family ruled for two centuries."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "schaft"
+      ]
+    },
+    {
+      "id": "end-die-schaft-12",
+      "german": "Bereitschaft",
+      "english": "willingness, readiness",
+      "phonetics": "be-RAIT-shaft",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Die Bereitschaft zu helfen war überraschend groß.",
+        "english": "The willingness to help was surprisingly great."
       },
       "tags": [
         "endung",
@@ -906,6 +1248,82 @@
       ]
     },
     {
+      "id": "end-die-ion-09",
+      "german": "Nation",
+      "english": "nation",
+      "phonetics": "na-TSION",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nationen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Nation feiert heute ihren Feiertag.",
+        "english": "The nation is celebrating its national holiday today."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ion"
+      ]
+    },
+    {
+      "id": "end-die-ion-10",
+      "german": "Aktion",
+      "english": "campaign, action",
+      "phonetics": "ak-TSION",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aktionen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Aktion läuft noch bis Monatsende.",
+        "english": "The campaign runs until the end of the month."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ion"
+      ]
+    },
+    {
+      "id": "end-die-ion-11",
+      "german": "Produktion",
+      "english": "production",
+      "phonetics": "pro-duk-TSION",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Produktionen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Produktion steht seit gestern still.",
+        "english": "Production has been at a standstill since yesterday."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ion"
+      ]
+    },
+    {
+      "id": "end-die-ion-12",
+      "german": "Organisation",
+      "english": "organisation",
+      "phonetics": "or-ga-ni-za-TSION",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Organisationen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Organisation der Feier übernimmt sie.",
+        "english": "She is taking care of organising the party."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ion"
+      ]
+    },
+    {
       "id": "end-die-taet-00",
       "german": "-tät",
       "english": "RULE — -tät (usually -ität) is die. Plural: -täten. It matches English -ity: quality → die Qualität, reality → die Realität.",
@@ -1051,6 +1469,82 @@
       "example1": {
         "german": "Die Kapazität des Saals ist begrenzt.",
         "english": "The capacity of the hall is limited."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "taet"
+      ]
+    },
+    {
+      "id": "end-die-taet-08",
+      "german": "Nationalität",
+      "english": "nationality",
+      "phonetics": "na-tsio-na-li-TÄT",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nationalitäten",
+      "level": "B2",
+      "example1": {
+        "german": "Die Nationalität steht auf Seite zwei.",
+        "english": "The nationality is on page two."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "taet"
+      ]
+    },
+    {
+      "id": "end-die-taet-09",
+      "german": "Elektrizität",
+      "english": "electricity",
+      "phonetics": "e-lek-tri-tsi-TÄT",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Elektrizität war damals noch ein Luxus.",
+        "english": "Electricity was still a luxury back then."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "taet"
+      ]
+    },
+    {
+      "id": "end-die-taet-10",
+      "german": "Solidarität",
+      "english": "solidarity",
+      "phonetics": "zo-li-da-ri-TÄT",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B2",
+      "example1": {
+        "german": "Die Solidarität unter den Kollegen war groß.",
+        "english": "Solidarity among the colleagues was strong."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "taet"
+      ]
+    },
+    {
+      "id": "end-die-taet-11",
+      "german": "Priorität",
+      "english": "priority",
+      "phonetics": "pri-o-ri-TÄT",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Prioritäten",
+      "level": "B2",
+      "example1": {
+        "german": "Die Priorität liegt eindeutig woanders.",
+        "english": "The priority clearly lies elsewhere."
       },
       "tags": [
         "endung",
@@ -1212,6 +1706,82 @@
       ]
     },
     {
+      "id": "end-die-ie-08",
+      "german": "Chemie",
+      "english": "chemistry",
+      "phonetics": "che-MIE",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Chemie habe ich in der Schule nie richtig verstanden.",
+        "english": "I never really understood chemistry at school."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ie"
+      ]
+    },
+    {
+      "id": "end-die-ie-09",
+      "german": "Philosophie",
+      "english": "philosophy",
+      "phonetics": "fi-lo-zo-FIE",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Philosophien",
+      "level": "B1",
+      "example1": {
+        "german": "Die Philosophie dahinter überzeugt mich.",
+        "english": "The philosophy behind it convinces me."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ie"
+      ]
+    },
+    {
+      "id": "end-die-ie-10",
+      "german": "Garantie",
+      "english": "guarantee, warranty",
+      "phonetics": "ga-ran-TIE",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Garantien",
+      "level": "B1",
+      "example1": {
+        "german": "Die Garantie läuft noch bis März.",
+        "english": "The warranty runs until March."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ie"
+      ]
+    },
+    {
+      "id": "end-die-ie-11",
+      "german": "Kopie",
+      "english": "copy",
+      "phonetics": "ko-PIE",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kopien",
+      "level": "B1",
+      "example1": {
+        "german": "Die Kopie ist kaum zu lesen.",
+        "english": "The copy is barely legible."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ie"
+      ]
+    },
+    {
       "id": "end-die-ik-00",
       "german": "-ik",
       "english": "RULE — -ik is die. Plural: -iken where one exists. Many of these look like English -ic or -ics: Musik, Politik, Technik.",
@@ -1357,6 +1927,82 @@
       "example1": {
         "german": "In der Fabrik arbeiten dreihundert Menschen.",
         "english": "Three hundred people work in the factory."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ik"
+      ]
+    },
+    {
+      "id": "end-die-ik-08",
+      "german": "Mathematik",
+      "english": "mathematics",
+      "phonetics": "ma-te-ma-TIK",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Mathematik war nie meine Stärke.",
+        "english": "Maths was never my strong point."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ik"
+      ]
+    },
+    {
+      "id": "end-die-ik-09",
+      "german": "Klinik",
+      "english": "clinic, hospital",
+      "phonetics": "KLI-nik",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kliniken",
+      "level": "B1",
+      "example1": {
+        "german": "Die Klinik liegt etwas außerhalb.",
+        "english": "The clinic is a little way out of town."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ik"
+      ]
+    },
+    {
+      "id": "end-die-ik-10",
+      "german": "Republik",
+      "english": "republic",
+      "phonetics": "re-pu-BLIK",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Republiken",
+      "level": "B1",
+      "example1": {
+        "german": "Die Republik wurde nach dem Krieg ausgerufen.",
+        "english": "The republic was proclaimed after the war."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ik"
+      ]
+    },
+    {
+      "id": "end-die-ik-11",
+      "german": "Elektronik",
+      "english": "electronics",
+      "phonetics": "e-lek-TRO-nik",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Die Elektronik im Auto macht ständig Probleme.",
+        "english": "The electronics in the car keep causing trouble."
       },
       "tags": [
         "endung",
@@ -1518,6 +2164,82 @@
       ]
     },
     {
+      "id": "end-die-ur-08",
+      "german": "Diktatur",
+      "english": "dictatorship",
+      "phonetics": "dik-ta-TUR",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Diktaturen",
+      "level": "B2",
+      "example1": {
+        "german": "Die Diktatur endete nach vierzig Jahren.",
+        "english": "The dictatorship ended after forty years."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ur"
+      ]
+    },
+    {
+      "id": "end-die-ur-09",
+      "german": "Agentur",
+      "english": "agency",
+      "phonetics": "a-gen-TUR",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Agenturen",
+      "level": "B2",
+      "example1": {
+        "german": "Die Agentur kümmert sich um alles Weitere.",
+        "english": "The agency takes care of everything else."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ur"
+      ]
+    },
+    {
+      "id": "end-die-ur-10",
+      "german": "Karikatur",
+      "english": "caricature, cartoon",
+      "phonetics": "ka-ri-ka-TUR",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Karikaturen",
+      "level": "B2",
+      "example1": {
+        "german": "Die Karikatur hat für einigen Ärger gesorgt.",
+        "english": "The cartoon caused quite a bit of trouble."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ur"
+      ]
+    },
+    {
+      "id": "end-die-ur-11",
+      "german": "Signatur",
+      "english": "signature",
+      "phonetics": "zig-na-TUR",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Signaturen",
+      "level": "B2",
+      "example1": {
+        "german": "Die Signatur fehlt noch unten rechts.",
+        "english": "The signature is still missing at the bottom right."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ur"
+      ]
+    },
+    {
       "id": "end-die-anz-00",
       "german": "-anz / -enz",
       "english": "RULE — both -anz and -enz are die. Plural: -anzen, -enzen. They match English -ance and -ence: distance → die Distanz, conference → die Konferenz.",
@@ -1671,6 +2393,101 @@
       ]
     },
     {
+      "id": "end-die-anz-08",
+      "german": "Substanz",
+      "english": "substance",
+      "phonetics": "zup-STANTS",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Substanzen",
+      "level": "B2",
+      "example1": {
+        "german": "Der Kritik fehlt es an Substanz.",
+        "english": "The criticism lacks substance."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "anz"
+      ]
+    },
+    {
+      "id": "end-die-anz-09",
+      "german": "Instanz",
+      "english": "authority, instance",
+      "phonetics": "in-STANTS",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Instanzen",
+      "level": "B2",
+      "example1": {
+        "german": "In erster Instanz wurde er freigesprochen.",
+        "english": "He was acquitted at first instance."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "anz"
+      ]
+    },
+    {
+      "id": "end-die-anz-10",
+      "german": "Frequenz",
+      "english": "frequency",
+      "phonetics": "fre-KVENTS",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Frequenzen",
+      "level": "B2",
+      "example1": {
+        "german": "Die Frequenz lässt sich hier von Hand einstellen.",
+        "english": "The frequency can be set by hand here."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "anz"
+      ]
+    },
+    {
+      "id": "end-die-anz-11",
+      "german": "Konsequenz",
+      "english": "consequence; consistency",
+      "phonetics": "kon-ze-KVENTS",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Konsequenzen",
+      "level": "B2",
+      "example1": {
+        "german": "Die Konsequenz daraus zieht jeder für sich.",
+        "english": "Everyone draws their own conclusion from that."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "anz"
+      ]
+    },
+    {
+      "id": "end-die-anz-12",
+      "german": "Kompetenz",
+      "english": "competence; authority",
+      "phonetics": "kom-pe-TENTS",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kompetenzen",
+      "level": "B2",
+      "example1": {
+        "german": "Dafür fehlt uns schlicht die Kompetenz.",
+        "english": "We simply lack the authority for that."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "anz"
+      ]
+    },
+    {
       "id": "end-die-ei-00",
       "german": "-ei",
       "english": "RULE — -ei is die, with the stress on the end: die BäckeREI. Plural: -eien. Very often it is the place where a trade happens.",
@@ -1805,6 +2622,63 @@
       ]
     },
     {
+      "id": "end-die-ei-07",
+      "german": "Wäscherei",
+      "english": "laundry",
+      "phonetics": "vä-she-RAI",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wäschereien",
+      "level": "A2",
+      "example1": {
+        "german": "Die Wäscherei um die Ecke ist deutlich günstiger.",
+        "english": "The laundry round the corner is much cheaper."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ei"
+      ]
+    },
+    {
+      "id": "end-die-ei-08",
+      "german": "Malerei",
+      "english": "painting (art form)",
+      "phonetics": "ma-le-RAI",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Malereien",
+      "level": "A2",
+      "example1": {
+        "german": "Die Malerei stammt aus dem letzten Jahrhundert.",
+        "english": "The painting dates from the last century."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ei"
+      ]
+    },
+    {
+      "id": "end-die-ei-09",
+      "german": "Konditorei",
+      "english": "patisserie, cake shop",
+      "phonetics": "kon-di-to-RAI",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Konditoreien",
+      "level": "A2",
+      "example1": {
+        "german": "In der Konditorei gibt es den besten Kuchen der Stadt.",
+        "english": "The best cake in town is at the patisserie."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ei"
+      ]
+    },
+    {
       "id": "end-die-in-00",
       "german": "-in",
       "english": "RULE — -in marks a female person and is always die. Plural: -innen, with a double n. Add it to almost any job: der Lehrer → die Lehrerin.",
@@ -1931,6 +2805,101 @@
       "example1": {
         "german": "Meine Freundin holt mich vom Bahnhof ab.",
         "english": "My friend is picking me up from the station."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "in"
+      ]
+    },
+    {
+      "id": "end-die-in-07",
+      "german": "Chefin",
+      "english": "boss (female)",
+      "phonetics": "SHE-fin",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Chefinnen",
+      "level": "A1",
+      "example1": {
+        "german": "Meine Chefin ist diese Woche im Urlaub.",
+        "english": "My boss is on holiday this week."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "in"
+      ]
+    },
+    {
+      "id": "end-die-in-08",
+      "german": "Kellnerin",
+      "english": "waitress",
+      "phonetics": "KEL-ne-rin",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kellnerinnen",
+      "level": "A1",
+      "example1": {
+        "german": "Die Kellnerin bringt gleich die Karte.",
+        "english": "The waitress will bring the menu in a moment."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "in"
+      ]
+    },
+    {
+      "id": "end-die-in-09",
+      "german": "Verkäuferin",
+      "english": "shop assistant (female)",
+      "phonetics": "fer-KOI-fe-rin",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Verkäuferinnen",
+      "level": "A1",
+      "example1": {
+        "german": "Die Verkäuferin hat uns gut beraten.",
+        "english": "The shop assistant advised us well."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "in"
+      ]
+    },
+    {
+      "id": "end-die-in-10",
+      "german": "Schülerin",
+      "english": "pupil (female)",
+      "phonetics": "SHÜ-le-rin",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schülerinnen",
+      "level": "A1",
+      "example1": {
+        "german": "Die Schülerin hat die beste Note geschrieben.",
+        "english": "The pupil got the best mark."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "in"
+      ]
+    },
+    {
+      "id": "end-die-in-11",
+      "german": "Sängerin",
+      "english": "singer (female)",
+      "phonetics": "ZEN-ge-rin",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Sängerinnen",
+      "level": "A1",
+      "example1": {
+        "german": "Die Sängerin tritt heute zum letzten Mal auf.",
+        "english": "The singer is performing for the last time today."
       },
       "tags": [
         "endung",
@@ -2089,6 +3058,407 @@
         "endung",
         "die",
         "e"
+      ]
+    },
+    {
+      "id": "end-die-e-08",
+      "german": "Sonne",
+      "english": "sun",
+      "phonetics": "ZO-ne",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "A1",
+      "example1": {
+        "german": "Die Sonne kommt langsam hinter den Wolken hervor.",
+        "english": "The sun is slowly coming out from behind the clouds."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "e"
+      ]
+    },
+    {
+      "id": "end-die-e-09",
+      "german": "Lampe",
+      "english": "lamp",
+      "phonetics": "LAM-pe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Lampen",
+      "level": "A1",
+      "example1": {
+        "german": "Die Lampe im Flur ist schon wieder kaputt.",
+        "english": "The lamp in the hallway is broken again."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "e"
+      ]
+    },
+    {
+      "id": "end-die-e-10",
+      "german": "Tasche",
+      "english": "bag; pocket",
+      "phonetics": "TA-she",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Taschen",
+      "level": "A1",
+      "example1": {
+        "german": "Die Tasche steht noch hinten im Auto.",
+        "english": "The bag is still in the back of the car."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "e"
+      ]
+    },
+    {
+      "id": "end-die-e-11",
+      "german": "Karte",
+      "english": "card; ticket; map",
+      "phonetics": "KAR-te",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Karten",
+      "level": "A1",
+      "example1": {
+        "german": "Die Karte gilt nur für den heutigen Tag.",
+        "english": "The ticket is valid for today only."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "e"
+      ]
+    },
+    {
+      "id": "end-die-e-12",
+      "german": "Nase",
+      "english": "nose",
+      "phonetics": "NA-ze",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nasen",
+      "level": "A1",
+      "example1": {
+        "german": "Die Nase läuft mir schon den ganzen Tag.",
+        "english": "My nose has been running all day."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "e"
+      ]
+    },
+    {
+      "id": "end-die-e-13",
+      "german": "Schule",
+      "english": "school",
+      "phonetics": "SHU-le",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schulen",
+      "level": "A1",
+      "example1": {
+        "german": "Die Schule fängt um Viertel vor acht an.",
+        "english": "School starts at a quarter to eight."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "e"
+      ]
+    },
+    {
+      "id": "end-die-e-14",
+      "german": "Küche",
+      "english": "kitchen; cuisine",
+      "phonetics": "KÜ-che",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Küchen",
+      "level": "A1",
+      "example1": {
+        "german": "Die Küche ist bei uns das Herz der Wohnung.",
+        "english": "The kitchen is the heart of our flat."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "e"
+      ]
+    },
+    {
+      "id": "end-die-age-00",
+      "german": "-age",
+      "english": "RULE — -age comes from French and is die. Plural: -n. The stress falls on the ending and the g sounds like the s in \"measure\": die GaRAsche.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "die",
+      "plural": "-n",
+      "level": "B1",
+      "example1": {
+        "german": "die Garage, die Etage, die Passage",
+        "english": "French in, feminine out."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "age",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-die-age-01",
+      "german": "Garage",
+      "english": "garage",
+      "phonetics": "ga-RA-zhe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Garagen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Garage ist für unser Auto zu klein.",
+        "english": "The garage is too small for our car."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "age"
+      ]
+    },
+    {
+      "id": "end-die-age-02",
+      "german": "Etage",
+      "english": "floor, storey",
+      "phonetics": "e-TA-zhe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Etagen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Etage darüber steht seit Monaten leer.",
+        "english": "The floor above has been empty for months."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "age"
+      ]
+    },
+    {
+      "id": "end-die-age-03",
+      "german": "Passage",
+      "english": "passage; arcade",
+      "phonetics": "pa-SA-zhe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Passagen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Passage im Text ist schwer zu verstehen.",
+        "english": "The passage in the text is hard to understand."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "age"
+      ]
+    },
+    {
+      "id": "end-die-age-04",
+      "german": "Reportage",
+      "english": "report, feature",
+      "phonetics": "re-por-TA-zhe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Reportagen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Reportage läuft heute Abend im Fernsehen.",
+        "english": "The feature is on television tonight."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "age"
+      ]
+    },
+    {
+      "id": "end-die-age-05",
+      "german": "Massage",
+      "english": "massage",
+      "phonetics": "ma-SA-zhe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Massagen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Massage hat richtig gutgetan.",
+        "english": "The massage did me a lot of good."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "age"
+      ]
+    },
+    {
+      "id": "end-die-age-06",
+      "german": "Blamage",
+      "english": "embarrassment, humiliation",
+      "phonetics": "bla-MA-zhe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Blamagen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Blamage war kaum zu überbieten.",
+        "english": "The embarrassment could hardly have been worse."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "age"
+      ]
+    },
+    {
+      "id": "end-die-ade-00",
+      "german": "-ade / -ette / -üre",
+      "english": "RULE — three more French endings, all die: -ade, -ette and -üre. Plural: -n. They name everyday things and drinks rather than abstract ideas, which is a useful hint when you meet a new one.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "gender": "die",
+      "plural": "-n",
+      "level": "B1",
+      "example1": {
+        "german": "die Limonade, die Tablette, die Broschüre",
+        "english": "Three endings, one gender."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ade",
+        "regel"
+      ]
+    },
+    {
+      "id": "end-die-ade-01",
+      "german": "Limonade",
+      "english": "lemonade, soft drink",
+      "phonetics": "li-mo-NA-de",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Limonaden",
+      "level": "B1",
+      "example1": {
+        "german": "Die Limonade ist mir viel zu süß.",
+        "english": "The lemonade is far too sweet for me."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ade"
+      ]
+    },
+    {
+      "id": "end-die-ade-02",
+      "german": "Marmelade",
+      "english": "jam",
+      "phonetics": "mar-me-LA-de",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Marmeladen",
+      "level": "B1",
+      "example1": {
+        "german": "Die Marmelade hat meine Großmutter gekocht.",
+        "english": "My grandmother made the jam."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ade"
+      ]
+    },
+    {
+      "id": "end-die-ade-03",
+      "german": "Toilette",
+      "english": "toilet",
+      "phonetics": "toa-LE-te",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Toiletten",
+      "level": "B1",
+      "example1": {
+        "german": "Die Toilette ist am Ende des Gangs.",
+        "english": "The toilet is at the end of the corridor."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ade"
+      ]
+    },
+    {
+      "id": "end-die-ade-04",
+      "german": "Tablette",
+      "english": "tablet, pill",
+      "phonetics": "ta-BLE-te",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tabletten",
+      "level": "B1",
+      "example1": {
+        "german": "Die Tablette nimmt man nach dem Essen.",
+        "english": "The tablet is taken after meals."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ade"
+      ]
+    },
+    {
+      "id": "end-die-ade-05",
+      "german": "Broschüre",
+      "english": "brochure",
+      "phonetics": "bro-SHÜ-re",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Broschüren",
+      "level": "B1",
+      "example1": {
+        "german": "Die Broschüre liegt am Eingang aus.",
+        "english": "The brochure is available at the entrance."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ade"
+      ]
+    },
+    {
+      "id": "end-die-ade-06",
+      "german": "Lektüre",
+      "english": "reading, reading matter",
+      "phonetics": "lek-TÜ-re",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Lektüren",
+      "level": "B1",
+      "example1": {
+        "german": "Die Lektüre für den Kurs steht online.",
+        "english": "The reading for the course is online."
+      },
+      "tags": [
+        "endung",
+        "die",
+        "ade"
       ]
     }
   ]

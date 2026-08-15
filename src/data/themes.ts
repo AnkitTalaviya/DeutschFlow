@@ -41,9 +41,10 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   // the picker. Inside each deck the endings are contiguous families, each
   // opening with its rule card — and every card in a deck is the same colour,
   // because the renderer tints by article.
-  { id: 'endungen-der', label: 'Noun Endings: der (Endungen)', description: 'The endings that are always masculine — der -er, -ling, -ismus, -ant/-ent, -or, -eur, -ich/-ig, -us, plus days, months and weather. Rule card first, then the words (A1–B2).', category: 'core', curated: true },
-  { id: 'endungen-die', label: 'Noun Endings: die (Endungen)', description: 'The endings that are always feminine — die -ung, -heit, -keit, -schaft, -ion, -tät, -ie, -ik, -ur, -anz/-enz, -ei, -in, -e. Thirteen families, rule card first (A1–B2).', category: 'core', curated: true },
-  { id: 'endungen-das', label: 'Noun Endings: das (Endungen)', description: 'The endings that are always neuter — das -chen, -lein, -ment, -um, -tum, -nis, -ma, Ge-, -o, and any verb used as a noun. Rule card first, exceptions named (A1–B2).', category: 'core', curated: true },
+  { id: 'endungen-der', label: 'Noun Endings: der (Endungen)', description: 'The endings that are always masculine — der -er, -ling, -ismus, -ant/-ent, -or, -eur, -ich/-ig, -us, -en, -at/-är, plus days, months and weather. Rule card first, then the words (A1–B2).', category: 'core', curated: true },
+  { id: 'endungen-die', label: 'Noun Endings: die (Endungen)', description: 'The endings that are always feminine — die -ung, -heit, -keit, -schaft, -ion, -tät, -ie, -ik, -ur, -anz/-enz, -ei, -in, -e, -age, -ade/-ette/-üre. Fifteen families, rule card first (A1–B2).', category: 'core', curated: true },
+  { id: 'endungen-das', label: 'Noun Endings: das (Endungen)', description: 'The endings that are always neuter — das -chen, -lein, -ment, -um, -tum, -nis, -ma, Ge-, -zeug, -at, -tel, -o, and any verb used as a noun. Rule card first, exceptions named (A1–B2).', category: 'core', curated: true },
+  { id: 'endungen-ausnahmen', label: 'Noun Endings: the Exceptions (Ausnahmen)', description: 'Every word that breaks an ending rule, grouped by the rule it breaks — die Mutter, das Abitur, die Firma — plus the traps where the ending was never a suffix (der Kuchen, der Sprung) and the one ending with no rule at all, -el (A2–B2).', category: 'core', curated: true },
   { id: 'rhetoric-argumentation', label: 'Rhetoric & Argumentation', description: 'Opinions, arguments, agreement, and structuring ideas (B2).', category: 'core', curated: true },
   { id: 'formal-informal-address', label: 'Formal & Informal Address', description: 'Register, salutations, polite requests, and etiquette (B2).', category: 'core', curated: true },
 
