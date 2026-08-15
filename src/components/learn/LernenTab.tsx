@@ -7,6 +7,20 @@ interface LernenTabProps {
   onShowGrammarBrowser: () => void;
 }
 
+
+/**
+ * Tools that had no entry point of their own before. Kept as data so the grid
+ * stays one block of markup rather than six near-identical buttons.
+ */
+const TOOLS: { view: AppView; emoji: string; title: string; hint: string; aria: string }[] = [
+  { view: 'phrasebook', emoji: '💬', title: 'Redemittel', hint: 'Feste Wendungen für Alltag und Prüfung', aria: 'Open phrasebook' },
+  { view: 'starred',    emoji: '⭐', title: 'Markiert',   hint: 'Deine gespeicherten Wörter',            aria: 'Open starred vocabulary' },
+  { view: 'daily-tips', emoji: '💡', title: 'Tipps',      hint: 'Kurze Lerntipps, jeden Tag neu',        aria: 'Open daily tips' },
+  { view: 'story',      emoji: '📖', title: 'Geschichten', hint: 'KI-Geschichten auf deinem Niveau',     aria: 'Open AI story generator' },
+  { view: 'dictionary', emoji: '🔎', title: 'Wörterbuch', hint: 'Nachschlagen und speichern',            aria: 'Open dictionary' },
+  { view: 'games',      emoji: '🎮', title: 'Spiele',     hint: 'Üben, ohne dass es sich so anfühlt',    aria: 'Open games' },
+];
+
 export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
   return (
     <div>
@@ -191,6 +205,51 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           <path d="M9 18l6-6-6-6" />
         </svg>
       </button>
+
+
+      {/* ── Werkzeuge ──────────────────────────────────────────────────────
+          Four features that existed but had no entry point of their own:
+          Phrasebook and Starred were reachable only from inside the dictionary,
+          Daily Tips only from a popup bubble that vanishes once dismissed, and
+          the story generator only from deep inside a learning chapter. A
+          feature nobody can find is a feature that does not exist. */}
+      <div style={{ marginTop: 18, marginBottom: 10 }}>
+        <div style={{
+          fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.12em',
+          textTransform: 'uppercase', color: colors.text.tertiary, marginBottom: 8,
+        }}>
+          Werkzeuge
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
+          {TOOLS.map((tool) => (
+            <button
+              key={tool.view}
+              onClick={() => setView(tool.view)}
+              aria-label={tool.aria}
+              style={{
+                display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 4,
+                padding: '12px 14px', width: '100%', textAlign: 'left', cursor: 'pointer',
+                background: `linear-gradient(135deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
+                border: `1px solid ${colors.line.default}`,
+                borderRadius: radius.xl,
+                transition: `opacity ${motion.duration.micro} ${motion.easing.standard}`,
+              }}
+            >
+              <span style={{ fontSize: 17, lineHeight: 1 }} aria-hidden="true">{tool.emoji}</span>
+              <span style={{
+                fontFamily: fonts.body, fontSize: 12.5, fontWeight: 600, color: colors.text.primary,
+              }}>
+                {tool.title}
+              </span>
+              <span style={{
+                fontFamily: fonts.body, fontSize: 10.5, color: colors.text.tertiary, lineHeight: 1.35,
+              }}>
+                {tool.hint}
+              </span>
+            </button>
+          ))}
+        </div>
+      </div>
 
       <LearnPathPage setView={setView} onShowGrammarBrowser={onShowGrammarBrowser} />
     </div>

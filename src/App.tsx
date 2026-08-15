@@ -165,6 +165,7 @@ function Landing() {
 // All hooks that call protected APIs live here — they will never fire before auth is
 // fully confirmed, eliminating the 403-from-ToS-middleware loop.
 function AuthenticatedApp() {
+  const { t } = useTranslation();
   const { user, profile } = useAuth();
   const [view, setViewRaw] = useState<AppView>('dashboard');
   const historyRef = useRef<AppView[]>([]);
@@ -372,6 +373,11 @@ function AuthenticatedApp() {
       case 'training':        return <TrainingHub setView={setView} onBack={() => goBack()} />;
       case 'daily-tips':  return <TipHistoryPage onBack={() => goBack()} />;
       case 'games':       return <GamesHub setView={setView} onBack={() => goBack()} />;
+      // /billing is a routable, restorable URL with no screen of its own — it
+      // fell through to the dashboard, so an old bookmark or a link in an
+      // invoice email landed somewhere unrelated. Plans and credits live on
+      // the same screen, so it points there.
+      case 'billing':
       case 'credits':     return <CreditsPage onBack={() => goBack()} />;
       case 'payment-result':
         return (
@@ -420,7 +426,15 @@ function AuthenticatedApp() {
           </motion.div>
         )}
       </AnimatePresence>
-      <main className={cn(
+      {/* First tab stop on every screen: jump past the chrome to the content.
+          Hidden until focused — see .skip-link in index.css. */}
+      <a href="#main-content" className="skip-link">
+        {t('a11y.skipToContent')}
+      </a>
+      <main
+        id="main-content"
+        tabIndex={-1}
+        className={cn(
         'max-w-4xl mx-auto px-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:px-6',
         'pb-[calc(3.5rem+env(safe-area-inset-bottom)+1.5rem)]',
       )}>

@@ -1482,5 +1482,8 @@
   "resume": {
     "hubTitle": "Continue where you left off",
     "dismiss": "Dismiss"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content"
   }
 }

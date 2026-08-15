@@ -322,3 +322,66 @@
     background-color: var(--color-df-coral);
   }
 }
+
+/* ── Accessibility ─────────────────────────────────────────────────────────
+   Added after an audit found three gaps that only affect people not using a
+   mouse, which is exactly why they had gone unnoticed. */
+
+/* 1. A visible focus ring.
+      Nothing in the app drew one, so a keyboard user could tab through the
+      whole interface with no idea where they were. :focus-visible keeps it off
+      for mouse clicks, so the look is unchanged for pointer users. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-df-coral, #FF6B47);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* 2. Respect a system request for less motion.
+      The app leans on framer-motion, and vestibular disorders make large
+      transitions genuinely unpleasant. Near-zero durations keep every
+      animation callback firing, so nothing that waits on `onAnimationComplete`
+      can stall. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 3. Visually hidden text that screen readers still announce, plus the skip
+      link that becomes visible once focused. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  z-index: 200;
+  transform: translate(-50%, -120%);
+  padding: 10px 18px;
+  border-radius: 0 0 12px 12px;
+  background: var(--color-df-coral, #FF6B47);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  transition: transform 150ms ease-out;
+}
+
+.skip-link:focus {
+  transform: translate(-50%, 0);
+}
