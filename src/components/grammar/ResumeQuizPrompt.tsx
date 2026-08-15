@@ -1,5 +1,7 @@
+import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 
+import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { colors } from '../../lib/theme/tokens';
 
 /**
@@ -24,6 +26,25 @@ export function ResumeQuizPrompt({
   onRestart: () => void;
 }) {
   const { t } = useTranslation();
+  const headingId = 'resume-quiz-heading';
+  const primaryRef = useRef<HTMLButtonElement>(null);
+
+  // The page behind must not scroll while a modal is up.
+  useBodyScrollLock(true);
+
+  // Escape closes it the way the secondary action does — a dialog a keyboard
+  // user cannot dismiss is a trap, and starting fresh is the safe default
+  // because it discards nothing the learner has not already seen.
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') onRestart();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onRestart]);
+
+  // Move focus into the dialog so the next Tab stays inside it.
+  useEffect(() => { primaryRef.current?.focus(); }, []);
 
   return (
     <div
@@ -34,13 +55,16 @@ export function ResumeQuizPrompt({
         backdropFilter: 'blur(8px)', WebkitBackdropFilter: 'blur(8px)',
         padding: 20,
       }}
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby={headingId}
     >
       <div style={{
         width: '100%', maxWidth: 360, borderRadius: 18, padding: 22,
         background: colors.surface.s1, border: `1px solid ${colors.line.soft}`,
         textAlign: 'center',
       }}>
-        <h3 style={{ color: colors.text.primary, fontSize: 17, fontWeight: 800, margin: 0 }}>
+        <h3 id={headingId} style={{ color: colors.text.primary, fontSize: 17, fontWeight: 800, margin: 0 }}>
           {t('srs.resume.title')}
         </h3>
         <p style={{ color: colors.text.secondary, fontSize: 13.5, lineHeight: 1.55, marginTop: 8 }}>
@@ -48,6 +72,7 @@ export function ResumeQuizPrompt({
         </p>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 9, marginTop: 18 }}>
           <button
+            ref={primaryRef}
             type="button"
             onClick={onResume}
             style={{

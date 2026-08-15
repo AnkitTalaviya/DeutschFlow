@@ -24,6 +24,7 @@ import {
   type DeckFiltersState,
 } from '../lib/srs/filters';
 import { isFlashcardEditable } from '../lib/srs/defaults';
+import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
 import { recordFlashcardStudyCompletion } from '../lib/progress/studyProgress';
 import {
   clearResumePoint, readResumePoint, resolveResumeIndex, saveResumePoint,
@@ -195,6 +196,19 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       clearResumePoint(user.uid, 'flashcards', session.sessionTitle);
     }
   }, [session.completed, session.sessionTitle, user]);
+
+  useBodyScrollLock(exitPrompt);
+
+  // Escape backs out of the sheet rather than out of the deck: the destructive
+  // choice should never be the one a stray key press makes.
+  useEffect(() => {
+    if (!exitPrompt) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setExitPrompt(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [exitPrompt]);
 
   const leaveSession = useCallback(() => {
     learningDeckIntentRef.current = null;
@@ -757,9 +771,14 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     return (
       <div className="mx-auto max-w-md">
         {exitPrompt && (
-          <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/60 p-4 sm:items-center">
+          <div
+            className="fixed inset-0 z-50 flex items-end justify-center bg-black/60 p-4 sm:items-center"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="exit-save-heading"
+          >
             <div className="w-full max-w-md rounded-3xl border border-df-line bg-df-s1 p-6">
-              <h3 className="text-base font-black tracking-tight text-df-tx">
+              <h3 id="exit-save-heading" className="text-base font-black tracking-tight text-df-tx">
                 {t('srs.exitSave.title')}
               </h3>
               <p className="mt-2 text-sm font-medium leading-relaxed text-df-tx3">
@@ -771,6 +790,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
               <div className="mt-5 space-y-2.5">
                 <button
                   type="button"
+                  autoFocus
                   onClick={() => {
                     // The autosave effect has already written this position;
                     // the button exists so leaving feels deliberate.
