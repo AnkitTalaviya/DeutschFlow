@@ -22,6 +22,7 @@ import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { useGrammarProgress } from '../../hooks/useGrammarProgress';
 import { useGrammarTopic } from '../../hooks/useGrammarTopics';
 import { useGrammarQuiz } from '../../hooks/useGrammarQuiz';
+import { ResumeQuizPrompt } from './ResumeQuizPrompt';
 import { parseJsonArray } from '../../lib/appwrite/json';
 import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { saveQuizAttempt, updateTopicQuizProgress } from '../../lib/grammar/quizProgressService';
@@ -174,6 +175,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
     questions: allQuestions,
     topicId: topic?.id ?? '',
     level: topic?.level ?? 'A1',
+    title: topic?.title,
   });
 
   const staticCount = shuffledStatic.length;
@@ -672,57 +674,13 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
 
       {/* ── Resume an unfinished attempt ───────────────────────────────────── */}
       {savedIndex !== null && (
-        <div
-          style={{
-            position: 'fixed', inset: 0, zIndex: 95,
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            background: 'rgba(11,11,15,0.85)',
-            backdropFilter: 'blur(8px)', WebkitBackdropFilter: 'blur(8px)',
-            padding: 20,
-          }}
-        >
-          <div style={{
-            width: '100%', maxWidth: 360, borderRadius: 18, padding: 22,
-            background: colors.surface.s1, border: `1px solid ${colors.line.soft}`,
-            textAlign: 'center',
-          }}>
-            <h3 style={{ color: colors.text.primary, fontSize: 17, fontWeight: 800, margin: 0 }}>
-              {t('srs.resume.title')}
-            </h3>
-            <p style={{ color: colors.text.secondary, fontSize: 13.5, lineHeight: 1.55, marginTop: 8 }}>
-              {t('srs.resume.body', {
-                deck: topic?.title ?? '',
-                index: savedIndex + 1,
-                total: totalQuestions,
-              })}
-            </p>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 9, marginTop: 18 }}>
-              <button
-                type="button"
-                onClick={resumeFromSaved}
-                style={{
-                  borderRadius: 12, padding: '12px 16px', border: 'none', cursor: 'pointer',
-                  background: colors.brand.coral, color: '#fff', fontSize: 12, fontWeight: 800,
-                  textTransform: 'uppercase', letterSpacing: '0.08em',
-                }}
-              >
-                {t('srs.resume.continue', { index: savedIndex + 1 })}
-              </button>
-              <button
-                type="button"
-                onClick={discardSaved}
-                style={{
-                  borderRadius: 12, padding: '12px 16px', cursor: 'pointer',
-                  background: colors.surface.s2, border: `1px solid ${colors.line.soft}`,
-                  color: colors.text.secondary, fontSize: 12, fontWeight: 800,
-                  textTransform: 'uppercase', letterSpacing: '0.08em',
-                }}
-              >
-                {t('srs.resume.restart')}
-              </button>
-            </div>
-          </div>
-        </div>
+        <ResumeQuizPrompt
+          title={topic?.title ?? ''}
+          index={savedIndex}
+          total={totalQuestions}
+          onResume={resumeFromSaved}
+          onRestart={discardSaved}
+        />
       )}
 
       {/* ── Quit confirm overlay ───────────────────────────────────────────── */}

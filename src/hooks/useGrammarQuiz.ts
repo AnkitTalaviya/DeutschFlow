@@ -20,9 +20,14 @@ interface UseGrammarQuizOptions {
   questions: GrammarQuizQuestionDefinition[];
   topicId: string;
   level: string;
+  /**
+   * Human-readable name, used when this quiz is offered back on the dashboard.
+   * Without it the resume list shows a raw id like "b1-passive-advanced".
+   */
+  title?: string;
 }
 
-export function useGrammarQuiz({ questions, topicId, level }: UseGrammarQuizOptions) {
+export function useGrammarQuiz({ questions, topicId, level, title }: UseGrammarQuizOptions) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [phase, setPhase] = useState<QuizPhase>('question');
   const [answers, setAnswers] = useState<QuizAnswerRecord[]>([]);
@@ -51,12 +56,12 @@ export function useGrammarQuiz({ questions, topicId, level }: UseGrammarQuizOpti
     saveResumePoint(uid, {
       kind: 'grammar',
       key: topicId,
-      label: topicId,
+      label: title ?? topicId,
       index: currentIndex,
       total: questions.length,
       itemId: questions[currentIndex]?.id,
     });
-  }, [completedAt, currentIndex, questions, topicId, uid]);
+  }, [completedAt, currentIndex, questions, title, topicId, uid]);
 
   // A finished quiz has nothing to resume.
   useEffect(() => {

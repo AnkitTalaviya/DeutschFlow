@@ -4,6 +4,7 @@ import { AlertTriangle, ArrowLeft, CheckCircle2, RotateCcw, SkipForward, X, XCir
 
 import type { QuizQuestion } from '../../data/quizzes/types';
 import { useGrammarQuiz } from '../../hooks/useGrammarQuiz';
+import { ResumeQuizPrompt } from '../grammar/ResumeQuizPrompt';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { modalRegistry } from '../../lib/navigation/modalRegistry';
 import { RATING_COLORS, normalizeAnswer, type QuizRating } from '../../lib/grammar/quizScoring';
@@ -61,7 +62,10 @@ export function QuizRunner({
     submitAnswer,
     skipQuestion,
     nextQuestion,
-  } = useGrammarQuiz({ questions, topicId: quizId, level: bucket });
+    savedIndex,
+    resumeFromSaved,
+    discardSaved,
+  } = useGrammarQuiz({ questions, topicId: quizId, level: bucket, title: quizTitle });
 
   const [showQuitConfirm, setShowQuitConfirm] = useState(false);
   const [saved, setSaved] = useState(false);
@@ -117,6 +121,17 @@ export function QuizRunner({
 
   return createPortal(
     <div className="fixed inset-0 z-[80] flex flex-col bg-df-bg">
+      {/* Resume an unfinished attempt */}
+      {savedIndex !== null && (
+        <ResumeQuizPrompt
+          title={quizTitle}
+          index={savedIndex}
+          total={questions.length}
+          onResume={resumeFromSaved}
+          onRestart={discardSaved}
+        />
+      )}
+
       {/* Quit confirmation */}
       {showQuitConfirm && (
         <div className="absolute inset-0 z-10 flex items-center justify-center bg-df-bg/80 p-6 backdrop-blur-sm">

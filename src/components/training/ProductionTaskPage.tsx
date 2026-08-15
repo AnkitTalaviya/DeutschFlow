@@ -6,6 +6,8 @@ import {
 
 import type { ProductionTask } from '../../types/training';
 import { colors, fonts } from '../../lib/theme/tokens';
+import { useAuth } from '../../hooks/useAuth';
+import { clearResumePoint, saveResumePoint } from '../../lib/progress/resumeStore';
 
 /**
  * Writing and speaking, which no algorithm here can mark honestly — so this
@@ -40,6 +42,7 @@ export function ProductionTaskPage({ task, onBack }: ProductionTaskPageProps) {
   const { t } = useTranslation();
   const writing = task.skill === 'schreiben';
 
+  const { user } = useAuth();
   const [draft, setDraft] = useState('');
   const [covered, setCovered] = useState<Set<number>>(new Set());
   const [checked, setChecked] = useState<Set<number>>(new Set());
@@ -64,6 +67,25 @@ export function ProductionTaskPage({ task, onBack }: ProductionTaskPageProps) {
     }, 600);
     return () => window.clearTimeout(id);
   }, [draft, task.id, writing]);
+
+  // The draft above already survives on its own. This mirrors it into the
+  // resume store purely so an unfinished piece of writing shows up on the
+  // dashboard — otherwise it is only findable by remembering which task it was.
+  useEffect(() => {
+    if (!user) return;
+    if (!writing || words === 0) {
+      clearResumePoint(user.uid, 'training', task.id);
+      return;
+    }
+    saveResumePoint(user.uid, {
+      kind: 'training',
+      key: task.id,
+      label: task.title,
+      index: words,
+      total: Array.isArray(target) ? target[1] : (target ?? 0),
+      data: { draft: true },
+    });
+  }, [target, task.id, task.title, user, words, writing]);
 
   useEffect(() => {
     if (!running) return;

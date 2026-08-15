@@ -46,6 +46,7 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
     questions: topic.quiz,
     topicId: topic.id,
     level: topic.level,
+    title: topic.title,
   });
 
   const [showQuitConfirm, setShowQuitConfirm] = useState(false);
