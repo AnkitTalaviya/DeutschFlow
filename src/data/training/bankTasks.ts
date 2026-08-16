@@ -920,6 +920,115 @@ eine solche Angabe {{8}} als Schwäche gelesen wird.`,
       },
     ],
   },
+
+  // ── Chapter vocabulary: the word-bank gap-fill the chapter decks lack ──────
+  // The Kapitel 5 and 6 decks carry the words; nothing asked the learner to put
+  // one back into a sentence. Texts are original, on the chapters' themes.
+  {
+    id: 'bank-b1-05',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B1',
+    title: 'Teilen statt besitzen',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 10,
+    focus: 'Wortschatz rund um Konsum, Teilen und Minimalismus.',
+    text: `Teilen statt besitzen
+
+Immer mehr Menschen fragen sich, ob sie wirklich alles {{1}} müssen, was sie ab und zu brauchen. Eine Bohrmaschine läuft im Schnitt nur dreizehn Minuten in ihrem ganzen Leben. Trotzdem steht sie in fast jedem {{2}}.
+
+Genau hier setzen die neuen Plattformen an. Wer ein Werkzeug nur einmal braucht, kann es sich heute in der {{3}} ausleihen, statt es zu kaufen. Auch Autos, Fahrräder und sogar Zimmer werden inzwischen {{4}}. Das spart Geld und schont zugleich die {{5}}.
+
+Der Trend {{6}} seit Jahren, und das hat mehrere Gründe. Zum einen sind viele Wohnungen klein geworden. Zum anderen wollen die Leute weniger {{7}} besitzen und dafür mehr Zeit haben.
+
+Wer damit anfangen will, braucht keinen großen Plan. Sortieren Sie einmal im Jahr aus und {{8}} Sie sich, was Sie im letzten Jahr wirklich benutzt haben. Alles andere ist {{9}}. Vieles davon lässt sich verschenken, verkaufen oder {{10}}.
+
+Einen {{11}} zum Umweltschutz leistet man dabei ganz nebenbei. Und die Nachbarn lernt man auch noch kennen — das ist vielleicht der schönste {{12}} daran.`,
+    bank: [
+      'besitzen', 'Keller', 'Nachbarschaft', 'vermietet', 'Ressourcen', 'boomt',
+      'Gegenstände', 'überlegen', 'überflüssig', 'tauschen', 'Beitrag', 'Vorteil',
+      'kostenlos', 'Prognose', 'liefern', 'Schublade', 'sinkt', 'Eigentum',
+    ],
+    gaps: [
+      { number: 1, answer: 'besitzen', tests: 'besitzen als gehobenes haben',
+        explanation: 'besitzen heißt Eigentümer von etwas sein. Genau darum geht es im Text: Muss man alles wirklich kaufen?' },
+      { number: 2, answer: 'Keller', tests: 'Wortschatz Wohnen',
+        explanation: 'Der Keller ist der Ort, an dem selten benutzte Dinge landen. Eine Schublade wäre für eine Bohrmaschine zu klein.' },
+      { number: 3, answer: 'Nachbarschaft', tests: 'Wortschatz Teilen',
+        explanation: 'Die Nachbarschaft ist die Gruppe der Leute, die in der Nähe wohnen. Genau dort leiht man Werkzeug aus.' },
+      { number: 4, answer: 'vermietet', tests: 'vermieten gegen verleihen',
+        explanation: 'vermieten heißt: gegen Geld überlassen. Man vermietet ein Zimmer, man verleiht dagegen kostenlos.' },
+      { number: 5, answer: 'Ressourcen', tests: 'Wortschatz Umwelt',
+        explanation: 'Ressourcen sind Rohstoffe und Energie. Man schont sie, wenn weniger produziert wird.' },
+      { number: 6, answer: 'boomt', tests: 'boomen als stark wachsen',
+        explanation: 'boomen heißt stark zunehmen. sinkt wäre das Gegenteil und passt nicht zu seit Jahren.' },
+      { number: 7, answer: 'Gegenstände', tests: 'Gegenstand als Oberbegriff',
+        explanation: 'Ein Gegenstand ist ein einzelnes Ding. Eigentum wäre der Besitz insgesamt und passt nicht zu weniger … besitzen.' },
+      { number: 8, answer: 'überlegen', tests: 'sich etwas überlegen',
+        explanation: 'sich etwas überlegen heißt nachdenken. Der Imperativ lautet: Überlegen Sie sich, was Sie benutzt haben.' },
+      { number: 9, answer: 'überflüssig', tests: 'überflüssig als nicht nötig',
+        explanation: 'überflüssig heißt: wird nicht gebraucht. Das ist genau der Gegensatz zu wirklich benutzt.' },
+      { number: 10, answer: 'tauschen', tests: 'Wortschatz Teilen',
+        explanation: 'tauschen heißt: Ich gebe dir etwas und bekomme etwas dafür. Es passt in die Reihe mit verschenken und verkaufen.' },
+      { number: 11, answer: 'Beitrag', tests: 'einen Beitrag leisten',
+        explanation: 'einen Beitrag zu etwas leisten ist eine feste Wendung und heißt: bei etwas mithelfen.' },
+      { number: 12, answer: 'Vorteil', tests: 'Wortschatz Bewertung',
+        explanation: 'Ein Vorteil ist etwas Gutes an einer Sache. Der Satz bewertet das Kennenlernen positiv.' },
+    ],
+  },
+  {
+    id: 'bank-b1-06',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B1',
+    title: 'Gesund durch den Alltag',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 10,
+    focus: 'Wortschatz rund um Ernährung, Gesundheit und Apotheke.',
+    text: `Gesund durch den Alltag
+
+Wer den ganzen Tag am Schreibtisch sitzt, merkt es abends im Rücken. Dabei braucht es keinen teuren Vertrag im Fitnessstudio, um mehr {{1}} in den Alltag zu bringen.
+
+Schon eine halbe Stunde zügiges Gehen pro Tag fördert die {{2}}. Beim Wandern wirkt eine dreistündige Tour sogar wie ein richtiges {{3}}: Das Herz-Kreislauf-System wird gestärkt, und die {{4}} des Gehirns wird angeregt.
+
+Auch beim Essen entscheidet die Gewohnheit. Wer morgens ein Müsli mit Obst isst, startet gut in den Tag und hat am Vormittag keinen {{5}}. Wichtig sind vor allem die {{6}}: Vitamine, Eiweiß und gesunde Fette.
+
+Nicht jede Kleinigkeit gehört gleich in die Praxis. Bei leichten {{7}} reicht oft ein pflanzliches Mittel aus der Apotheke. Vorsicht ist trotzdem geboten: Manche Tabletten sind {{8}} und dürfen nur mit Rezept abgegeben werden, andere haben {{9}}, über die man sich informieren sollte.
+
+Wer Symptome im Internet sucht, findet schnell eine {{10}} — aber selten die richtige. Für einen {{11}} ist kaum zu erkennen, welche Seite seriös ist. Wenn die {{12}} nach drei Tagen nicht besser werden, sollte man deshalb einen Arzt aufsuchen.`,
+    bank: [
+      'Bewegung', 'Gesundheit', 'Ausdauertraining', 'Durchblutung', 'Hunger',
+      'Nährstoffe', 'Beschwerden', 'verschreibungspflichtig', 'Nebenwirkungen',
+      'Diagnose', 'Laien', 'Schmerzen', 'Blutdruck', 'Wohlbefinden', 'heiser',
+      'Ausschlag', 'Übelkeit', 'Rezept',
+    ],
+    gaps: [
+      { number: 1, answer: 'Bewegung', tests: 'Bewegung als Sport im Alltag',
+        explanation: 'Bewegung ist der Oberbegriff für alles vom Spaziergang bis zum Training. Genau darum geht es hier.' },
+      { number: 2, answer: 'Gesundheit', tests: 'Wortschatz Gesundheit',
+        explanation: 'etwas fördert die Gesundheit ist eine feste Verbindung. Wohlbefinden wäre das Gefühl, nicht der Zustand.' },
+      { number: 3, answer: 'Ausdauertraining', tests: 'Wortschatz Sport',
+        explanation: 'Ausdauertraining stärkt Herz und Kreislauf über längere Zeit — genau das leistet eine lange Wanderung.' },
+      { number: 4, answer: 'Durchblutung', tests: 'Wortschatz Körper',
+        explanation: 'Die Durchblutung ist der Fluss des Blutes durch ein Organ. Sie wird durch Bewegung angeregt.' },
+      { number: 5, answer: 'Hunger', tests: 'Wortschatz Ernährung',
+        explanation: 'Wer gut frühstückt, hat vormittags keinen Hunger. Das ist der Punkt des ganzen Absatzes.' },
+      { number: 6, answer: 'Nährstoffe', tests: 'Nährstoff als Oberbegriff',
+        explanation: 'Nährstoffe sind die Bestandteile der Nahrung. Vitamine, Eiweiß und Fette sind Beispiele dafür.' },
+      { number: 7, answer: 'Beschwerden', tests: 'Beschwerden gegen Krankheit',
+        explanation: 'Beschwerden sind leichte gesundheitliche Probleme. Das Wort steht fast immer im Plural.' },
+      { number: 8, answer: 'verschreibungspflichtig', tests: 'Wortschatz Apotheke',
+        explanation: 'verschreibungspflichtig heißt: Es geht nur mit einem Rezept vom Arzt.' },
+      { number: 9, answer: 'Nebenwirkungen', tests: 'Wortschatz Apotheke',
+        explanation: 'Nebenwirkungen sind unerwünschte Wirkungen eines Medikaments. Auch dieses Wort steht meist im Plural.' },
+      { number: 10, answer: 'Diagnose', tests: 'Wortschatz Arztbesuch',
+        explanation: 'Die Diagnose ist die Feststellung, welche Krankheit jemand hat. Im Netz findet man viele, aber selten die passende.' },
+      { number: 11, answer: 'Laien', tests: 'Laie als Nicht-Fachmann',
+        explanation: 'Ein Laie kennt sich in einem Bereich nicht aus. Nach für steht der Akkusativ: für einen Laien.' },
+      { number: 12, answer: 'Schmerzen', tests: 'Wortschatz Körper',
+        explanation: 'Schmerzen sind das, was man körperlich spürt. Nach drei Tagen ohne Besserung geht man zum Arzt.' },
+    ],
+  },
 ];
 
 export const BANK_BY_LEVEL = BANK_TASKS.reduce<Record<string, BankTask[]>>((acc, task) => {

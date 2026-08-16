@@ -1437,6 +1437,129 @@ Trotzdem gibt er nicht auf. Nächstes Jahr will er andere Sorten {{10}}, die mit
         explanation: '„anpflanzen" betont das Einsetzen der einzelnen Pflanze; „anbauen" den Anbau als Ganzes. Beides wäre hier vertretbar.' },
     ],
   },
+
+  // ── Chapter grammar: the two points each chapter is actually built on ──────
+  // Kapitel 5 turns on the Passiv in all four tenses; Kapitel 6 on Finalsätze
+  // and Verben mit Präpositionen. Both texts are original.
+  {
+    id: 'cloze-b1-10',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Aushang im Hausflur',
+    instruction: 'Lesen Sie den Aushang. Welches Wort (a, b oder c) passt in die Lücken 1 bis 12?',
+    minutes: 10,
+    focus: 'Passiv in allen Zeiten, Passiv mit Modalverb und Zeitangaben mit Präposition.',
+    text: `Liebe Nachbarinnen und Nachbarn,
+
+im Hinterhof {{1}} seit Anfang Mai ein Umsonstschrank betrieben. Dort können Dinge abgelegt werden, die nicht mehr gebraucht {{2}}.
+
+Der Schrank {{3}} im letzten Jahr von drei Familien aus dem Haus gebaut. Das Holz {{4}} uns von einer Schreinerei gespendet. Inzwischen {{5}} das Projekt sehr gut angenommen worden.
+
+Leider gibt es auch Probleme. In den letzten Wochen {{6}} immer wieder kaputte Geräte abgestellt. Solche Sachen {{7}} bitte nicht in den Schrank gelegt werden. Sie müssen von uns entsorgt {{8}}, und das kostet Zeit und Geld.
+
+{{9}} Freitag treffen wir uns um 18 Uhr im Hof. Dann {{10}} der Schrank gestrichen und ein zweites Regal aufgebaut. Wer helfen möchte, meldet sich bitte {{11}} Mittwoch bei mir.
+
+{{12}} einer Stunde ist alles erledigt — und danach gibt es Kaffee.
+
+Viele Grüße
+Nadia`,
+    gaps: [
+      { number: 1, options: ['ist', 'wird', 'hat'], correctIndex: 1,
+        tests: 'Passiv Präsens', topicId: 'b1-passive-present-praeteritum',
+        explanation: 'Das Passiv Präsens heißt werden + Partizip II: wird betrieben. „ist betrieben" wäre ein Zustand, kein Vorgang.' },
+      { number: 2, options: ['werden', 'wird', 'sind'], correctIndex: 0,
+        tests: 'Passiv im Relativsatz', topicId: 'b1-passive-present-praeteritum',
+        explanation: 'Das Bezugswort ist „Dinge", also Plural: die nicht mehr gebraucht werden.' },
+      { number: 3, options: ['ist', 'hat', 'wurde'], correctIndex: 2,
+        tests: 'Passiv Präteritum', topicId: 'b1-passive-present-praeteritum',
+        explanation: '„im letzten Jahr" verlangt die Vergangenheit. Das Passiv Präteritum bildet man mit wurde + Partizip II.' },
+      { number: 4, options: ['hat', 'wurde', 'ist'], correctIndex: 1,
+        tests: 'Agens mit von', topicId: 'b1-passive-present-praeteritum',
+        explanation: 'Auch hier ein Vorgang in der Vergangenheit: wurde gespendet. Die handelnde Person steht mit von.' },
+      { number: 5, options: ['ist', 'hat', 'wird'], correctIndex: 0,
+        tests: 'Passiv Perfekt', topicId: 'b1-passive-perfect',
+        explanation: 'Das Passiv Perfekt lautet sein + Partizip II + worden: ist angenommen worden. Niemals haben.' },
+      { number: 6, options: ['worden', 'wurden', 'werden'], correctIndex: 1,
+        tests: 'Passiv Präteritum Plural', topicId: 'b1-passive-present-praeteritum',
+        explanation: '„Geräte" ist Plural und „in den letzten Wochen" ist Vergangenheit: wurden abgestellt.' },
+      { number: 7, options: ['sollen', 'sollte', 'sollten'], correctIndex: 0,
+        tests: 'Passiv mit Modalverb', topicId: 'b1-passive-with-modals',
+        explanation: '„Solche Sachen" ist Plural im Präsens: sollen … gelegt werden. Das Modalverb steht auf Position 2.' },
+      { number: 8, options: ['worden', 'wurden', 'werden'], correctIndex: 2,
+        tests: 'Infinitiv Passiv nach Modalverb', topicId: 'b1-passive-with-modals',
+        explanation: 'Nach einem Modalverb steht der Infinitiv Passiv: entsorgt werden. worden gibt es nur im Perfekt.' },
+      { number: 9, options: ['Im', 'Um', 'Am'], correctIndex: 2,
+        tests: 'Wochentag mit an', topicId: 'a2-dative-prepositions',
+        explanation: 'Wochentage stehen mit an + Dativ, zusammengezogen zu am: am Freitag. Um nennt die Uhrzeit.' },
+      { number: 10, options: ['werden', 'wird', 'wurde'], correctIndex: 0,
+        tests: 'zwei Subjekte im Passiv', topicId: 'b1-passive-present-praeteritum',
+        explanation: 'Zwei Dinge werden bearbeitet: der Schrank und ein Regal. Zusammen sind sie Plural, also werden.' },
+      { number: 11, options: ['seit', 'bis', 'ab'], correctIndex: 1,
+        tests: 'Frist mit bis', topicId: 'a2-accusative-prepositions',
+        explanation: 'bis nennt den spätesten Zeitpunkt. seit blickt zurück, ab nennt den Beginn.' },
+      { number: 12, options: ['Innerhalb', 'Außerhalb', 'Während'], correctIndex: 0,
+        tests: 'innerhalb + Genitiv', topicId: 'b1-genitive-intro-articles',
+        explanation: 'innerhalb einer Stunde heißt: in weniger als einer Stunde. Es steht mit dem Genitiv.' },
+    ],
+  },
+  {
+    id: 'cloze-b1-11',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Warum wir Sport treiben',
+    instruction: 'Lesen Sie den Text. Welches Wort (a, b oder c) passt in die Lücken 1 bis 12?',
+    minutes: 10,
+    focus: 'Finalsätze mit damit und um … zu, zum + Infinitiv, Verben mit Präposition und da(r)-Formen.',
+    text: `Warum wir Sport treiben
+
+Fast jeder weiß, dass Bewegung guttut. Trotzdem melden sich viele erst im Januar im Fitnessstudio an, {{1}} den guten Vorsatz endlich umzusetzen.
+
+Wer damit anfängt, sollte sich nicht zu viel vornehmen. {{2}} man dranbleibt, ist ein realistisches Ziel wichtiger als ein harter Plan. Viele hören schon nach drei Wochen wieder auf, {{3}} sie sich zu viel vorgenommen haben.
+
+{{4}} Abnehmen reicht Sport allein übrigens nicht. Wer wirklich etwas verändern will, muss sich auch {{5}} seine Ernährung kümmern.
+
+Interessant ist, {{6}} viele Menschen beim Sport gar nicht an die Gesundheit denken. Sie freuen sich eher {{7}} die Stunde ohne Handy. Andere entscheiden sich {{8}} eine Mannschaftssportart, weil sie sich {{9}} andere Menschen verlassen wollen.
+
+{{10}} denken Sie beim Laufen? Diese Frage haben Forscher gestellt. Die häufigste Antwort war schlicht: {{11}} nichts. Genau {{12}} liegt für viele der eigentliche Gewinn.`,
+    gaps: [
+      { number: 1, options: ['damit', 'um', 'dass'], correctIndex: 1,
+        tests: 'um … zu bei gleichem Subjekt', topicId: 'b1-damit-vs-umzu-advanced',
+        explanation: 'Beide Sätze haben dasselbe Subjekt (viele), und im Nebensatz steht umzusetzen mit zu. Also um … zu.' },
+      { number: 2, options: ['Damit', 'Um', 'Weil'], correctIndex: 0,
+        tests: 'damit bei verschiedenem Subjekt', topicId: 'b1-damit-vs-umzu-advanced',
+        explanation: 'Hier gibt es ein eigenes Subjekt im Nebensatz (man), und um … zu ist damit ausgeschlossen.' },
+      { number: 3, options: ['damit', 'weil', 'um'], correctIndex: 1,
+        tests: 'Grund gegen Absicht', topicId: 'b1-obwohl-damit-sodass',
+        explanation: 'Der Satz nennt den Grund für das Aufhören, keine Absicht. Deshalb weil und nicht damit.' },
+      { number: 4, options: ['Für', 'Beim', 'Zum'], correctIndex: 2,
+        tests: 'zum + Infinitiv als Nomen', topicId: 'b1-zu-infinitive-expanded',
+        explanation: 'Der Infinitiv wird zum Nomen: Zum Abnehmen. Das ist die kurze Form von Um abzunehmen.' },
+      { number: 5, options: ['für', 'um', 'über'], correctIndex: 1,
+        tests: 'sich kümmern um', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'sich kümmern steht fest mit um + Akkusativ: sich um die Ernährung kümmern.' },
+      { number: 6, options: ['ob', 'dass', 'wenn'], correctIndex: 1,
+        tests: 'dass-Satz nach Interessant ist', topicId: 'b1-a2-subordinate-clause-review',
+        explanation: 'Der Nebensatz nennt eine Tatsache, keine offene Frage. Deshalb dass und nicht ob.' },
+      { number: 7, options: ['über', 'auf', 'an'], correctIndex: 0,
+        tests: 'sich freuen über gegen auf', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'sich freuen über gilt der Sache selbst, sich freuen auf etwas Kommendem. Die Stunde ist gemeint, nicht die Vorfreude.' },
+      { number: 8, options: ['auf', 'zu', 'für'], correctIndex: 2,
+        tests: 'sich entscheiden für', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'sich entscheiden steht fest mit für + Akkusativ.' },
+      { number: 9, options: ['auf', 'an', 'über'], correctIndex: 0,
+        tests: 'sich verlassen auf', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'sich verlassen auf + Akkusativ heißt: jemandem vertrauen.' },
+      { number: 10, options: ['Worauf', 'Woran', 'Wovon'], correctIndex: 1,
+        tests: 'Fragewort wo(r)- zum Verb', topicId: 'b1-da-wo-compounds',
+        explanation: 'Das Verb ist denken an, also lautet die Frage nach einer Sache Woran. Das r steht, weil an mit Vokal beginnt.' },
+      { number: 11, options: ['An', 'Auf', 'Über'], correctIndex: 0,
+        tests: 'Präposition in der Kurzantwort', topicId: 'b1-da-wo-compounds',
+        explanation: 'Die Antwort behält die Präposition des Verbs: An nichts.' },
+      { number: 12, options: ['davon', 'daran', 'darin'], correctIndex: 2,
+        tests: 'da(r)- passend zum Verb', topicId: 'b1-da-wo-compounds',
+        explanation: 'Es heißt liegen in, also darin. Das r steht wieder wegen des Vokals am Anfang.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {
