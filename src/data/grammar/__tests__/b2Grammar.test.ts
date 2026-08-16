@@ -3,6 +3,9 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import type { GrammarTopic } from '../../../types/grammar';
 import { b2DepthCore } from '../b2/b2DepthCore';
 import { b2DepthStyle } from '../b2/b2DepthStyle';
+import { b2GrammarPart4 } from '../b2/b2GrammarPart4';
+import { b2GrammarPart5 } from '../b2/b2GrammarPart5';
+import { b2GrammarPart6 } from '../b2/b2GrammarPart6';
 import { loadB2GrammarTopics } from '../b2/index';
 
 /**
@@ -107,6 +110,36 @@ describe('the B2 depth layer', () => {
   });
 });
 
+/**
+ * Every piece of prose a whole topic carries.
+ *
+ * proseOf above only reads the depth patch, so a topic written German-only from
+ * scratch — parts 4, 5 and 6 — was never checked at all. This walks the built
+ * topic instead, which is what the learner actually reads.
+ */
+function proseOfTopic(t: GrammarTopic): string[] {
+  const l = t.lesson;
+  const p = t.practice;
+  const out: string[] = [
+    l.overview, l.coreRule,
+    ...(l.detailedExplanation ?? []), ...(l.structurePatterns ?? []),
+    ...(l.memoryTips ?? []), ...(l.quickSummary ?? []),
+  ];
+  for (const m of l.commonMistakes ?? []) out.push(m.mistake, m.whyWrong, m.correctForm);
+  for (const e of l.examples ?? []) out.push(e.german, e.english, e.breakdown ?? '');
+  for (const c of l.comparisons ?? []) out.push(c.concept, c.explanation);
+  for (const c of p.quickChecks ?? []) out.push(c.question, c.answer, c.explanation ?? '');
+  for (const q of p.multipleChoice ?? []) out.push(q.question, ...q.options, q.explanation ?? '');
+  for (const q of p.fillInTheBlank ?? []) out.push(q.sentence, q.answer, q.explanation ?? '');
+  for (const q of p.sentenceBuild ?? []) out.push(q.prompt, q.correctAnswer, q.explanation ?? '');
+  for (const c of t.reviewCards ?? []) out.push(c.front, c.back);
+  return out.filter(Boolean);
+}
+
+/** Topics authored under R3. Parts 1–3 predate the rule and are out of scope. */
+const GERMAN_ONLY_TOPICS = [...b2GrammarPart4, ...b2GrammarPart5, ...b2GrammarPart6];
+const GERMAN_ONLY_IDS = new Set(GERMAN_ONLY_TOPICS.map((t) => t.id));
+
 describe('German-only rule (R3) for the B2 depth prose', () => {
   it('contains no English function words anywhere', () => {
     const offenders: string[] = [];
@@ -117,6 +150,36 @@ describe('German-only rule (R3) for the B2 depth prose', () => {
       }
     }
     expect(offenders).toEqual([]);
+  });
+
+  it('holds for the topics written German-only from scratch, not just the patches', () => {
+    expect(GERMAN_ONLY_IDS.size).toBeGreaterThan(10);
+    const offenders: string[] = [];
+    for (const t of b2Grammar.filter((x) => GERMAN_ONLY_IDS.has(x.id))) {
+      for (const line of proseOfTopic(t)) {
+        const hit = ENGLISH_RE.exec(line);
+        if (hit) offenders.push(`${t.id}: "${hit[1]}" in — ${line.slice(0, 70)}`);
+      }
+    }
+    expect(offenders).toEqual([]);
+  });
+
+  it('keeps those topics inside the B2 sentence ceiling too', () => {
+    const tooLong: string[] = [];
+    for (const t of GERMAN_ONLY_TOPICS) {
+      const prose = [
+        ...(t.lesson.detailedExplanation ?? []),
+        ...(t.lesson.memoryTips ?? []),
+        ...(t.lesson.quickSummary ?? []),
+      ];
+      for (const p of prose) {
+        for (const sentence of p.split(/(?<=[.!?])\s+/)) {
+          const words = sentence.trim().split(/\s+/).filter(Boolean).length;
+          if (words > 22) tooLong.push(`${t.id}: ${words} words — ${sentence.slice(0, 60)}`);
+        }
+      }
+    }
+    expect(tooLong).toEqual([]);
   });
 
   it('keeps explanation sentences inside the B2 length ceiling', () => {
