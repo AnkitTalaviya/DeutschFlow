@@ -5513,16 +5513,184 @@
       ]
     },
     {
-      "id": "ch2-239",
-      "german": "umgehen mit",
-      "english": "to deal with, to handle",
+      "id": "ch2-241",
+      "german": "Rechtshänder",
+      "english": "right-handed person",
       "level": "B2",
-      "partOfSpeech": "verb",
-      "phonetics": "UM-ge-en mit",
+      "partOfSpeech": "noun",
+      "phonetics": "RECHTS-hen-der",
       "examples": [
         {
-          "german": "Mit der Datenflut umzugehen, ist nicht immer einfach.",
-          "english": "Dealing with the flood of data is not always easy."
+          "german": "Wenn Sie Rechtshänder sind, schreiben Sie mit links.",
+          "english": "If you are right-handed, write with your left hand."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rechtshänder",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-242",
+      "german": "Linkshänder",
+      "english": "left-handed person",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LINKS-hen-der",
+      "examples": [
+        {
+          "german": "Linkshänder schreiben in dieser Aufgabe mit rechts.",
+          "english": "Left-handers write with their right hand in this task."
+        }
+      ],
+      "gender": "der",
+      "plural": "Linkshänder",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-243",
+      "german": "Vorname",
+      "english": "first name",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-na-me",
+      "examples": [
+        {
+          "german": "Schreiben Sie Ihren Vor- und Familiennamen.",
+          "english": "Write your first name and surname."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vornamen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-244",
+      "german": "Familienname",
+      "english": "surname",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "fa-MEE-li-en-na-me",
+      "examples": [
+        {
+          "german": "Der Familienname steht auf dem Formular oben.",
+          "english": "The surname goes at the top of the form."
+        }
+      ],
+      "gender": "der",
+      "plural": "Familiennamen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-245",
+      "german": "leserlich",
+      "english": "legible",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "LE-zer-lich",
+      "examples": [
+        {
+          "german": "Für den kompletten Namen in leserlicher Schrift gibt es drei Punkte.",
+          "english": "You get three points for the full name in legible handwriting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-246",
+      "german": "Schrift",
+      "english": "handwriting, script",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHRIFT",
+      "examples": [
+        {
+          "german": "Seine Schrift kann kaum jemand lesen.",
+          "english": "Hardly anyone can read his handwriting."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schriften",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-247",
+      "german": "rückwärts",
+      "english": "backwards",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "RÜK-verts",
+      "examples": [
+        {
+          "german": "Buchstabieren Sie das Wort nun rückwärts.",
+          "english": "Now spell the word backwards."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch2-248",
+      "german": "Detail",
+      "english": "detail",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "de-TAI",
+      "examples": [
+        {
+          "german": "Prägen Sie sich möglichst viele Details ein.",
+          "english": "Memorise as many details as possible."
+        }
+      ],
+      "gender": "das",
+      "plural": "Details",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-249",
+      "german": "wiedergeben",
+      "english": "to reproduce, to repeat back",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "VEE-der-ge-ben",
+      "examples": [
+        {
+          "german": "Geben Sie dann Ihre Zahlenreihe wieder.",
+          "english": "Then repeat your row of numbers back."
         }
       ],
       "gender": "",
@@ -5534,12 +5702,663 @@
       ]
     },
     {
-      "id": "ch2-240",
-      "german": "unabhängig von",
-      "english": "independent of, regardless of",
+      "id": "ch2-250",
+      "german": "Kiosk",
+      "english": "kiosk, newsstand",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KI-osk",
+      "examples": [
+        {
+          "german": "Am Kiosk bekommt man Zeitungen und Getränke.",
+          "english": "At the kiosk you can get newspapers and drinks."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kioske",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-251",
+      "german": "Tankstelle",
+      "english": "petrol station",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TANK-shte-le",
+      "examples": [
+        {
+          "german": "An der Tankstelle kann man auch etwas essen kaufen.",
+          "english": "At the petrol station you can also buy something to eat."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tankstellen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-252",
+      "german": "Drogerie",
+      "english": "drugstore, chemist",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "dro-ge-REE",
+      "examples": [
+        {
+          "german": "Seife und Shampoo kauft man in der Drogerie.",
+          "english": "You buy soap and shampoo at the chemist."
+        }
+      ],
+      "gender": "die",
+      "plural": "Drogerien",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-253",
+      "german": "Apotheke",
+      "english": "pharmacy",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-po-TE-ke",
+      "examples": [
+        {
+          "german": "Medikamente gibt es nur in der Apotheke.",
+          "english": "Medicines are only available at the pharmacy."
+        }
+      ],
+      "gender": "die",
+      "plural": "Apotheken",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-254",
+      "german": "Radiosendung",
+      "english": "radio programme",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RA-dio-zen-dung",
+      "examples": [
+        {
+          "german": "Hören Sie den ersten Teil einer Radiosendung.",
+          "english": "Listen to the first part of a radio programme."
+        }
+      ],
+      "gender": "die",
+      "plural": "Radiosendungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-255",
+      "german": "Motorrad",
+      "english": "motorbike",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MO-tor-rat",
+      "examples": [
+        {
+          "german": "Heute macht es ihr Spaß, mit dem Motorrad zur Arbeit zu fahren.",
+          "english": "Today she enjoys riding her motorbike to work."
+        }
+      ],
+      "gender": "das",
+      "plural": "Motorräder",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-256",
+      "german": "unmöglich",
+      "english": "impossible",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "un-MÖK-lich",
+      "examples": [
+        {
+          "german": "Für ihn ist es unmöglich, alles alleine zu machen.",
+          "english": "For him it is impossible to do everything alone."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-257",
+      "german": "Arbeitsplatz",
+      "english": "job, workplace",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-plats",
+      "examples": [
+        {
+          "german": "Sie hatte Angst davor, ihren Arbeitsplatz zu verlieren.",
+          "english": "She was afraid of losing her job."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitsplätze",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-258",
+      "german": "Sprachkurs",
+      "english": "language course",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPRACH-kurs",
+      "examples": [
+        {
+          "german": "Dafür plane ich einen Sprachkurs.",
+          "english": "I am planning a language course for that."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sprachkurse",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-259",
+      "german": "Umzug",
+      "english": "move, relocation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "UM-tsuk",
+      "examples": [
+        {
+          "german": "Wird dir deine Firma beim Umzug helfen?",
+          "english": "Will your company help you with the move?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Umzüge",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-260",
+      "german": "Terminvorschlag",
+      "english": "proposed date",
       "level": "B2",
-      "partOfSpeech": "phrase",
-      "phonetics": "un-ap-HEN-gich fon",
+      "partOfSpeech": "noun",
+      "phonetics": "ter-MEEN-for-shlak",
+      "examples": [
+        {
+          "german": "Am besten lasse ich mir ein paar Terminvorschläge schicken.",
+          "english": "It is best if I have a few proposed dates sent to me."
+        }
+      ],
+      "gender": "der",
+      "plural": "Terminvorschläge",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-261",
+      "german": "Lerntipp",
+      "english": "learning tip",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LERN-tip",
+      "examples": [
+        {
+          "german": "Formulieren Sie mindestens vier Lerntipps.",
+          "english": "Formulate at least four learning tips."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lerntipps",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-262",
+      "german": "Zitat",
+      "english": "quotation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "tsi-TAT",
+      "examples": [
+        {
+          "german": "Lesen Sie die Zitate. Was bedeuten sie?",
+          "english": "Read the quotations. What do they mean?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Zitate",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-263",
+      "german": "Phantasie",
+      "english": "imagination",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fan-ta-ZEE",
+      "examples": [
+        {
+          "german": "Phantasie ist wichtiger als Wissen, denn Wissen ist begrenzt.",
+          "english": "Imagination is more important than knowledge, for knowledge is limited."
+        }
+      ],
+      "gender": "die",
+      "plural": "Phantasien",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-264",
+      "german": "begrenzt",
+      "english": "limited",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-GRENTST",
+      "examples": [
+        {
+          "german": "Wissen ist begrenzt, Phantasie nicht.",
+          "english": "Knowledge is limited, imagination is not."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-265",
+      "german": "Tropfen",
+      "english": "drop",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TRO-pfen",
+      "examples": [
+        {
+          "german": "Was wir wissen, ist ein Tropfen.",
+          "english": "What we know is a drop."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tropfen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-266",
+      "german": "Ozean",
+      "english": "ocean",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "O-tse-an",
+      "examples": [
+        {
+          "german": "Was wir nicht wissen, ein Ozean.",
+          "english": "What we do not know, an ocean."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ozeane",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-267",
+      "german": "riesig",
+      "english": "huge, enormous",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "REE-zich",
+      "examples": [
+        {
+          "german": "Im Internet bekommt man riesige Mengen an Informationen.",
+          "english": "On the internet you get huge amounts of information."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-268",
+      "german": "kostenlos",
+      "english": "free of charge",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "KOS-ten-los",
+      "examples": [
+        {
+          "german": "Informationen bekommt man kostenlos und fast überall.",
+          "english": "You get information free of charge and almost everywhere."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-269",
+      "german": "Formel",
+      "english": "formula",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-mel",
+      "examples": [
+        {
+          "german": "Zahlen, Formeln und Daten kann man leicht googeln.",
+          "english": "Numbers, formulas and data are easy to google."
+        }
+      ],
+      "gender": "die",
+      "plural": "Formeln",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-270",
+      "german": "Einwohnerzahl",
+      "english": "population figure",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-vo-ner-tsal",
+      "examples": [
+        {
+          "german": "Die Einwohnerzahl einer Stadt muss man nicht auswendig lernen.",
+          "english": "You do not have to learn a city’s population by heart."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einwohnerzahlen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-271",
+      "german": "Geburtsdatum",
+      "english": "date of birth",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BURTS-da-tum",
+      "examples": [
+        {
+          "german": "Das Geburtsdatum kann man einfach recherchieren.",
+          "english": "You can simply look up a date of birth."
+        }
+      ],
+      "gender": "das",
+      "plural": "Geburtsdaten",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-272",
+      "german": "Journalist",
+      "english": "journalist",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "zhur-na-LIST",
+      "examples": [
+        {
+          "german": "Der Journalist prüft, woher die Informationen kommen.",
+          "english": "The journalist checks where the information comes from."
+        }
+      ],
+      "gender": "der",
+      "plural": "Journalisten",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-273",
+      "german": "politisch",
+      "english": "political",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "po-LEE-tish",
+      "examples": [
+        {
+          "german": "Bei politischen Themen lohnt sich ein zweiter Blick.",
+          "english": "With political topics a second look is worthwhile."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-274",
+      "german": "äußern",
+      "english": "to express",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OI-sern",
+      "examples": [
+        {
+          "german": "Mit welchen Formulierungen äußern die Personen ihre Meinung?",
+          "english": "With which phrases do the people express their opinion?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-275",
+      "german": "bedenken",
+      "english": "to bear in mind",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-DEN-ken",
+      "examples": [
+        {
+          "german": "Man sollte zum Beispiel bedenken, dass nicht alles stimmt.",
+          "english": "One should bear in mind, for example, that not everything is true."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-276",
+      "german": "funktionieren",
+      "english": "to work, to function",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "funk-tsio-NEE-ren",
+      "examples": [
+        {
+          "german": "Das funktioniert nur mit einer gewissen Allgemeinbildung.",
+          "english": "That only works with a certain general knowledge."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-277",
+      "german": "trainieren",
+      "english": "to train",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "trä-NEE-ren",
+      "examples": [
+        {
+          "german": "Das ist reine Übungssache, ich trainiere einfach regelmäßig.",
+          "english": "It is purely a matter of practice, I just train regularly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-278",
+      "german": "Forumsbeitrag",
+      "english": "forum post",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FO-rums-bai-trak",
+      "examples": [
+        {
+          "german": "Lesen Sie die Forumsbeiträge zum Thema Talent.",
+          "english": "Read the forum posts on the topic of talent."
+        }
+      ],
+      "gender": "der",
+      "plural": "Forumsbeiträge",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-279",
+      "german": "jahrelang",
+      "english": "for years",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "YA-re-lang",
+      "examples": [
+        {
+          "german": "Nicht Talent, sondern jahrelange Übung ist der Grund.",
+          "english": "Not talent but years of practice is the reason."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-280",
+      "german": "Geige",
+      "english": "violin",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GAI-ge",
+      "examples": [
+        {
+          "german": "Ich habe den Wunsch, gut Geige zu spielen.",
+          "english": "I have the wish to play the violin well."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geigen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-281",
+      "german": "erlernen",
+      "english": "to learn, to acquire",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-LER-nen",
       "examples": [
         {
           "german": "Es ist möglich, ein Handwerk unabhängig von Talent zu erlernen.",
@@ -5551,7 +6370,1645 @@
       "tags": [
         "chapter",
         "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-282",
+      "german": "Interesse",
+      "english": "interest",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "in-te-RE-se",
+      "examples": [
+        {
+          "german": "Man braucht ein großes Interesse an der Sache.",
+          "english": "You need a strong interest in the subject."
+        }
+      ],
+      "gender": "das",
+      "plural": "Interessen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-283",
+      "german": "Recht",
+      "english": "right",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RECHT",
+      "examples": [
+        {
+          "german": "Jeder hat das Recht, seinen Wunschberuf zu erlernen.",
+          "english": "Everyone has the right to learn the job they want."
+        }
+      ],
+      "gender": "das",
+      "plural": "Rechte",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-284",
+      "german": "talentiert",
+      "english": "talented",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ta-len-TEERT",
+      "examples": [
+        {
+          "german": "Wenn man nicht talentiert ist, muss man sehr viel lernen.",
+          "english": "If you are not talented, you have to learn a great deal."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-285",
+      "german": "Profisportler",
+      "english": "professional athlete",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRO-fi-shport-ler",
+      "examples": [
+        {
+          "german": "Von Profisportlern erwartet man regelmäßiges Training.",
+          "english": "Professional athletes are expected to train regularly."
+        }
+      ],
+      "gender": "der",
+      "plural": "Profisportler",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-286",
+      "german": "erwarten",
+      "english": "to expect",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-VAR-ten",
+      "examples": [
+        {
+          "german": "Man erwartet von ihnen, dass sie hart trainieren.",
+          "english": "They are expected to train hard."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-287",
+      "german": "Profi",
+      "english": "professional",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PRO-fi",
+      "examples": [
+        {
+          "german": "Ohne Übung wird niemand zum Profi.",
+          "english": "Nobody becomes a professional without practice."
+        }
+      ],
+      "gender": "der",
+      "plural": "Profis",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-288",
+      "german": "Spruch",
+      "english": "saying",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPRUCH",
+      "examples": [
+        {
+          "german": "Hier gilt der alte Spruch: Von nichts kommt nichts.",
+          "english": "The old saying applies here: nothing comes from nothing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sprüche",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-289",
+      "german": "unabhängig",
+      "english": "independent",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "UN-ap-heng-ich",
+      "examples": [
+        {
+          "german": "Ein Handwerk kann man unabhängig von Talent lernen.",
+          "english": "A trade can be learned independently of talent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-290",
+      "german": "hart",
+      "english": "hard, tough",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "HART",
+      "examples": [
+        {
+          "german": "Die anderen müssen einfach härter arbeiten.",
+          "english": "The others simply have to work harder."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-291",
+      "german": "Buchhandlung",
+      "english": "bookshop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BUCH-hant-lung",
+      "examples": [
+        {
+          "german": "Ich hätte gern ein Gespräch in der Buchhandlung geführt.",
+          "english": "I would have liked to have a conversation in the bookshop."
+        }
+      ],
+      "gender": "die",
+      "plural": "Buchhandlungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-292",
+      "german": "Fahrschule",
+      "english": "driving school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAR-shu-le",
+      "examples": [
+        {
+          "german": "In der Fahrschule habe ich viel gefragt.",
+          "english": "At the driving school I asked a lot of questions."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fahrschulen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-293",
+      "german": "Fitnessstudio",
+      "english": "gym",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FIT-nes-shtu-dio",
+      "examples": [
+        {
+          "german": "Ich würde mich gern hier im Fitnessstudio anmelden.",
+          "english": "I would like to sign up here at the gym."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fitnessstudios",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-294",
+      "german": "Anmeldung",
+      "english": "registration, signing up",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-mel-dung",
+      "examples": [
+        {
+          "german": "Die Anmeldung zum Computerkurs läuft online.",
+          "english": "Registration for the computer course is online."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anmeldungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-295",
+      "german": "sich anmelden",
+      "english": "to register, to sign up",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-mel-den",
+      "examples": [
+        {
+          "german": "Ich möchte mich für den Kurs anmelden.",
+          "english": "I would like to sign up for the course."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-296",
+      "german": "freundlich",
+      "english": "friendly",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "FROINT-lich",
+      "examples": [
+        {
+          "german": "Sprechen Sie freundlich, klar und deutlich.",
+          "english": "Speak in a friendly, clear and distinct way."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-297",
+      "german": "deutlich",
+      "english": "clear, distinct",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "DOIT-lich",
+      "examples": [
+        {
+          "german": "Sprechen Sie deutlich, dann versteht man Sie besser.",
+          "english": "Speak clearly and people will understand you better."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-298",
+      "german": "selbstverständlich",
+      "english": "of course, naturally",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ZELPST-fer-shtent-lich",
+      "examples": [
+        {
+          "german": "Selbstverständlich. Bei dem Preis ist alles inbegriffen.",
+          "english": "Of course. At that price everything is included."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch2-299",
+      "german": "inbegriffen",
+      "english": "included",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "IN-be-gri-fen",
+      "examples": [
+        {
+          "german": "Bei dem Preis ist alles inbegriffen.",
+          "english": "Everything is included at that price."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-300",
+      "german": "Auszubildende",
+      "english": "trainee, apprentice",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AUS-tsu-bil-den-de",
+      "examples": [
+        {
+          "german": "Studierende und Auszubildende zahlen 25 Euro im Monat.",
+          "english": "Students and trainees pay 25 euros a month."
+        }
+      ],
+      "gender": "der",
+      "plural": "Auszubildenden",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-301",
+      "german": "Mitmensch",
+      "english": "fellow human being",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIT-mensh",
+      "examples": [
+        {
+          "german": "Der höfliche Umgang mit den Mitmenschen ist wichtig.",
+          "english": "Treating your fellow human beings politely is important."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mitmenschen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-302",
+      "german": "Gesprächspartner",
+      "english": "conversation partner",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHPRÄCHS-part-ner",
+      "examples": [
+        {
+          "german": "Sehen Sie Ihrem Gesprächspartner in die Augen.",
+          "english": "Look your conversation partner in the eye."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gesprächspartner",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-303",
+      "german": "ausreden lassen",
+      "english": "to let somebody finish speaking",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-re-den LA-sen",
+      "examples": [
+        {
+          "german": "Lassen Sie die andere Person ausreden.",
+          "english": "Let the other person finish speaking."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
         "phrase"
+      ]
+    },
+    {
+      "id": "ch2-304",
+      "german": "beachten",
+      "english": "to observe, to follow",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-ACH-ten",
+      "examples": [
+        {
+          "german": "Man muss ein paar einfache Regeln beachten.",
+          "english": "You have to follow a few simple rules."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-305",
+      "german": "Umgang",
+      "english": "way of dealing with people",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "UM-gang",
+      "examples": [
+        {
+          "german": "Kinder sollten den Umgang mit dem Internet früh lernen.",
+          "english": "Children should learn how to handle the internet early on."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-306",
+      "german": "Gruppenarbeit",
+      "english": "group work",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GRU-pen-ar-bait",
+      "examples": [
+        {
+          "german": "Nein, das ist langweilig. Ich mag Gruppenarbeit.",
+          "english": "No, that is boring. I like group work."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-307",
+      "german": "einsprachig",
+      "english": "monolingual",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AIN-shpra-chich",
+      "examples": [
+        {
+          "german": "Mein Wörterbuch ist einsprachig.",
+          "english": "My dictionary is monolingual."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-308",
+      "german": "Prüfungsaufgabe",
+      "english": "exam task",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PRÜ-fungs-auf-ga-be",
+      "examples": [
+        {
+          "german": "Ich verstehe die Prüfungsaufgabe nicht.",
+          "english": "I do not understand the exam task."
+        }
+      ],
+      "gender": "die",
+      "plural": "Prüfungsaufgaben",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-309",
+      "german": "Führerscheinprüfung",
+      "english": "driving test",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FÜ-rer-shain-prü-fung",
+      "examples": [
+        {
+          "german": "Ich bereite mich auf die Führerscheinprüfung vor.",
+          "english": "I am preparing for my driving test."
+        }
+      ],
+      "gender": "die",
+      "plural": "Führerscheinprüfungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-310",
+      "german": "Computerkenntnisse",
+      "english": "computer skills",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kom-PYU-ter-kent-ni-se",
+      "examples": [
+        {
+          "german": "Ich möchte meine Computerkenntnisse vertiefen.",
+          "english": "I would like to deepen my computer skills."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-311",
+      "german": "gegenseitig",
+      "english": "mutually, each other",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "GE-gen-zai-tich",
+      "examples": [
+        {
+          "german": "Wir fragen uns die Vokabeln gegenseitig ab.",
+          "english": "We test each other on the vocabulary."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch2-312",
+      "german": "Regel",
+      "english": "rule",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RE-gel",
+      "examples": [
+        {
+          "german": "Zuerst muss man die Regeln verstehen.",
+          "english": "First you have to understand the rules."
+        }
+      ],
+      "gender": "die",
+      "plural": "Regeln",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-313",
+      "german": "Dialog",
+      "english": "dialogue",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "di-a-LOK",
+      "examples": [
+        {
+          "german": "Im Kurs üben wir jede Woche Dialoge.",
+          "english": "In the course we practise dialogues every week."
+        }
+      ],
+      "gender": "der",
+      "plural": "Dialoge",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-314",
+      "german": "Test",
+      "english": "test",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TEST",
+      "examples": [
+        {
+          "german": "Einen schweren Test besteht man nur mit Übung.",
+          "english": "You only pass a hard test with practice."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tests",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-315",
+      "german": "aufnehmen",
+      "english": "to take in, to absorb",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AUF-ne-men",
+      "examples": [
+        {
+          "german": "Der auditive Lerntyp kann Informationen gut aufnehmen.",
+          "english": "The auditory learner can take in information well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-316",
+      "german": "laut",
+      "english": "aloud, loud",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "LAUT",
+      "examples": [
+        {
+          "german": "Er spricht den Lernstoff laut vor sich hin.",
+          "english": "He says the material out loud to himself."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-317",
+      "german": "Tafelbild",
+      "english": "board diagram",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-fel-bilt",
+      "examples": [
+        {
+          "german": "Zu einem Tafelbild braucht der auditive Typ fast immer eine Erklärung.",
+          "english": "For a board diagram the auditory type almost always needs an explanation."
+        }
+      ],
+      "gender": "das",
+      "plural": "Tafelbilder",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-318",
+      "german": "anfertigen",
+      "english": "to produce, to draw up",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-fer-ti-gen",
+      "examples": [
+        {
+          "german": "Visuelle Lerntypen fertigen oft Skizzen an.",
+          "english": "Visual learners often draw up sketches."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-319",
+      "german": "Lernprozess",
+      "english": "learning process",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LERN-pro-tses",
+      "examples": [
+        {
+          "german": "Er muss sich am Lernprozess direkt beteiligen.",
+          "english": "He has to get directly involved in the learning process."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lernprozesse",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-320",
+      "german": "Diskussion",
+      "english": "discussion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "dis-ku-SION",
+      "examples": [
+        {
+          "german": "Der kommunikative Typ lernt durch Diskussionen.",
+          "english": "The communicative type learns through discussion."
+        }
+      ],
+      "gender": "die",
+      "plural": "Diskussionen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-321",
+      "german": "entstehen",
+      "english": "to arise, to come about",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-SHTE-en",
+      "examples": [
+        {
+          "german": "Erst im Dialog entstehen für ihn Zusammenhänge.",
+          "english": "Only in dialogue do connections arise for him."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-322",
+      "german": "Bedeutung",
+      "english": "meaning",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-DOI-tung",
+      "examples": [
+        {
+          "german": "Im Gespräch entstehen Zusammenhänge und Bedeutungen.",
+          "english": "In conversation connections and meanings arise."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bedeutungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-323",
+      "german": "Mischtyp",
+      "english": "mixed type",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MISH-tüp",
+      "examples": [
+        {
+          "german": "Die meisten Menschen sind ein Mischtyp.",
+          "english": "Most people are a mixed type."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mischtypen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-324",
+      "german": "Podcast",
+      "english": "podcast",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "POT-kast",
+      "examples": [
+        {
+          "german": "Hören Sie den Podcast zum Thema lebenslanges Lernen.",
+          "english": "Listen to the podcast on lifelong learning."
+        }
+      ],
+      "gender": "der",
+      "plural": "Podcasts",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-325",
+      "german": "lebenslang",
+      "english": "lifelong",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "LE-bens-lang",
+      "examples": [
+        {
+          "german": "Warum lernen wir ein Leben lang?",
+          "english": "Why do we learn all our lives?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-326",
+      "german": "Scheitern",
+      "english": "failure",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAI-tern",
+      "examples": [
+        {
+          "german": "Man lernt auch durch Scheitern.",
+          "english": "You also learn through failure."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-327",
+      "german": "Überwinden",
+      "english": "overcoming",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ü-ber-VIN-den",
+      "examples": [
+        {
+          "german": "Lernen durch Überwinden gehört auch dazu.",
+          "english": "Learning by overcoming is part of it too."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-328",
+      "german": "sich informieren",
+      "english": "to find out about",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "in-for-MEE-ren",
+      "examples": [
+        {
+          "german": "Es ist wichtig, sich über verschiedene Angebote zu informieren.",
+          "english": "It is important to find out about the different options."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-329",
+      "german": "ausprobieren",
+      "english": "to try out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AUS-pro-bee-ren",
+      "examples": [
+        {
+          "german": "Versuchen Sie, etwas Neues auszuprobieren.",
+          "english": "Try to try something new out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-330",
+      "german": "vermeiden",
+      "english": "to avoid",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MAI-den",
+      "examples": [
+        {
+          "german": "Bitte vermeiden Sie, zu viel auf einmal zu machen.",
+          "english": "Please avoid doing too much at once."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-331",
+      "german": "Chance",
+      "english": "chance, opportunity",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHANG-se",
+      "examples": [
+        {
+          "german": "Nutzen Sie die Chance, mit anderen zusammen zu lernen.",
+          "english": "Take the chance to learn together with others."
+        }
+      ],
+      "gender": "die",
+      "plural": "Chancen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-332",
+      "german": "sinnvoll",
+      "english": "sensible, worthwhile",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZIN-fol",
+      "examples": [
+        {
+          "german": "Oft ist es sinnvoll, mit anderen zusammen zu lernen.",
+          "english": "It is often sensible to learn together with others."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-333",
+      "german": "empfehlenswert",
+      "english": "advisable, recommended",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "emp-FE-lens-vert",
+      "examples": [
+        {
+          "german": "Es ist für sie empfehlenswert, den Alltag zu organisieren.",
+          "english": "It is advisable for her to organise her daily life."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-334",
+      "german": "Tanzkurs",
+      "english": "dance class",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TANTS-kurs",
+      "examples": [
+        {
+          "german": "Ich werde aber sicher keinen Tanzkurs machen.",
+          "english": "But I will certainly not do a dance class."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tanzkurse",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-335",
+      "german": "ablehnen",
+      "english": "to reject, to turn down",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-le-nen",
+      "examples": [
+        {
+          "german": "Es ist nicht nett, alle meine Vorschläge abzulehnen.",
+          "english": "It is not nice to turn down all my suggestions."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-336",
+      "german": "unternehmen",
+      "english": "to do, to undertake",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "un-ter-NE-men",
+      "examples": [
+        {
+          "german": "Ich habe Lust, etwas mit dir zusammen zu unternehmen.",
+          "english": "I feel like doing something together with you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-337",
+      "german": "Leiterin",
+      "english": "head, director (female)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAI-te-rin",
+      "examples": [
+        {
+          "german": "Die Leiterin der Deutschabteilung hat Sie eingeladen.",
+          "english": "The head of the German department has invited you."
+        }
+      ],
+      "gender": "die",
+      "plural": "Leiterinnen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-338",
+      "german": "Testergebnis",
+      "english": "test result",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TEST-er-gep-nis",
+      "examples": [
+        {
+          "german": "Sie möchte über Ihre letzten Testergebnisse sprechen.",
+          "english": "She would like to talk about your recent test results."
+        }
+      ],
+      "gender": "das",
+      "plural": "Testergebnisse",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-339",
+      "german": "sich entschuldigen",
+      "english": "to apologise",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-SHUL-di-gen",
+      "examples": [
+        {
+          "german": "Entschuldigen Sie sich höflich und erklären Sie, warum.",
+          "english": "Apologise politely and explain why."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-340",
+      "german": "Anrede",
+      "english": "form of address, salutation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-re-de",
+      "examples": [
+        {
+          "german": "Vergessen Sie die Anrede und den Gruß am Schluss nicht.",
+          "english": "Do not forget the salutation and the closing greeting."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anreden",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-341",
+      "german": "Gruß",
+      "english": "greeting",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GRUS",
+      "examples": [
+        {
+          "german": "Welcher Gruß passt zu dieser Situation?",
+          "english": "Which closing greeting suits this situation?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Grüße",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-342",
+      "german": "bedauerlicherweise",
+      "english": "regrettably",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "be-DAU-er-li-cher-vai-ze",
+      "examples": [
+        {
+          "german": "Bedauerlicherweise muss ich Ihnen mitteilen, dass ich nicht kommen kann.",
+          "english": "Regrettably I must inform you that I cannot come."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch2-343",
+      "german": "Rückerstattung",
+      "english": "refund",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "RÜK-er-shta-tung",
+      "examples": [
+        {
+          "german": "Ich bitte um Rückerstattung des Betrags.",
+          "english": "I request a refund of the amount."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rückerstattungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-344",
+      "german": "im Voraus",
+      "english": "in advance",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im fo-RAUS",
+      "examples": [
+        {
+          "german": "Vielen Dank im Voraus.",
+          "english": "Many thanks in advance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch2-345",
+      "german": "Protokoll",
+      "english": "minutes, record",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-to-KOL",
+      "examples": [
+        {
+          "german": "Ich kann das Protokoll nicht mehr kopieren.",
+          "english": "I can no longer copy the minutes."
+        }
+      ],
+      "gender": "das",
+      "plural": "Protokolle",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-346",
+      "german": "Teamsitzung",
+      "english": "team meeting",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TEEM-zi-tsung",
+      "examples": [
+        {
+          "german": "Das Protokoll ist für unsere Teamsitzung.",
+          "english": "The minutes are for our team meeting."
+        }
+      ],
+      "gender": "die",
+      "plural": "Teamsitzungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-347",
+      "german": "ausrichten",
+      "english": "to pass on a message",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AUS-rich-ten",
+      "examples": [
+        {
+          "german": "Ich soll Ihnen von Ahmed ausrichten, dass er krank ist.",
+          "english": "I am to tell you from Ahmed that he is ill."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-348",
+      "german": "Prüfungsgebühr",
+      "english": "exam fee",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRÜ-fungs-ge-bür",
+      "examples": [
+        {
+          "german": "Es ist notwendig, die Prüfungsgebühr rechtzeitig zu überweisen.",
+          "english": "It is necessary to transfer the exam fee on time."
+        }
+      ],
+      "gender": "die",
+      "plural": "Prüfungsgebühren",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-349",
+      "german": "überweisen",
+      "english": "to transfer (money)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-VAI-zen",
+      "examples": [
+        {
+          "german": "Die Gebühr muss man rechtzeitig überweisen.",
+          "english": "The fee has to be transferred on time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-350",
+      "german": "rechtzeitig",
+      "english": "on time, in good time",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "RECHT-tsai-tich",
+      "examples": [
+        {
+          "german": "Bitte überweisen Sie die Gebühr rechtzeitig.",
+          "english": "Please transfer the fee in good time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-351",
+      "german": "teilnehmen",
+      "english": "to take part",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TAIL-ne-men",
+      "examples": [
+        {
+          "german": "Alle müssen an der Weiterbildung teilnehmen.",
+          "english": "Everyone has to take part in the training."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-352",
+      "german": "sich aufwärmen",
+      "english": "to warm up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AUF-ver-men",
+      "examples": [
+        {
+          "german": "Es ist notwendig, sich zuerst aufzuwärmen.",
+          "english": "It is necessary to warm up first."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-353",
+      "german": "Gerät",
+      "english": "device, machine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-RÄT",
+      "examples": [
+        {
+          "german": "Man darf alle Geräte ausprobieren.",
+          "english": "You may try out all the machines."
+        }
+      ],
+      "gender": "das",
+      "plural": "Geräte",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-354",
+      "german": "vertraut",
+      "english": "familiar",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-TRAUT",
+      "examples": [
+        {
+          "german": "Zuerst muss man sich mit den Geräten vertraut machen.",
+          "english": "First you have to make yourself familiar with the machines."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-355",
+      "german": "blockieren",
+      "english": "to block",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "blo-KEE-ren",
+      "examples": [
+        {
+          "german": "Man darf Geräte nicht ständig blockieren.",
+          "english": "You must not block machines all the time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-356",
+      "german": "Benutzung",
+      "english": "use",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-NU-tsung",
+      "examples": [
+        {
+          "german": "Man muss das Gerät nach der Benutzung reinigen.",
+          "english": "You have to clean the machine after use."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-357",
+      "german": "reinigen",
+      "english": "to clean",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "RAI-ni-gen",
+      "examples": [
+        {
+          "german": "Bitte reinigen Sie das Gerät nach der Benutzung.",
+          "english": "Please clean the machine after use."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-358",
+      "german": "verschieben",
+      "english": "to postpone",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHEE-ben",
+      "examples": [
+        {
+          "german": "Ist es möglich, dass wir die Prüfung verschieben?",
+          "english": "Is it possible for us to postpone the exam?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-359",
+      "german": "Fitnesstraining",
+      "english": "fitness training",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FIT-nes-trä-ning",
+      "examples": [
+        {
+          "german": "Können Sie mir sagen, wie viel das Fitnesstraining kostet?",
+          "english": "Could you tell me how much the fitness training costs?"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
       ]
     }
   ],
