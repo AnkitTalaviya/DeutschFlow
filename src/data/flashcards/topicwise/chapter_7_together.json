@@ -3762,6 +3762,1686 @@
         "redemittel",
         "umschreiben"
       ]
+    },
+    {
+      "id": "ch7-159",
+      "german": "Ehrlichkeit",
+      "english": "honesty",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ER-lich-kait",
+      "examples": [
+        {
+          "german": "Ehrlichkeit ist für ein gutes Zusammenleben wichtig.",
+          "english": "Honesty matters for living together well."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-160",
+      "german": "Zuverlässigkeit",
+      "english": "reliability",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSU-fer-le-sich-kait",
+      "examples": [
+        {
+          "german": "Zuverlässigkeit gehört für viele zu den wichtigsten Werten.",
+          "english": "For many people reliability is one of the most important values."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-161",
+      "german": "Verantwortungsbewusstsein",
+      "english": "sense of responsibility",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ANT-vor-tungs-be-vust-zain",
+      "examples": [
+        {
+          "german": "Verantwortungsbewusstsein heißt, an die Folgen zu denken.",
+          "english": "A sense of responsibility means thinking about the consequences."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-162",
+      "german": "Höflichkeit",
+      "english": "politeness",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HÖF-lich-kait",
+      "examples": [
+        {
+          "german": "Er legt besonders viel Wert auf Höflichkeit.",
+          "english": "He places particular value on politeness."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-163",
+      "german": "Mitgefühl",
+      "english": "compassion, empathy",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIT-ge-fül",
+      "examples": [
+        {
+          "german": "Mitgefühl heißt, an die Gefühle anderer zu denken.",
+          "english": "Compassion means thinking about other people’s feelings."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-164",
+      "german": "Hilfsbereitschaft",
+      "english": "willingness to help",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HILFS-be-rait-shaft",
+      "examples": [
+        {
+          "german": "Hilfsbereitschaft sollte eigentlich normal sein.",
+          "english": "Willingness to help really ought to be normal."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-165",
+      "german": "Umfeld",
+      "english": "environment, surroundings",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "UM-felt",
+      "examples": [
+        {
+          "german": "Ich möchte nicht in einem Umfeld leben, das total anonym ist.",
+          "english": "I do not want to live in an environment that is completely anonymous."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-166",
+      "german": "vorschreiben",
+      "english": "to dictate, to prescribe",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-shrai-ben",
+      "examples": [
+        {
+          "german": "Niemand kann mir etwas vorschreiben.",
+          "english": "Nobody can dictate anything to me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-167",
+      "german": "versperren",
+      "english": "to block",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHPE-ren",
+      "examples": [
+        {
+          "german": "Man sollte nicht auf dem Radweg parken und so den Weg versperren.",
+          "english": "You should not park in the cycle lane and block the way."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-168",
+      "german": "Radweg",
+      "english": "cycle path",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAT-vek",
+      "examples": [
+        {
+          "german": "Auf dem Radweg parken ist rücksichtslos.",
+          "english": "Parking in the cycle path is inconsiderate."
+        }
+      ],
+      "gender": "der",
+      "plural": "Radwege",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-169",
+      "german": "Zugang",
+      "english": "access",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSU-gang",
+      "examples": [
+        {
+          "german": "Den freien Zugang zu Bildung finde ich sehr wertvoll.",
+          "english": "I find free access to education very valuable."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zugänge",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-170",
+      "german": "hilfsbereit",
+      "english": "helpful, willing to help",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "HILFS-be-rait",
+      "examples": [
+        {
+          "german": "Mein Nachbar ist immer sehr hilfsbereit.",
+          "english": "My neighbour is always very helpful."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-171",
+      "german": "rücksichtslos",
+      "english": "inconsiderate",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "RÜK-zichts-los",
+      "examples": [
+        {
+          "german": "Viele Menschen, denen man begegnet, verhalten sich rücksichtslos.",
+          "english": "Many of the people you meet behave inconsiderately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-172",
+      "german": "gerecht",
+      "english": "fair, just",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-RECHT",
+      "examples": [
+        {
+          "german": "Ich will in einer Gesellschaft leben, die bunt und gerecht ist.",
+          "english": "I want to live in a society that is diverse and fair."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-173",
+      "german": "ehrlich",
+      "english": "honest",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ER-lich",
+      "examples": [
+        {
+          "german": "Es gibt Leute, die ehrlich und verantwortungsbewusst sind.",
+          "english": "There are people who are honest and responsible."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-174",
+      "german": "pflichtbewusst",
+      "english": "conscientious, dutiful",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "PFLICHT-be-vust",
+      "examples": [
+        {
+          "german": "Er ist wirklich sehr pflichtbewusst.",
+          "english": "He really is very conscientious."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-175",
+      "german": "respektvoll",
+      "english": "respectful",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "re-SPEKT-fol",
+      "examples": [
+        {
+          "german": "Ein respektvoller Umgang ist die Grundlage.",
+          "english": "Respectful treatment is the foundation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-176",
+      "german": "zusammenkommen",
+      "english": "to come together",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsu-ZA-men-ko-men",
+      "examples": [
+        {
+          "german": "Wenn Menschen zusammenkommen, gibt es auch mal Konflikte.",
+          "english": "When people come together there are conflicts too."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-177",
+      "german": "Forschungsstation",
+      "english": "research station",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shungs-shta-tsion",
+      "examples": [
+        {
+          "german": "Die Forschungsstation wird für 18 Monate ihr Zuhause sein.",
+          "english": "The research station will be her home for 18 months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Forschungsstationen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-178",
+      "german": "Eisberg",
+      "english": "iceberg",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIS-berk",
+      "examples": [
+        {
+          "german": "Bald tauchen die ersten Eisberge auf.",
+          "english": "Soon the first icebergs appear."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eisberge",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-179",
+      "german": "Gletscher",
+      "english": "glacier",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GLET-sher",
+      "examples": [
+        {
+          "german": "Nach den Eisbergen kamen bald auch Gletscher.",
+          "english": "After the icebergs came the glaciers."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gletscher",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-180",
+      "german": "Meeresbiologie",
+      "english": "marine biology",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ME-res-bio-lo-gee",
+      "examples": [
+        {
+          "german": "Sie hat einen Master in Meeresbiologie.",
+          "english": "She has a master’s in marine biology."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-181",
+      "german": "Tauchgang",
+      "english": "dive",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TAUCH-gang",
+      "examples": [
+        {
+          "german": "Bei Tauchgängen nimmt sie Proben für ihre Kollegen.",
+          "english": "On dives she takes samples for her colleagues."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tauchgänge",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-182",
+      "german": "Probe",
+      "english": "sample",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRO-be",
+      "examples": [
+        {
+          "german": "Sie nimmt Meerwasserproben für Kollegen.",
+          "english": "She takes seawater samples for colleagues."
+        }
+      ],
+      "gender": "die",
+      "plural": "Proben",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-183",
+      "german": "Gemüt",
+      "english": "mind, spirits",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MÜT",
+      "examples": [
+        {
+          "german": "Die Dunkelheit drückt vielen aufs Gemüt.",
+          "english": "The darkness gets many people down."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gemüter",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-184",
+      "german": "Herausforderung",
+      "english": "challenge",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "he-RAUS-for-de-rung",
+      "examples": [
+        {
+          "german": "Die eigentlichen Herausforderungen sind die Konflikte.",
+          "english": "The real challenges are the conflicts."
+        }
+      ],
+      "gender": "die",
+      "plural": "Herausforderungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-185",
+      "german": "meistern",
+      "english": "to master, to cope with",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "MAIS-tern",
+      "examples": [
+        {
+          "german": "Man braucht einen bestimmten Charakter, um das zu meistern.",
+          "english": "You need a certain character to cope with that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-186",
+      "german": "Kompromissbereitschaft",
+      "english": "willingness to compromise",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KOM-pro-mis-be-rait-shaft",
+      "examples": [
+        {
+          "german": "Kompromissbereitschaft ist im Sommerhalbjahr besonders wichtig.",
+          "english": "Willingness to compromise is especially important in the summer half-year."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-187",
+      "german": "einschränken",
+      "english": "to restrict, to limit",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-shrenk-en",
+      "examples": [
+        {
+          "german": "Aktivitäten außerhalb der Station sind stark eingeschränkt.",
+          "english": "Activities outside the station are severely restricted."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-188",
+      "german": "wehmütig",
+      "english": "wistful, melancholy",
+      "level": "C2",
+      "partOfSpeech": "adjective",
+      "phonetics": "VE-mü-tich",
+      "examples": [
+        {
+          "german": "Der Ort ist ihr Heimat geworden, deshalb ist sie wehmütig.",
+          "english": "The place has become her home, so she feels wistful."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-189",
+      "german": "Auslandsaufenthalt",
+      "english": "stay abroad",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AUS-lants-auf-ent-halt",
+      "examples": [
+        {
+          "german": "Durch mehrere Auslandsaufenthalte sprach sie gut Englisch.",
+          "english": "Through several stays abroad she spoke good English."
+        }
+      ],
+      "gender": "der",
+      "plural": "Auslandsaufenthalte",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-190",
+      "german": "Bewerbungsprozess",
+      "english": "application process",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VER-bungs-pro-tses",
+      "examples": [
+        {
+          "german": "Schon im Bewerbungsprozess wurden die sozialen Kompetenzen abgeklopft.",
+          "english": "Social skills were probed as early as the application process."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bewerbungsprozesse",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-191",
+      "german": "sich hineinfressen",
+      "english": "to bottle something up",
+      "level": "C2",
+      "partOfSpeech": "verb",
+      "phonetics": "hi-NAIN-fre-sen",
+      "examples": [
+        {
+          "german": "Es ist wichtig, nichts in sich hineinzufressen.",
+          "english": "It is important not to bottle anything up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-192",
+      "german": "Gesundheitsversorgung",
+      "english": "healthcare provision",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-ZUNT-haits-fer-zor-gung",
+      "examples": [
+        {
+          "german": "In Krisengebieten fehlt oft eine gute Gesundheitsversorgung.",
+          "english": "In crisis areas good healthcare is often lacking."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-193",
+      "german": "Krisengebiet",
+      "english": "crisis area",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KREE-zen-ge-beet",
+      "examples": [
+        {
+          "german": "Er hat mehrere Jahre in Krisengebieten gearbeitet.",
+          "english": "He worked in crisis areas for several years."
+        }
+      ],
+      "gender": "das",
+      "plural": "Krisengebiete",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-194",
+      "german": "Flüchtlingslager",
+      "english": "refugee camp",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FLÜCHT-lings-la-ger",
+      "examples": [
+        {
+          "german": "Meistens war er in Flüchtlingslagern im Einsatz.",
+          "english": "He was mostly deployed in refugee camps."
+        }
+      ],
+      "gender": "das",
+      "plural": "Flüchtlingslager",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-195",
+      "german": "Visum",
+      "english": "visa",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VEE-zum",
+      "examples": [
+        {
+          "german": "Sie erledigt den Papierkram für mich, wie das Visum.",
+          "english": "She handles the paperwork for me, like the visa."
+        }
+      ],
+      "gender": "das",
+      "plural": "Visa",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-196",
+      "german": "Einreise",
+      "english": "entry (into a country)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-rai-ze",
+      "examples": [
+        {
+          "german": "Die Organisation hilft mir bei der Einreise.",
+          "english": "The organisation helps me with entry into the country."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einreisen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-197",
+      "german": "Behandlung",
+      "english": "treatment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-HANT-lung",
+      "examples": [
+        {
+          "german": "Ich unterstütze Ärzte bei dringenden Behandlungen.",
+          "english": "I support doctors with urgent treatments."
+        }
+      ],
+      "gender": "die",
+      "plural": "Behandlungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-198",
+      "german": "Landwirtschaft",
+      "english": "agriculture",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LANT-virt-shaft",
+      "examples": [
+        {
+          "german": "Zu Hause habe ich schon in der Landwirtschaft gearbeitet.",
+          "english": "Back home I had already worked in agriculture."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-199",
+      "german": "Umweltschutz",
+      "english": "environmental protection",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "UM-velt-shuts",
+      "examples": [
+        {
+          "german": "Ich habe mich im Umweltschutz engagiert.",
+          "english": "I got involved in environmental protection."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-200",
+      "german": "Gemüseanbau",
+      "english": "vegetable growing",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MÜ-ze-an-bau",
+      "examples": [
+        {
+          "german": "Heute bin ich für den gesamten Gemüseanbau verantwortlich.",
+          "english": "Today I am responsible for all the vegetable growing."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-201",
+      "german": "Lebensmittel",
+      "english": "food, groceries",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LE-bens-mi-tel",
+      "examples": [
+        {
+          "german": "Biologische Lebensmittel haben dort eine gute Chance.",
+          "english": "Organic food has a good chance there."
+        }
+      ],
+      "gender": "das",
+      "plural": "Lebensmittel",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-202",
+      "german": "sich zurechtfinden",
+      "english": "to find your way around",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "tsu-RECHT-fin-den",
+      "examples": [
+        {
+          "german": "Am Anfang hat sie sich schnell zurechtgefunden.",
+          "english": "She found her way around quickly at the start."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-203",
+      "german": "sich eingewöhnen",
+      "english": "to settle in",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-ge-vö-nen",
+      "examples": [
+        {
+          "german": "Ich habe mich eigentlich schon ganz gut eingewöhnt.",
+          "english": "I have actually settled in quite well already."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-204",
+      "german": "sich gewöhnen",
+      "english": "to get used to",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-VÖ-nen",
+      "examples": [
+        {
+          "german": "Man gewöhnt sich an eine neue Umgebung.",
+          "english": "You get used to a new environment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-205",
+      "german": "vertrauen",
+      "english": "to trust",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-TRAU-en",
+      "examples": [
+        {
+          "german": "Es gibt Leute, denen man hundertprozentig vertrauen kann.",
+          "english": "There are people you can trust one hundred per cent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-206",
+      "german": "betreuen",
+      "english": "to look after, to supervise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TROI-en",
+      "examples": [
+        {
+          "german": "Sie betreut Kinder, Kunden und ein eigenes Projekt.",
+          "english": "She looks after children, clients and a project of her own."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-207",
+      "german": "zurückkehren",
+      "english": "to return",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "tsu-RÜK-ke-ren",
+      "examples": [
+        {
+          "german": "In ein paar Jahren möchte ich in meine Heimat zurückkehren.",
+          "english": "In a few years I would like to return to my homeland."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-208",
+      "german": "sich einigen",
+      "english": "to agree, to reach agreement",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AI-ni-gen",
+      "examples": [
+        {
+          "german": "Können wir uns darauf einigen, dass ab 22 Uhr Ruhe ist?",
+          "english": "Can we agree that it is quiet from 10 pm?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-209",
+      "german": "abstimmen",
+      "english": "to vote; to coordinate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-shti-men",
+      "examples": [
+        {
+          "german": "Wir sollten das im Haus vorher abstimmen.",
+          "english": "We should coordinate that in the building beforehand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-210",
+      "german": "sich beteiligen",
+      "english": "to take part",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TAI-li-gen",
+      "examples": [
+        {
+          "german": "Vielleicht beteiligen sich alle an der Aufräumaktion.",
+          "english": "Perhaps everyone will take part in the tidy-up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-211",
+      "german": "unterstützen",
+      "english": "to support",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "un-ter-SHTÜ-tsen",
+      "examples": [
+        {
+          "german": "Vielleicht könnten wir sie ein bisschen unterstützen.",
+          "english": "Perhaps we could support her a little."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-212",
+      "german": "untersagt",
+      "english": "prohibited",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "un-ter-ZAKT",
+      "examples": [
+        {
+          "german": "Laut Hausordnung ist es untersagt, im Hof zu grillen.",
+          "english": "According to the house rules barbecuing in the courtyard is prohibited."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-213",
+      "german": "Ausnahme",
+      "english": "exception",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AUS-na-me",
+      "examples": [
+        {
+          "german": "Vielleicht kann man da mal eine Ausnahme machen.",
+          "english": "Perhaps an exception can be made there."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ausnahmen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-214",
+      "german": "Hausverwaltung",
+      "english": "property management",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUS-fer-val-tung",
+      "examples": [
+        {
+          "german": "Ich spreche mal mit der Hausverwaltung.",
+          "english": "I will have a word with the property management."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausverwaltungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-215",
+      "german": "Versammlung",
+      "english": "meeting, assembly",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ZAM-lung",
+      "examples": [
+        {
+          "german": "Er nimmt an einer Versammlung teil.",
+          "english": "He is taking part in a meeting."
+        }
+      ],
+      "gender": "die",
+      "plural": "Versammlungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-216",
+      "german": "Vorschrift",
+      "english": "regulation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shrift",
+      "examples": [
+        {
+          "german": "Vorschrift und Gesetz bedeuten fast dasselbe.",
+          "english": "Vorschrift and Gesetz mean almost the same thing."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vorschriften",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-217",
+      "german": "Verwandte",
+      "english": "relatives",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-VAN-te",
+      "examples": [
+        {
+          "german": "Tian besucht seine Verwandten in den USA.",
+          "english": "Tian visits his relatives in the USA."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verwandten",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-218",
+      "german": "Stimmung",
+      "english": "mood, atmosphere",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTI-mung",
+      "examples": [
+        {
+          "german": "Die Stimmung im Haus ist seitdem viel besser.",
+          "english": "The atmosphere in the building has been much better since then."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stimmungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-219",
+      "german": "sich benehmen",
+      "english": "to behave",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-NE-men",
+      "examples": [
+        {
+          "german": "Er benimmt sich manchmal wirklich sehr komisch.",
+          "english": "He sometimes behaves really rather oddly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-220",
+      "german": "nachvollziehen",
+      "english": "to understand, to follow",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "NACH-fol-tsee-en",
+      "examples": [
+        {
+          "german": "Manche Regeln kann man echt nicht nachvollziehen.",
+          "english": "Some rules really are hard to understand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-221",
+      "german": "vermissen",
+      "english": "to miss",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MI-sen",
+      "examples": [
+        {
+          "german": "Ich vermisse wirklich meine alten Freunde.",
+          "english": "I really miss my old friends."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-222",
+      "german": "Behinderung",
+      "english": "disability",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-HIN-de-rung",
+      "examples": [
+        {
+          "german": "In der WG wohnen Menschen mit und ohne Behinderung.",
+          "english": "People with and without disabilities live in the shared flat."
+        }
+      ],
+      "gender": "die",
+      "plural": "Behinderungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-223",
+      "german": "Pflegeheim",
+      "english": "care home",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFLE-ge-haim",
+      "examples": [
+        {
+          "german": "Viele Erwachsene mit Behinderung leben in einem Pflegeheim.",
+          "english": "Many adults with disabilities live in a care home."
+        }
+      ],
+      "gender": "das",
+      "plural": "Pflegeheime",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-224",
+      "german": "Kommilitone",
+      "english": "fellow student",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ko-mi-li-TO-ne",
+      "examples": [
+        {
+          "german": "Er lernte einen Kommilitonen kennen, der einen Verein gegründet hatte.",
+          "english": "He met a fellow student who had founded an association."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kommilitonen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-225",
+      "german": "Küchendienst",
+      "english": "kitchen duty",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜ-chen-deenst",
+      "examples": [
+        {
+          "german": "Der Küchendienst wechselt wöchentlich.",
+          "english": "Kitchen duty rotates weekly."
+        }
+      ],
+      "gender": "der",
+      "plural": "Küchendienste",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-226",
+      "german": "Warteliste",
+      "english": "waiting list",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAR-te-lis-te",
+      "examples": [
+        {
+          "german": "Das Konzept ist so beliebt, dass es Wartelisten gibt.",
+          "english": "The idea is so popular that there are waiting lists."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wartelisten",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-227",
+      "german": "mietfrei",
+      "english": "rent-free",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "MEET-frai",
+      "examples": [
+        {
+          "german": "Für Studierende ist die WG sogar mietfrei.",
+          "english": "For students the shared flat is even rent-free."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-228",
+      "german": "gewissenhaft",
+      "english": "conscientious",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-VIS-en-haft",
+      "examples": [
+        {
+          "german": "Die wöchentlichen Dienste muss man gewissenhaft ausführen.",
+          "english": "The weekly duties have to be carried out conscientiously."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-229",
+      "german": "Pflegekraft",
+      "english": "care worker",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFLE-ge-kraft",
+      "examples": [
+        {
+          "german": "Eine ausgebildete Pflegekraft kommt täglich.",
+          "english": "A trained care worker comes every day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pflegekräfte",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-230",
+      "german": "umschreiben",
+      "english": "to paraphrase, to describe in other words",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "UM-shrai-ben",
+      "examples": [
+        {
+          "german": "Wenn ein Wort fehlt, kann man es umschreiben.",
+          "english": "If a word escapes you, you can paraphrase it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-231",
+      "german": "Begriff",
+      "english": "term, concept",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-GRIF",
+      "examples": [
+        {
+          "german": "Erklären Sie den Begriff, ohne das Wort zu nennen.",
+          "english": "Explain the term without naming the word."
+        }
+      ],
+      "gender": "der",
+      "plural": "Begriffe",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-232",
+      "german": "Gegenstand",
+      "english": "object, item",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GE-gen-shtant",
+      "examples": [
+        {
+          "german": "Sie versucht, ihrer Kollegin einen Gegenstand zu erklären.",
+          "english": "She tries to explain an object to her colleague."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gegenstände",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-233",
+      "german": "beantragen",
+      "english": "to apply for",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-AN-tra-gen",
+      "examples": [
+        {
+          "german": "Man kann online einen neuen Ausweis beantragen.",
+          "english": "You can apply for a new ID card online."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-234",
+      "german": "sich beschweren",
+      "english": "to complain",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHVE-ren",
+      "examples": [
+        {
+          "german": "Wenn etwas nicht stimmt, kann man sich beschweren.",
+          "english": "If something is wrong you can complain."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-235",
+      "german": "reklamieren",
+      "english": "to make a complaint about goods",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "re-kla-MEE-ren",
+      "examples": [
+        {
+          "german": "Kaputte Ware kann man im Laden reklamieren.",
+          "english": "You can take faulty goods back to the shop."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-236",
+      "german": "stornieren",
+      "english": "to cancel (a booking)",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "shtor-NEE-ren",
+      "examples": [
+        {
+          "german": "Den Flug kann man bis 24 Stunden vorher stornieren.",
+          "english": "You can cancel the flight up to 24 hours beforehand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-237",
+      "german": "umbuchen",
+      "english": "to rebook, to change a booking",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "UM-bu-chen",
+      "examples": [
+        {
+          "german": "Ich möchte meinen Termin gern umbuchen.",
+          "english": "I would like to change my appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-238",
+      "german": "herunterladen",
+      "english": "to download",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "he-RUN-ter-la-den",
+      "examples": [
+        {
+          "german": "Das Formular kann man online herunterladen.",
+          "english": "You can download the form online."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
     }
   ],
   "usageNotes": [
