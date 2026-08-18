@@ -1757,6 +1757,67 @@ Wenn du Interesse hast: Melde dich einfach {{12}} unserer Trainerin.`,
         explanation: 'sich melden bei + Dativ nennt die Person, bei der man sich meldet.' },
     ],
   },
+  {
+    id: 'cloze-b1-15',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Ein Großvater erzählt',
+    instruction: 'Welche Form passt? Wählen Sie a, b oder c.',
+    minutes: 10,
+    focus: 'Die drei Vergangenheitsformen im Zusammenspiel: Perfekt, Präteritum und Plusquamperfekt.',
+    text: `Meine Eltern {{1}} damals eine kleine Bäckerei bei uns im Dorf.
+Dort {{2}} ich schon als Schulkind {{3}}, und ich {{4}} nicht, dass ich das mein Leben lang machen würde.
+
+Aber dann {{5}} ich die Ausbildung zum Bäcker gemacht. Meine Frau und ich, wir {{6}} uns
+schon in der Schule kennengelernt. Nachdem wir {{7}}, übernahm ich die Bäckerei.
+
+Heute sind unsere Kinder erwachsen, und die Bäckerei gibt es immer noch.
+Mittlerweile {{8}} meine Tochter das Geschäft übernommen und das Konzept geändert:
+Sie verkauft nur noch Bio-Backwaren.
+
+Ich {{9}} nie viel Urlaub, aber ich war zufrieden. Meine Großmutter {{10}} fünf Kinder,
+und ihr Mann war früh gestorben. Sie stand morgens um fünf auf und nähte bis spät in die Nacht.
+Nachdem sie alles {{11}}, ging sie noch in den Garten.
+Wenn ich heute daran denke, {{12}} ich, wie leicht wir es haben.`,
+    gaps: [
+      { number: 1, options: ['haben', 'hatten', 'hatte'], correctIndex: 1,
+        tests: 'Präteritum von haben im Plural', topicId: 'b1-perfekt-vs-praeteritum',
+        explanation: 'haben steht auch in der gesprochenen Sprache im Präteritum: Meine Eltern hatten.' },
+      { number: 2, options: ['habe', 'bin', 'war'], correctIndex: 0,
+        tests: 'Perfekt mit haben', topicId: 'b1-perfekt-vs-praeteritum',
+        explanation: 'arbeiten nimmt haben. Das Partizip steht am Satzende.' },
+      { number: 3, options: ['gearbeitet', 'arbeitete', 'arbeiten'], correctIndex: 0,
+        tests: 'Partizip II regelmäßig', topicId: 'a2-perfekt-depth',
+        explanation: 'ge + arbeit + et, weil der Stamm auf -t endet.' },
+      { number: 4, options: ['dachte', 'denkte', 'gedacht'], correctIndex: 0,
+        tests: 'Präteritum eines Mischverbs', topicId: 'a2-mixed-verbs',
+        explanation: 'denken ist ein Mischverb: dachte, gedacht. denkte gibt es nicht.' },
+      { number: 5, options: ['habe', 'bin', 'hatte'], correctIndex: 0,
+        tests: 'Perfekt in der Erzählung', topicId: 'b1-perfekt-vs-praeteritum',
+        explanation: 'machen nimmt haben. Beim mündlichen Erzählen steht das Perfekt.' },
+      { number: 6, options: ['haben', 'hatten', 'sind'], correctIndex: 1,
+        tests: 'Plusquamperfekt', topicId: 'b1-plusquamperfekt-intro',
+        explanation: 'Das Kennenlernen liegt vor der Ausbildung, also Plusquamperfekt: hatten kennengelernt.' },
+      { number: 7, options: ['geheiratet haben', 'geheiratet hatten', 'heirateten'], correctIndex: 1,
+        tests: 'nachdem + Plusquamperfekt', topicId: 'b1-plusquamperfekt-intro',
+        explanation: 'Nach nachdem steht die frühere Zeitstufe. Der Hauptsatz steht im Präteritum.' },
+      { number: 8, options: ['hat', 'ist', 'hatte'], correctIndex: 0,
+        tests: 'Perfekt für die jüngste Vergangenheit', topicId: 'b1-perfekt-vs-praeteritum',
+        explanation: 'übernehmen nimmt haben, und mittlerweile weist auf die Gegenwart hin.' },
+      { number: 9, options: ['habe', 'hatte', 'bin'], correctIndex: 1,
+        tests: 'Präteritum von haben', topicId: 'b1-perfekt-vs-praeteritum',
+        explanation: 'haben bleibt auch beim Erzählen im Präteritum: Ich hatte nie viel Urlaub.' },
+      { number: 10, options: ['hat', 'hatte', 'ist'], correctIndex: 1,
+        tests: 'Präteritum von haben in der Erzählung', topicId: 'b1-perfekt-vs-praeteritum',
+        explanation: 'Wieder haben im Präteritum, hier über die Großmutter.' },
+      { number: 11, options: ['geputzt hatte', 'geputzt hat', 'putzte'], correctIndex: 0,
+        tests: 'nachdem + Plusquamperfekt', topicId: 'b1-plusquamperfekt-intro',
+        explanation: 'Das Putzen kommt vor dem Gang in den Garten, also Plusquamperfekt.' },
+      { number: 12, options: ['wusste', 'weiß', 'gewusst'], correctIndex: 1,
+        tests: 'Gegenwart nach einer Rückschau', topicId: 'a2-mixed-verbs',
+        explanation: 'Der Satz beginnt mit heute, also Präsens: weiß ich.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {

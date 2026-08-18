@@ -4173,6 +4173,196 @@
         "redemittel",
         "termin"
       ]
+    },
+    {
+      "id": "ch1-178",
+      "german": "sich etwas besorgen",
+      "english": "to get hold of something, to sort something out for oneself",
+      "phonetics": "be-ZOR-gen",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Ich muss mir dringend einen richtigen Job besorgen.",
+        "english": "I urgently need to get myself a proper job."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
+    },
+    {
+      "id": "ch1-179",
+      "german": "tot umfallen",
+      "english": "to drop dead",
+      "phonetics": "TOT UM-fa-len",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Er hat noch nie gehört, dass jemand liegend tot umgefallen ist.",
+        "english": "He has never heard of anyone dropping dead while lying down."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
+    },
+    {
+      "id": "ch1-180",
+      "german": "Chronobiologie",
+      "english": "chronobiology, the study of the inner clock",
+      "phonetics": "kro-no-bio-lo-GIE",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "level": "C1",
+      "example1": {
+        "german": "Die Chronobiologie erforscht die innere Uhr des Menschen.",
+        "english": "Chronobiology researches the human inner clock."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
+    },
+    {
+      "id": "ch1-181",
+      "german": "Vorgang",
+      "english": "process, procedure",
+      "phonetics": "FOR-gang",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vorgänge",
+      "level": "B2",
+      "example1": {
+        "german": "Ein Vorgang ist etwas, das abläuft, zum Beispiel ein technischer Prozess.",
+        "english": "A Vorgang is something that runs its course, for example a technical process."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
+    },
+    {
+      "id": "ch1-182",
+      "german": "Zeittyp",
+      "english": "chronotype, time type",
+      "phonetics": "TSAIT-tüp",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zeittypen",
+      "level": "B2",
+      "example1": {
+        "german": "Man unterscheidet verschiedene Zeittypen: Frühaufsteher und Nachtmenschen.",
+        "english": "We distinguish different chronotypes: early risers and night owls."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
+    },
+    {
+      "id": "ch1-183",
+      "german": "Zeitparadoxon",
+      "english": "the time paradox",
+      "phonetics": "TSAIT-pa-ra-do-xon",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "level": "C1",
+      "example1": {
+        "german": "Wissenschaftler sprechen vom subjektiven Zeitparadoxon.",
+        "english": "Scientists speak of the subjective time paradox."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
+    },
+    {
+      "id": "ch1-184",
+      "german": "Zeitspanne",
+      "english": "span of time",
+      "phonetics": "TSAIT-shpa-ne",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zeitspannen",
+      "level": "B2",
+      "example1": {
+        "german": "Entscheidend ist, wie viele Informationen wir in einer Zeitspanne verarbeiten.",
+        "english": "What matters is how much information we process in a span of time."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
+    },
+    {
+      "id": "ch1-185",
+      "german": "jemandem einen Gefallen tun",
+      "english": "to do somebody a favour",
+      "phonetics": "ge-FA-len TUN",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Tu mir bitte einen Gefallen und sag ihr Bescheid.",
+        "english": "Do me a favour and let her know."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
+    },
+    {
+      "id": "ch1-186",
+      "german": "auf dem Laufenden bleiben",
+      "english": "to stay up to date",
+      "phonetics": "LAU-fen-den BLAI-ben",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Man muss heute ständig auf dem Laufenden bleiben.",
+        "english": "These days you have to stay up to date all the time."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
+    },
+    {
+      "id": "ch1-187",
+      "german": "sich die Zeit vertreiben",
+      "english": "to pass the time",
+      "phonetics": "TSAIT fer-TRAI-ben",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "level": "B1",
+      "example1": {
+        "german": "Ich werde mir die Zeit schon irgendwie vertreiben.",
+        "english": "I will find some way to pass the time."
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "kapitel-1"
+      ]
     }
   ],
   "usageNotes": [

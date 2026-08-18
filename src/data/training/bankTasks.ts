@@ -1147,6 +1147,61 @@ Zum Abschied wünscht sie ihm gute {{12}}.`,
         explanation: 'Gute Besserung ist der feste Abschiedsgruß an Kranke.' },
     ],
   },
+  {
+    id: 'bank-b1-09',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B1',
+    title: 'Wie die Zeit vergeht',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 10,
+    focus: 'Wortschatz rund um Zeit, Alltag und das Zeitempfinden.',
+    text: `Warum die Zeit mal schnell und mal langsam vergeht
+
+Für Riechen, Tasten, Schmecken, Hören und Sehen haben wir je ein {{1}}.
+Für die Zeit fehlt uns eines — und trotzdem {{2}} wir sie ganz deutlich.
+
+Alle Lebewesen verfügen über eine {{3}} Uhr. Sie {{4}} bei jedem Menschen etwas anders
+und {{5}} unseren Schlaf-Wach-Rhythmus. Deshalb gibt es unterschiedliche {{6}}:
+Frühaufsteher sind morgens {{7}}, Langschläfer können Nachtschichten nur schlecht {{8}}.
+
+Ob die Zeit für uns schnell oder langsam {{9}}, hängt von der Situation ab.
+Entscheidend ist, wie viele neue Informationen unser {{10}} in einer bestimmten Zeit verarbeiten muss.
+
+Der {{11}} daraus ist paradox: Wenn wir uns langweilen, erleben wir die Zeit als sehr langsam,
+im Rückblick ist sie aber schnell vergangen. Wissenschaftler sprechen deshalb von einem {{12}}.`,
+    bank: [
+      'Sinnesorgan', 'empfinden', 'innere', 'tickt', 'reguliert', 'Zeittypen',
+      'topfit', 'verkraften', 'vergeht', 'Gehirn', 'Effekt', 'Widerspruch',
+      'Vorgang', 'hellwach', 'erleben', 'übersichtlich', 'unternehmen', 'Verbindung',
+    ],
+    gaps: [
+      { number: 1, answer: 'Sinnesorgan', tests: 'Wortschatz Wahrnehmung',
+        explanation: 'Ein Sinnesorgan ist ein Organ für einen der fünf Sinne. Für die Zeit gibt es keines.' },
+      { number: 2, answer: 'empfinden', tests: 'empfinden als wahrnehmen',
+        explanation: 'empfinden heißt: innerlich wahrnehmen. Zeit empfinden ist die feste Verbindung.' },
+      { number: 3, answer: 'innere', tests: 'die innere Uhr',
+        explanation: 'die innere Uhr ist der feste Ausdruck für den biologischen Rhythmus.' },
+      { number: 4, answer: 'tickt', tests: 'Die innere Uhr tickt',
+        explanation: 'ticken gehört zur Uhr und wird hier bildlich gebraucht.' },
+      { number: 5, answer: 'reguliert', tests: 'etwas regulieren',
+        explanation: 'regulieren heißt: steuern, in einem bestimmten Rahmen halten.' },
+      { number: 6, answer: 'Zeittypen', tests: 'Wortschatz Chronobiologie',
+        explanation: 'Ein Zeittyp beschreibt, wann jemand wach und leistungsfähig ist.' },
+      { number: 7, answer: 'topfit', tests: 'topfit als umgangssprachliches Adjektiv',
+        explanation: 'topfit heißt: sofort voll leistungsfähig.' },
+      { number: 8, answer: 'verkraften', tests: 'etwas verkraften',
+        explanation: 'verkraften heißt: etwas Schwieriges aushalten.' },
+      { number: 9, answer: 'vergeht', tests: 'Die Zeit vergeht',
+        explanation: 'vergehen ist das feste Verb für Zeit: Die Zeit vergeht schnell.' },
+      { number: 10, answer: 'Gehirn', tests: 'Wortschatz Körper',
+        explanation: 'Das Gehirn ist das Organ, mit dem man denkt und Informationen verarbeitet.' },
+      { number: 11, answer: 'Effekt', tests: 'Wortschatz Wissenschaft',
+        explanation: 'Ein Effekt ist die Wirkung, die sich aus etwas ergibt.' },
+      { number: 12, answer: 'Widerspruch', tests: 'Widerspruch als Paradox',
+        explanation: 'Ein Widerspruch ist eine Aussage, die sich selbst zu widersprechen scheint.' },
+    ],
+  },
 ];
 
 export const BANK_BY_LEVEL = BANK_TASKS.reduce<Record<string, BankTask[]>>((acc, task) => {
