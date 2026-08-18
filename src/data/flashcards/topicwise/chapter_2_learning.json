@@ -5511,6 +5511,48 @@
         "chapter-2",
         "noun"
       ]
+    },
+    {
+      "id": "ch2-239",
+      "german": "umgehen mit",
+      "english": "to deal with, to handle",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "UM-ge-en mit",
+      "examples": [
+        {
+          "german": "Mit der Datenflut umzugehen, ist nicht immer einfach.",
+          "english": "Dealing with the flood of data is not always easy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-240",
+      "german": "unabhängig von",
+      "english": "independent of, regardless of",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "un-ap-HEN-gich fon",
+      "examples": [
+        {
+          "german": "Es ist möglich, ein Handwerk unabhängig von Talent zu erlernen.",
+          "english": "It is possible to learn a trade regardless of talent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase"
+      ]
     }
   ],
   "usageNotes": [
