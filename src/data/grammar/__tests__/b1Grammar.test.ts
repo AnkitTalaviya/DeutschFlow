@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import type { GrammarTopic } from '../../../types/grammar';
 import { b1Grammar, B1_CATEGORIES } from '../b1Grammar';
 import { b1GrammarPart5 } from '../b1/b1GrammarPart5';
+import { b1GrammarPart6 } from '../b1/b1GrammarPart6';
 
 /**
  * B1 is the biggest level in the app — 74 topics — and had no test file at all.
@@ -14,7 +15,9 @@ import { b1GrammarPart5 } from '../b1/b1GrammarPart5';
  * those rules; parts 1–4 predate them and widening the net is a separate job.
  */
 
-const PART5_IDS = new Set(b1GrammarPart5.map((t) => t.id));
+/** Parts written under R3; parts 1–4 predate it. */
+const GERMAN_ONLY = [...b1GrammarPart5, ...b1GrammarPart6];
+const PART5_IDS = new Set(GERMAN_ONLY.map((t) => t.id));
 
 /** Same conservative list as the B2 checker. */
 const ENGLISH_ONLY = [
@@ -108,11 +111,11 @@ describe('every B1 topic', () => {
   });
 });
 
-describe('B1 part 5 — the topics converted from flashcard decks', () => {
+describe('B1 parts 5 and 6 — the topics written German-only', () => {
   it('carries a full practice load, since that is the whole reason it exists', () => {
     // These two topics exist because the decks they replace could not offer
     // any practice at all. A thin practice block would defeat the point.
-    for (const t of b1GrammarPart5) {
+    for (const t of GERMAN_ONLY) {
       const total = (t.practice.multipleChoice?.length ?? 0)
         + (t.practice.fillInTheBlank?.length ?? 0)
         + (t.practice.sentenceBuild?.length ?? 0);
@@ -121,7 +124,7 @@ describe('B1 part 5 — the topics converted from flashcard decks', () => {
   });
 
   it('never asks the same question twice within a topic', () => {
-    for (const t of b1GrammarPart5) {
+    for (const t of GERMAN_ONLY) {
       const prompts = [
         ...(t.practice.multipleChoice ?? []).map((q) => q.question),
         ...(t.practice.fillInTheBlank ?? []).map((q) => q.sentence),
@@ -134,7 +137,7 @@ describe('B1 part 5 — the topics converted from flashcard decks', () => {
   });
 
   it('explains every question it asks', () => {
-    for (const t of b1GrammarPart5) {
+    for (const t of GERMAN_ONLY) {
       const all = [
         ...(t.practice.multipleChoice ?? []),
         ...(t.practice.fillInTheBlank ?? []),
@@ -162,7 +165,7 @@ describe('B1 part 5 — the topics converted from flashcard decks', () => {
     // §0a puts B2 at max 22 words. B1 prose is explained a level lower again,
     // so 18 is the ceiling here.
     const tooLong: string[] = [];
-    for (const t of b1GrammarPart5) {
+    for (const t of GERMAN_ONLY) {
       const prose = [
         ...(t.lesson.detailedExplanation ?? []),
         ...(t.lesson.memoryTips ?? []),
