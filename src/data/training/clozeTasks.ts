@@ -1818,6 +1818,77 @@ Wenn ich heute daran denke, {{12}} ich, wie leicht wir es haben.`,
         explanation: 'Der Satz beginnt mit heute, also Präsens: weiß ich.' },
     ],
   },
+  {
+    id: 'cloze-b1-16',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Ein Jahr im Verein',
+    instruction: 'Welche Präposition passt? Wählen Sie a, b oder c.',
+    minutes: 10,
+    focus: 'Verben mit fester Präposition: sich kümmern um, hoffen auf, gehören zu, sich engagieren für.',
+    text: `Liebe Mitglieder,
+
+ein Jahr ist vorbei, und ich möchte kurz zurückblicken.
+
+Seit Januar kümmere ich mich {{1}} die Öffentlichkeitsarbeit des Vereins.
+Ich habe mich lange {{2}} dem Thema befasst, bevor ich angefangen habe.
+
+Unser Verein gehört inzwischen {{3}} den größten im Stadtteil.
+Viele von Ihnen engagieren sich {{4}} die Nachbarschaft, und dafür danke ich Ihnen.
+
+Besonders freue ich mich {{5}} das gelungene Sommerfest im Juli.
+Und ich freue mich schon jetzt {{6}} das nächste im kommenden Jahr.
+
+Im Herbst haben wir uns {{7}} eine neue Satzung geeinigt.
+Wir hoffen {{8}} eine schnelle Genehmigung durch die Stadt.
+
+Für das Frühjahr bereiten wir uns {{9}} ein größeres Projekt vor.
+Wir rechnen {{10}} etwa hundert Teilnehmenden.
+
+Wer mitmachen möchte, wende sich bitte {{11}} mich.
+Sie können sich {{12}} uns verlassen: Wir melden uns bei jeder Anfrage.
+
+Herzliche Grüße
+Ihre Vorsitzende`,
+    gaps: [
+      { number: 1, options: ['für', 'um', 'auf'], correctIndex: 1,
+        tests: 'sich kümmern um + Akkusativ', topicId: 'a2-verbs-with-prepositions',
+        explanation: 'sich kümmern steht fest mit um. für ist der häufigste Fehler.' },
+      { number: 2, options: ['mit', 'über', 'an'], correctIndex: 0,
+        tests: 'sich befassen mit + Dativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich befassen mit + Dativ, genau wie sich beschäftigen mit.' },
+      { number: 3, options: ['an', 'zu', 'in'], correctIndex: 1,
+        tests: 'gehören zu + Dativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'gehören zu heißt: einer Gruppe angehören. Ohne zu hieße es: Eigentum sein.' },
+      { number: 4, options: ['mit', 'für', 'in'], correctIndex: 1,
+        tests: 'sich engagieren für + Akkusativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich engagieren steht immer mit für, nie mit mit.' },
+      { number: 5, options: ['über', 'auf', 'an'], correctIndex: 0,
+        tests: 'sich freuen über für Vergangenes', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Das Fest war im Juli, ist also vorbei: sich freuen über.' },
+      { number: 6, options: ['über', 'auf', 'für'], correctIndex: 1,
+        tests: 'sich freuen auf für Kommendes', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Das nächste Fest kommt erst: sich freuen auf.' },
+      { number: 7, options: ['über', 'auf', 'mit'], correctIndex: 1,
+        tests: 'sich einigen auf + Akkusativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich einigen auf nennt das Ergebnis. sich streiten über nennt das Thema.' },
+      { number: 8, options: ['auf', 'für', 'über'], correctIndex: 0,
+        tests: 'hoffen auf + Akkusativ', topicId: 'a2-verbs-with-prepositions',
+        explanation: 'hoffen steht fest mit auf.' },
+      { number: 9, options: ['für', 'auf', 'zu'], correctIndex: 1,
+        tests: 'sich vorbereiten auf + Akkusativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich vorbereiten auf, obwohl das Englische hier for nimmt.' },
+      { number: 10, options: ['auf', 'mit', 'für'], correctIndex: 1,
+        tests: 'rechnen mit + Dativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'rechnen mit heißt: etwas erwarten.' },
+      { number: 11, options: ['an', 'auf', 'zu'], correctIndex: 0,
+        tests: 'sich wenden an + Akkusativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich wenden an + Akkusativ nennt die Person, die man anspricht.' },
+      { number: 12, options: ['an', 'auf', 'bei'], correctIndex: 1,
+        tests: 'sich verlassen auf + Akkusativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich verlassen auf + Akkusativ heißt: jemandem vertrauen.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {

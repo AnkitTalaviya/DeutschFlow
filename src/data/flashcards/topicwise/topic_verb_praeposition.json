@@ -14,9 +14,18 @@
       "phonetics": "",
       "partOfSpeech": "rule",
       "level": "A2",
-      "example1": { "german": "Ich warte auf den Bus.", "english": "I'm waiting for the bus." },
-      "example2": { "german": "Ich denke oft an dich.", "english": "I often think about you." },
-      "tags": ["system", "a2"]
+      "example1": {
+        "german": "Ich warte auf den Bus.",
+        "english": "I'm waiting for the bus."
+      },
+      "example2": {
+        "german": "Ich denke oft an dich.",
+        "english": "I often think about you."
+      },
+      "tags": [
+        "system",
+        "a2"
+      ]
     },
     {
       "id": "rektion-002",
@@ -25,9 +34,18 @@
       "phonetics": "",
       "partOfSpeech": "rule",
       "level": "B1",
-      "example1": { "german": "Ich warte auf den Zug. (immer Akkusativ)", "english": "I'm waiting for the train. (always accusative)" },
-      "example2": { "german": "Ich habe Angst vor dem Hund. (immer Dativ)", "english": "I'm afraid of the dog. (always dative)" },
-      "tags": ["system", "b1"]
+      "example1": {
+        "german": "Ich warte auf den Zug. (immer Akkusativ)",
+        "english": "I'm waiting for the train. (always accusative)"
+      },
+      "example2": {
+        "german": "Ich habe Angst vor dem Hund. (immer Dativ)",
+        "english": "I'm afraid of the dog. (always dative)"
+      },
+      "tags": [
+        "system",
+        "b1"
+      ]
     },
     {
       "id": "rektion-003",
@@ -36,9 +54,20 @@
       "phonetics": "owf",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Ich bereite mich auf die Prüfung vor.", "english": "I'm preparing for the exam." },
-      "example2": { "german": "Du kannst dich auf mich verlassen.", "english": "You can rely on me." },
-      "tags": ["group", "auf", "akkusativ", "b1"]
+      "example1": {
+        "german": "Ich bereite mich auf die Prüfung vor.",
+        "english": "I'm preparing for the exam."
+      },
+      "example2": {
+        "german": "Du kannst dich auf mich verlassen.",
+        "english": "You can rely on me."
+      },
+      "tags": [
+        "group",
+        "auf",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-004",
@@ -47,9 +76,19 @@
       "phonetics": "VAR-ten owf",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Ich warte schon zwanzig Minuten auf den Bus.", "english": "I've been waiting for the bus for twenty minutes." },
-      "example2": { "german": "Worauf wartest du noch?", "english": "What are you still waiting for?" },
-      "tags": ["auf", "akkusativ", "a2"]
+      "example1": {
+        "german": "Ich warte schon zwanzig Minuten auf den Bus.",
+        "english": "I've been waiting for the bus for twenty minutes."
+      },
+      "example2": {
+        "german": "Worauf wartest du noch?",
+        "english": "What are you still waiting for?"
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "a2"
+      ]
     },
     {
       "id": "rektion-005",
@@ -58,9 +97,20 @@
       "phonetics": "FROI-en owf",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Ich freue mich auf das Wochenende.", "english": "I'm looking forward to the weekend." },
-      "example2": { "german": "Wir freuen uns sehr auf deinen Besuch.", "english": "We're really looking forward to your visit." },
-      "tags": ["auf", "akkusativ", "reflexiv", "a2"]
+      "example1": {
+        "german": "Ich freue mich auf das Wochenende.",
+        "english": "I'm looking forward to the weekend."
+      },
+      "example2": {
+        "german": "Wir freuen uns sehr auf deinen Besuch.",
+        "english": "We're really looking forward to your visit."
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "reflexiv",
+        "a2"
+      ]
     },
     {
       "id": "rektion-006",
@@ -69,9 +119,19 @@
       "phonetics": "AKH-ten owf",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Achten Sie bitte auf die Durchsagen.", "english": "Please pay attention to the announcements." },
-      "example2": { "german": "Kannst du kurz auf meine Tasche aufpassen?", "english": "Can you keep an eye on my bag for a moment?" },
-      "tags": ["auf", "akkusativ", "b1"]
+      "example1": {
+        "german": "Achten Sie bitte auf die Durchsagen.",
+        "english": "Please pay attention to the announcements."
+      },
+      "example2": {
+        "german": "Kannst du kurz auf meine Tasche aufpassen?",
+        "english": "Can you keep an eye on my bag for a moment?"
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-007",
@@ -80,9 +140,20 @@
       "phonetics": "fer-LA-sen owf",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Auf ihn kann man sich hundertprozentig verlassen.", "english": "You can rely on him completely." },
-      "example2": { "german": "Er hat das Haus um acht verlassen.", "english": "He left the house at eight." },
-      "tags": ["auf", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Auf ihn kann man sich hundertprozentig verlassen.",
+        "english": "You can rely on him completely."
+      },
+      "example2": {
+        "german": "Er hat das Haus um acht verlassen.",
+        "english": "He left the house at eight."
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-008",
@@ -91,9 +162,20 @@
       "phonetics": "kon-tsen-TREE-ren owf",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich kann mich heute nicht auf die Arbeit konzentrieren.", "english": "I can't concentrate on work today." },
-      "example2": { "german": "Konzentrier dich bitte auf das Wesentliche.", "english": "Please concentrate on the essentials." },
-      "tags": ["auf", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Ich kann mich heute nicht auf die Arbeit konzentrieren.",
+        "english": "I can't concentrate on work today."
+      },
+      "example2": {
+        "german": "Konzentrier dich bitte auf das Wesentliche.",
+        "english": "Please concentrate on the essentials."
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-009",
@@ -102,9 +184,20 @@
       "phonetics": "FOR-be-rai-ten owf",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Sie bereitet sich auf die Prüfung vor.", "english": "She's preparing for the exam." },
-      "example2": { "german": "Worauf bereitest du dich vor?", "english": "What are you preparing for?" },
-      "tags": ["auf", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Sie bereitet sich auf die Prüfung vor.",
+        "english": "She's preparing for the exam."
+      },
+      "example2": {
+        "german": "Worauf bereitest du dich vor?",
+        "english": "What are you preparing for?"
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-010",
@@ -113,9 +206,19 @@
       "phonetics": "HO-fen owf · fer-TSICH-ten owf",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Wir hoffen auf besseres Wetter.", "english": "We're hoping for better weather." },
-      "example2": { "german": "Ich verzichte auf den Nachtisch.", "english": "I'll give the dessert a miss." },
-      "tags": ["auf", "akkusativ", "b1"]
+      "example1": {
+        "german": "Wir hoffen auf besseres Wetter.",
+        "english": "We're hoping for better weather."
+      },
+      "example2": {
+        "german": "Ich verzichte auf den Nachtisch.",
+        "english": "I'll give the dessert a miss."
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-011",
@@ -124,9 +227,19 @@
       "phonetics": "re-a-GEE-ren owf",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Er hat auf meine E-Mail nicht reagiert.", "english": "He didn't respond to my email." },
-      "example2": { "german": "Wie hat sie darauf reagiert?", "english": "How did she react to that?" },
-      "tags": ["auf", "akkusativ", "b1"]
+      "example1": {
+        "german": "Er hat auf meine E-Mail nicht reagiert.",
+        "english": "He didn't respond to my email."
+      },
+      "example2": {
+        "german": "Wie hat sie darauf reagiert?",
+        "english": "How did she react to that?"
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-012",
@@ -135,9 +248,19 @@
       "phonetics": "ANT-vor-ten owf",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Bitte antworten Sie auf meine Frage.", "english": "Please answer my question." },
-      "example2": { "german": "Ich habe ihm noch nicht auf die Mail geantwortet.", "english": "I haven't answered his email yet." },
-      "tags": ["auf", "akkusativ", "b1"]
+      "example1": {
+        "german": "Bitte antworten Sie auf meine Frage.",
+        "english": "Please answer my question."
+      },
+      "example2": {
+        "german": "Ich habe ihm noch nicht auf die Mail geantwortet.",
+        "english": "I haven't answered his email yet."
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-013",
@@ -146,9 +269,19 @@
       "phonetics": "AI-ni-gen owf · HIN-vai-zen owf",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Wir haben uns auf einen Termin geeinigt.", "english": "We agreed on a date." },
-      "example2": { "german": "Ich möchte auf ein Problem hinweisen.", "english": "I'd like to point out a problem." },
-      "tags": ["auf", "akkusativ", "b2"]
+      "example1": {
+        "german": "Wir haben uns auf einen Termin geeinigt.",
+        "english": "We agreed on a date."
+      },
+      "example2": {
+        "german": "Ich möchte auf ein Problem hinweisen.",
+        "english": "I'd like to point out a problem."
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "b2"
+      ]
     },
     {
       "id": "rektion-014",
@@ -157,9 +290,20 @@
       "phonetics": "be-SHTAY-en owf",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Ich bestehe auf meinem Recht.", "english": "I insist on my right." },
-      "example2": { "german": "Sie bestand auf einer schriftlichen Antwort.", "english": "She insisted on a written answer." },
-      "tags": ["auf", "dativ", "exception", "b2"]
+      "example1": {
+        "german": "Ich bestehe auf meinem Recht.",
+        "english": "I insist on my right."
+      },
+      "example2": {
+        "german": "Sie bestand auf einer schriftlichen Antwort.",
+        "english": "She insisted on a written answer."
+      },
+      "tags": [
+        "auf",
+        "dativ",
+        "exception",
+        "b2"
+      ]
     },
     {
       "id": "rektion-015",
@@ -168,9 +312,20 @@
       "phonetics": "shtolts / BOE-ze owf",
       "partOfSpeech": "adjective",
       "level": "B1",
-      "example1": { "german": "Ich bin sehr stolz auf meine Tochter.", "english": "I'm very proud of my daughter." },
-      "example2": { "german": "Bist du böse auf mich?", "english": "Are you cross with me?" },
-      "tags": ["auf", "akkusativ", "adjektiv", "b1"]
+      "example1": {
+        "german": "Ich bin sehr stolz auf meine Tochter.",
+        "english": "I'm very proud of my daughter."
+      },
+      "example2": {
+        "german": "Bist du böse auf mich?",
+        "english": "Are you cross with me?"
+      },
+      "tags": [
+        "auf",
+        "akkusativ",
+        "adjektiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-016",
@@ -179,9 +334,20 @@
       "phonetics": "an",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Ich erinnere mich gut an ihn.", "english": "I remember him well." },
-      "example2": { "german": "Ich muss mich noch an das Wetter gewöhnen.", "english": "I still have to get used to the weather." },
-      "tags": ["group", "an", "akkusativ", "b1"]
+      "example1": {
+        "german": "Ich erinnere mich gut an ihn.",
+        "english": "I remember him well."
+      },
+      "example2": {
+        "german": "Ich muss mich noch an das Wetter gewöhnen.",
+        "english": "I still have to get used to the weather."
+      },
+      "tags": [
+        "group",
+        "an",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-017",
@@ -190,9 +356,19 @@
       "phonetics": "DEN-ken an",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Denk bitte an deinen Termin!", "english": "Please remember your appointment!" },
-      "example2": { "german": "Woran denkst du gerade?", "english": "What are you thinking about right now?" },
-      "tags": ["an", "akkusativ", "a2"]
+      "example1": {
+        "german": "Denk bitte an deinen Termin!",
+        "english": "Please remember your appointment!"
+      },
+      "example2": {
+        "german": "Woran denkst du gerade?",
+        "english": "What are you thinking about right now?"
+      },
+      "tags": [
+        "an",
+        "akkusativ",
+        "a2"
+      ]
     },
     {
       "id": "rektion-018",
@@ -201,9 +377,20 @@
       "phonetics": "er-IN-ern an",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich erinnere mich nicht an seinen Namen.", "english": "I don't remember his name." },
-      "example2": { "german": "Erinnerst du dich noch an unseren ersten Tag?", "english": "Do you still remember our first day?" },
-      "tags": ["an", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Ich erinnere mich nicht an seinen Namen.",
+        "english": "I don't remember his name."
+      },
+      "example2": {
+        "german": "Erinnerst du dich noch an unseren ersten Tag?",
+        "english": "Do you still remember our first day?"
+      },
+      "tags": [
+        "an",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-019",
@@ -212,9 +399,20 @@
       "phonetics": "ge-VOE-nen an",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "An das Klima habe ich mich schnell gewöhnt.", "english": "I got used to the climate quickly." },
-      "example2": { "german": "Man gewöhnt sich an alles.", "english": "You get used to everything." },
-      "tags": ["an", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "An das Klima habe ich mich schnell gewöhnt.",
+        "english": "I got used to the climate quickly."
+      },
+      "example2": {
+        "german": "Man gewöhnt sich an alles.",
+        "english": "You get used to everything."
+      },
+      "tags": [
+        "an",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-020",
@@ -223,9 +421,19 @@
       "phonetics": "GLOW-ben an",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich glaube an dich!", "english": "I believe in you!" },
-      "example2": { "german": "Ich glaube dir kein Wort.", "english": "I don't believe a word you say." },
-      "tags": ["an", "akkusativ", "b1"]
+      "example1": {
+        "german": "Ich glaube an dich!",
+        "english": "I believe in you!"
+      },
+      "example2": {
+        "german": "Ich glaube dir kein Wort.",
+        "english": "I don't believe a word you say."
+      },
+      "tags": [
+        "an",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-021",
@@ -234,9 +442,20 @@
       "phonetics": "VEN-den an",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Bitte wenden Sie sich an die Anmeldung.", "english": "Please go to the reception desk." },
-      "example2": { "german": "An wen kann ich mich damit wenden?", "english": "Who can I turn to about this?" },
-      "tags": ["an", "akkusativ", "reflexiv", "b2"]
+      "example1": {
+        "german": "Bitte wenden Sie sich an die Anmeldung.",
+        "english": "Please go to the reception desk."
+      },
+      "example2": {
+        "german": "An wen kann ich mich damit wenden?",
+        "english": "Who can I turn to about this?"
+      },
+      "tags": [
+        "an",
+        "akkusativ",
+        "reflexiv",
+        "b2"
+      ]
     },
     {
       "id": "rektion-022",
@@ -245,9 +464,20 @@
       "phonetics": "an",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Ich nehme an dem Kurs teil.", "english": "I'm taking part in the course." },
-      "example2": { "german": "Sie arbeitet seit Monaten an ihrer Doktorarbeit.", "english": "She's been working on her doctorate for months." },
-      "tags": ["group", "an", "dativ", "b1"]
+      "example1": {
+        "german": "Ich nehme an dem Kurs teil.",
+        "english": "I'm taking part in the course."
+      },
+      "example2": {
+        "german": "Sie arbeitet seit Monaten an ihrer Doktorarbeit.",
+        "english": "She's been working on her doctorate for months."
+      },
+      "tags": [
+        "group",
+        "an",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-023",
@@ -256,9 +486,19 @@
       "phonetics": "",
       "partOfSpeech": "rule",
       "level": "B1",
-      "example1": { "german": "Ich denke an den Kurs. (Akkusativ)", "english": "I'm thinking about the course." },
-      "example2": { "german": "Ich nehme an dem Kurs teil. (Dativ)", "english": "I'm taking part in the course." },
-      "tags": ["system", "an", "b1"]
+      "example1": {
+        "german": "Ich denke an den Kurs. (Akkusativ)",
+        "english": "I'm thinking about the course."
+      },
+      "example2": {
+        "german": "Ich nehme an dem Kurs teil. (Dativ)",
+        "english": "I'm taking part in the course."
+      },
+      "tags": [
+        "system",
+        "an",
+        "b1"
+      ]
     },
     {
       "id": "rektion-024",
@@ -267,9 +507,19 @@
       "phonetics": "TAIL-nay-men an",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Über 200 Personen haben an der Konferenz teilgenommen.", "english": "Over 200 people attended the conference." },
-      "example2": { "german": "Nimmst du an dem Treffen teil?", "english": "Are you taking part in the meeting?" },
-      "tags": ["an", "dativ", "b1"]
+      "example1": {
+        "german": "Über 200 Personen haben an der Konferenz teilgenommen.",
+        "english": "Over 200 people attended the conference."
+      },
+      "example2": {
+        "german": "Nimmst du an dem Treffen teil?",
+        "english": "Are you taking part in the meeting?"
+      },
+      "tags": [
+        "an",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-025",
@@ -278,9 +528,19 @@
       "phonetics": "AR-bai-ten an",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Wir arbeiten gerade an einem neuen Projekt.", "english": "We're currently working on a new project." },
-      "example2": { "german": "Ich muss noch an meiner Aussprache arbeiten.", "english": "I still need to work on my pronunciation." },
-      "tags": ["an", "dativ", "b1"]
+      "example1": {
+        "german": "Wir arbeiten gerade an einem neuen Projekt.",
+        "english": "We're currently working on a new project."
+      },
+      "example2": {
+        "german": "Ich muss noch an meiner Aussprache arbeiten.",
+        "english": "I still need to work on my pronunciation."
+      },
+      "tags": [
+        "an",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-026",
@@ -289,9 +549,19 @@
       "phonetics": "TSVAI-feln an · er-KE-nen an",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Ich zweifle nicht an seiner Ehrlichkeit.", "english": "I don't doubt his honesty." },
-      "example2": { "german": "Ich habe ihn an seiner Stimme erkannt.", "english": "I recognised him by his voice." },
-      "tags": ["an", "dativ", "b2"]
+      "example1": {
+        "german": "Ich zweifle nicht an seiner Ehrlichkeit.",
+        "english": "I don't doubt his honesty."
+      },
+      "example2": {
+        "german": "Ich habe ihn an seiner Stimme erkannt.",
+        "english": "I recognised him by his voice."
+      },
+      "tags": [
+        "an",
+        "dativ",
+        "b2"
+      ]
     },
     {
       "id": "rektion-027",
@@ -300,9 +570,20 @@
       "phonetics": "UE-ber",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Wir haben lange über das Problem gesprochen.", "english": "We talked about the problem for a long time." },
-      "example2": { "german": "Ich ärgere mich über den schlechten Service.", "english": "I'm annoyed about the poor service." },
-      "tags": ["group", "ueber", "akkusativ", "b1"]
+      "example1": {
+        "german": "Wir haben lange über das Problem gesprochen.",
+        "english": "We talked about the problem for a long time."
+      },
+      "example2": {
+        "german": "Ich ärgere mich über den schlechten Service.",
+        "english": "I'm annoyed about the poor service."
+      },
+      "tags": [
+        "group",
+        "ueber",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-028",
@@ -311,9 +592,20 @@
       "phonetics": "UE-ber",
       "partOfSpeech": "rule",
       "level": "B1",
-      "example1": { "german": "Ich denke über den Vorschlag nach.", "english": "I'm thinking the proposal over." },
-      "example2": { "german": "Sie hat sich über das Geschenk sehr gefreut.", "english": "She was very pleased about the present." },
-      "tags": ["system", "ueber", "akkusativ", "b1"]
+      "example1": {
+        "german": "Ich denke über den Vorschlag nach.",
+        "english": "I'm thinking the proposal over."
+      },
+      "example2": {
+        "german": "Sie hat sich über das Geschenk sehr gefreut.",
+        "english": "She was very pleased about the present."
+      },
+      "tags": [
+        "system",
+        "ueber",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-029",
@@ -322,9 +614,20 @@
       "phonetics": "ER-gern UE-ber",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich ärgere mich über die Verspätung.", "english": "I'm annoyed about the delay." },
-      "example2": { "german": "Worüber ärgerst du dich so?", "english": "What are you so annoyed about?" },
-      "tags": ["ueber", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Ich ärgere mich über die Verspätung.",
+        "english": "I'm annoyed about the delay."
+      },
+      "example2": {
+        "german": "Worüber ärgerst du dich so?",
+        "english": "What are you so annoyed about?"
+      },
+      "tags": [
+        "ueber",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-030",
@@ -333,9 +636,20 @@
       "phonetics": "be-SHVAY-ren UE-ber",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich möchte mich über den Lärm beschweren.", "english": "I'd like to complain about the noise." },
-      "example2": { "german": "Sie hat sich beim Vermieter über die Heizung beschwert.", "english": "She complained to the landlord about the heating." },
-      "tags": ["ueber", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Ich möchte mich über den Lärm beschweren.",
+        "english": "I'd like to complain about the noise."
+      },
+      "example2": {
+        "german": "Sie hat sich beim Vermieter über die Heizung beschwert.",
+        "english": "She complained to the landlord about the heating."
+      },
+      "tags": [
+        "ueber",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-031",
@@ -344,9 +658,20 @@
       "phonetics": "in-for-MEE-ren UE-ber",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich habe mich über die Öffnungszeiten informiert.", "english": "I found out about the opening hours." },
-      "example2": { "german": "Worüber möchten Sie sich informieren?", "english": "What would you like information about?" },
-      "tags": ["ueber", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Ich habe mich über die Öffnungszeiten informiert.",
+        "english": "I found out about the opening hours."
+      },
+      "example2": {
+        "german": "Worüber möchten Sie sich informieren?",
+        "english": "What would you like information about?"
+      },
+      "tags": [
+        "ueber",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-032",
@@ -355,9 +680,19 @@
       "phonetics": "NAAKH-den-ken UE-ber",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich muss noch über dein Angebot nachdenken.", "english": "I still need to think your offer over." },
-      "example2": { "german": "Darüber habe ich noch nie nachgedacht.", "english": "I've never thought about that before." },
-      "tags": ["ueber", "akkusativ", "b1"]
+      "example1": {
+        "german": "Ich muss noch über dein Angebot nachdenken.",
+        "english": "I still need to think your offer over."
+      },
+      "example2": {
+        "german": "Darüber habe ich noch nie nachgedacht.",
+        "english": "I've never thought about that before."
+      },
+      "tags": [
+        "ueber",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-033",
@@ -366,9 +701,20 @@
       "phonetics": "OWF-ray-gen · VUN-dern UE-ber",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Reg dich nicht über die Kleinigkeiten auf.", "english": "Don't get worked up about the little things." },
-      "example2": { "german": "Ich wundere mich über seine Reaktion.", "english": "I'm surprised at his reaction." },
-      "tags": ["ueber", "akkusativ", "reflexiv", "b2"]
+      "example1": {
+        "german": "Reg dich nicht über die Kleinigkeiten auf.",
+        "english": "Don't get worked up about the little things."
+      },
+      "example2": {
+        "german": "Ich wundere mich über seine Reaktion.",
+        "english": "I'm surprised at his reaction."
+      },
+      "tags": [
+        "ueber",
+        "akkusativ",
+        "reflexiv",
+        "b2"
+      ]
     },
     {
       "id": "rektion-034",
@@ -377,9 +723,20 @@
       "phonetics": "fuer",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Ich interessiere mich für Geschichte.", "english": "I'm interested in history." },
-      "example2": { "german": "Wir haben uns für die günstigere Wohnung entschieden.", "english": "We decided on the cheaper flat." },
-      "tags": ["group", "fuer", "akkusativ", "b1"]
+      "example1": {
+        "german": "Ich interessiere mich für Geschichte.",
+        "english": "I'm interested in history."
+      },
+      "example2": {
+        "german": "Wir haben uns für die günstigere Wohnung entschieden.",
+        "english": "We decided on the cheaper flat."
+      },
+      "tags": [
+        "group",
+        "fuer",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-035",
@@ -388,9 +745,20 @@
       "phonetics": "in-te-re-SEE-ren fuer",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Interessierst du dich für Politik?", "english": "Are you interested in politics?" },
-      "example2": { "german": "Ich habe großes Interesse an dieser Stelle.", "english": "I'm very interested in this position." },
-      "tags": ["fuer", "akkusativ", "reflexiv", "a2"]
+      "example1": {
+        "german": "Interessierst du dich für Politik?",
+        "english": "Are you interested in politics?"
+      },
+      "example2": {
+        "german": "Ich habe großes Interesse an dieser Stelle.",
+        "english": "I'm very interested in this position."
+      },
+      "tags": [
+        "fuer",
+        "akkusativ",
+        "reflexiv",
+        "a2"
+      ]
     },
     {
       "id": "rektion-036",
@@ -399,9 +767,20 @@
       "phonetics": "ent-SHAI-den fuer",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Wir haben uns für den späteren Termin entschieden.", "english": "We decided on the later appointment." },
-      "example2": { "german": "Wofür hast du dich entschieden?", "english": "What did you decide on?" },
-      "tags": ["fuer", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Wir haben uns für den späteren Termin entschieden.",
+        "english": "We decided on the later appointment."
+      },
+      "example2": {
+        "german": "Wofür hast du dich entschieden?",
+        "english": "What did you decide on?"
+      },
+      "tags": [
+        "fuer",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-037",
@@ -410,9 +789,20 @@
       "phonetics": "ZOR-gen fuer / um",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Sie sorgt für ihre kranke Mutter.", "english": "She takes care of her sick mother." },
-      "example2": { "german": "Ich sorge mich um seine Gesundheit.", "english": "I'm worried about his health." },
-      "tags": ["fuer", "um", "akkusativ", "b2"]
+      "example1": {
+        "german": "Sie sorgt für ihre kranke Mutter.",
+        "english": "She takes care of her sick mother."
+      },
+      "example2": {
+        "german": "Ich sorge mich um seine Gesundheit.",
+        "english": "I'm worried about his health."
+      },
+      "tags": [
+        "fuer",
+        "um",
+        "akkusativ",
+        "b2"
+      ]
     },
     {
       "id": "rektion-038",
@@ -421,9 +811,19 @@
       "phonetics": "HAL-ten fuer",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Ich halte das für eine gute Idee.", "english": "I consider that a good idea." },
-      "example2": { "german": "Was hältst du von dem Vorschlag?", "english": "What do you think of the proposal?" },
-      "tags": ["fuer", "akkusativ", "b2"]
+      "example1": {
+        "german": "Ich halte das für eine gute Idee.",
+        "english": "I consider that a good idea."
+      },
+      "example2": {
+        "german": "Was hältst du von dem Vorschlag?",
+        "english": "What do you think of the proposal?"
+      },
+      "tags": [
+        "fuer",
+        "akkusativ",
+        "b2"
+      ]
     },
     {
       "id": "rektion-039",
@@ -432,9 +832,20 @@
       "phonetics": "um",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Ich kümmere mich um die Anmeldung.", "english": "I'll take care of the registration." },
-      "example2": { "german": "Darf ich Sie um einen Gefallen bitten?", "english": "May I ask you a favour?" },
-      "tags": ["group", "um", "akkusativ", "b1"]
+      "example1": {
+        "german": "Ich kümmere mich um die Anmeldung.",
+        "english": "I'll take care of the registration."
+      },
+      "example2": {
+        "german": "Darf ich Sie um einen Gefallen bitten?",
+        "english": "May I ask you a favour?"
+      },
+      "tags": [
+        "group",
+        "um",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-040",
@@ -443,9 +854,20 @@
       "phonetics": "KUEM-mern um",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Wer kümmert sich um den Hund, wenn ihr weg seid?", "english": "Who looks after the dog when you're away?" },
-      "example2": { "german": "Darum kümmere ich mich morgen.", "english": "I'll see to that tomorrow." },
-      "tags": ["um", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Wer kümmert sich um den Hund, wenn ihr weg seid?",
+        "english": "Who looks after the dog when you're away?"
+      },
+      "example2": {
+        "german": "Darum kümmere ich mich morgen.",
+        "english": "I'll see to that tomorrow."
+      },
+      "tags": [
+        "um",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-041",
@@ -454,9 +876,19 @@
       "phonetics": "BI-ten um",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich möchte Sie um eine kurze Auskunft bitten.", "english": "I'd like to ask you for some brief information." },
-      "example2": { "german": "Er hat mich um Hilfe gebeten.", "english": "He asked me for help." },
-      "tags": ["um", "akkusativ", "b1"]
+      "example1": {
+        "german": "Ich möchte Sie um eine kurze Auskunft bitten.",
+        "english": "I'd like to ask you for some brief information."
+      },
+      "example2": {
+        "german": "Er hat mich um Hilfe gebeten.",
+        "english": "He asked me for help."
+      },
+      "tags": [
+        "um",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-042",
@@ -465,9 +897,19 @@
       "phonetics": "es gayt um",
       "partOfSpeech": "phrase",
       "level": "B1",
-      "example1": { "german": "Guten Tag, es geht um meinen Termin am Montag.", "english": "Hello, it's about my appointment on Monday." },
-      "example2": { "german": "Worum geht es in dem Film?", "english": "What is the film about?" },
-      "tags": ["um", "akkusativ", "b1"]
+      "example1": {
+        "german": "Guten Tag, es geht um meinen Termin am Montag.",
+        "english": "Hello, it's about my appointment on Monday."
+      },
+      "example2": {
+        "german": "Worum geht es in dem Film?",
+        "english": "What is the film about?"
+      },
+      "tags": [
+        "um",
+        "akkusativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-043",
@@ -476,9 +918,20 @@
       "phonetics": "fer-LEE-ben in",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Er hat sich in seine Nachbarin verliebt.", "english": "He fell in love with his neighbour." },
-      "example2": { "german": "Sie ist seit Monaten in ihn verliebt.", "english": "She's been in love with him for months." },
-      "tags": ["in", "akkusativ", "reflexiv", "b1"]
+      "example1": {
+        "german": "Er hat sich in seine Nachbarin verliebt.",
+        "english": "He fell in love with his neighbour."
+      },
+      "example2": {
+        "german": "Sie ist seit Monaten in ihn verliebt.",
+        "english": "She's been in love with him for months."
+      },
+      "tags": [
+        "in",
+        "akkusativ",
+        "reflexiv",
+        "b1"
+      ]
     },
     {
       "id": "rektion-044",
@@ -487,9 +940,20 @@
       "phonetics": "GAY-gen",
       "partOfSpeech": "group",
       "level": "B2",
-      "example1": { "german": "Sie protestieren gegen die neuen Gebühren.", "english": "They're protesting against the new fees." },
-      "example2": { "german": "Er wehrt sich gegen den Vorwurf.", "english": "He's defending himself against the accusation." },
-      "tags": ["group", "gegen", "akkusativ", "b2"]
+      "example1": {
+        "german": "Sie protestieren gegen die neuen Gebühren.",
+        "english": "They're protesting against the new fees."
+      },
+      "example2": {
+        "german": "Er wehrt sich gegen den Vorwurf.",
+        "english": "He's defending himself against the accusation."
+      },
+      "tags": [
+        "group",
+        "gegen",
+        "akkusativ",
+        "b2"
+      ]
     },
     {
       "id": "rektion-045",
@@ -498,9 +962,20 @@
       "phonetics": "mit",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Ich habe gestern mit dem Vermieter gesprochen.", "english": "I spoke to the landlord yesterday." },
-      "example2": { "german": "Wir fangen mit der einfachen Übung an.", "english": "We'll start with the easy exercise." },
-      "tags": ["group", "mit", "dativ", "b1"]
+      "example1": {
+        "german": "Ich habe gestern mit dem Vermieter gesprochen.",
+        "english": "I spoke to the landlord yesterday."
+      },
+      "example2": {
+        "german": "Wir fangen mit der einfachen Übung an.",
+        "english": "We'll start with the easy exercise."
+      },
+      "tags": [
+        "group",
+        "mit",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-046",
@@ -509,9 +984,19 @@
       "phonetics": "RECH-nen mit",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Mit so viel Verkehr hatte ich nicht gerechnet.", "english": "I hadn't expected so much traffic." },
-      "example2": { "german": "Sie müssen mit zwei Wochen Wartezeit rechnen.", "english": "You should expect a two-week wait." },
-      "tags": ["mit", "dativ", "b2"]
+      "example1": {
+        "german": "Mit so viel Verkehr hatte ich nicht gerechnet.",
+        "english": "I hadn't expected so much traffic."
+      },
+      "example2": {
+        "german": "Sie müssen mit zwei Wochen Wartezeit rechnen.",
+        "english": "You should expect a two-week wait."
+      },
+      "tags": [
+        "mit",
+        "dativ",
+        "b2"
+      ]
     },
     {
       "id": "rektion-047",
@@ -520,9 +1005,19 @@
       "phonetics": "OWF-hoe-ren mit",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Er hat mit dem Rauchen aufgehört.", "english": "He stopped smoking." },
-      "example2": { "german": "Hör bitte auf, so laut zu sprechen.", "english": "Please stop talking so loudly." },
-      "tags": ["mit", "dativ", "b1"]
+      "example1": {
+        "german": "Er hat mit dem Rauchen aufgehört.",
+        "english": "He stopped smoking."
+      },
+      "example2": {
+        "german": "Hör bitte auf, so laut zu sprechen.",
+        "english": "Please stop talking so loudly."
+      },
+      "tags": [
+        "mit",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-048",
@@ -531,9 +1026,20 @@
       "phonetics": "be-SHEF-ti-gen mit",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Ich beschäftige mich seit Jahren mit deutscher Grammatik.", "english": "I've been working with German grammar for years." },
-      "example2": { "german": "Womit beschäftigst du dich beruflich?", "english": "What do you do professionally?" },
-      "tags": ["mit", "dativ", "reflexiv", "b2"]
+      "example1": {
+        "german": "Ich beschäftige mich seit Jahren mit deutscher Grammatik.",
+        "english": "I've been working with German grammar for years."
+      },
+      "example2": {
+        "german": "Womit beschäftigst du dich beruflich?",
+        "english": "What do you do professionally?"
+      },
+      "tags": [
+        "mit",
+        "dativ",
+        "reflexiv",
+        "b2"
+      ]
     },
     {
       "id": "rektion-049",
@@ -542,9 +1048,20 @@
       "phonetics": "fon",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Das hängt vom Wetter ab.", "english": "That depends on the weather." },
-      "example2": { "german": "Ich habe gestern von dir geträumt.", "english": "I dreamt about you last night." },
-      "tags": ["group", "von", "dativ", "b1"]
+      "example1": {
+        "german": "Das hängt vom Wetter ab.",
+        "english": "That depends on the weather."
+      },
+      "example2": {
+        "german": "Ich habe gestern von dir geträumt.",
+        "english": "I dreamt about you last night."
+      },
+      "tags": [
+        "group",
+        "von",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-050",
@@ -553,9 +1070,19 @@
       "phonetics": "AP-hen-gen fon",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ob wir kommen, hängt von der Uhrzeit ab.", "english": "Whether we come depends on the time." },
-      "example2": { "german": "Wovon hängt die Entscheidung ab?", "english": "What does the decision depend on?" },
-      "tags": ["von", "dativ", "b1"]
+      "example1": {
+        "german": "Ob wir kommen, hängt von der Uhrzeit ab.",
+        "english": "Whether we come depends on the time."
+      },
+      "example2": {
+        "german": "Wovon hängt die Entscheidung ab?",
+        "english": "What does the decision depend on?"
+      },
+      "tags": [
+        "von",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-051",
@@ -564,9 +1091,19 @@
       "phonetics": "HAL-ten fon",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Was halten Sie von diesem Vorschlag?", "english": "What do you think of this proposal?" },
-      "example2": { "german": "Davon halte ich nicht viel.", "english": "I don't think much of that." },
-      "tags": ["von", "dativ", "b1"]
+      "example1": {
+        "german": "Was halten Sie von diesem Vorschlag?",
+        "english": "What do you think of this proposal?"
+      },
+      "example2": {
+        "german": "Davon halte ich nicht viel.",
+        "english": "I don't think much of that."
+      },
+      "tags": [
+        "von",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-052",
@@ -575,9 +1112,19 @@
       "phonetics": "ue-ber-TSOI-gen · er-HOH-len fon",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Er hat mich von seiner Idee überzeugt.", "english": "He convinced me of his idea." },
-      "example2": { "german": "Sie erholt sich langsam von der Operation.", "english": "She's slowly recovering from the operation." },
-      "tags": ["von", "dativ", "b2"]
+      "example1": {
+        "german": "Er hat mich von seiner Idee überzeugt.",
+        "english": "He convinced me of his idea."
+      },
+      "example2": {
+        "german": "Sie erholt sich langsam von der Operation.",
+        "english": "She's slowly recovering from the operation."
+      },
+      "tags": [
+        "von",
+        "dativ",
+        "b2"
+      ]
     },
     {
       "id": "rektion-053",
@@ -586,9 +1133,20 @@
       "phonetics": "for",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Ich habe Angst vor großen Hunden.", "english": "I'm afraid of big dogs." },
-      "example2": { "german": "Die Polizei warnt vor Taschendieben.", "english": "The police are warning about pickpockets." },
-      "tags": ["group", "vor", "dativ", "b1"]
+      "example1": {
+        "german": "Ich habe Angst vor großen Hunden.",
+        "english": "I'm afraid of big dogs."
+      },
+      "example2": {
+        "german": "Die Polizei warnt vor Taschendieben.",
+        "english": "The police are warning about pickpockets."
+      },
+      "tags": [
+        "group",
+        "vor",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-054",
@@ -597,9 +1155,19 @@
       "phonetics": "angst HAA-ben for",
       "partOfSpeech": "phrase",
       "level": "A2",
-      "example1": { "german": "Er hat Angst vor der Prüfung.", "english": "He's afraid of the exam." },
-      "example2": { "german": "Wovor hast du Angst?", "english": "What are you afraid of?" },
-      "tags": ["vor", "dativ", "a2"]
+      "example1": {
+        "german": "Er hat Angst vor der Prüfung.",
+        "english": "He's afraid of the exam."
+      },
+      "example2": {
+        "german": "Wovor hast du Angst?",
+        "english": "What are you afraid of?"
+      },
+      "tags": [
+        "vor",
+        "dativ",
+        "a2"
+      ]
     },
     {
       "id": "rektion-055",
@@ -608,9 +1176,20 @@
       "phonetics": "tsoo",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Ich gratuliere dir zum Geburtstag!", "english": "Happy birthday!" },
-      "example2": { "german": "Diese Schuhe passen nicht zu dem Kleid.", "english": "These shoes don't go with the dress." },
-      "tags": ["group", "zu", "dativ", "b1"]
+      "example1": {
+        "german": "Ich gratuliere dir zum Geburtstag!",
+        "english": "Happy birthday!"
+      },
+      "example2": {
+        "german": "Diese Schuhe passen nicht zu dem Kleid.",
+        "english": "These shoes don't go with the dress."
+      },
+      "tags": [
+        "group",
+        "zu",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-056",
@@ -619,9 +1198,19 @@
       "phonetics": "gra-tu-LEE-ren tsoo",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Wir gratulieren Ihnen zur bestandenen Prüfung.", "english": "Congratulations on passing your exam." },
-      "example2": { "german": "Ich gratuliere dir zum neuen Job!", "english": "Congratulations on the new job!" },
-      "tags": ["zu", "dativ", "b1"]
+      "example1": {
+        "german": "Wir gratulieren Ihnen zur bestandenen Prüfung.",
+        "english": "Congratulations on passing your exam."
+      },
+      "example2": {
+        "german": "Ich gratuliere dir zum neuen Job!",
+        "english": "Congratulations on the new job!"
+      },
+      "tags": [
+        "zu",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-057",
@@ -630,9 +1219,19 @@
       "phonetics": "AIN-laa-den tsoo · FUE-ren tsoo",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Sie hat uns zu ihrer Hochzeit eingeladen.", "english": "She invited us to her wedding." },
-      "example2": { "german": "Das führt zu großen Problemen.", "english": "That leads to big problems." },
-      "tags": ["zu", "dativ", "b1"]
+      "example1": {
+        "german": "Sie hat uns zu ihrer Hochzeit eingeladen.",
+        "english": "She invited us to her wedding."
+      },
+      "example2": {
+        "german": "Das führt zu großen Problemen.",
+        "english": "That leads to big problems."
+      },
+      "tags": [
+        "zu",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-058",
@@ -641,9 +1240,20 @@
       "phonetics": "naakh",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Er hat nach dir gefragt.", "english": "He asked after you." },
-      "example2": { "german": "Hier riecht es nach frischem Kaffee.", "english": "It smells of fresh coffee here." },
-      "tags": ["group", "nach", "dativ", "b1"]
+      "example1": {
+        "german": "Er hat nach dir gefragt.",
+        "english": "He asked after you."
+      },
+      "example2": {
+        "german": "Hier riecht es nach frischem Kaffee.",
+        "english": "It smells of fresh coffee here."
+      },
+      "tags": [
+        "group",
+        "nach",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-059",
@@ -652,9 +1262,19 @@
       "phonetics": "FRAA-gen naakh",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich habe die Nachbarin nach dem Paket gefragt.", "english": "I asked the neighbour about the parcel." },
-      "example2": { "german": "Wonach hat er gefragt?", "english": "What did he ask about?" },
-      "tags": ["nach", "dativ", "b1"]
+      "example1": {
+        "german": "Ich habe die Nachbarin nach dem Paket gefragt.",
+        "english": "I asked the neighbour about the parcel."
+      },
+      "example2": {
+        "german": "Wonach hat er gefragt?",
+        "english": "What did he ask about?"
+      },
+      "tags": [
+        "nach",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-060",
@@ -663,9 +1283,20 @@
       "phonetics": "er-KUN-di-gen naakh",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Ich habe mich nach den Öffnungszeiten erkundigt.", "english": "I enquired about the opening hours." },
-      "example2": { "german": "Erkundige dich bitte bei der Anmeldung danach.", "english": "Please ask about it at the reception desk." },
-      "tags": ["nach", "dativ", "reflexiv", "b2"]
+      "example1": {
+        "german": "Ich habe mich nach den Öffnungszeiten erkundigt.",
+        "english": "I enquired about the opening hours."
+      },
+      "example2": {
+        "german": "Erkundige dich bitte bei der Anmeldung danach.",
+        "english": "Please ask about it at the reception desk."
+      },
+      "tags": [
+        "nach",
+        "dativ",
+        "reflexiv",
+        "b2"
+      ]
     },
     {
       "id": "rektion-061",
@@ -674,9 +1305,20 @@
       "phonetics": "bai",
       "partOfSpeech": "group",
       "level": "B1",
-      "example1": { "german": "Kannst du mir bei der Anmeldung helfen?", "english": "Can you help me with the registration?" },
-      "example2": { "german": "Ich habe mich bei ihr für die Verspätung entschuldigt.", "english": "I apologised to her for being late." },
-      "tags": ["group", "bei", "dativ", "b1"]
+      "example1": {
+        "german": "Kannst du mir bei der Anmeldung helfen?",
+        "english": "Can you help me with the registration?"
+      },
+      "example2": {
+        "german": "Ich habe mich bei ihr für die Verspätung entschuldigt.",
+        "english": "I apologised to her for being late."
+      },
+      "tags": [
+        "group",
+        "bei",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-062",
@@ -685,9 +1327,19 @@
       "phonetics": "HEL-fen bai",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Er hilft mir beim Umzug.", "english": "He's helping me with the move." },
-      "example2": { "german": "Wobei kann ich Ihnen helfen?", "english": "What can I help you with?" },
-      "tags": ["bei", "dativ", "a2"]
+      "example1": {
+        "german": "Er hilft mir beim Umzug.",
+        "english": "He's helping me with the move."
+      },
+      "example2": {
+        "german": "Wobei kann ich Ihnen helfen?",
+        "english": "What can I help you with?"
+      },
+      "tags": [
+        "bei",
+        "dativ",
+        "a2"
+      ]
     },
     {
       "id": "rektion-063",
@@ -696,9 +1348,19 @@
       "phonetics": "be-SHTAY-en ows",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Das Team besteht aus fünf Personen.", "english": "The team consists of five people." },
-      "example2": { "german": "Ich bestehe auf einer schriftlichen Bestätigung.", "english": "I insist on written confirmation." },
-      "tags": ["aus", "dativ", "b2"]
+      "example1": {
+        "german": "Das Team besteht aus fünf Personen.",
+        "english": "The team consists of five people."
+      },
+      "example2": {
+        "german": "Ich bestehe auf einer schriftlichen Bestätigung.",
+        "english": "I insist on written confirmation."
+      },
+      "tags": [
+        "aus",
+        "dativ",
+        "b2"
+      ]
     },
     {
       "id": "rektion-064",
@@ -707,9 +1369,21 @@
       "phonetics": "LAI-den an / UN-ter",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Er leidet an einer chronischen Krankheit.", "english": "He suffers from a chronic illness." },
-      "example2": { "german": "Sie leidet unter dem Lärm und dem Stress.", "english": "She suffers from the noise and the stress." },
-      "tags": ["pair", "an", "unter", "dativ", "b2"]
+      "example1": {
+        "german": "Er leidet an einer chronischen Krankheit.",
+        "english": "He suffers from a chronic illness."
+      },
+      "example2": {
+        "german": "Sie leidet unter dem Lärm und dem Stress.",
+        "english": "She suffers from the noise and the stress."
+      },
+      "tags": [
+        "pair",
+        "an",
+        "unter",
+        "dativ",
+        "b2"
+      ]
     },
     {
       "id": "rektion-065",
@@ -718,9 +1392,20 @@
       "phonetics": "FROI-en owf / UE-ber",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich freue mich auf den Urlaub.", "english": "I'm looking forward to the holiday." },
-      "example2": { "german": "Ich freue mich über dein Geschenk.", "english": "I'm pleased about your present." },
-      "tags": ["pair", "auf", "ueber", "b1"]
+      "example1": {
+        "german": "Ich freue mich auf den Urlaub.",
+        "english": "I'm looking forward to the holiday."
+      },
+      "example2": {
+        "german": "Ich freue mich über dein Geschenk.",
+        "english": "I'm pleased about your present."
+      },
+      "tags": [
+        "pair",
+        "auf",
+        "ueber",
+        "b1"
+      ]
     },
     {
       "id": "rektion-066",
@@ -729,9 +1414,20 @@
       "phonetics": "SHPRE-chen mit / UE-ber",
       "partOfSpeech": "verb",
       "level": "A2",
-      "example1": { "german": "Ich spreche mit dem Arzt über meine Schmerzen.", "english": "I'm speaking to the doctor about my pain." },
-      "example2": { "german": "Mit wem hast du worüber gesprochen?", "english": "Who did you speak to, and about what?" },
-      "tags": ["pair", "mit", "ueber", "a2"]
+      "example1": {
+        "german": "Ich spreche mit dem Arzt über meine Schmerzen.",
+        "english": "I'm speaking to the doctor about my pain."
+      },
+      "example2": {
+        "german": "Mit wem hast du worüber gesprochen?",
+        "english": "Who did you speak to, and about what?"
+      },
+      "tags": [
+        "pair",
+        "mit",
+        "ueber",
+        "a2"
+      ]
     },
     {
       "id": "rektion-067",
@@ -740,9 +1436,20 @@
       "phonetics": "be-VER-ben um / bai",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich bewerbe mich um die Stelle als Entwickler.", "english": "I'm applying for the position of developer." },
-      "example2": { "german": "Ich habe mich bei drei Firmen beworben.", "english": "I applied to three companies." },
-      "tags": ["pair", "um", "bei", "b1"]
+      "example1": {
+        "german": "Ich bewerbe mich um die Stelle als Entwickler.",
+        "english": "I'm applying for the position of developer."
+      },
+      "example2": {
+        "german": "Ich habe mich bei drei Firmen beworben.",
+        "english": "I applied to three companies."
+      },
+      "tags": [
+        "pair",
+        "um",
+        "bei",
+        "b1"
+      ]
     },
     {
       "id": "rektion-068",
@@ -751,9 +1458,20 @@
       "phonetics": "be-DAN-ken fuer / bai",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich bedanke mich für Ihre schnelle Antwort.", "english": "Thank you for your quick reply." },
-      "example2": { "german": "Ich habe mich bei ihm für das Geschenk bedankt.", "english": "I thanked him for the present." },
-      "tags": ["pair", "fuer", "bei", "b1"]
+      "example1": {
+        "german": "Ich bedanke mich für Ihre schnelle Antwort.",
+        "english": "Thank you for your quick reply."
+      },
+      "example2": {
+        "german": "Ich habe mich bei ihm für das Geschenk bedankt.",
+        "english": "I thanked him for the present."
+      },
+      "tags": [
+        "pair",
+        "fuer",
+        "bei",
+        "b1"
+      ]
     },
     {
       "id": "rektion-069",
@@ -762,9 +1480,20 @@
       "phonetics": "ent-SHUL-di-gen fuer / bai",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich entschuldige mich für die Verspätung.", "english": "I apologise for being late." },
-      "example2": { "german": "Er hat sich bei der Kollegin entschuldigt.", "english": "He apologised to his colleague." },
-      "tags": ["pair", "fuer", "bei", "b1"]
+      "example1": {
+        "german": "Ich entschuldige mich für die Verspätung.",
+        "english": "I apologise for being late."
+      },
+      "example2": {
+        "german": "Er hat sich bei der Kollegin entschuldigt.",
+        "english": "He apologised to his colleague."
+      },
+      "tags": [
+        "pair",
+        "fuer",
+        "bei",
+        "b1"
+      ]
     },
     {
       "id": "rektion-070",
@@ -773,9 +1502,20 @@
       "phonetics": "be-SHVAY-ren UE-ber / bai",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Sie beschwert sich über die laute Musik.", "english": "She's complaining about the loud music." },
-      "example2": { "german": "Beschweren Sie sich bitte bei der Hausverwaltung.", "english": "Please complain to the property management." },
-      "tags": ["pair", "ueber", "bei", "b1"]
+      "example1": {
+        "german": "Sie beschwert sich über die laute Musik.",
+        "english": "She's complaining about the loud music."
+      },
+      "example2": {
+        "german": "Beschweren Sie sich bitte bei der Hausverwaltung.",
+        "english": "Please complain to the property management."
+      },
+      "tags": [
+        "pair",
+        "ueber",
+        "bei",
+        "b1"
+      ]
     },
     {
       "id": "rektion-071",
@@ -784,9 +1524,20 @@
       "phonetics": "HAL-ten fon / fuer",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Was hältst du von dem Plan?", "english": "What do you think of the plan?" },
-      "example2": { "german": "Ich halte den Plan für riskant.", "english": "I consider the plan risky." },
-      "tags": ["pair", "von", "fuer", "b2"]
+      "example1": {
+        "german": "Was hältst du von dem Plan?",
+        "english": "What do you think of the plan?"
+      },
+      "example2": {
+        "german": "Ich halte den Plan für riskant.",
+        "english": "I consider the plan risky."
+      },
+      "tags": [
+        "pair",
+        "von",
+        "fuer",
+        "b2"
+      ]
     },
     {
       "id": "rektion-072",
@@ -795,9 +1546,20 @@
       "phonetics": "DEN-ken an / NAAKH-den-ken UE-ber",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Denk an den Termin!", "english": "Remember the appointment!" },
-      "example2": { "german": "Ich denke über den Termin nach.", "english": "I'm thinking the appointment over." },
-      "tags": ["pair", "an", "ueber", "b1"]
+      "example1": {
+        "german": "Denk an den Termin!",
+        "english": "Remember the appointment!"
+      },
+      "example2": {
+        "german": "Ich denke über den Termin nach.",
+        "english": "I'm thinking the appointment over."
+      },
+      "tags": [
+        "pair",
+        "an",
+        "ueber",
+        "b1"
+      ]
     },
     {
       "id": "rektion-073",
@@ -806,9 +1568,20 @@
       "phonetics": "be-SHTAY-en",
       "partOfSpeech": "verb",
       "level": "C1",
-      "example1": { "german": "Die Prüfung besteht aus vier Teilen.", "english": "The exam consists of four parts." },
-      "example2": { "german": "Der Vorteil besteht in der kurzen Bearbeitungszeit.", "english": "The advantage lies in the short processing time." },
-      "tags": ["pair", "aus", "auf", "c1"]
+      "example1": {
+        "german": "Die Prüfung besteht aus vier Teilen.",
+        "english": "The exam consists of four parts."
+      },
+      "example2": {
+        "german": "Der Vorteil besteht in der kurzen Bearbeitungszeit.",
+        "english": "The advantage lies in the short processing time."
+      },
+      "tags": [
+        "pair",
+        "aus",
+        "auf",
+        "c1"
+      ]
     },
     {
       "id": "rektion-074",
@@ -817,9 +1590,19 @@
       "phonetics": "FRAA-gen",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich frage den Kollegen nach dem Termin.", "english": "I'll ask my colleague about the appointment." },
-      "example2": { "german": "Wen soll ich danach fragen?", "english": "Who should I ask about that?" },
-      "tags": ["pair", "nach", "b1"]
+      "example1": {
+        "german": "Ich frage den Kollegen nach dem Termin.",
+        "english": "I'll ask my colleague about the appointment."
+      },
+      "example2": {
+        "german": "Wen soll ich danach fragen?",
+        "english": "Who should I ask about that?"
+      },
+      "tags": [
+        "pair",
+        "nach",
+        "b1"
+      ]
     },
     {
       "id": "rektion-075",
@@ -828,9 +1611,19 @@
       "phonetics": "ANT-vor-ten",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich antworte ihm auf seine Frage.", "english": "I'll answer his question." },
-      "example2": { "german": "Ich beantworte die Frage gleich.", "english": "I'll answer the question in a moment." },
-      "tags": ["pair", "auf", "b1"]
+      "example1": {
+        "german": "Ich antworte ihm auf seine Frage.",
+        "english": "I'll answer his question."
+      },
+      "example2": {
+        "german": "Ich beantworte die Frage gleich.",
+        "english": "I'll answer the question in a moment."
+      },
+      "tags": [
+        "pair",
+        "auf",
+        "b1"
+      ]
     },
     {
       "id": "rektion-076",
@@ -839,9 +1632,18 @@
       "phonetics": "",
       "partOfSpeech": "rule",
       "level": "B2",
-      "example1": { "german": "Ich interessiere mich für die Stelle.", "english": "I'm interested in the position." },
-      "example2": { "german": "Ich habe großes Interesse an der Stelle.", "english": "I have great interest in the position." },
-      "tags": ["noun", "b2"]
+      "example1": {
+        "german": "Ich interessiere mich für die Stelle.",
+        "english": "I'm interested in the position."
+      },
+      "example2": {
+        "german": "Ich habe großes Interesse an der Stelle.",
+        "english": "I have great interest in the position."
+      },
+      "tags": [
+        "noun",
+        "b2"
+      ]
     },
     {
       "id": "rektion-077",
@@ -850,9 +1652,18 @@
       "phonetics": "",
       "partOfSpeech": "rule",
       "level": "B2",
-      "example1": { "german": "Seine Angst vor Hunden ist groß.", "english": "His fear of dogs is great." },
-      "example2": { "german": "Die Antwort auf diese Frage kenne ich nicht.", "english": "I don't know the answer to this question." },
-      "tags": ["noun", "b2"]
+      "example1": {
+        "german": "Seine Angst vor Hunden ist groß.",
+        "english": "His fear of dogs is great."
+      },
+      "example2": {
+        "german": "Die Antwort auf diese Frage kenne ich nicht.",
+        "english": "I don't know the answer to this question."
+      },
+      "tags": [
+        "noun",
+        "b2"
+      ]
     },
     {
       "id": "rektion-078",
@@ -861,9 +1672,19 @@
       "phonetics": "vo-ROWF / vo-RAN / VO-fuer",
       "partOfSpeech": "rule",
       "level": "B1",
-      "example1": { "german": "Worauf wartest du?", "english": "What are you waiting for?" },
-      "example2": { "german": "Wovor hast du Angst?", "english": "What are you afraid of?" },
-      "tags": ["system", "wo-da", "b1"]
+      "example1": {
+        "german": "Worauf wartest du?",
+        "english": "What are you waiting for?"
+      },
+      "example2": {
+        "german": "Wovor hast du Angst?",
+        "english": "What are you afraid of?"
+      },
+      "tags": [
+        "system",
+        "wo-da",
+        "b1"
+      ]
     },
     {
       "id": "rektion-079",
@@ -872,9 +1693,19 @@
       "phonetics": "owf vayn / mit vaym",
       "partOfSpeech": "rule",
       "level": "B1",
-      "example1": { "german": "Auf wen wartest du?", "english": "Who are you waiting for?" },
-      "example2": { "german": "Mit wem hast du gesprochen?", "english": "Who did you speak to?" },
-      "tags": ["system", "wo-da", "b1"]
+      "example1": {
+        "german": "Auf wen wartest du?",
+        "english": "Who are you waiting for?"
+      },
+      "example2": {
+        "german": "Mit wem hast du gesprochen?",
+        "english": "Who did you speak to?"
+      },
+      "tags": [
+        "system",
+        "wo-da",
+        "b1"
+      ]
     },
     {
       "id": "rektion-080",
@@ -883,9 +1714,19 @@
       "phonetics": "da-ROWF / DA-fuer",
       "partOfSpeech": "rule",
       "level": "B1",
-      "example1": { "german": "Wartest du auf den Bus? — Ja, ich warte darauf.", "english": "Are you waiting for the bus? — Yes, I'm waiting for it." },
-      "example2": { "german": "Wartest du auf Tom? — Ja, ich warte auf ihn.", "english": "Are you waiting for Tom? — Yes, I'm waiting for him." },
-      "tags": ["system", "wo-da", "b1"]
+      "example1": {
+        "german": "Wartest du auf den Bus? — Ja, ich warte darauf.",
+        "english": "Are you waiting for the bus? — Yes, I'm waiting for it."
+      },
+      "example2": {
+        "german": "Wartest du auf Tom? — Ja, ich warte auf ihn.",
+        "english": "Are you waiting for Tom? — Yes, I'm waiting for him."
+      },
+      "tags": [
+        "system",
+        "wo-da",
+        "b1"
+      ]
     },
     {
       "id": "rektion-081",
@@ -894,9 +1735,19 @@
       "phonetics": "da-ROWF das",
       "partOfSpeech": "rule",
       "level": "B2",
-      "example1": { "german": "Ich freue mich darauf, dass du kommst.", "english": "I'm looking forward to you coming." },
-      "example2": { "german": "Wir warten darauf, dass der Vertrag unterschrieben wird.", "english": "We're waiting for the contract to be signed." },
-      "tags": ["system", "wo-da", "b2"]
+      "example1": {
+        "german": "Ich freue mich darauf, dass du kommst.",
+        "english": "I'm looking forward to you coming."
+      },
+      "example2": {
+        "german": "Wir warten darauf, dass der Vertrag unterschrieben wird.",
+        "english": "We're waiting for the contract to be signed."
+      },
+      "tags": [
+        "system",
+        "wo-da",
+        "b2"
+      ]
     },
     {
       "id": "rektion-082",
@@ -905,9 +1756,19 @@
       "phonetics": "da-ROWF … tsoo",
       "partOfSpeech": "rule",
       "level": "B2",
-      "example1": { "german": "Ich freue mich darauf, dich bald zu sehen.", "english": "I'm looking forward to seeing you soon." },
-      "example2": { "german": "Sie hat sich daran gewöhnt, früh aufzustehen.", "english": "She's got used to getting up early." },
-      "tags": ["system", "wo-da", "b2"]
+      "example1": {
+        "german": "Ich freue mich darauf, dich bald zu sehen.",
+        "english": "I'm looking forward to seeing you soon."
+      },
+      "example2": {
+        "german": "Sie hat sich daran gewöhnt, früh aufzustehen.",
+        "english": "She's got used to getting up early."
+      },
+      "tags": [
+        "system",
+        "wo-da",
+        "b2"
+      ]
     },
     {
       "id": "rektion-083",
@@ -916,9 +1777,18 @@
       "phonetics": "",
       "partOfSpeech": "rule",
       "level": "B1",
-      "example1": { "german": "Ich warte auf dich und denke an dich.", "english": "I'm waiting for you and thinking about you." },
-      "example2": { "german": "Er interessiert sich für Musik und hat Angst vor Prüfungen.", "english": "He's interested in music and afraid of exams." },
-      "tags": ["english-trap", "b1"]
+      "example1": {
+        "german": "Ich warte auf dich und denke an dich.",
+        "english": "I'm waiting for you and thinking about you."
+      },
+      "example2": {
+        "german": "Er interessiert sich für Musik und hat Angst vor Prüfungen.",
+        "english": "He's interested in music and afraid of exams."
+      },
+      "tags": [
+        "english-trap",
+        "b1"
+      ]
     },
     {
       "id": "rektion-084",
@@ -927,9 +1797,18 @@
       "phonetics": "",
       "partOfSpeech": "rule",
       "level": "B1",
-      "example1": { "german": "Ich rufe dich an. (nicht: rufe zu dir)", "english": "I'll call you." },
-      "example2": { "german": "Sie hat ihn letztes Jahr geheiratet.", "english": "She married him last year." },
-      "tags": ["english-trap", "b1"]
+      "example1": {
+        "german": "Ich rufe dich an. (nicht: rufe zu dir)",
+        "english": "I'll call you."
+      },
+      "example2": {
+        "german": "Sie hat ihn letztes Jahr geheiratet.",
+        "english": "She married him last year."
+      },
+      "tags": [
+        "english-trap",
+        "b1"
+      ]
     },
     {
       "id": "rektion-085",
@@ -938,9 +1817,18 @@
       "phonetics": "",
       "partOfSpeech": "strategy",
       "level": "B1",
-      "example1": { "german": "auf + Akkusativ: warten, hoffen, achten, sich freuen, sich vorbereiten", "english": "One block, five verbs, one case." },
-      "example2": { "german": "von + Dativ: abhängen, träumen, halten, erzählen, profitieren", "english": "Another block, another case." },
-      "tags": ["strategy", "b1"]
+      "example1": {
+        "german": "auf + Akkusativ: warten, hoffen, achten, sich freuen, sich vorbereiten",
+        "english": "One block, five verbs, one case."
+      },
+      "example2": {
+        "german": "von + Dativ: abhängen, träumen, halten, erzählen, profitieren",
+        "english": "Another block, another case."
+      },
+      "tags": [
+        "strategy",
+        "b1"
+      ]
     },
     {
       "id": "rektion-086",
@@ -949,9 +1837,18 @@
       "phonetics": "",
       "partOfSpeech": "strategy",
       "level": "B1",
-      "example1": { "german": "Nicht: warten auf. Sondern: Ich warte auf den Bus.", "english": "Not the bare pair — a real sentence." },
-      "example2": { "german": "Nicht: Angst vor. Sondern: Ich habe Angst vor dem Hund.", "english": "The sentence fixes the case for you." },
-      "tags": ["strategy", "b1"]
+      "example1": {
+        "german": "Nicht: warten auf. Sondern: Ich warte auf den Bus.",
+        "english": "Not the bare pair — a real sentence."
+      },
+      "example2": {
+        "german": "Nicht: Angst vor. Sondern: Ich habe Angst vor dem Hund.",
+        "english": "The sentence fixes the case for you."
+      },
+      "tags": [
+        "strategy",
+        "b1"
+      ]
     },
     {
       "id": "rektion-087",
@@ -960,9 +1857,18 @@
       "phonetics": "",
       "partOfSpeech": "rule",
       "level": "B1",
-      "example1": { "german": "Ich spreche mit ihm, träume von ihr, gehöre zu euch.", "english": "I speak with him, dream of her, belong with you." },
-      "example2": { "german": "Nur an, auf, über, in, um, für, gegen brauchen einen Gedanken.", "english": "Only an, auf, über, in, um, für, gegen need any thought." },
-      "tags": ["strategy", "b1"]
+      "example1": {
+        "german": "Ich spreche mit ihm, träume von ihr, gehöre zu euch.",
+        "english": "I speak with him, dream of her, belong with you."
+      },
+      "example2": {
+        "german": "Nur an, auf, über, in, um, für, gegen brauchen einen Gedanken.",
+        "english": "Only an, auf, über, in, um, für, gegen need any thought."
+      },
+      "tags": [
+        "strategy",
+        "b1"
+      ]
     },
     {
       "id": "rektion-088",
@@ -971,9 +1877,19 @@
       "phonetics": "SHTRAI-ten mit … UE-ber",
       "partOfSpeech": "verb",
       "level": "B2",
-      "example1": { "german": "Sie streiten sich ständig mit den Nachbarn über den Lärm.", "english": "They're constantly arguing with the neighbours about the noise." },
-      "example2": { "german": "Worüber habt ihr euch gestritten?", "english": "What did you argue about?" },
-      "tags": ["mit", "ueber", "b2"]
+      "example1": {
+        "german": "Sie streiten sich ständig mit den Nachbarn über den Lärm.",
+        "english": "They're constantly arguing with the neighbours about the noise."
+      },
+      "example2": {
+        "german": "Worüber habt ihr euch gestritten?",
+        "english": "What did you argue about?"
+      },
+      "tags": [
+        "mit",
+        "ueber",
+        "b2"
+      ]
     },
     {
       "id": "rektion-089",
@@ -982,9 +1898,19 @@
       "phonetics": "TROI-men fon · er-TSAY-len fon",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Ich träume oft von meiner alten Wohnung.", "english": "I often dream about my old flat." },
-      "example2": { "german": "Erzähl mir von deinem Urlaub!", "english": "Tell me about your holiday!" },
-      "tags": ["von", "dativ", "b1"]
+      "example1": {
+        "german": "Ich träume oft von meiner alten Wohnung.",
+        "english": "I often dream about my old flat."
+      },
+      "example2": {
+        "german": "Erzähl mir von deinem Urlaub!",
+        "english": "Tell me about your holiday!"
+      },
+      "tags": [
+        "von",
+        "dativ",
+        "b1"
+      ]
     },
     {
       "id": "rektion-090",
@@ -993,9 +1919,166 @@
       "phonetics": "ge-HOE-ren tsoo",
       "partOfSpeech": "verb",
       "level": "B1",
-      "example1": { "german": "Der Garten gehört zum Haus.", "english": "The garden is part of the house." },
-      "example2": { "german": "Das Fahrrad gehört meiner Schwester.", "english": "The bike belongs to my sister." },
-      "tags": ["pair", "zu", "b1"]
+      "example1": {
+        "german": "Der Garten gehört zum Haus.",
+        "english": "The garden is part of the house."
+      },
+      "example2": {
+        "german": "Das Fahrrad gehört meiner Schwester.",
+        "english": "The bike belongs to my sister."
+      },
+      "tags": [
+        "pair",
+        "zu",
+        "b1"
+      ]
+    },
+    {
+      "id": "rektion-091",
+      "german": "sich befassen mit + DAT",
+      "english": "to deal with, to work on. Same pattern as sich beschäftigen mit — the two are near-synonyms.",
+      "phonetics": "be-FA-sen mit",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Sie befasst sich seit Jahren mit diesem Thema.",
+        "english": "She has been working on this topic for years."
+      },
+      "example2": {
+        "german": "Womit befasst du dich gerade?",
+        "english": "What are you working on at the moment?"
+      },
+      "tags": [
+        "rektion",
+        "verb",
+        "b2"
+      ]
+    },
+    {
+      "id": "rektion-092",
+      "german": "sich engagieren für + AKK",
+      "english": "to be committed to, to campaign for. Never mit — a very common error.",
+      "phonetics": "ang-ga-ZHEE-ren für",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Er engagiert sich für den Umweltschutz.",
+        "english": "He is committed to protecting the environment."
+      },
+      "example2": {
+        "german": "Viele junge Leute engagieren sich für das Klima.",
+        "english": "Many young people campaign for the climate."
+      },
+      "tags": [
+        "rektion",
+        "verb",
+        "b2"
+      ]
+    },
+    {
+      "id": "rektion-093",
+      "german": "sich einsetzen für + AKK",
+      "english": "to stand up for, to work for. Takes the same preposition as sich engagieren.",
+      "phonetics": "AIN-ze-tsen für",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Die Trainerin setzt sich für bessere Trainingszeiten ein.",
+        "english": "The coach is pushing for better training times."
+      },
+      "example2": {
+        "german": "Wofür setzt du dich ein?",
+        "english": "What do you stand up for?"
+      },
+      "tags": [
+        "rektion",
+        "verb",
+        "b2"
+      ]
+    },
+    {
+      "id": "rektion-094",
+      "german": "verfügen über + AKK",
+      "english": "to have at your disposal. über here has nothing to do with above.",
+      "phonetics": "fer-FÜ-gen ü-ber",
+      "partOfSpeech": "verb",
+      "level": "B2",
+      "example1": {
+        "german": "Der Verein verfügt über mehrere Sponsoren.",
+        "english": "The club has several sponsors."
+      },
+      "example2": {
+        "german": "Man muss über Wissen verfügen, nicht nur über eine Suchmaschine.",
+        "english": "You need to have knowledge, not just a search engine."
+      },
+      "tags": [
+        "rektion",
+        "verb",
+        "b2"
+      ]
+    },
+    {
+      "id": "rektion-095",
+      "german": "schwärmen von + DAT",
+      "english": "to rave about, to enthuse over.",
+      "phonetics": "SHVER-men fon",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Sie schwärmt von ihrem Urlaub in Island.",
+        "english": "She raves about her holiday in Iceland."
+      },
+      "example2": {
+        "german": "Wovon schwärmt er die ganze Zeit?",
+        "english": "What is he going on about?"
+      },
+      "tags": [
+        "rektion",
+        "verb",
+        "c1"
+      ]
+    },
+    {
+      "id": "rektion-096",
+      "german": "staunen über + AKK",
+      "english": "to be amazed at. Same preposition as sich wundern über.",
+      "phonetics": "SHTAU-nen ü-ber",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Alle staunten über das Ergebnis.",
+        "english": "Everyone was amazed at the result."
+      },
+      "example2": {
+        "german": "Ich staune über seine Geduld.",
+        "english": "I am amazed at his patience."
+      },
+      "tags": [
+        "rektion",
+        "verb",
+        "c1"
+      ]
+    },
+    {
+      "id": "rektion-097",
+      "german": "zögern mit + DAT",
+      "english": "to hesitate over. With a verb it takes zu + Infinitiv instead.",
+      "phonetics": "TSÖ-gern mit",
+      "partOfSpeech": "verb",
+      "level": "C1",
+      "example1": {
+        "german": "Sie zögerte lange mit der Antwort.",
+        "english": "She hesitated a long time over her answer."
+      },
+      "example2": {
+        "german": "Er zögerte nicht, ihr zu helfen.",
+        "english": "He did not hesitate to help her."
+      },
+      "tags": [
+        "rektion",
+        "verb",
+        "c1"
+      ]
     }
   ],
   "usageNotes": [

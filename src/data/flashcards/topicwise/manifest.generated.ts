@@ -418,7 +418,7 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     file: "topic_verb_praeposition.json",
     theme: "Verb + Preposition (Rektion)",
     levels: ["A2","B1","B2","C1"],
-    count: 90,
+    count: 97,
     load: () => import('./topic_verb_praeposition.json'),
   },
   {
