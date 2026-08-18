@@ -180,7 +180,7 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     file: "chapter_3_home.json",
     theme: "Chapter 3 · Living & Homes",
     levels: ["A1","A2","B1","B2","C1","C2"],
-    count: 180,
+    count: 253,
     load: () => import('./chapter_3_home.json'),
   },
   {

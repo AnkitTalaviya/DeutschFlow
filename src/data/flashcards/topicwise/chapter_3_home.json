@@ -4193,6 +4193,1539 @@
         "redemittel",
         "wohnen"
       ]
+    },
+    {
+      "id": "ch3-181",
+      "german": "Provision",
+      "english": "agent’s commission",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-vi-ZION",
+      "examples": [
+        {
+          "german": "Die Provision zahlt man für die Vermittlung einer Wohnung.",
+          "english": "The commission is paid for arranging a flat."
+        }
+      ],
+      "gender": "die",
+      "plural": "Provisionen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-182",
+      "german": "Ablöse",
+      "english": "payment for fittings left behind",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-lö-ze",
+      "examples": [
+        {
+          "german": "Für die Einbauküche mussten wir eine Ablöse zahlen.",
+          "english": "We had to pay for the fitted kitchen the previous tenant left."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ablösen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-183",
+      "german": "Einbauküche",
+      "english": "fitted kitchen",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-bau-kü-che",
+      "examples": [
+        {
+          "german": "Die Einbauküche übernehmen wir vom Vormieter.",
+          "english": "We are taking over the fitted kitchen from the previous tenant."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einbauküchen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-184",
+      "german": "Vormieter",
+      "english": "previous tenant",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-mee-ter",
+      "examples": [
+        {
+          "german": "Den Herd haben wir dem Vormieter abgekauft.",
+          "english": "We bought the cooker from the previous tenant."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vormieter",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-185",
+      "german": "Stockwerk",
+      "english": "floor, storey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOK-verk",
+      "examples": [
+        {
+          "german": "Wir wohnen im dritten Stockwerk ohne Aufzug.",
+          "english": "We live on the third floor with no lift."
+        }
+      ],
+      "gender": "das",
+      "plural": "Stockwerke",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-186",
+      "german": "Etage",
+      "english": "floor, storey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-TA-zhe",
+      "examples": [
+        {
+          "german": "Das Stockwerk nennt man auch die Etage.",
+          "english": "A Stockwerk is also called an Etage."
+        }
+      ],
+      "gender": "die",
+      "plural": "Etagen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-187",
+      "german": "Gebäude",
+      "english": "building",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BOI-de",
+      "examples": [
+        {
+          "german": "Das Gebäude wurde vor zwei Jahren renoviert.",
+          "english": "The building was renovated two years ago."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gebäude",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-188",
+      "german": "Stadtteil",
+      "english": "district, part of town",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAT-tail",
+      "examples": [
+        {
+          "german": "Das Viertel nennt man auch den Stadtteil.",
+          "english": "A Viertel is also called a Stadtteil."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stadtteile",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-189",
+      "german": "Grundstück",
+      "english": "plot of land",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GRUNT-shtük",
+      "examples": [
+        {
+          "german": "Um unser Grundstück herum haben wir einen Zaun gebaut.",
+          "english": "We built a fence around our plot."
+        }
+      ],
+      "gender": "das",
+      "plural": "Grundstücke",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-190",
+      "german": "Zaun",
+      "english": "fence",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAUN",
+      "examples": [
+        {
+          "german": "Der Zaun aus Holz steht um das ganze Grundstück.",
+          "english": "The wooden fence goes right around the plot."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zäune",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-191",
+      "german": "Teich",
+      "english": "pond",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAICH",
+      "examples": [
+        {
+          "german": "Innerhalb des Gartens gibt es sogar einen Teich.",
+          "english": "Inside the garden there is even a pond."
+        }
+      ],
+      "gender": "der",
+      "plural": "Teiche",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-192",
+      "german": "Treppenhaus",
+      "english": "stairwell",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TRE-pen-haus",
+      "examples": [
+        {
+          "german": "Alle Mieter reinigen regelmäßig das Treppenhaus.",
+          "english": "All tenants clean the stairwell regularly."
+        }
+      ],
+      "gender": "das",
+      "plural": "Treppenhäuser",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-193",
+      "german": "Hauseingang",
+      "english": "entrance to the building",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUS-ain-gang",
+      "examples": [
+        {
+          "german": "Ein Tisch steht schräg gegenüber vom Hauseingang.",
+          "english": "A table stands diagonally opposite the entrance."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hauseingänge",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-194",
+      "german": "Wohngemeinschaft",
+      "english": "shared flat",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VON-ge-main-shaft",
+      "examples": [
+        {
+          "german": "Viele Studierende ziehen in eine Wohngemeinschaft.",
+          "english": "Many students move into a shared flat."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohngemeinschaften",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-195",
+      "german": "Studentenwohnheim",
+      "english": "student hall of residence",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "shtu-DEN-ten-von-haim",
+      "examples": [
+        {
+          "german": "Im Studentenwohnheim lernt man schnell andere kennen.",
+          "english": "In a hall of residence you quickly meet others."
+        }
+      ],
+      "gender": "das",
+      "plural": "Studentenwohnheime",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-196",
+      "german": "Unordnung",
+      "english": "mess, disorder",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "UN-ort-nung",
+      "examples": [
+        {
+          "german": "Was ist das für eine Unordnung hier!",
+          "english": "What a mess this is!"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-197",
+      "german": "spenden",
+      "english": "to donate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHPEN-den",
+      "examples": [
+        {
+          "german": "Die guten Sachen wollen wir spenden.",
+          "english": "We want to donate the good things."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-198",
+      "german": "Kiste",
+      "english": "box, crate",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIS-te",
+      "examples": [
+        {
+          "german": "Alle Kisten sind nur halb ausgepackt.",
+          "english": "All the boxes are only half unpacked."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kisten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-199",
+      "german": "Karton",
+      "english": "cardboard box",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kar-TONG",
+      "examples": [
+        {
+          "german": "Viele tragen die Kartons aus ihrer Wohnung zu den Mülltonnen.",
+          "english": "Many carry the boxes from their flat to the bins."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kartons",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-200",
+      "german": "Mülltonne",
+      "english": "wheelie bin",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MÜL-to-ne",
+      "examples": [
+        {
+          "german": "Die Papiertonnen werden nur alle vier Wochen geleert.",
+          "english": "The paper bins are only emptied every four weeks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mülltonnen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-201",
+      "german": "Innenhof",
+      "english": "inner courtyard",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "IN-en-hof",
+      "examples": [
+        {
+          "german": "Wenn alles sauber ist, ist der Blick in den Innenhof schöner.",
+          "english": "When everything is clean the view into the courtyard is nicer."
+        }
+      ],
+      "gender": "der",
+      "plural": "Innenhöfe",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-202",
+      "german": "herumliegen",
+      "english": "to lie around",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "he-RUM-lee-gen",
+      "examples": [
+        {
+          "german": "Die Spielsachen der Kinder lagen überall herum.",
+          "english": "The children’s toys were lying around everywhere."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-203",
+      "german": "Essensrest",
+      "english": "leftover food",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "E-sens-rest",
+      "examples": [
+        {
+          "german": "Gläser oder auch Essensreste haben wir nicht weggeräumt.",
+          "english": "We had not cleared away glasses or leftovers."
+        }
+      ],
+      "gender": "der",
+      "plural": "Essensreste",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-204",
+      "german": "wegräumen",
+      "english": "to clear away",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-roi-men",
+      "examples": [
+        {
+          "german": "Wir haben am Vorabend nichts weggeräumt.",
+          "english": "We cleared nothing away the evening before."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-205",
+      "german": "Kommode",
+      "english": "chest of drawers",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ko-MO-de",
+      "examples": [
+        {
+          "german": "Den Schlüssel habe ich auf die Kommode gelegt.",
+          "english": "I put the key on the chest of drawers."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kommoden",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-206",
+      "german": "Garderobe",
+      "english": "coat rack, cloakroom",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "gar-de-RO-be",
+      "examples": [
+        {
+          "german": "Die Tasche hängt jetzt an der Garderobe.",
+          "english": "The bag is now hanging on the coat rack."
+        }
+      ],
+      "gender": "die",
+      "plural": "Garderoben",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-207",
+      "german": "Schuhschrank",
+      "english": "shoe cupboard",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHU-shrank",
+      "examples": [
+        {
+          "german": "Jetzt sind die Schuhe im Schuhschrank.",
+          "english": "Now the shoes are in the shoe cupboard."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schuhschränke",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-208",
+      "german": "Putzzeit",
+      "english": "set cleaning time",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PUTS-tsait",
+      "examples": [
+        {
+          "german": "Bestimmen Sie eine feste Putzzeit.",
+          "english": "Set a fixed cleaning time."
+        }
+      ],
+      "gender": "die",
+      "plural": "Putzzeiten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-209",
+      "german": "Kleinigkeit",
+      "english": "small thing, trifle",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAI-nich-kait",
+      "examples": [
+        {
+          "german": "Nehmen Sie jedes Mal eine Kleinigkeit mit.",
+          "english": "Take a small thing with you every time."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kleinigkeiten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-210",
+      "german": "Decke",
+      "english": "blanket; ceiling",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "DE-ke",
+      "examples": [
+        {
+          "german": "Breiten Sie eine Decke mit den Spielsachen aus.",
+          "english": "Spread out a blanket with the toys on it."
+        }
+      ],
+      "gender": "die",
+      "plural": "Decken",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-211",
+      "german": "Lärm",
+      "english": "noise",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LERM",
+      "examples": [
+        {
+          "german": "Alle Bewohnerinnen und Bewohner sollen Lärm vermeiden.",
+          "english": "All residents should avoid noise."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-212",
+      "german": "Ruhezeit",
+      "english": "quiet hours",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RU-e-tsait",
+      "examples": [
+        {
+          "german": "Die Ruhezeiten von 13 bis 15 Uhr sind zu beachten.",
+          "english": "The quiet hours from 1 to 3 pm must be observed."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ruhezeiten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-213",
+      "german": "Bewohner",
+      "english": "resident",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VO-ner",
+      "examples": [
+        {
+          "german": "Alle Bewohner reinigen das Treppenhaus selbst.",
+          "english": "All residents clean the stairwell themselves."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bewohner",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-214",
+      "german": "untersagt",
+      "english": "prohibited",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "un-ter-ZAKT",
+      "examples": [
+        {
+          "german": "Das Spielen von Instrumenten ist während der Ruhezeiten untersagt.",
+          "english": "Playing instruments is prohibited during quiet hours."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-215",
+      "german": "Anlass",
+      "english": "occasion, reason",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-las",
+      "examples": [
+        {
+          "german": "Bei Feiern aus besonderem Anlass muss man Bescheid geben.",
+          "english": "For parties on a special occasion you have to give notice."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anlässe",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-216",
+      "german": "Aufsicht",
+      "english": "supervision",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AUF-zicht",
+      "examples": [
+        {
+          "german": "Kinder sollen auf den Balkonen nicht ohne Aufsicht spielen.",
+          "english": "Children should not play on the balconies unsupervised."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-217",
+      "german": "Tiefgarage",
+      "english": "underground car park",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TEEF-ga-ra-zhe",
+      "examples": [
+        {
+          "german": "Kinder dürfen nicht im Keller oder in der Tiefgarage spielen.",
+          "english": "Children may not play in the cellar or the underground car park."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tiefgaragen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-218",
+      "german": "Fluchtweg",
+      "english": "escape route",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FLUCHT-vek",
+      "examples": [
+        {
+          "german": "Fluchtwege müssen freigehalten werden.",
+          "english": "Escape routes must be kept clear."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fluchtwege",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-219",
+      "german": "Kinderwagen",
+      "english": "pram, pushchair",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KIN-der-va-gen",
+      "examples": [
+        {
+          "german": "Kinderwagen stellen Sie direkt neben Ihre Wohnungstür.",
+          "english": "Put prams right next to your flat door."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kinderwagen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-220",
+      "german": "Grillstelle",
+      "english": "barbecue area",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GRIL-shte-le",
+      "examples": [
+        {
+          "german": "Hinter dem Haus gibt es eine Grillstelle.",
+          "english": "Behind the house there is a barbecue area."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grillstellen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-221",
+      "german": "Reinigungsplan",
+      "english": "cleaning rota",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-ni-gungs-plan",
+      "examples": [
+        {
+          "german": "Im Reinigungsplan steht, wer in welcher Woche zuständig ist.",
+          "english": "The cleaning rota says who is responsible in which week."
+        }
+      ],
+      "gender": "der",
+      "plural": "Reinigungspläne",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-222",
+      "german": "zuständig",
+      "english": "responsible, in charge",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "TSU-shten-dich",
+      "examples": [
+        {
+          "german": "Wer ist diese Woche für das Treppenhaus zuständig?",
+          "english": "Who is responsible for the stairwell this week?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-223",
+      "german": "Wäschekeller",
+      "english": "laundry room in the cellar",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VE-she-ke-ler",
+      "examples": [
+        {
+          "german": "Gewaschene Kleidung darf nur im Wäschekeller aufgehängt werden.",
+          "english": "Washed clothes may only be hung up in the laundry room."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wäschekeller",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-224",
+      "german": "Gebühr",
+      "english": "fee, charge",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BÜR",
+      "examples": [
+        {
+          "german": "Die Waschmaschinen stehen gegen eine Gebühr zur Verfügung.",
+          "english": "The washing machines are available for a fee."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gebühren",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-225",
+      "german": "freihalten",
+      "english": "to keep clear",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "FRAI-hal-ten",
+      "examples": [
+        {
+          "german": "Die Fluchtwege müssen immer freigehalten werden.",
+          "english": "The escape routes must always be kept clear."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-226",
+      "german": "abschließen",
+      "english": "to lock",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-shlee-sen",
+      "examples": [
+        {
+          "german": "Alle Außentüren sind nachts abzuschließen.",
+          "english": "All external doors are to be locked at night."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-227",
+      "german": "belästigen",
+      "english": "to disturb, to bother",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-LES-ti-gen",
+      "examples": [
+        {
+          "german": "Kinder dürfen spielen, soweit das niemanden belästigt.",
+          "english": "Children may play as long as it disturbs nobody."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-228",
+      "german": "gestattet",
+      "english": "permitted",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-SHTA-tet",
+      "examples": [
+        {
+          "german": "Das Grillen mit Holzkohle ist auf den Balkonen nicht gestattet.",
+          "english": "Barbecuing with charcoal is not permitted on the balconies."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-229",
+      "german": "Feuerwehr",
+      "english": "fire brigade",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOI-er-ver",
+      "examples": [
+        {
+          "german": "Krankenwagen und Feuerwehr haben 24 Stunden Dienst.",
+          "english": "The ambulance service and fire brigade are on duty 24 hours."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-230",
+      "german": "Krankenwagen",
+      "english": "ambulance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAN-ken-va-gen",
+      "examples": [
+        {
+          "german": "Bei Notfällen schickt er sofort einen Krankenwagen.",
+          "english": "In emergencies he sends an ambulance immediately."
+        }
+      ],
+      "gender": "der",
+      "plural": "Krankenwagen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-231",
+      "german": "Stromausfall",
+      "english": "power cut",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTROM-aus-fal",
+      "examples": [
+        {
+          "german": "Ein kompletter Stromausfall! Die ganze Straße war betroffen.",
+          "english": "A complete power cut! The whole street was affected."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stromausfälle",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-232",
+      "german": "Leitung",
+      "english": "line, cable",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAI-tung",
+      "examples": [
+        {
+          "german": "Manchmal hat eine der vielen Leitungen einen Schaden.",
+          "english": "Sometimes one of the many cables is damaged."
+        }
+      ],
+      "gender": "die",
+      "plural": "Leitungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-233",
+      "german": "übernächtigt",
+      "english": "sleep-deprived, bleary",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ü-ber-NÄCH-tikt",
+      "examples": [
+        {
+          "german": "Ich habe nur gelernt und bin total übernächtigt.",
+          "english": "I have done nothing but study and I am completely sleep-deprived."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-234",
+      "german": "tagsüber",
+      "english": "during the day",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "TAKS-ü-ber",
+      "examples": [
+        {
+          "german": "Hast du morgen tagsüber Zeit?",
+          "english": "Do you have time during the day tomorrow?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch3-235",
+      "german": "tagein tagaus",
+      "english": "day in, day out",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ta-KAIN ta-KAUS",
+      "examples": [
+        {
+          "german": "Das ist so langweilig, tagein tagaus das Gleiche.",
+          "english": "It is so boring, the same thing day in day out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch3-236",
+      "german": "Nachtschwärmer",
+      "english": "night owl",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "NACHT-shver-mer",
+      "examples": [
+        {
+          "german": "Für Nachtschwärmer ist es ganz normal, abends noch fit zu sein.",
+          "english": "For night owls it is quite normal to still be fresh in the evening."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachtschwärmer",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-237",
+      "german": "Lebensfreude",
+      "english": "joie de vivre",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "LE-bens-froi-de",
+      "examples": [
+        {
+          "german": "Diese Jobs haben mehr mit Spaß und Lebensfreude zu tun.",
+          "english": "These jobs have more to do with fun and joie de vivre."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-238",
+      "german": "Voraussetzung",
+      "english": "prerequisite",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fo-RAUS-ze-tsung",
+      "examples": [
+        {
+          "german": "Als Voraussetzung sollte man einen Schulabschluss haben.",
+          "english": "As a prerequisite you should have a school qualification."
+        }
+      ],
+      "gender": "die",
+      "plural": "Voraussetzungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-239",
+      "german": "Anforderung",
+      "english": "requirement, demand",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-for-de-rung",
+      "examples": [
+        {
+          "german": "Man muss auch anderen Anforderungen gerecht werden.",
+          "english": "You also have to meet other requirements."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anforderungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-240",
+      "german": "Telefonseelsorge",
+      "english": "telephone helpline",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "te-le-FON-zel-zor-ge",
+      "examples": [
+        {
+          "german": "Oder wir leiten sie an die Telefonseelsorge weiter.",
+          "english": "Or we pass them on to the telephone helpline."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-241",
+      "german": "strafbar",
+      "english": "punishable, a criminal offence",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHTRAF-bar",
+      "examples": [
+        {
+          "german": "Wer die 112 blockiert, kann sich strafbar machen.",
+          "english": "Anyone blocking 112 can be committing an offence."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-242",
+      "german": "handwerklich",
+      "english": "practical, manual",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "HANT-verk-lich",
+      "examples": [
+        {
+          "german": "Ein Drittel der Deutschen ist häufig handwerklich tätig.",
+          "english": "A third of Germans are often doing practical work."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-243",
+      "german": "Materialkosten",
+      "english": "cost of materials",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ma-te-ri-AL-kos-ten",
+      "examples": [
+        {
+          "german": "Projekte scheitern oft an zu hohen Materialkosten.",
+          "english": "Projects often fail because materials cost too much."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-244",
+      "german": "Zeitaufwand",
+      "english": "time required",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAIT-auf-vant",
+      "examples": [
+        {
+          "german": "Der Zeitaufwand wird oft unterschätzt.",
+          "english": "The time required is often underestimated."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-245",
+      "german": "Fertigstellung",
+      "english": "completion",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FER-tich-shte-lung",
+      "examples": [
+        {
+          "german": "Die Fertigstellung scheitert am unterschätzten Zeitaufwand.",
+          "english": "Completion fails because the time needed was underestimated."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-246",
+      "german": "basteln",
+      "english": "to make things, to tinker",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "BAS-teln",
+      "examples": [
+        {
+          "german": "Sie basteln gern und bauen im Haushalt viel selbst.",
+          "english": "They like making things and build a lot themselves."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-247",
+      "german": "Haustier",
+      "english": "pet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUS-teer",
+      "examples": [
+        {
+          "german": "Keine Haustiere, nur an Nichtraucher.",
+          "english": "No pets, non-smokers only."
+        }
+      ],
+      "gender": "das",
+      "plural": "Haustiere",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-248",
+      "german": "Tierärztin",
+      "english": "vet (female)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TEER-erts-tin",
+      "examples": [
+        {
+          "german": "Wir sind eine junge Tierärztin und ein IT-Spezialist.",
+          "english": "We are a young vet and an IT specialist."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tierärztinnen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-249",
+      "german": "Vierbeiner",
+      "english": "four-legged friend",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FEER-bai-ner",
+      "examples": [
+        {
+          "german": "Wir haben ein Baby und einen gut erzogenen Vierbeiner.",
+          "english": "We have a baby and a well-behaved four-legged friend."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vierbeiner",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-250",
+      "german": "erzogen",
+      "english": "brought up, trained",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "er-TSO-gen",
+      "examples": [
+        {
+          "german": "Der Hund ist gut erzogen und brav.",
+          "english": "The dog is well trained and well behaved."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-251",
+      "german": "brav",
+      "english": "well behaved",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "BRAF",
+      "examples": [
+        {
+          "german": "Der Hund ist wirklich brav.",
+          "english": "The dog is really well behaved."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-252",
+      "german": "Nichtraucher",
+      "english": "non-smoker",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NICHT-rau-cher",
+      "examples": [
+        {
+          "german": "Die Wohnung wird nur an Nichtraucher vermietet.",
+          "english": "The flat is only let to non-smokers."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nichtraucher",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-253",
+      "german": "Tohuwabohu",
+      "english": "chaos, complete mess",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "to-hu-va-BO-hu",
+      "examples": [
+        {
+          "german": "Was ist das für ein Tohuwabohu!",
+          "english": "What a complete mess this is!"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [
