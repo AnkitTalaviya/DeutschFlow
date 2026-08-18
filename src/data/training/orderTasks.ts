@@ -990,7 +990,7 @@ export const ORDER_TASKS: OrderTask[] = [
         parts: ['Darum', 'kümmere', 'ich', 'mich', 'gleich morgen früh.'],
         tests: 'da(r)- zu sich kümmern um',
         topicId: 'b1-da-wo-compounds',
-        explanation: 'sich kümmern um ergibt darum. Kein r, weil um mit einem Vokal beginnt — hier steht das r schon im Wort.' },
+        explanation: 'sich kümmern um ergibt darum. Das r steht, weil um mit einem Vokal beginnt.' },
       { number: 9,
         parts: ['Womit', 'rechnest', 'du', 'für', 'die nächste Saison?'],
         tests: 'wo(r)- zu rechnen mit',
