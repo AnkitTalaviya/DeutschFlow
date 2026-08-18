@@ -1560,6 +1560,203 @@ Interessant ist, {{6}} viele Menschen beim Sport gar nicht an die Gesundheit den
         explanation: 'Es heißt liegen in, also darin. Das r steht wieder wegen des Vokals am Anfang.' },
     ],
   },
+  {
+    id: 'cloze-b1-12',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Wann treffen wir uns?',
+    instruction: 'Lesen Sie die Nachricht. Welches Wort (a, b oder c) passt in die Lücken 1 bis 12?',
+    minutes: 10,
+    focus: 'Zeitangaben mit Präposition: am, im, ab, bis, seit, vor, in, während, innerhalb.',
+    text: `Hallo Jonas,
+
+wir wollen uns unbedingt treffen, bevor du umziehst. Passt es dir {{1}} Samstag?
+Ich habe erst {{2}} 18 Uhr Zeit, vorher bin ich noch im Training.
+
+{{3}} zwei Wochen fängt mein neuer Kurs an, danach wird es schwierig.
+{{4}} des Kurses habe ich nur noch abends frei.
+
+Kannst du mir {{5}} Mittwoch Bescheid geben? Dann reserviere ich einen Tisch.
+Das Lokal ist {{6}} der Woche meistens leer, nur am Wochenende ist viel los.
+
+{{7}} drei Jahren gehen wir da hin, und das Essen ist immer noch gut.
+{{8}} einer halben Stunde sind wir dort, mit dem Rad geht es schneller als mit dem Bus.
+
+{{9}} September ziehst du dann wirklich weg? Ich kann es kaum glauben.
+Melde dich bitte {{10}} spätestens Donnerstag, sonst rufe ich dich einfach an.
+
+Und noch etwas: {{11}} deinem Umzug helfe ich dir gern beim Packen.
+{{12}} Montag habe ich Urlaub, da bin ich völlig flexibel.
+
+Liebe Grüße
+Marie`,
+    gaps: [
+      { number: 1, options: ['im', 'am', 'um'], correctIndex: 1,
+        tests: 'Wochentag mit an', topicId: 'a2-dative-prepositions',
+        explanation: 'Wochentage stehen mit an, zusammengezogen zu am: am Samstag.' },
+      { number: 2, options: ['ab', 'in', 'seit'], correctIndex: 0,
+        tests: 'ab als Beginn', topicId: 'a2-dative-prepositions',
+        explanation: 'ab nennt den Zeitpunkt, von dem an etwas gilt: ab 18 Uhr. seit blickt zurück.' },
+      { number: 3, options: ['Vor', 'Nach', 'In'], correctIndex: 2,
+        tests: 'in für die Zukunft', topicId: 'a2-dative-prepositions',
+        explanation: 'in zwei Wochen heißt: zwei Wochen ab jetzt. vor zwei Wochen wäre Vergangenheit.' },
+      { number: 4, options: ['Vor', 'Während', 'Seit'], correctIndex: 1,
+        tests: 'während + Genitiv', topicId: 'b1-genitive-intro-articles',
+        explanation: 'während nennt den Zeitraum, in dem etwas gilt, und steht mit dem Genitiv.' },
+      { number: 5, options: ['bis', 'seit', 'ab'], correctIndex: 0,
+        tests: 'bis als Frist', topicId: 'a2-accusative-prepositions',
+        explanation: 'bis nennt den spätesten Zeitpunkt. Danach ist es zu spät.' },
+      { number: 6, options: ['während', 'unter', 'zwischen'], correctIndex: 0,
+        tests: 'während der Woche', topicId: 'b1-genitive-intro-articles',
+        explanation: 'während der Woche ist eine feste Wendung und meint die Werktage.' },
+      { number: 7, options: ['Vor', 'Seit', 'In'], correctIndex: 1,
+        tests: 'seit für Andauerndes', topicId: 'a2-dative-prepositions',
+        explanation: 'seit drei Jahren heißt: Es begann vor drei Jahren und gilt bis heute.' },
+      { number: 8, options: ['Innerhalb', 'Außerhalb', 'Gegen'], correctIndex: 0,
+        tests: 'innerhalb + Genitiv', topicId: 'b1-genitive-intro-articles',
+        explanation: 'innerhalb einer halben Stunde heißt: in weniger als dreißig Minuten.' },
+      { number: 9, options: ['Am', 'Um', 'Im'], correctIndex: 2,
+        tests: 'Monat mit in', topicId: 'a2-dative-prepositions',
+        explanation: 'Monate stehen mit in, zusammengezogen zu im: im September.' },
+      { number: 10, options: ['bis', 'seit', 'nach'], correctIndex: 0,
+        tests: 'bis spätestens', topicId: 'a2-accusative-prepositions',
+        explanation: 'bis spätestens Donnerstag verschärft die Frist. seit passt nicht zu einer Bitte.' },
+      { number: 11, options: ['Seit', 'Vor', 'Nach'], correctIndex: 1,
+        tests: 'vor als früherer Zeitpunkt', topicId: 'a2-dative-prepositions',
+        explanation: 'Gepackt wird vor dem Umzug. nach dem Umzug wäre zum Helfen zu spät.' },
+      { number: 12, options: ['Ab', 'Um', 'Gegen'], correctIndex: 0,
+        tests: 'ab als Beginn eines Zeitraums', topicId: 'a2-dative-prepositions',
+        explanation: 'Ab Montag heißt: von Montag an. um und gegen nennen eine Uhrzeit.' },
+    ],
+  },
+  {
+    id: 'cloze-b1-13',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Aktiv oder Passiv?',
+    instruction: 'Welche Form passt besser in die Situation? Wählen Sie a, b oder c.',
+    minutes: 10,
+    focus: 'Wann das Passiv besser passt als das Aktiv — und wann genau umgekehrt.',
+    text: `Protokoll der Hausversammlung
+
+1. Hof und Schrank
+Der Umsonstschrank {{1}} weiterhin gut genutzt. Wer ihn gebaut hat, weiß niemand mehr;
+er {{2}} vor zwei Jahren aufgestellt. Frau Demir sagt: „Ich {{3}} den Schrank jede Woche."
+Das ist wichtig, denn sonst muss er von der Hausverwaltung {{4}}.
+
+2. Müll
+Die Papiertonnen {{5}} zurzeit nur alle vier Wochen geleert. Herr Kowalski fragt,
+ob jemand bei der Stadt {{6}} kann. Herr Baum meldet sich: „Ich {{7}} dort morgen an."
+
+3. Fahrradstellplätze
+Vor dem Haus {{8}} im Frühjahr neue Stellplätze gebaut worden.
+Sie dürfen nicht von Autos {{9}} werden. Der Hausmeister {{10}} das kontrollieren.
+
+4. Nächste Schritte
+Das Protokoll {{11}} bis Freitag an alle verschickt.
+Wer Punkte für die nächste Sitzung hat, {{12}} sie bitte bis Monatsende.`,
+    gaps: [
+      { number: 1, options: ['wird', 'ist', 'hat'], correctIndex: 0,
+        tests: 'Passiv, weil der Handelnde egal ist', topicId: 'b1-passive-present-praeteritum',
+        explanation: 'Wer den Schrank nutzt, ist unwichtig. Genau dafür gibt es das Passiv.' },
+      { number: 2, options: ['ist', 'wurde', 'hat'], correctIndex: 1,
+        tests: 'Passiv Präteritum ohne Agens', topicId: 'b1-passive-present-praeteritum',
+        explanation: 'Der Handelnde ist unbekannt und der Zeitpunkt liegt zurück: wurde aufgestellt.' },
+      { number: 3, options: ['werde', 'putze', 'bin'], correctIndex: 1,
+        tests: 'Aktiv, weil die Person zählt', topicId: 'b1-man-vs-passive',
+        explanation: 'Frau Demir betont, dass sie selbst es tut. Das Passiv würde genau das verstecken.' },
+      { number: 4, options: ['putzen', 'geputzt werden', 'putzt werden'], correctIndex: 1,
+        tests: 'Infinitiv Passiv nach Modalverb', topicId: 'b1-passive-with-modals',
+        explanation: 'Nach muss steht der Infinitiv Passiv: geputzt werden.' },
+      { number: 5, options: ['wird', 'werden', 'worden'], correctIndex: 1,
+        tests: 'Passiv Präsens im Plural', topicId: 'b1-passive-present-praeteritum',
+        explanation: 'Die Tonnen sind Plural, also werden geleert.' },
+      { number: 6, options: ['anruft', 'anrufen', 'angerufen'], correctIndex: 1,
+        tests: 'Aktiv nach Modalverb', topicId: 'b1-man-vs-passive',
+        explanation: 'Hier soll eine bestimmte Person handeln, also Aktiv: ob jemand anrufen kann.' },
+      { number: 7, options: ['rufe', 'werde', 'bin'], correctIndex: 0,
+        tests: 'Aktiv bei einer Zusage', topicId: 'b1-man-vs-passive',
+        explanation: 'Wer etwas zusagt, sagt es im Aktiv: Ich rufe dort an.' },
+      { number: 8, options: ['ist', 'sind', 'haben'], correctIndex: 1,
+        tests: 'Passiv Perfekt im Plural', topicId: 'b1-passive-perfect',
+        explanation: 'Stellplätze ist Plural: sind gebaut worden. Das Passiv Perfekt nimmt immer sein.' },
+      { number: 9, options: ['besetzt', 'besetzen', 'gebesetzt'], correctIndex: 0,
+        tests: 'Partizip II im Passiv', topicId: 'b1-passive-with-modals',
+        explanation: 'dürfen nicht besetzt werden — das Passiv braucht das Partizip II.' },
+      { number: 10, options: ['wird', 'soll', 'ist'], correctIndex: 1,
+        tests: 'Aktiv mit Modalverb', topicId: 'b1-man-vs-passive',
+        explanation: 'Der Hausmeister ist genannt und handelt selbst, also Aktiv: soll das kontrollieren.' },
+      { number: 11, options: ['wird', 'ist', 'hat'], correctIndex: 0,
+        tests: 'Passiv für Abläufe', topicId: 'b1-passive-present-praeteritum',
+        explanation: 'Wer verschickt, ist unwichtig — typisch für ein Protokoll: wird verschickt.' },
+      { number: 12, options: ['wird geschickt', 'schickt', 'ist geschickt'], correctIndex: 1,
+        tests: 'Aktiv bei einer Aufforderung', topicId: 'b1-man-vs-passive',
+        explanation: 'Die Aufforderung richtet sich an eine Person, die handeln soll: Wer Punkte hat, schickt sie.' },
+    ],
+  },
+  {
+    id: 'cloze-b1-14',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Der Verein stellt sich vor',
+    instruction: 'Welche Präposition passt? Wählen Sie a, b oder c.',
+    minutes: 10,
+    focus: 'Verben mit fester Präposition und der Fall, den sie verlangen.',
+    text: `Unser Sportverein
+
+In unserem Verein nehmen 17 Frauen regelmäßig {{1}} Training teil.
+Wir sind ein gutes Team, und jede kann sich {{2}} die andere verlassen.
+
+Unsere Trainerin engagiert sich sehr {{3}} den Frauenfußball und setzt sich {{4}} bessere Trainingszeiten ein.
+Deshalb verfügt unsere Mannschaft inzwischen {{5}} mehrere Sponsoren.
+
+Das Geld investieren wir {{6}} unsere Ausrüstung. So entstand auch der neue Platz,
+auf dem wir uns optimal {{7}} wichtige Spiele vorbereiten können.
+
+Natürlich streiten wir uns auch mal {{8}} den Trainingsplan.
+Am Ende einigen wir uns aber immer, und niemand ärgert sich lange {{9}} eine Entscheidung.
+
+Wir freuen uns schon {{10}} die neue Saison und rechnen {{11}} ein paar Siegen.
+Wenn du Interesse hast: Melde dich einfach {{12}} unserer Trainerin.`,
+    gaps: [
+      { number: 1, options: ['an', 'am', 'im'], correctIndex: 1,
+        tests: 'teilnehmen an + Dativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'teilnehmen an + Dativ, hier zusammengezogen: am Training teilnehmen.' },
+      { number: 2, options: ['an', 'auf', 'über'], correctIndex: 1,
+        tests: 'sich verlassen auf + Akkusativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich verlassen steht fest mit auf + Akkusativ.' },
+      { number: 3, options: ['für', 'um', 'an'], correctIndex: 0,
+        tests: 'sich engagieren für', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich engagieren für + Akkusativ heißt: sich für eine Sache einsetzen.' },
+      { number: 4, options: ['auf', 'für', 'zu'], correctIndex: 1,
+        tests: 'sich einsetzen für', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich einsetzen für + Akkusativ. Dieselbe Präposition wie bei sich engagieren.' },
+      { number: 5, options: ['über', 'auf', 'an'], correctIndex: 0,
+        tests: 'verfügen über + Akkusativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'verfügen über + Akkusativ heißt: etwas haben, worüber man bestimmen kann.' },
+      { number: 6, options: ['für', 'in', 'auf'], correctIndex: 1,
+        tests: 'investieren in + Akkusativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'investieren in + Akkusativ beantwortet die Frage wohin das Geld fließt.' },
+      { number: 7, options: ['auf', 'für', 'an'], correctIndex: 0,
+        tests: 'sich vorbereiten auf', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich vorbereiten auf + Akkusativ. für ist hier der häufigste Fehler.' },
+      { number: 8, options: ['über', 'um', 'an'], correctIndex: 0,
+        tests: 'sich streiten über', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich streiten über + Akkusativ nennt das Thema des Streits.' },
+      { number: 9, options: ['auf', 'über', 'an'], correctIndex: 1,
+        tests: 'sich ärgern über', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich ärgern über + Akkusativ nennt den Grund für den Ärger.' },
+      { number: 10, options: ['über', 'an', 'auf'], correctIndex: 2,
+        tests: 'sich freuen auf für Kommendes', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Die Saison kommt erst noch, also sich freuen auf. über gilt für Vergangenes.' },
+      { number: 11, options: ['auf', 'mit', 'an'], correctIndex: 1,
+        tests: 'rechnen mit + Dativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'rechnen mit + Dativ heißt: etwas erwarten.' },
+      { number: 12, options: ['an', 'bei', 'zu'], correctIndex: 1,
+        tests: 'sich melden bei + Dativ', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich melden bei + Dativ nennt die Person, bei der man sich meldet.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {

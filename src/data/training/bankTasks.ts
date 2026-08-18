@@ -1029,6 +1029,124 @@ Wer Symptome im Internet sucht, findet schnell eine {{10}} — aber selten die r
         explanation: 'Schmerzen sind das, was man körperlich spürt. Nach drei Tagen ohne Besserung geht man zum Arzt.' },
     ],
   },
+  {
+    id: 'bank-b1-07',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B1',
+    title: 'Eine Grafik beschreiben',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 10,
+    focus: 'Die Redemittel, mit denen man eine Statistik in Worte fasst.',
+    text: `Wie wollen wir in Zukunft einkaufen?
+
+Die {{1}} mit dem Titel „Einkaufen im Jahr 2035" zeigt, wie 1000 Befragte ihre Zukunft sehen.
+In der Grafik werden die Erwartungen der Befragten {{2}}.
+
+Die {{3}} der Befragten, nämlich 41 Prozent, rechnet damit, weiterhin im Laden vor Ort zu kaufen.
+An zweiter {{4}} steht der Onlinehandel mit 33 Prozent.
+
+{{5}} ist, dass immerhin 18 Prozent an eine Lieferung per Drohne glauben.
+Nur {{6}}, genau acht Prozent, halten das Einkaufen im virtuellen Raum für wahrscheinlich.
+
+Auffällig ist der {{7}} zwischen den Altersgruppen: Bei den unter 30-Jährigen {{8}} der Anteil
+für den Onlinehandel deutlich höher als bei den über 60-Jährigen.
+
+{{9}} kann man sagen, dass der Laden vor Ort seine Rolle behält.
+Der Trend {{10}} allerdings klar in Richtung Lieferung nach Hause.
+
+Die Zahlen {{11}} aus einer Umfrage vom Frühjahr. Ob sie {{12}} werden, wird sich zeigen.`,
+    bank: [
+      'Grafik', 'dargestellt', 'meisten', 'Stelle', 'Interessant', 'wenige',
+      'Unterschied', 'liegt', 'Zusammenfassend', 'geht', 'stammen', 'eintreffen',
+      'Prognose', 'sinkt', 'Voraussage', 'erstellt', 'Titel', 'wahr',
+    ],
+    gaps: [
+      { number: 1, answer: 'Grafik', tests: 'Redemittel Grafikbeschreibung',
+        explanation: 'Die Grafik mit dem Titel … zeigt … ist der Standardeinstieg einer Beschreibung.' },
+      { number: 2, answer: 'dargestellt', tests: 'darstellen im Passiv',
+        explanation: 'etwas wird dargestellt heißt: es ist bildlich gezeigt. Typisch für Grafiken.' },
+      { number: 3, answer: 'meisten', tests: 'die meisten als Mengenangabe',
+        explanation: 'die meisten Befragten bezeichnet die größte Gruppe. Der Satz nennt sie mit Prozentzahl.' },
+      { number: 4, answer: 'Stelle', tests: 'an zweiter Stelle stehen',
+        explanation: 'an erster/zweiter Stelle stehen ordnet die Werte nach Größe.' },
+      { number: 5, answer: 'Interessant', tests: 'Interessant ist, dass …',
+        explanation: 'Mit Interessant ist, dass … hebt man einen einzelnen Wert hervor.' },
+      { number: 6, answer: 'wenige', tests: 'wenige als Gegenstück zu die meisten',
+        explanation: 'nur wenige markiert die kleinste Gruppe, hier acht Prozent.' },
+      { number: 7, answer: 'Unterschied', tests: 'Vergleich in der Grafik',
+        explanation: 'der Unterschied zwischen … nennt den Vergleich, den die Grafik erlaubt.' },
+      { number: 8, answer: 'liegt', tests: 'liegen bei einem Wert',
+        explanation: 'Ein Anteil liegt höher oder niedriger. Das Verb für Werte ist liegen.' },
+      { number: 9, answer: 'Zusammenfassend', tests: 'Redemittel Schluss',
+        explanation: 'Zusammenfassend kann man sagen, dass … leitet den Schlusssatz ein.' },
+      { number: 10, answer: 'geht', tests: 'der Trend geht in Richtung',
+        explanation: 'Der Trend geht in Richtung … ist eine feste Wendung für Entwicklungen.' },
+      { number: 11, answer: 'stammen', tests: 'Quelle nennen',
+        explanation: 'Die Zahlen stammen aus … nennt die Quelle der Grafik.' },
+      { number: 12, answer: 'eintreffen', tests: 'eintreffen bei Prognosen',
+        explanation: 'Eine Voraussage trifft ein, wenn sie sich später als richtig erweist.' },
+    ],
+  },
+  {
+    id: 'bank-b1-08',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B1',
+    title: 'Beim Arzt und in der Apotheke',
+    instruction: 'Welches Wort passt in welche Lücke? Es gibt mehr Wörter als Lücken.',
+    minutes: 10,
+    focus: 'Feste Verbindungen aus Verb und Nomen rund um Praxis und Apotheke.',
+    text: `Ein Vormittag in der Praxis
+
+„Machen Sie bitte den {{1}} frei", sagt die Ärztin. Dann hört sie die Lunge ab
+und {{2}} den Blutdruck. Der ist zum Glück in Ordnung.
+
+Herr Talic klagt seit Tagen über {{3}} im unteren Rücken. Er kann nachts kaum schlafen.
+Die Ärztin führt eine kurze {{4}} durch und {{5}} ihm ein Medikament.
+
+„Nehmen Sie die Tabletten dreimal täglich {{6}} dem Essen ein, aber nicht länger als drei Tage."
+Für den Sportverein braucht Herr Talic außerdem ein Attest — sie {{7}} ihm eines aus.
+
+In der Apotheke fragt er nach einem pflanzlichen {{8}} gegen die Schmerzen.
+„Das hier ist nicht {{9}}, das bekommen Sie ohne Rezept", sagt die Apothekerin.
+
+„Hat es {{10}}?" — „Kaum. Lesen Sie trotzdem den Beipackzettel."
+Wenn die {{11}} in drei Tagen nicht besser sind, soll er wieder in die Praxis kommen.
+
+Zum Abschied wünscht sie ihm gute {{12}}.`,
+    bank: [
+      'Oberkörper', 'misst', 'Schmerzen', 'Untersuchung', 'verschreibt', 'vor',
+      'stellt', 'Mittel', 'verschreibungspflichtig', 'Nebenwirkungen', 'Beschwerden',
+      'Besserung', 'anlegt', 'Verband', 'zieht', 'Spritze', 'Diagnose', 'leidet',
+    ],
+    gaps: [
+      { number: 1, answer: 'Oberkörper', tests: 'Wortschatz Körper',
+        explanation: 'Machen Sie den Oberkörper frei ist der Standardsatz in der Praxis.' },
+      { number: 2, answer: 'misst', tests: 'den Blutdruck messen',
+        explanation: 'Blutdruck wird gemessen. Das Verb messen gehört fest dazu.' },
+      { number: 3, answer: 'Schmerzen', tests: 'klagen über + Akkusativ',
+        explanation: 'über Schmerzen klagen heißt: sie dem Arzt schildern.' },
+      { number: 4, answer: 'Untersuchung', tests: 'eine Untersuchung durchführen',
+        explanation: 'Eine Untersuchung führt man durch. Man macht sie nicht.' },
+      { number: 5, answer: 'verschreibt', tests: 'ein Medikament verschreiben',
+        explanation: 'Nur eine Ärztin verschreibt. Eine Apothekerin empfiehlt.' },
+      { number: 6, answer: 'vor', tests: 'Zeitangabe beim Einnehmen',
+        explanation: 'vor dem Essen einnehmen sagt, wann die Tablette genommen wird.' },
+      { number: 7, answer: 'stellt', tests: 'ein Attest ausstellen',
+        explanation: 'Ein Rezept oder ein Attest wird ausgestellt: Sie stellt ihm eines aus.' },
+      { number: 8, answer: 'Mittel', tests: 'Wortschatz Apotheke',
+        explanation: 'Ein Mittel gegen etwas ist das allgemeine Wort für ein Präparat.' },
+      { number: 9, answer: 'verschreibungspflichtig', tests: 'Wortschatz Apotheke',
+        explanation: 'Was nicht verschreibungspflichtig ist, gibt es ohne Rezept.' },
+      { number: 10, answer: 'Nebenwirkungen', tests: 'Wortschatz Medikamente',
+        explanation: 'Nebenwirkungen sind unerwünschte Wirkungen. Das Wort steht im Plural.' },
+      { number: 11, answer: 'Beschwerden', tests: 'Beschwerden werden besser',
+        explanation: 'Beschwerden ist der Sammelbegriff für leichte Probleme. Auch dieses Wort steht im Plural.' },
+      { number: 12, answer: 'Besserung', tests: 'Gute Besserung als feste Formel',
+        explanation: 'Gute Besserung ist der feste Abschiedsgruß an Kranke.' },
+    ],
+  },
 ];
 
 export const BANK_BY_LEVEL = BANK_TASKS.reduce<Record<string, BankTask[]>>((acc, task) => {
