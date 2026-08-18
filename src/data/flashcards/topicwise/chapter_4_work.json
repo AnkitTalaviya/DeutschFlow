@@ -3938,6 +3938,1623 @@
         "redemittel",
         "smalltalk"
       ]
+    },
+    {
+      "id": "ch4-169",
+      "german": "Stellenangebot",
+      "english": "job offer, job advert",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTE-len-an-ge-bot",
+      "examples": [
+        {
+          "german": "Ich habe Ihr Stellenangebot auf einer Jobbörse gesehen.",
+          "english": "I saw your job advert on a job site."
+        }
+      ],
+      "gender": "das",
+      "plural": "Stellenangebote",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-170",
+      "german": "Betreff",
+      "english": "subject line",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TREF",
+      "examples": [
+        {
+          "german": "Im Betreff steht, auf welche Stelle man sich bewirbt.",
+          "english": "The subject line says which position you are applying for."
+        }
+      ],
+      "gender": "der",
+      "plural": "Betreffs",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-171",
+      "german": "Anrede",
+      "english": "salutation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-re-de",
+      "examples": [
+        {
+          "german": "Die Anrede lautet: Sehr geehrte Frau Moretti.",
+          "english": "The salutation reads: Dear Ms Moretti."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anreden",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-172",
+      "german": "Grußformel",
+      "english": "closing formula",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GRUS-for-mel",
+      "examples": [
+        {
+          "german": "Als Grußformel schreibt man: Mit freundlichen Grüßen.",
+          "english": "As a closing formula you write: Yours sincerely."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grußformeln",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-173",
+      "german": "Schlusssatz",
+      "english": "closing sentence",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLUS-zats",
+      "examples": [
+        {
+          "german": "Im Schlusssatz bittet man um ein persönliches Gespräch.",
+          "english": "In the closing sentence you ask for a personal interview."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schlusssätze",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-174",
+      "german": "Absender",
+      "english": "sender",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-zen-der",
+      "examples": [
+        {
+          "german": "Der Absender steht oben links im Anschreiben.",
+          "english": "The sender goes at the top left of the letter."
+        }
+      ],
+      "gender": "der",
+      "plural": "Absender",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-175",
+      "german": "Anlage",
+      "english": "enclosure, attachment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-la-ge",
+      "examples": [
+        {
+          "german": "Als Anlagen schicke ich Lebenslauf und Zeugnisse.",
+          "english": "As enclosures I am sending my CV and references."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anlagen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-176",
+      "german": "Berufsberatung",
+      "english": "careers advice",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-RUFS-be-ra-tung",
+      "examples": [
+        {
+          "german": "Er geht zur Berufsberatung, weil er eine neue Stelle sucht.",
+          "english": "He is going to careers advice because he is looking for a new job."
+        }
+      ],
+      "gender": "die",
+      "plural": "Berufsberatungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-177",
+      "german": "Jobbörse",
+      "english": "job site, job exchange",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DSHOP-bör-ze",
+      "examples": [
+        {
+          "german": "Stellenanzeigen findet man auch auf Internet-Jobbörsen.",
+          "english": "Job adverts can also be found on internet job sites."
+        }
+      ],
+      "gender": "die",
+      "plural": "Jobbörsen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-178",
+      "german": "Initiativbewerbung",
+      "english": "speculative application",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "i-ni-tsia-TEEF-be-ver-bung",
+      "examples": [
+        {
+          "german": "Mit einer Initiativbewerbung schreibt man Firmen ohne Anzeige an.",
+          "english": "With a speculative application you write to firms without an advert."
+        }
+      ],
+      "gender": "die",
+      "plural": "Initiativbewerbungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-179",
+      "german": "Messe",
+      "english": "trade fair",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ME-se",
+      "examples": [
+        {
+          "german": "Auf Messen kann man gut Kontakte knüpfen.",
+          "english": "Trade fairs are a good place to make contacts."
+        }
+      ],
+      "gender": "die",
+      "plural": "Messen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-180",
+      "german": "knüpfen",
+      "english": "to make (contacts), to tie",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "KNÜP-fen",
+      "examples": [
+        {
+          "german": "Kontakte knüpfen ist bei der Jobsuche wichtig.",
+          "english": "Making contacts matters when job hunting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-181",
+      "german": "verfassen",
+      "english": "to compose, to draft",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-FA-sen",
+      "examples": [
+        {
+          "german": "Wenn man ein Anschreiben verfasst hat, liest man es noch einmal.",
+          "english": "Once you have drafted a covering letter, you read it again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-182",
+      "german": "Kontaktdaten",
+      "english": "contact details",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-TAKT-da-ten",
+      "examples": [
+        {
+          "german": "Der Lebenslauf beginnt mit den Kontaktdaten.",
+          "english": "The CV starts with the contact details."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-183",
+      "german": "Familienstand",
+      "english": "marital status",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fa-MEE-li-en-shtant",
+      "examples": [
+        {
+          "german": "Geburtsort, Staatsangehörigkeit und Familienstand stehen oben.",
+          "english": "Place of birth, nationality and marital status go at the top."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-184",
+      "german": "Geburtsort",
+      "english": "place of birth",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BURTS-ort",
+      "examples": [
+        {
+          "german": "Als persönliche Angabe nennt man auch den Geburtsort.",
+          "english": "As a personal detail you also give your place of birth."
+        }
+      ],
+      "gender": "der",
+      "plural": "Geburtsorte",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-185",
+      "german": "Unterlagen",
+      "english": "documents, paperwork",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "UN-ter-la-gen",
+      "examples": [
+        {
+          "german": "Zu den Bewerbungsunterlagen gehören Anschreiben und Lebenslauf.",
+          "english": "The application documents include a covering letter and a CV."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-186",
+      "german": "obligatorisch",
+      "english": "compulsory",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "o-bli-ga-TO-rish",
+      "examples": [
+        {
+          "german": "Ein Foto ist im Lebenslauf nicht obligatorisch.",
+          "english": "A photo is not compulsory in a CV."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-187",
+      "german": "Zuverlässigkeit",
+      "english": "reliability",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSU-fer-le-sich-kait",
+      "examples": [
+        {
+          "german": "Zuverlässigkeit heißt: Man erledigt Aufgaben pünktlich.",
+          "english": "Reliability means getting tasks done on time."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-188",
+      "german": "Genauigkeit",
+      "english": "accuracy",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-NAU-ich-kait",
+      "examples": [
+        {
+          "german": "Genauigkeit ist in diesem Beruf besonders wichtig.",
+          "english": "Accuracy is especially important in this job."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-189",
+      "german": "Teamfähigkeit",
+      "english": "ability to work in a team",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TEEM-fä-ich-kait",
+      "examples": [
+        {
+          "german": "Kollegen schätzen mich wegen meiner Teamfähigkeit.",
+          "english": "Colleagues value me for my ability to work in a team."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-190",
+      "german": "teamfähig",
+      "english": "good at working in a team",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "TEEM-fä-ich",
+      "examples": [
+        {
+          "german": "Meine Kolleginnen schätzen mich als sehr teamfähig ein.",
+          "english": "My colleagues consider me very good in a team."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-191",
+      "german": "Lernbereitschaft",
+      "english": "willingness to learn",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "LERN-be-rait-shaft",
+      "examples": [
+        {
+          "german": "Auf meine Flexibilität und Lernbereitschaft können Sie sich verlassen.",
+          "english": "You can rely on my flexibility and willingness to learn."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-192",
+      "german": "kommunikativ",
+      "english": "communicative",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ko-mu-ni-ka-TEEF",
+      "examples": [
+        {
+          "german": "Wer gut zuhört und sich klar ausdrückt, ist kommunikativ.",
+          "english": "Someone who listens well and expresses themselves clearly is communicative."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-193",
+      "german": "kreativ",
+      "english": "creative",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "kre-a-TEEF",
+      "examples": [
+        {
+          "german": "Wer fantasievolle Lösungen findet, ist kreativ.",
+          "english": "Someone who finds imaginative solutions is creative."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-194",
+      "german": "Leidenschaft",
+      "english": "passion",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAI-den-shaft",
+      "examples": [
+        {
+          "german": "Etwas mit Leidenschaft und großem Interesse tun.",
+          "english": "To do something with passion and great interest."
+        }
+      ],
+      "gender": "die",
+      "plural": "Leidenschaften",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-195",
+      "german": "einbringen",
+      "english": "to contribute",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-bring-en",
+      "examples": [
+        {
+          "german": "In Ihre Firma kann ich verschiedene Stärken einbringen.",
+          "english": "I can contribute various strengths to your company."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-196",
+      "german": "vorweisen",
+      "english": "to show, to produce",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-vai-zen",
+      "examples": [
+        {
+          "german": "Als ausgebildeter Bürokaufmann kann ich Erfahrungen vorweisen.",
+          "english": "As a trained office administrator I can show relevant experience."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-197",
+      "german": "Trinkgeld",
+      "english": "tip",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TRINK-gelt",
+      "examples": [
+        {
+          "german": "Dafür bekommst du 11 Euro plus Trinkgeld.",
+          "english": "For that you get 11 euros plus tips."
+        }
+      ],
+      "gender": "das",
+      "plural": "Trinkgelder",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-198",
+      "german": "Servicekraft",
+      "english": "service staff member",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SÖR-vis-kraft",
+      "examples": [
+        {
+          "german": "Für unser Hotel-Restaurant suchen wir eine Servicekraft.",
+          "english": "For our hotel restaurant we are looking for service staff."
+        }
+      ],
+      "gender": "die",
+      "plural": "Servicekräfte",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-199",
+      "german": "Betriebskantine",
+      "english": "staff canteen",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TREEPS-kan-tee-ne",
+      "examples": [
+        {
+          "german": "Wir sind eine moderne Betriebskantine und suchen Verstärkung.",
+          "english": "We are a modern staff canteen looking for extra help."
+        }
+      ],
+      "gender": "die",
+      "plural": "Betriebskantinen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-200",
+      "german": "Praktikumsplatz",
+      "english": "internship place",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PRAK-ti-kums-plats",
+      "examples": [
+        {
+          "german": "Das Autohaus hat einen Praktikumsplatz frei.",
+          "english": "The car dealership has an internship place free."
+        }
+      ],
+      "gender": "der",
+      "plural": "Praktikumsplätze",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-201",
+      "german": "Schulabgänger",
+      "english": "school leaver",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHUL-ap-geng-er",
+      "examples": [
+        {
+          "german": "Besonders interessant für Schulabgänger und Studierende.",
+          "english": "Especially interesting for school leavers and students."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schulabgänger",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-202",
+      "german": "Werkstatt",
+      "english": "workshop",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VERK-shtat",
+      "examples": [
+        {
+          "german": "Wir suchen Unterstützung für Laden und Werkstatt.",
+          "english": "We are looking for support for the shop and workshop."
+        }
+      ],
+      "gender": "die",
+      "plural": "Werkstätten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-203",
+      "german": "Nebenjob",
+      "english": "side job",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NE-ben-dshop",
+      "examples": [
+        {
+          "german": "Sie hat als Kellnerin gearbeitet und sucht einen Nebenjob.",
+          "english": "She has worked as a waitress and is looking for a side job."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nebenjobs",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-204",
+      "german": "geeignet",
+      "english": "suitable",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-AIK-net",
+      "examples": [
+        {
+          "german": "Wir vermitteln dir einen geeigneten Platz.",
+          "english": "We will find you a suitable place."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-205",
+      "german": "vermitteln",
+      "english": "to arrange, to place",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MI-teln",
+      "examples": [
+        {
+          "german": "Wir vermitteln dir einen Platz in allen Branchen.",
+          "english": "We place you in any sector."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-206",
+      "german": "Geschäftsführerin",
+      "english": "managing director (female)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHEFTS-fü-re-rin",
+      "examples": [
+        {
+          "german": "Sie ist Geschäftsführerin eines Kulturbüros.",
+          "english": "She is the managing director of a culture office."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geschäftsführerinnen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-207",
+      "german": "abschalten",
+      "english": "to switch off, to unwind",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-shal-ten",
+      "examples": [
+        {
+          "german": "Sie sorgt dafür, dass Menschen abschalten können.",
+          "english": "She makes sure people can switch off."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-208",
+      "german": "antreiben",
+      "english": "to drive, to motivate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-trai-ben",
+      "examples": [
+        {
+          "german": "Fragt man sie, was sie antreibt, nennt sie die Abwechslung.",
+          "english": "If you ask what drives her, she says the variety."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-209",
+      "german": "Verhältnisse",
+      "english": "circumstances, conditions",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-HELT-ni-se",
+      "examples": [
+        {
+          "german": "Er wuchs in einfachen Verhältnissen auf.",
+          "english": "He grew up in modest circumstances."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-210",
+      "german": "Moderatorin",
+      "english": "presenter (female)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "mo-de-ra-TO-rin",
+      "examples": [
+        {
+          "german": "Als Moderatorin leitet sie Diskussionen und Veranstaltungen.",
+          "english": "As a presenter she chairs discussions and events."
+        }
+      ],
+      "gender": "die",
+      "plural": "Moderatorinnen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-211",
+      "german": "Bühne",
+      "english": "stage",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BÜ-ne",
+      "examples": [
+        {
+          "german": "Vor der Kamera und auf Bühnen leitet sie Diskussionen.",
+          "english": "In front of the camera and on stage she chairs discussions."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bühnen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-212",
+      "german": "Veranstaltung",
+      "english": "event",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-AN-shtal-tung",
+      "examples": [
+        {
+          "german": "Sie moderiert Diskussionen und Veranstaltungen.",
+          "english": "She hosts discussions and events."
+        }
+      ],
+      "gender": "die",
+      "plural": "Veranstaltungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-213",
+      "german": "Erzählung",
+      "english": "story, narrative",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-TSÄ-lung",
+      "examples": [
+        {
+          "german": "Zwei Bücher mit Erzählungen sind von ihr erschienen.",
+          "english": "Two books of stories by her have been published."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erzählungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-214",
+      "german": "Beirat",
+      "english": "advisory board",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "BAI-rat",
+      "examples": [
+        {
+          "german": "Sie ist im Beirat der Bewerbung Hannovers aktiv.",
+          "english": "She is active on the advisory board of Hanover’s bid."
+        }
+      ],
+      "gender": "der",
+      "plural": "Beiräte",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-215",
+      "german": "Vielfalt",
+      "english": "diversity, variety",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FEEL-falt",
+      "examples": [
+        {
+          "german": "Die Vielfalt der Berufe gefällt ihr.",
+          "english": "She likes the variety of professions."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-216",
+      "german": "Akzeptanz",
+      "english": "acceptance",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ak-tsep-TANTS",
+      "examples": [
+        {
+          "german": "Es geht ihr um Akzeptanz und Gleichberechtigung.",
+          "english": "She is concerned with acceptance and equal rights."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-217",
+      "german": "Traumberuf",
+      "english": "dream job",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TRAUM-be-ruf",
+      "examples": [
+        {
+          "german": "Er ist angekommen und hat seinen Traumberuf gefunden.",
+          "english": "He has arrived and found his dream job."
+        }
+      ],
+      "gender": "der",
+      "plural": "Traumberufe",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-218",
+      "german": "absichern",
+      "english": "to secure, to safeguard",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-zi-chern",
+      "examples": [
+        {
+          "german": "Finanziell ist er abgesichert.",
+          "english": "Financially he is secure."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-219",
+      "german": "verlockend",
+      "english": "tempting",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-LO-kent",
+      "examples": [
+        {
+          "german": "Nicht mehr arbeiten zu müssen, klingt verlockend.",
+          "english": "Not having to work any more sounds tempting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-220",
+      "german": "verzichten",
+      "english": "to do without, to give up",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-TSICH-ten",
+      "examples": [
+        {
+          "german": "Auf den Kontakt zu Kollegen könnte ich nicht verzichten.",
+          "english": "I could not do without contact with colleagues."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-221",
+      "german": "Tagesablauf",
+      "english": "daily routine",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-ges-ap-lauf",
+      "examples": [
+        {
+          "german": "Ich brauche eine feste Struktur und einen festen Tagesablauf.",
+          "english": "I need a fixed structure and a fixed daily routine."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tagesabläufe",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-222",
+      "german": "Struktur",
+      "english": "structure",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "shtruk-TUR",
+      "examples": [
+        {
+          "german": "Ohne Struktur würde ich mich langweilen.",
+          "english": "Without structure I would get bored."
+        }
+      ],
+      "gender": "die",
+      "plural": "Strukturen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-223",
+      "german": "hineinleben",
+      "english": "to live from day to day",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "hi-NAIN-le-ben",
+      "examples": [
+        {
+          "german": "Einfach so in den Tag hineinleben wäre nichts für mich.",
+          "english": "Just living from day to day would not be for me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-224",
+      "german": "Verpflichtung",
+      "english": "obligation, commitment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-PFLICH-tung",
+      "examples": [
+        {
+          "german": "Ein Leben ohne Termine und Verpflichtungen stelle ich mir toll vor.",
+          "english": "A life without appointments and obligations sounds wonderful to me."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verpflichtungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-225",
+      "german": "Auszeit",
+      "english": "time out, career break",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AUS-tsait",
+      "examples": [
+        {
+          "german": "Es ist so eine richtige Auszeit mal etwas anderes.",
+          "english": "A proper career break would be something different."
+        }
+      ],
+      "gender": "die",
+      "plural": "Auszeiten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-226",
+      "german": "hinschmeißen",
+      "english": "to chuck in, to quit",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "HIN-shmai-sen",
+      "examples": [
+        {
+          "german": "Ich würde am liebsten meinen Job hinschmeißen.",
+          "english": "I would most like to chuck in my job."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-227",
+      "german": "Alltagstrott",
+      "english": "daily grind",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AL-taks-trot",
+      "examples": [
+        {
+          "german": "Es ist gut, mal aus dem Alltagstrott rauszukommen.",
+          "english": "It is good to get out of the daily grind now and then."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-228",
+      "german": "Weltreise",
+      "english": "round-the-world trip",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VELT-rai-ze",
+      "examples": [
+        {
+          "german": "Annette nimmt ein Jahr Urlaub und macht eine Weltreise.",
+          "english": "Annette is taking a year off and going round the world."
+        }
+      ],
+      "gender": "die",
+      "plural": "Weltreisen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-229",
+      "german": "Arbeitsalltag",
+      "english": "everyday working life",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-al-tak",
+      "examples": [
+        {
+          "german": "Es ging um Konflikte im Arbeitsalltag.",
+          "english": "It was about conflicts in everyday working life."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-230",
+      "german": "Konflikt",
+      "english": "conflict",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-FLIKT",
+      "examples": [
+        {
+          "german": "Die Fortbildung ging um Konflikte im Team.",
+          "english": "The training was about conflicts in the team."
+        }
+      ],
+      "gender": "der",
+      "plural": "Konflikte",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-231",
+      "german": "angespannt",
+      "english": "tense, strained",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "AN-ge-shpant",
+      "examples": [
+        {
+          "german": "Das Arbeitsklima ist zurzeit ziemlich angespannt.",
+          "english": "The working atmosphere is rather tense at the moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-232",
+      "german": "Stationsleiterin",
+      "english": "ward manager (female)",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "shta-TSIONS-lai-te-rin",
+      "examples": [
+        {
+          "german": "Dank einer neuen Stationsleiterin könnte es besser werden.",
+          "english": "Thanks to a new ward manager things could improve."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stationsleiterinnen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-233",
+      "german": "Nachtschicht",
+      "english": "night shift",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NACHT-shicht",
+      "examples": [
+        {
+          "german": "Infolge der häufigen Nachtschichten schläft er oft schlecht.",
+          "english": "Because of the frequent night shifts he often sleeps badly."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nachtschichten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-234",
+      "german": "Frühschicht",
+      "english": "early shift",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FRÜ-shicht",
+      "examples": [
+        {
+          "german": "Diese Woche habe ich Frühschicht.",
+          "english": "This week I am on the early shift."
+        }
+      ],
+      "gender": "die",
+      "plural": "Frühschichten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-235",
+      "german": "Schulung",
+      "english": "training session",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHU-lung",
+      "examples": [
+        {
+          "german": "Morgen darf ich an einer Schulung teilnehmen.",
+          "english": "Tomorrow I get to take part in a training session."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schulungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-236",
+      "german": "Zeitmanagement",
+      "english": "time management",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAIT-me-nedsh-ment",
+      "examples": [
+        {
+          "german": "Bei der Schulung geht es um Zeitmanagement.",
+          "english": "The training session is about time management."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-237",
+      "german": "begegnen",
+      "english": "to meet, to encounter",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-GEK-nen",
+      "examples": [
+        {
+          "german": "Ich glaube, wir sind uns noch gar nicht begegnet.",
+          "english": "I do not think we have met yet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-238",
+      "german": "Telko",
+      "english": "conference call",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TEL-ko",
+      "examples": [
+        {
+          "german": "Nach den ganzen Telkos bin ich abends zu kaputt.",
+          "english": "After all the conference calls I am too wrecked in the evening."
+        }
+      ],
+      "gender": "die",
+      "plural": "Telkos",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-239",
+      "german": "Kapa",
+      "english": "capacity (office shorthand)",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KA-pa",
+      "examples": [
+        {
+          "german": "Im Büroalltag sagt man Kapa statt Kapazität.",
+          "english": "In office life people say Kapa instead of Kapazität."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kapas",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-240",
+      "german": "aufgrund",
+      "english": "because of, on the basis of",
+      "level": "B2",
+      "partOfSpeech": "preposition",
+      "phonetics": "auf-GRUNT",
+      "examples": [
+        {
+          "german": "Aufgrund ihrer beruflichen Erfahrungen kann sie viel erzählen.",
+          "english": "Because of her professional experience she has a lot to tell."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "preposition"
+      ]
+    },
+    {
+      "id": "ch4-241",
+      "german": "infolge",
+      "english": "as a result of",
+      "level": "C1",
+      "partOfSpeech": "preposition",
+      "phonetics": "in-FOL-ge",
+      "examples": [
+        {
+          "german": "Infolge der Belastung kann man den Beruf nicht lange ausüben.",
+          "english": "As a result of the strain you cannot do the job for long."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "preposition"
+      ]
+    },
+    {
+      "id": "ch4-242",
+      "german": "dank",
+      "english": "thanks to",
+      "level": "B2",
+      "partOfSpeech": "preposition",
+      "phonetics": "DANK",
+      "examples": [
+        {
+          "german": "Dank der Erfahrungen im Alltag konnte sie zwei Bücher schreiben.",
+          "english": "Thanks to her everyday experiences she was able to write two books."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "preposition"
+      ]
+    },
+    {
+      "id": "ch4-243",
+      "german": "trotz",
+      "english": "despite",
+      "level": "B1",
+      "partOfSpeech": "preposition",
+      "phonetics": "TROTS",
+      "examples": [
+        {
+          "german": "Trotz der Schwierigkeiten ist die Person beruflich erfolgreich.",
+          "english": "Despite the difficulties the person is professionally successful."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "preposition"
+      ]
+    },
+    {
+      "id": "ch4-244",
+      "german": "während",
+      "english": "during",
+      "level": "B1",
+      "partOfSpeech": "preposition",
+      "phonetics": "VÄ-rent",
+      "examples": [
+        {
+          "german": "Schon während der Ausbildung wurde das Talent erkannt.",
+          "english": "The talent was recognised during the training."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "preposition"
+      ]
+    },
+    {
+      "id": "ch4-245",
+      "german": "ausüben",
+      "english": "to practise (a profession)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AUS-ü-ben",
+      "examples": [
+        {
+          "german": "Welchen Beruf würden Sie gerne ausüben?",
+          "english": "Which profession would you like to practise?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
     }
   ],
   "usageNotes": [
