@@ -3550,6 +3550,1413 @@
         "redemittel",
         "zusammenfassen"
       ]
+    },
+    {
+      "id": "ch8-150",
+      "german": "Sturm",
+      "english": "storm",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTURM",
+      "examples": [
+        {
+          "german": "Naturkatastrophen wie starke Stürme häufen sich.",
+          "english": "Natural disasters such as severe storms are becoming more frequent."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stürme",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-151",
+      "german": "Trockenheit",
+      "english": "drought, dryness",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TRO-ken-hait",
+      "examples": [
+        {
+          "german": "Dürre und Trockenheit sind Folgen des Klimawandels.",
+          "english": "Drought and dryness are consequences of climate change."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-152",
+      "german": "Treibhausgas",
+      "english": "greenhouse gas",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TRAIP-haus-gas",
+      "examples": [
+        {
+          "german": "Schuld ist hauptsächlich die Zunahme an Treibhausgasen.",
+          "english": "The main culprit is the increase in greenhouse gases."
+        }
+      ],
+      "gender": "das",
+      "plural": "Treibhausgase",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-153",
+      "german": "Erwärmung",
+      "english": "warming",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-VER-mung",
+      "examples": [
+        {
+          "german": "Die aktuelle globale Erwärmung geht sehr schnell.",
+          "english": "The current global warming is happening very fast."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-154",
+      "german": "Abkühlung",
+      "english": "cooling",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-kü-lung",
+      "examples": [
+        {
+          "german": "Frühere Erwärmungen und Abkühlungen passierten sehr langsam.",
+          "english": "Earlier warmings and coolings happened very slowly."
+        }
+      ],
+      "gender": "die",
+      "plural": "Abkühlungen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-155",
+      "german": "Schmelzwasser",
+      "english": "meltwater",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHMELTS-va-ser",
+      "examples": [
+        {
+          "german": "Durch das Schmelzwasser steigen die Meeresspiegel.",
+          "english": "Sea levels rise because of the meltwater."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-156",
+      "german": "Meeresspiegel",
+      "english": "sea level",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ME-res-shpee-gel",
+      "examples": [
+        {
+          "german": "Regionen, die am Meer liegen, sind in Gefahr zu versinken.",
+          "english": "Regions by the sea are in danger of sinking."
+        }
+      ],
+      "gender": "der",
+      "plural": "Meeresspiegel",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-157",
+      "german": "Naturkatastrophe",
+      "english": "natural disaster",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "na-TUR-ka-tas-tro-fe",
+      "examples": [
+        {
+          "german": "Außerdem häufen sich Naturkatastrophen.",
+          "english": "Natural disasters are also becoming more frequent."
+        }
+      ],
+      "gender": "die",
+      "plural": "Naturkatastrophen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-158",
+      "german": "Kohlenstoffdioxid",
+      "english": "carbon dioxide",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KO-len-shtof-di-o-xit",
+      "examples": [
+        {
+          "german": "Zu den Treibhausgasen zählt man Kohlenstoffdioxid und Methan.",
+          "english": "Greenhouse gases include carbon dioxide and methane."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-159",
+      "german": "Methan",
+      "english": "methane",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "me-TAN",
+      "examples": [
+        {
+          "german": "Methan ist eines der wichtigsten Treibhausgase.",
+          "english": "Methane is one of the most important greenhouse gases."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-160",
+      "german": "Industriestaat",
+      "english": "industrialised country",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "in-dus-TREE-shtat",
+      "examples": [
+        {
+          "german": "Vor allem die Industriestaaten sind dafür verantwortlich.",
+          "english": "The industrialised countries above all are responsible."
+        }
+      ],
+      "gender": "der",
+      "plural": "Industriestaaten",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-161",
+      "german": "Energiewirtschaft",
+      "english": "energy industry",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "e-ner-GEE-virt-shaft",
+      "examples": [
+        {
+          "german": "Energiewirtschaft, Industrie und Verkehr verursachen Treibhausgase.",
+          "english": "The energy industry, industry and transport cause greenhouse gases."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-162",
+      "german": "Abkommen",
+      "english": "agreement, accord",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-ko-men",
+      "examples": [
+        {
+          "german": "Mit dem Pariser Abkommen haben sich 195 Staaten verpflichtet.",
+          "english": "With the Paris Agreement 195 states committed themselves."
+        }
+      ],
+      "gender": "das",
+      "plural": "Abkommen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-163",
+      "german": "sich verpflichten",
+      "english": "to commit oneself",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-PFLICH-ten",
+      "examples": [
+        {
+          "german": "Die Staaten haben sich verpflichtet, sich für den Klimaschutz zu engagieren.",
+          "english": "The states committed themselves to working for climate protection."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-164",
+      "german": "Mobilität",
+      "english": "mobility",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "mo-bi-li-TÄT",
+      "examples": [
+        {
+          "german": "Klimafreundliche Mobilität soll vorangebracht werden.",
+          "english": "Climate-friendly mobility is to be promoted."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-165",
+      "german": "Anstieg",
+      "english": "rise, increase",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-shteek",
+      "examples": [
+        {
+          "german": "Man rechnet mit einem Anstieg um bis zu 6,5 Grad.",
+          "english": "A rise of up to 6.5 degrees is expected."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anstiege",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-166",
+      "german": "ansteigen",
+      "english": "to rise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-shtai-gen",
+      "examples": [
+        {
+          "german": "Die Temperatur ist seit 1880 um 1,5 Grad angestiegen.",
+          "english": "The temperature has risen by 1.5 degrees since 1880."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-167",
+      "german": "Ursache",
+      "english": "cause",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "UR-za-che",
+      "examples": [
+        {
+          "german": "Welche Ursachen hat der Klimawandel?",
+          "english": "What are the causes of climate change?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Ursachen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-168",
+      "german": "Häufung",
+      "english": "increase in frequency",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOI-fung",
+      "examples": [
+        {
+          "german": "Man beobachtet eine Häufung von Naturkatastrophen.",
+          "english": "An increasing frequency of natural disasters is being observed."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-169",
+      "german": "zunehmen",
+      "english": "to increase",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "TSU-ne-men",
+      "examples": [
+        {
+          "german": "Die Zunahme an Treibhausgasen ist das Problem.",
+          "english": "The increase in greenhouse gases is the problem."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-170",
+      "german": "versinken",
+      "english": "to sink",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-ZIN-ken",
+      "examples": [
+        {
+          "german": "Manche Regionen sind in Gefahr zu versinken.",
+          "english": "Some regions are in danger of sinking."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-171",
+      "german": "sich anpassen",
+      "english": "to adapt",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-pa-sen",
+      "examples": [
+        {
+          "german": "Die Natur hatte immer genug Zeit, sich darauf anzupassen.",
+          "english": "Nature always had enough time to adapt to it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-172",
+      "german": "Pestizid",
+      "english": "pesticide",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "pes-ti-TSEET",
+      "examples": [
+        {
+          "german": "Beim Anbau von Baumwolle werden viele Pestizide eingesetzt.",
+          "english": "Many pesticides are used in growing cotton."
+        }
+      ],
+      "gender": "das",
+      "plural": "Pestizide",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-173",
+      "german": "Chemikalie",
+      "english": "chemical",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "che-mi-KA-lie",
+      "examples": [
+        {
+          "german": "Beim Färben und Bleichen kommen viele Chemikalien zum Einsatz.",
+          "english": "Many chemicals are used in dyeing and bleaching."
+        }
+      ],
+      "gender": "die",
+      "plural": "Chemikalien",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-174",
+      "german": "Frachtschiff",
+      "english": "cargo ship",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FRACHT-shif",
+      "examples": [
+        {
+          "german": "Der Transport läuft meistens über Frachtschiffe.",
+          "english": "Transport mostly goes by cargo ship."
+        }
+      ],
+      "gender": "das",
+      "plural": "Frachtschiffe",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-175",
+      "german": "Herstellung",
+      "english": "production, manufacture",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HER-shte-lung",
+      "examples": [
+        {
+          "german": "Die Herstellung einer Jeans ist katastrophal für die Umwelt.",
+          "english": "Making a pair of jeans is catastrophic for the environment."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-176",
+      "german": "Massenware",
+      "english": "mass-produced goods",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MA-sen-va-re",
+      "examples": [
+        {
+          "german": "Das Material ist besser als bei billig produzierter Massenware.",
+          "english": "The material is better than in cheaply produced mass-market goods."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-177",
+      "german": "Secondhandladen",
+      "english": "second-hand shop",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SE-kond-hend-la-den",
+      "examples": [
+        {
+          "german": "Ich kaufe zum Beispiel auch in Secondhandläden.",
+          "english": "I also buy in second-hand shops, for example."
+        }
+      ],
+      "gender": "der",
+      "plural": "Secondhandläden",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-178",
+      "german": "Kleidungsstück",
+      "english": "item of clothing",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAI-dungs-shtük",
+      "examples": [
+        {
+          "german": "So werden Kleidungsstücke länger genutzt.",
+          "english": "That way items of clothing are used for longer."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kleidungsstücke",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-179",
+      "german": "Kleiderschrank",
+      "english": "wardrobe",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAI-der-shrank",
+      "examples": [
+        {
+          "german": "Wenn ich in meinen Kleiderschrank schaue, finde ich zehn Jeans.",
+          "english": "When I look in my wardrobe I find ten pairs of jeans."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kleiderschränke",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-180",
+      "german": "Klamotten",
+      "english": "clothes, gear",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kla-MO-ten",
+      "examples": [
+        {
+          "german": "Man soll keine günstigen Klamotten kaufen.",
+          "english": "You are not supposed to buy cheap clothes."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-181",
+      "german": "Pappbecher",
+      "english": "paper cup",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PAP-be-cher",
+      "examples": [
+        {
+          "german": "Man soll keinen Kaffee im Pappbecher trinken.",
+          "english": "You are not supposed to drink coffee from a paper cup."
+        }
+      ],
+      "gender": "der",
+      "plural": "Pappbecher",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-182",
+      "german": "Einstellung",
+      "english": "attitude",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-shte-lung",
+      "examples": [
+        {
+          "german": "Na, das ist ja eine tolle Einstellung.",
+          "english": "Well, that is a fine attitude."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einstellungen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-183",
+      "german": "utopisch",
+      "english": "utopian, unrealistic",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "u-TO-pish",
+      "examples": [
+        {
+          "german": "Das müssten weltweit viele Menschen machen. Das ist doch utopisch!",
+          "english": "Lots of people worldwide would have to do that. That is unrealistic!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-184",
+      "german": "Verbraucher",
+      "english": "consumer",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BRAU-cher",
+      "examples": [
+        {
+          "german": "Verbraucher sollten bei niedrigen Temperaturen waschen.",
+          "english": "Consumers should wash at low temperatures."
+        }
+      ],
+      "gender": "der",
+      "plural": "Verbraucher",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-185",
+      "german": "Bedingung",
+      "english": "condition",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-DING-ung",
+      "examples": [
+        {
+          "german": "Die Arbeiterinnen arbeiten unter viel besseren Bedingungen.",
+          "english": "The workers work under much better conditions."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bedingungen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-186",
+      "german": "Befruchtung",
+      "english": "pollination, fertilisation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-FRUCH-tung",
+      "examples": [
+        {
+          "german": "Die Insekten fehlen den Pflanzen für die Befruchtung.",
+          "english": "The plants lack the insects for pollination."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-187",
+      "german": "Zugvogel",
+      "english": "migratory bird",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSUK-fo-gel",
+      "examples": [
+        {
+          "german": "Zugvögel fliegen nachts und verlieren die Orientierung.",
+          "english": "Migratory birds fly at night and lose their bearings."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zugvögel",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-188",
+      "german": "Straßenlaterne",
+      "english": "street lamp",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTRA-sen-la-ter-ne",
+      "examples": [
+        {
+          "german": "Bäume in der Nähe von Straßenlaternen verlieren später ihre Blätter.",
+          "english": "Trees near street lamps lose their leaves later."
+        }
+      ],
+      "gender": "die",
+      "plural": "Straßenlaternen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-189",
+      "german": "Beleuchtung",
+      "english": "lighting",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-LOICH-tung",
+      "examples": [
+        {
+          "german": "Könnten Sie auf Schaufensterbeleuchtung ab 23 Uhr verzichten?",
+          "english": "Could you do without shop-window lighting after 11 pm?"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-190",
+      "german": "Insektenart",
+      "english": "species of insect",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "in-ZEK-ten-art",
+      "examples": [
+        {
+          "german": "Die Vielfalt der fliegenden Insektenarten hat dramatisch abgenommen.",
+          "english": "The diversity of flying insect species has fallen dramatically."
+        }
+      ],
+      "gender": "die",
+      "plural": "Insektenarten",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-191",
+      "german": "Futter",
+      "english": "food (for animals)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FU-ter",
+      "examples": [
+        {
+          "german": "Es gibt noch nicht genug Futter für die Jungen.",
+          "english": "There is not yet enough food for the young."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-192",
+      "german": "Blüte",
+      "english": "blossom, flowering",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BLÜ-te",
+      "examples": [
+        {
+          "german": "Im Frühling beginnen die Bäume eher mit der Blüte.",
+          "english": "In spring the trees start to blossom earlier."
+        }
+      ],
+      "gender": "die",
+      "plural": "Blüten",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-193",
+      "german": "künstlich",
+      "english": "artificial",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "KÜNST-lich",
+      "examples": [
+        {
+          "german": "Künstliches Licht ist für viele Vogelarten ein Problem.",
+          "english": "Artificial light is a problem for many bird species."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-194",
+      "german": "erholsam",
+      "english": "restful",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "er-HOL-zam",
+      "examples": [
+        {
+          "german": "Die Nächte wären wieder dunkler und erholsamer.",
+          "english": "The nights would be darker and more restful again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-195",
+      "german": "Schaufenster",
+      "english": "shop window",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAU-fens-ter",
+      "examples": [
+        {
+          "german": "Man kann das Licht in Schaufenstern einfach ausmachen.",
+          "english": "You can simply switch off the light in shop windows."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schaufenster",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-196",
+      "german": "Unfallgefahr",
+      "english": "risk of accidents",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "UN-fal-ge-far",
+      "examples": [
+        {
+          "german": "Wenn wir die Straßenbeleuchtung ausschalten, steigt die Unfallgefahr.",
+          "english": "If we switch off the street lighting, the risk of accidents rises."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-197",
+      "german": "Verpackung",
+      "english": "packaging",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-PA-kung",
+      "examples": [
+        {
+          "german": "Schon wieder so viel Verpackungsmüll!",
+          "english": "So much packaging waste again!"
+        }
+      ],
+      "gender": "die",
+      "plural": "Verpackungen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-198",
+      "german": "Mehrwegflasche",
+      "english": "returnable bottle",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MER-vek-fla-she",
+      "examples": [
+        {
+          "german": "Eine Mehrwegflasche aus Glas ist besser für die Umwelt.",
+          "english": "A returnable glass bottle is better for the environment."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mehrwegflaschen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-199",
+      "german": "Getränkekarton",
+      "english": "drinks carton",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-TREN-ke-kar-ton",
+      "examples": [
+        {
+          "german": "Getränkekarton oder Mehrwegflasche: Was ist besser?",
+          "english": "Drinks carton or returnable bottle: which is better?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Getränkekartons",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-200",
+      "german": "Dose",
+      "english": "tin, can",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "DO-ze",
+      "examples": [
+        {
+          "german": "Getränkekarton, Mehrwegflasche und Dose sind Verpackungen.",
+          "english": "Drinks carton, returnable bottle and can are all packaging."
+        }
+      ],
+      "gender": "die",
+      "plural": "Dosen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-201",
+      "german": "Naturschutzverein",
+      "english": "nature conservation association",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "na-TUR-shuts-fer-ain",
+      "examples": [
+        {
+          "german": "Ich bin seit einem Monat Mitglied im Naturschutzverein.",
+          "english": "I have been a member of the nature conservation association for a month."
+        }
+      ],
+      "gender": "der",
+      "plural": "Naturschutzvereine",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-202",
+      "german": "Akku",
+      "english": "rechargeable battery",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "A-ku",
+      "examples": [
+        {
+          "german": "Akku und Batterie bedeuten fast dasselbe.",
+          "english": "Akku and Batterie mean almost the same thing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Akkus",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-203",
+      "german": "Gewässer",
+      "english": "body of water",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-VE-ser",
+      "examples": [
+        {
+          "german": "See, Meer und Bach sind Gewässer.",
+          "english": "Lake, sea and stream are bodies of water."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gewässer",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-204",
+      "german": "Grünfläche",
+      "english": "green space",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GRÜN-fle-che",
+      "examples": [
+        {
+          "german": "In der Stadt, wo ich lebe, gibt es nur wenig Grünflächen.",
+          "english": "In the city where I live there are few green spaces."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grünflächen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-205",
+      "german": "Verkehrsmittel",
+      "english": "means of transport",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-KERS-mi-tel",
+      "examples": [
+        {
+          "german": "Die öffentlichen Verkehrsmittel sind viel zu teuer.",
+          "english": "Public transport is far too expensive."
+        }
+      ],
+      "gender": "das",
+      "plural": "Verkehrsmittel",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-206",
+      "german": "Energiesparlampe",
+      "english": "energy-saving bulb",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-ner-GEE-shpar-lam-pe",
+      "examples": [
+        {
+          "german": "Warum? Das ist eine Energiesparlampe.",
+          "english": "Why? That is an energy-saving bulb."
+        }
+      ],
+      "gender": "die",
+      "plural": "Energiesparlampen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-207",
+      "german": "anschaffen",
+      "english": "to acquire, to get",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-sha-fen",
+      "examples": [
+        {
+          "german": "Wir könnten uns E-Bikes anschaffen.",
+          "english": "We could get ourselves e-bikes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-208",
+      "german": "protestieren",
+      "english": "to protest",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "pro-tes-TEE-ren",
+      "examples": [
+        {
+          "german": "Super, dass so viele Leute gegen den Klimawandel protestieren.",
+          "english": "Great that so many people are protesting against climate change."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-209",
+      "german": "demonstrieren",
+      "english": "to demonstrate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "de-mon-STREE-ren",
+      "examples": [
+        {
+          "german": "Viele junge Leute demonstrieren für den Umweltschutz.",
+          "english": "Many young people demonstrate for environmental protection."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-210",
+      "german": "Biene",
+      "english": "bee",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BEE-ne",
+      "examples": [
+        {
+          "german": "In meinem Garten freuen sich die Bienen über die Blumen.",
+          "english": "In my garden the bees are pleased about the flowers."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bienen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-211",
+      "german": "Mücke",
+      "english": "mosquito, midge",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MÜ-ke",
+      "examples": [
+        {
+          "german": "Fliege, Biene und Mücke sind Insekten.",
+          "english": "Fly, bee and midge are insects."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mücken",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-212",
+      "german": "Fliege",
+      "english": "fly",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FLEE-ge",
+      "examples": [
+        {
+          "german": "Eine Fliege ist auch ein Insekt.",
+          "english": "A fly is an insect too."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fliegen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-213",
+      "german": "Reh",
+      "english": "deer",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RE",
+      "examples": [
+        {
+          "german": "Vogel, Reh und Hase sind Tiere.",
+          "english": "Bird, deer and hare are animals."
+        }
+      ],
+      "gender": "das",
+      "plural": "Rehe",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-214",
+      "german": "Hase",
+      "english": "hare",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HA-ze",
+      "examples": [
+        {
+          "german": "Im Wald haben wir einen Hasen gesehen.",
+          "english": "We saw a hare in the forest."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hasen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-215",
+      "german": "Steilküste",
+      "english": "steep coast, cliffs",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAIL-küs-te",
+      "examples": [
+        {
+          "german": "Die Möwen mögen es, über die Steilküste zu fliegen.",
+          "english": "The gulls like flying over the cliffs."
+        }
+      ],
+      "gender": "die",
+      "plural": "Steilküsten",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-216",
+      "german": "Naturattraktion",
+      "english": "natural attraction",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "na-TUR-a-trak-tsion",
+      "examples": [
+        {
+          "german": "Die Kreidefelsen von Rügen sind eine Naturattraktion.",
+          "english": "The chalk cliffs of Rügen are a natural attraction."
+        }
+      ],
+      "gender": "die",
+      "plural": "Naturattraktionen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [
