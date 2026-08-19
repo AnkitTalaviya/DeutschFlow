@@ -47,7 +47,7 @@ export const a2GrammarPart4: GrammarTopic[] = [
         'TRICK 3 — OPPOSITE PAIRS. The brain files opposites next to each other, so a pair costs almost exactly what a single word costs: hell / dunkel, laut / leise, billig / teuer, früh / spät, die Frage / die Antwort, der Anfang / das Ende, die Abfahrt / die Ankunft. Never learn hell without dunkel.',
         'TRICK 4 — WORD FIELDS. Store words by situation instead of alphabetically, because that is how you will need to retrieve them. Everything at a train station in one block; everything at the doctor in another.',
         'Some fields are a gradient rather than a list, and the gradient is the point: gehen, laufen, rennen is one action at rising speed; sagen, erzählen, erklären, behaupten is one action at rising commitment.',
-        'TRICK 5 — PARTNER VERBS. German fixes which verb goes with which noun, and the wrong choice is instantly audible to a native speaker. English "make" covers nearly everything; German splits it: eine Entscheidung treffen, eine Frage stellen, einen Termin vereinbaren, Verantwortung übernehmen, Rücksicht nehmen, eine Rolle spielen, eine Prüfung ablegen — and only einen Fehler machen.',
+        'TRICK 5 — PARTNER VERBS. German fixes which verb goes with which noun, and the wrong choice is instantly audible to a native speaker. English "make" covers nearly everything; German splits it: eine Entscheidung treffen, eine Frage stellen, einen Termin vereinbaren, Verantwortung übernehmen, Rücksicht nehmen, eine Rolle spielen, eine Prüfung ablegen. Of these, machen fits only einen Fehler machen.',
         'Learn each pairing as one single item, exactly as if it were one word. This is where the most marks are lost in a B1 exam, because a partner verb cannot be reasoned out — it can only be known.',
         'TRICK 6 — A HOOK FOR THE ARTICLE. Most of the time the ending already tells you: -ung, -heit, -keit, -schaft and -tät are die; -chen and -lein are das; -ling and -ismus are der. Those have no exception you will ever meet.',
         'The next tier is reliable but not absolute, so learn the exception together with the rule: -ion is die (but der Spion, das Stadion), -ment is das (but der Moment, der Zement), -um is das (but der Reichtum), -or is der (but das Labor), -er is usually der (but die Butter, das Fenster).',
@@ -107,7 +107,7 @@ export const a2GrammarPart4: GrammarTopic[] = [
         { german: 'Nach der Abfahrt dauert die Fahrt zwei Stunden.', english: 'After departure the journey takes two hours.', breakdown: 'One family: fahren, die Abfahrt, die Fahrt. One pair: die Abfahrt / die Ankunft.' },
         { german: 'Sie hat den Brief bekommen und ist danach ruhiger geworden.', english: 'She received the letter and became calmer afterwards.', breakdown: 'bekommen = to receive, werden = to become. The bridge misleads here.' },
         { german: 'Im Sommer bleibt es lange hell, im Winter wird es früh dunkel.', english: 'In summer it stays light for a long time, in winter it gets dark early.', breakdown: 'hell and dunkel are one pair, learned in one go.' },
-        { german: 'Ich möchte für morgen einen Termin vereinbaren.', english: 'I would like to arrange an appointment for tomorrow.', breakdown: 'Termin takes vereinbaren or ausmachen — never machen.' },
+        { german: 'Ich möchte für morgen einen Termin vereinbaren.', english: 'I would like to arrange an appointment for tomorrow.', breakdown: 'vereinbaren is the formal partner verb; ausmachen and machen are the everyday ones.' },
         { german: 'Er hat viel Erfahrung, aber er fährt nicht gern Auto.', english: 'He has a lot of experience, but he does not like driving.', breakdown: 'Erfahrung and fahren share a root and share no meaning.' },
       ],
       comparisons: [
@@ -124,7 +124,7 @@ export const a2GrammarPart4: GrammarTopic[] = [
         {
           concept: 'machen, treffen, stellen or vereinbaren?',
           explanation:
-            'English "make" and "have" swallow a dozen German verbs. German keeps them apart: eine Entscheidung treffen, eine Frage stellen, einen Termin vereinbaren, Verantwortung übernehmen, Rücksicht nehmen, eine Rolle spielen. Of the common ones, only einen Fehler machen and Urlaub machen really take machen.',
+            'English „make" and „have" swallow a dozen German verbs. German keeps them apart: eine Entscheidung treffen, eine Frage stellen, einen Termin vereinbaren, Verantwortung übernehmen, Rücksicht nehmen, eine Rolle spielen. machen survives in einen Fehler machen and Urlaub machen — and, in speech, einen Termin machen, though vereinbaren is the safer choice in writing.',
         },
         {
           concept: 'Recognising a word or producing it',
@@ -153,7 +153,7 @@ export const a2GrammarPart4: GrammarTopic[] = [
         { question: 'What does "das Gift" mean?', answer: 'poison', explanation: 'A present is das Geschenk. The bridge fails here.' },
         { question: 'How should you write down a new noun?', answer: 'Article + word + plural, together', explanation: '„die Leistung, -en" is one item. Adding the article later costs three times as much.' },
         { question: 'What is the difference between a word family and a word field?', answer: 'A family shares a root, a field shares a situation', explanation: 'fahren/die Fahrt is a family; Bahnhof/Fahrkarte/Zug is a field.' },
-        { question: 'Which verb goes with "einen Termin"?', answer: 'vereinbaren (or ausmachen)', explanation: 'Never machen.' },
+        { question: 'Which verb goes with „einen Termin"?', answer: 'vereinbaren (formal) or ausmachen', explanation: 'machen is fine in speech, but vereinbaren is what a written or formal context wants.' },
       ],
       multipleChoice: [
         { question: 'English "water" became German "Wasser". Which change is that?', options: ['English t becomes German ss or z', 'English w becomes German v', 'English r disappears'], correctIndex: 0, explanation: 'The same shift gives eat → essen, foot → Fuß, out → aus.' },
@@ -170,7 +170,7 @@ export const a2GrammarPart4: GrammarTopic[] = [
         { question: 'English "give" becomes which German verb?', options: ['geben', 'gieben', 'kaben'], correctIndex: 0, explanation: 'English v becomes b: have → haben, love → lieben, seven → sieben.' },
         { question: 'Which ending points to the article „die“?', options: ['-chen', '-ung', '-ling'], correctIndex: 1, explanation: '-chen is das and -ling is der. Careful though: der Sprung only looks like an -ung word — there the letters belong to the stem, not to a suffix.' },
         { question: 'Which ending really does guarantee the article „das“?', options: ['-chen', '-heit', '-or'], correctIndex: 0, explanation: 'das Mädchen, das Brötchen — even when the meaning is female. -heit is die, and -or is usually der but not always (das Labor).' },
-        { question: 'Which verb belongs with „einen Termin"?', options: ['machen', 'stellen', 'vereinbaren'], correctIndex: 2, explanation: 'einen Termin vereinbaren or ausmachen — never machen.' },
+        { question: 'Which verb belongs with „einen Termin"?', options: ['stellen', 'treffen', 'vereinbaren'], correctIndex: 2, explanation: 'einen Termin vereinbaren, or ausmachen in everyday speech. stellen belongs to Frage and treffen to Entscheidung.' },
         { question: 'Which of these really does take „machen"?', options: ['eine Entscheidung', 'einen Fehler', 'eine Frage'], correctIndex: 1, explanation: 'einen Fehler machen and Urlaub machen are genuine. The other two take treffen and stellen.' },
         { question: 'What is the difference between a word family and a word field?', options: ['A family shares a root, a field shares a situation', 'A family shares a gender, a field shares a level', 'They are two names for the same thing'], correctIndex: 0, explanation: 'fahren/die Fahrt is a family; Bahnhof/Fahrkarte/Zug is a field.' },
         { question: 'Why is „gehen, laufen, rennen" worth learning as one block?', options: ['They are all irregular', 'They are one action at rising speed', 'They all take the dative'], correctIndex: 1, explanation: 'A gradient field: the block is easier to hold than three separate words.' },
@@ -192,7 +192,7 @@ export const a2GrammarPart4: GrammarTopic[] = [
         { sentence: 'Die Sonne scheint und draußen ist es sehr ___. (opposite of dunkel)', answer: 'hell', explanation: 'The other half of the pair.' },
         { sentence: '___ Leistung war wirklich ausgezeichnet. (article for a noun ending in -ung)', answer: 'Die', explanation: '-ung is always die, without exception.' },
         { sentence: '___ Mädchen wartet vor der Tür. (article for a noun ending in -chen)', answer: 'Das', explanation: '-chen is always das, even when the meaning is female.' },
-        { sentence: 'Ich möchte für Dienstag einen Termin ___. (to arrange)', answer: 'vereinbaren', explanation: 'einen Termin vereinbaren or ausmachen — never machen.' },
+        { sentence: 'Ich möchte für Dienstag einen Termin ___. (the formal verb for arranging one)', answer: 'vereinbaren', explanation: 'einen Termin vereinbaren is the formal choice; ausmachen and machen are the everyday ones.' },
         { sentence: 'Entschuldigung, da habe ich einen Fehler ___. (the one that really does take machen)', answer: 'gemacht', explanation: 'einen Fehler machen is genuine German.' },
         { sentence: 'Die ___ ist um acht, die Ankunft um zehn. (opposite of Ankunft)', answer: 'Abfahrt', explanation: 'die Abfahrt / die Ankunft — one pair, and both are in the family of fahren and kommen.' },
         { sentence: 'Kannst du mir bitte kurz ___? (English: help)', answer: 'helfen', explanation: 'help → helfen: English p becomes f.' },
@@ -209,7 +209,7 @@ export const a2GrammarPart4: GrammarTopic[] = [
         { prompt: 'Say: The journey takes about two hours.', correctAnswer: 'Die Fahrt dauert etwa zwei Stunden.', explanation: 'die Fahrt, from the family of fahren.' },
         { prompt: 'Say: In winter it gets dark early.', correctAnswer: 'Im Winter wird es früh dunkel.', explanation: 'dunkel, the other half of the hell / dunkel pair.' },
         { prompt: 'Say: He has a lot of experience in this job.', correctAnswer: 'Er hat viel Erfahrung in diesem Beruf.', explanation: 'die Erfahrung sits in the family of fahren but keeps the meaning of erfahren.' },
-        { prompt: 'Say: We would like to arrange an appointment for Tuesday.', correctAnswer: 'Wir möchten für Dienstag einen Termin vereinbaren.', explanation: 'einen Termin vereinbaren — never machen.' },
+      { prompt: 'Say: We would like to arrange an appointment for Tuesday. (formal)', correctAnswer: 'Wir möchten für Dienstag einen Termin vereinbaren.', explanation: 'vereinbaren is the formal partner verb for Termin.' },
       ],
     },
     reviewCards: [
