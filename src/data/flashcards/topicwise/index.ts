@@ -68,6 +68,7 @@ import topicEndungenDer from './topic_endungen_der.json';
 import topicEndungenDie from './topic_endungen_die.json';
 import topicEndungenDas from './topic_endungen_das.json';
 import topicEndungenAusnahmen from './topic_endungen_ausnahmen.json';
+import topicWortfamilien from './topic_wortfamilien.json';
 import chapter1Time from './chapter_1_time.json';
 import chapter2Learning from './chapter_2_learning.json';
 import chapter3Home from './chapter_3_home.json';
@@ -163,6 +164,7 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicEndungenDie as unknown as TopicwiseDeck,
   topicEndungenDas as unknown as TopicwiseDeck,
   topicEndungenAusnahmen as unknown as TopicwiseDeck,
+  topicWortfamilien as unknown as TopicwiseDeck,
   chapter1Time as unknown as TopicwiseDeck,
   chapter2Learning as unknown as TopicwiseDeck,
   chapter3Home as unknown as TopicwiseDeck,

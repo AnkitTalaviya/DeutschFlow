@@ -1,0 +1,1872 @@
+{
+  "topicId": "wortfamilien",
+  "topicTitle": "Word Families: Verb → Noun (Wortfamilien)",
+  "theme": "Word Families: Verb → Noun (Wortfamilien)",
+  "level": "B1",
+  "category": "core",
+  "icon": "🌱",
+  "description": "One verb, the noun built from it, and the pattern that joins them: leisten → die Leistung, lehren → der Lehrer, beginnen → der Beginn. Eight derivation families, each opening with its rule, each card showing the verb and the noun in a sentence of their own (A1–B2).",
+  "flashcards": [
+    {
+      "id": "wf-ung-00",
+      "german": "-ung",
+      "english": "RULE — hang -ung on the verb stem and you get a noun, and it is always die. This is the most productive pattern in German: if you know the verb, you can usually build the noun.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "leisten → die Leistung",
+        "english": "Verb stem plus -ung, always feminine."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung",
+        "regel"
+      ]
+    },
+    {
+      "id": "wf-ung-01",
+      "german": "leisten → die Leistung",
+      "english": "to achieve → the achievement, performance",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Sie leistet in ihrem Job wirklich viel.",
+        "english": "Verb · She achieves a great deal in her job."
+      },
+      "example2": {
+        "german": "Ihre Leistung im Test war ausgezeichnet.",
+        "english": "Nomen · Her performance in the test was excellent."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-02",
+      "german": "entscheiden → die Entscheidung",
+      "english": "to decide → the decision",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir entscheiden das nächste Woche.",
+        "english": "Verb · We will decide that next week."
+      },
+      "example2": {
+        "german": "Die Entscheidung fällt erst nächste Woche.",
+        "english": "Nomen · The decision will not be made until next week."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-03",
+      "german": "erklären → die Erklärung",
+      "english": "to explain → the explanation",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Kannst du mir das kurz erklären?",
+        "english": "Verb · Can you explain that to me briefly?"
+      },
+      "example2": {
+        "german": "Für sein Verhalten gibt es keine Erklärung.",
+        "english": "Nomen · There is no explanation for his behaviour."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-04",
+      "german": "bewegen → die Bewegung",
+      "english": "to move → movement, exercise",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Bitte bewegen Sie den Arm langsam.",
+        "english": "Verb · Please move your arm slowly."
+      },
+      "example2": {
+        "german": "Nach dem Sitzen brauche ich Bewegung.",
+        "english": "Nomen · After sitting I need some exercise."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-05",
+      "german": "üben → die Übung",
+      "english": "to practise → the exercise",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Ich übe jeden Tag zwanzig Minuten.",
+        "english": "Verb · I practise twenty minutes every day."
+      },
+      "example2": {
+        "german": "Übung macht bekanntlich den Meister.",
+        "english": "Nomen · Practice makes perfect, as they say."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-06",
+      "german": "lösen → die Lösung",
+      "english": "to solve → the solution",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir lösen das Problem gemeinsam.",
+        "english": "Verb · We will solve the problem together."
+      },
+      "example2": {
+        "german": "Für dieses Problem gibt es keine einfache Lösung.",
+        "english": "Nomen · There is no simple solution to this problem."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-07",
+      "german": "prüfen → die Prüfung",
+      "english": "to check, to test → the exam",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Der Antrag wird gerade geprüft.",
+        "english": "Verb · The application is being checked."
+      },
+      "example2": {
+        "german": "Die Prüfung findet am Freitag statt.",
+        "english": "Nomen · The exam is on Friday."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-08",
+      "german": "rechnen → die Rechnung",
+      "english": "to calculate → the bill",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir rechnen mit hundert Gästen.",
+        "english": "Verb · We are expecting a hundred guests."
+      },
+      "example2": {
+        "german": "Können wir bitte die Rechnung haben?",
+        "english": "Nomen · Could we have the bill, please?"
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-09",
+      "german": "wohnen → die Wohnung",
+      "english": "to live → the flat",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "Wir wohnen seit drei Jahren hier.",
+        "english": "Verb · We have lived here for three years."
+      },
+      "example2": {
+        "german": "Wir suchen eine größere Wohnung.",
+        "english": "Nomen · We are looking for a bigger flat."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-10",
+      "german": "meinen → die Meinung",
+      "english": "to think, to mean → the opinion",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Was meinst du dazu?",
+        "english": "Verb · What do you think about that?"
+      },
+      "example2": {
+        "german": "Meiner Meinung nach ist das ein Fehler.",
+        "english": "Nomen · In my opinion that is a mistake."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-11",
+      "german": "erfahren → die Erfahrung",
+      "english": "to find out → the experience",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Ich habe es erst gestern erfahren.",
+        "english": "Verb · I only found out yesterday."
+      },
+      "example2": {
+        "german": "Sie hat viel Erfahrung in diesem Bereich.",
+        "english": "Nomen · She has a lot of experience in this area."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-12",
+      "german": "entwickeln → die Entwicklung",
+      "english": "to develop → the development",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Die Firma entwickelt neue Software.",
+        "english": "Verb · The company develops new software."
+      },
+      "example2": {
+        "german": "Die Entwicklung geht schnell voran.",
+        "english": "Nomen · Development is moving fast."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-13",
+      "german": "bedeuten → die Bedeutung",
+      "english": "to mean → the meaning",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Was bedeutet dieses Wort?",
+        "english": "Verb · What does this word mean?"
+      },
+      "example2": {
+        "german": "Das Wort hat zwei Bedeutungen.",
+        "english": "Nomen · The word has two meanings."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-14",
+      "german": "versichern → die Versicherung",
+      "english": "to insure → the insurance",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Das Auto ist gut versichert.",
+        "english": "Verb · The car is well insured."
+      },
+      "example2": {
+        "german": "Die Versicherung zahlt den Schaden.",
+        "english": "Nomen · The insurance covers the damage."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-15",
+      "german": "einladen → die Einladung",
+      "english": "to invite → the invitation",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir laden dich herzlich ein.",
+        "english": "Verb · We warmly invite you."
+      },
+      "example2": {
+        "german": "Vielen Dank für die Einladung!",
+        "english": "Nomen · Thank you very much for the invitation!"
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-16",
+      "german": "verbinden → die Verbindung",
+      "english": "to connect → the connection",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Können Sie mich bitte verbinden?",
+        "english": "Verb · Could you put me through, please?"
+      },
+      "example2": {
+        "german": "Die Verbindung war leider schlecht.",
+        "english": "Nomen · The connection was poor, unfortunately."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-17",
+      "german": "untersuchen → die Untersuchung",
+      "english": "to examine → the examination",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Die Ärztin untersucht ihn gerade.",
+        "english": "Verb · The doctor is examining him now."
+      },
+      "example2": {
+        "german": "Die Untersuchung dauert zehn Minuten.",
+        "english": "Nomen · The examination takes ten minutes."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-18",
+      "german": "beschreiben → die Beschreibung",
+      "english": "to describe → the description",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Beschreiben Sie bitte das Bild.",
+        "english": "Verb · Please describe the picture."
+      },
+      "example2": {
+        "german": "Die Beschreibung war sehr genau.",
+        "english": "Nomen · The description was very precise."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-19",
+      "german": "ausbilden → die Ausbildung",
+      "english": "to train → the training, apprenticeship",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Der Betrieb bildet jedes Jahr aus.",
+        "english": "Verb · The company trains apprentices every year."
+      },
+      "example2": {
+        "german": "Nach der Ausbildung hat sie sofort angefangen.",
+        "english": "Nomen · She started right after her training."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-20",
+      "german": "vorbereiten → die Vorbereitung",
+      "english": "to prepare → the preparation",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Ich bereite gerade das Essen vor.",
+        "english": "Verb · I am preparing the meal."
+      },
+      "example2": {
+        "german": "Die Vorbereitung hat zwei Wochen gedauert.",
+        "english": "Nomen · The preparation took two weeks."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-21",
+      "german": "verbessern → die Verbesserung",
+      "english": "to improve → the improvement",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Ich möchte mein Deutsch verbessern.",
+        "english": "Verb · I would like to improve my German."
+      },
+      "example2": {
+        "german": "Das ist eine deutliche Verbesserung.",
+        "english": "Nomen · That is a clear improvement."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-22",
+      "german": "heizen → die Heizung",
+      "english": "to heat → the heating",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Im Winter heizen wir mit Gas.",
+        "english": "Verb · In winter we heat with gas."
+      },
+      "example2": {
+        "german": "Die Heizung funktioniert wieder nicht.",
+        "english": "Nomen · The heating is not working again."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-23",
+      "german": "zeichnen → die Zeichnung",
+      "english": "to draw → the drawing",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Sie zeichnet fast jeden Tag.",
+        "english": "Verb · She draws almost every day."
+      },
+      "example2": {
+        "german": "Die Zeichnung hängt jetzt im Flur.",
+        "english": "Nomen · The drawing hangs in the hallway now."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-ung-24",
+      "german": "erholen → die Erholung",
+      "english": "to recover → the rest",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Im Urlaub erhole ich mich gut.",
+        "english": "Verb · I rest well on holiday."
+      },
+      "example2": {
+        "german": "Ohne Erholung sinkt die Leistung.",
+        "english": "Nomen · Without rest, performance drops."
+      },
+      "tags": [
+        "wortfamilie",
+        "ung"
+      ]
+    },
+    {
+      "id": "wf-er-00",
+      "german": "-er (die Person)",
+      "english": "RULE — add -er to the verb stem and you get the person who does it, always der. Add -in on top for a woman: der Lehrer, die Lehrerin. The plural of the -er form usually does not change.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "lehren → der Lehrer",
+        "english": "The doer, always masculine."
+      },
+      "tags": [
+        "wortfamilie",
+        "er",
+        "regel"
+      ]
+    },
+    {
+      "id": "wf-er-01",
+      "german": "lehren → der Lehrer",
+      "english": "to teach → the teacher",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "Er lehrt seit zehn Jahren Deutsch.",
+        "english": "Verb · He has taught German for ten years."
+      },
+      "example2": {
+        "german": "Unser Lehrer kommt aus Österreich.",
+        "english": "Nomen · Our teacher is from Austria."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-02",
+      "german": "fahren → der Fahrer",
+      "english": "to drive → the driver",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "Sie fährt jeden Tag zur Arbeit.",
+        "english": "Verb · She drives to work every day."
+      },
+      "example2": {
+        "german": "Der Fahrer wartet schon draußen.",
+        "english": "Nomen · The driver is waiting outside."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-03",
+      "german": "arbeiten → der Arbeiter",
+      "english": "to work → the worker",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir arbeiten heute bis sechs.",
+        "english": "Verb · We are working until six today."
+      },
+      "example2": {
+        "german": "Die Arbeiter bekommen mehr Lohn.",
+        "english": "Nomen · The workers are getting more pay."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-04",
+      "german": "verkaufen → der Verkäufer",
+      "english": "to sell → the salesperson",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Er verkauft seit Jahren Autos.",
+        "english": "Verb · He has sold cars for years."
+      },
+      "example2": {
+        "german": "Der Verkäufer war sehr freundlich.",
+        "english": "Nomen · The salesperson was very friendly."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-05",
+      "german": "sprechen → der Sprecher",
+      "english": "to speak → the speaker, spokesperson",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Sie spricht drei Sprachen fließend.",
+        "english": "Verb · She speaks three languages fluently."
+      },
+      "example2": {
+        "german": "Der Sprecher der Firma sagte nichts.",
+        "english": "Nomen · The company spokesperson said nothing."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-06",
+      "german": "lesen → der Leser",
+      "english": "to read → the reader",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Ich lese abends gern Krimis.",
+        "english": "Verb · I like reading crime novels in the evening."
+      },
+      "example2": {
+        "german": "Die Leser haben viele Briefe geschrieben.",
+        "english": "Nomen · The readers wrote many letters."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-07",
+      "german": "besuchen → der Besucher",
+      "english": "to visit → the visitor",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Wir besuchen sie am Sonntag.",
+        "english": "Verb · We are visiting her on Sunday."
+      },
+      "example2": {
+        "german": "Das Museum hatte tausend Besucher.",
+        "english": "Nomen · The museum had a thousand visitors."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-08",
+      "german": "mieten → der Mieter",
+      "english": "to rent → the tenant",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Wir mieten die Wohnung ab Mai.",
+        "english": "Verb · We are renting the flat from May."
+      },
+      "example2": {
+        "german": "Alle Mieter reinigen das Treppenhaus.",
+        "english": "Nomen · All tenants clean the stairwell."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-09",
+      "german": "malen → der Maler",
+      "english": "to paint → the painter",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Er malt am liebsten Landschaften.",
+        "english": "Verb · He likes painting landscapes best."
+      },
+      "example2": {
+        "german": "Der Maler kommt am Dienstag.",
+        "english": "Nomen · The painter is coming on Tuesday."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-10",
+      "german": "hören → der Hörer",
+      "english": "to hear, to listen → the listener; receiver",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Hörst du das auch?",
+        "english": "Verb · Do you hear that too?"
+      },
+      "example2": {
+        "german": "Die Hörer riefen in der Sendung an.",
+        "english": "Nomen · The listeners phoned in to the programme."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-11",
+      "german": "anfangen → der Anfänger",
+      "english": "to begin → the beginner",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir fangen um neun an.",
+        "english": "Verb · We start at nine."
+      },
+      "example2": {
+        "german": "Der Kurs ist für Anfänger gedacht.",
+        "english": "Nomen · The course is meant for beginners."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-er-12",
+      "german": "helfen → der Helfer",
+      "english": "to help → the helper",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Kannst du mir kurz helfen?",
+        "english": "Verb · Can you help me for a moment?"
+      },
+      "example2": {
+        "german": "Ohne die vielen Helfer ging es nicht.",
+        "english": "Nomen · It would not have worked without all the helpers."
+      },
+      "tags": [
+        "wortfamilie",
+        "er"
+      ]
+    },
+    {
+      "id": "wf-null-00",
+      "german": "Verb ohne Endung",
+      "english": "RULE — some nouns are just the bare verb stem, with no ending at all, and they are nearly always der. Watch the vowel: it often changes, and that change is the only thing marking the noun.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "beginnen → der Beginn",
+        "english": "No ending; sometimes a new vowel."
+      },
+      "tags": [
+        "wortfamilie",
+        "null",
+        "regel"
+      ]
+    },
+    {
+      "id": "wf-null-01",
+      "german": "beginnen → der Beginn",
+      "english": "to begin → the start",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Der Kurs beginnt im September.",
+        "english": "Verb · The course begins in September."
+      },
+      "example2": {
+        "german": "Zu Beginn war alles noch ruhig.",
+        "english": "Nomen · At the start everything was still calm."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-02",
+      "german": "kaufen → der Kauf",
+      "english": "to buy → the purchase",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Ich kaufe das Brot beim Bäcker.",
+        "english": "Verb · I buy the bread at the bakery."
+      },
+      "example2": {
+        "german": "Der Kauf war eine gute Entscheidung.",
+        "english": "Nomen · The purchase was a good decision."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-03",
+      "german": "verkaufen → der Verkauf",
+      "english": "to sell → the sale",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Sie verkaufen das Haus im Frühling.",
+        "english": "Verb · They are selling the house in spring."
+      },
+      "example2": {
+        "german": "Der Verkauf läuft besser als erwartet.",
+        "english": "Nomen · Sales are going better than expected."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-04",
+      "german": "besuchen → der Besuch",
+      "english": "to visit → the visit",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir besuchen morgen die Großeltern.",
+        "english": "Verb · We are visiting our grandparents tomorrow."
+      },
+      "example2": {
+        "german": "Der Besuch hat uns sehr gefreut.",
+        "english": "Nomen · We were very pleased about the visit."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-05",
+      "german": "versuchen → der Versuch",
+      "english": "to try → the attempt",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Ich versuche es später noch einmal.",
+        "english": "Verb · I will try again later."
+      },
+      "example2": {
+        "german": "Im ersten Versuch hat es geklappt.",
+        "english": "Nomen · It worked on the first attempt."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-06",
+      "german": "wünschen → der Wunsch",
+      "english": "to wish → the wish",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Was wünschst du dir zum Geburtstag?",
+        "english": "Verb · What would you like for your birthday?"
+      },
+      "example2": {
+        "german": "Ihr größter Wunsch ist eine eigene Wohnung.",
+        "english": "Nomen · Her greatest wish is a flat of her own."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-07",
+      "german": "danken → der Dank",
+      "english": "to thank → thanks",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Ich danke dir für deine Hilfe.",
+        "english": "Verb · Thank you for your help."
+      },
+      "example2": {
+        "german": "Vielen Dank für die schnelle Antwort!",
+        "english": "Nomen · Many thanks for the quick reply!"
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-08",
+      "german": "streiten → der Streit",
+      "english": "to argue → the argument",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Sie streiten sich ständig über Geld.",
+        "english": "Verb · They constantly argue about money."
+      },
+      "example2": {
+        "german": "Nach dem Streit sprachen sie nicht mehr.",
+        "english": "Nomen · After the argument they stopped speaking."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-09",
+      "german": "schlafen → der Schlaf",
+      "english": "to sleep → sleep",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Ich schlafe meistens sieben Stunden.",
+        "english": "Verb · I usually sleep seven hours."
+      },
+      "example2": {
+        "german": "Guter Schlaf ist wichtiger als Sport.",
+        "english": "Nomen · Good sleep matters more than exercise."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-10",
+      "german": "fallen → der Fall",
+      "english": "to fall → the case",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Pass auf, der Teller fällt gleich!",
+        "english": "Verb · Careful, the plate is about to fall!"
+      },
+      "example2": {
+        "german": "In diesem Fall hilft nur Geduld.",
+        "english": "Nomen · In this case only patience helps."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-11",
+      "german": "laufen → der Lauf",
+      "english": "to run → the run, course",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Ich laufe jeden Morgen im Park.",
+        "english": "Verb · I run in the park every morning."
+      },
+      "example2": {
+        "german": "Im Lauf des Jahres wurde es besser.",
+        "english": "Nomen · Over the course of the year it got better."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-12",
+      "german": "fliegen → der Flug",
+      "english": "to fly → the flight",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir fliegen im Juli nach Spanien.",
+        "english": "Verb · We are flying to Spain in July."
+      },
+      "example2": {
+        "german": "Der Flug hat zwei Stunden Verspätung.",
+        "english": "Nomen · The flight is two hours late."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-13",
+      "german": "ziehen → der Zug",
+      "english": "to pull → the train, the pull",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Zieh bitte fest an dem Seil.",
+        "english": "Verb · Pull hard on the rope, please."
+      },
+      "example2": {
+        "german": "Der Zug fährt in fünf Minuten.",
+        "english": "Nomen · The train leaves in five minutes."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-14",
+      "german": "schließen → der Schluss",
+      "english": "to close → the end, conclusion",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Bitte schließen Sie die Tür.",
+        "english": "Verb · Please close the door."
+      },
+      "example2": {
+        "german": "Zum Schluss möchte ich mich bedanken.",
+        "english": "Nomen · In conclusion I would like to say thank you."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-15",
+      "german": "verlieren → der Verlust",
+      "english": "to lose → the loss",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Ich verliere ständig meinen Schlüssel.",
+        "english": "Verb · I keep losing my key."
+      },
+      "example2": {
+        "german": "Der Verlust der Daten war ein Schock.",
+        "english": "Nomen · The loss of the data was a shock."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-null-16",
+      "german": "schneiden → der Schnitt",
+      "english": "to cut → the cut, average",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Schneidest du bitte das Brot?",
+        "english": "Verb · Could you cut the bread?"
+      },
+      "example2": {
+        "german": "Im Schnitt arbeitet sie neun Stunden.",
+        "english": "Nomen · On average she works nine hours."
+      },
+      "tags": [
+        "wortfamilie",
+        "null"
+      ]
+    },
+    {
+      "id": "wf-e-00",
+      "german": "-e",
+      "english": "RULE — a bare -e on the stem gives a noun that is almost always die. The vowel sometimes changes on the way: helfen becomes die Hilfe, sprechen becomes die Sprache.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "fragen → die Frage",
+        "english": "Stem plus -e, nearly always feminine."
+      },
+      "tags": [
+        "wortfamilie",
+        "e",
+        "regel"
+      ]
+    },
+    {
+      "id": "wf-e-01",
+      "german": "fragen → die Frage",
+      "english": "to ask → the question",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "Darf ich Sie etwas fragen?",
+        "english": "Verb · May I ask you something?"
+      },
+      "example2": {
+        "german": "Das ist wirklich eine gute Frage.",
+        "english": "Nomen · That is a really good question."
+      },
+      "tags": [
+        "wortfamilie",
+        "e"
+      ]
+    },
+    {
+      "id": "wf-e-02",
+      "german": "reisen → die Reise",
+      "english": "to travel → the trip",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir reisen im Sommer nach Italien.",
+        "english": "Verb · We are travelling to Italy in summer."
+      },
+      "example2": {
+        "german": "Die Reise hat sich wirklich gelohnt.",
+        "english": "Nomen · The trip was really worth it."
+      },
+      "tags": [
+        "wortfamilie",
+        "e"
+      ]
+    },
+    {
+      "id": "wf-e-03",
+      "german": "helfen → die Hilfe",
+      "english": "to help → help",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "Kannst du mir bitte helfen?",
+        "english": "Verb · Can you help me, please?"
+      },
+      "example2": {
+        "german": "Vielen Dank für deine Hilfe!",
+        "english": "Nomen · Thank you very much for your help!"
+      },
+      "tags": [
+        "wortfamilie",
+        "e"
+      ]
+    },
+    {
+      "id": "wf-e-04",
+      "german": "sprechen → die Sprache",
+      "english": "to speak → the language",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "Wir sprechen zu Hause zwei Sprachen.",
+        "english": "Verb · We speak two languages at home."
+      },
+      "example2": {
+        "german": "Welche Sprache lernst du gerade?",
+        "english": "Nomen · Which language are you learning?"
+      },
+      "tags": [
+        "wortfamilie",
+        "e"
+      ]
+    },
+    {
+      "id": "wf-e-05",
+      "german": "lieben → die Liebe",
+      "english": "to love → love",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Ich liebe diese Stadt im Herbst.",
+        "english": "Verb · I love this city in autumn."
+      },
+      "example2": {
+        "german": "Die Liebe zum Detail sieht man sofort.",
+        "english": "Nomen · You can see the love of detail straight away."
+      },
+      "tags": [
+        "wortfamilie",
+        "e"
+      ]
+    },
+    {
+      "id": "wf-e-06",
+      "german": "suchen → die Suche",
+      "english": "to search → the search",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Ich suche seit Wochen eine Wohnung.",
+        "english": "Verb · I have been looking for a flat for weeks."
+      },
+      "example2": {
+        "german": "Die Suche hat sich am Ende gelohnt.",
+        "english": "Nomen · The search paid off in the end."
+      },
+      "tags": [
+        "wortfamilie",
+        "e"
+      ]
+    },
+    {
+      "id": "wf-e-07",
+      "german": "bitten → die Bitte",
+      "english": "to request → the request",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Ich bitte Sie um etwas Geduld.",
+        "english": "Verb · I ask you for a little patience."
+      },
+      "example2": {
+        "german": "Ich hätte eine Bitte an Sie.",
+        "english": "Nomen · I have a request to make of you."
+      },
+      "tags": [
+        "wortfamilie",
+        "e"
+      ]
+    },
+    {
+      "id": "wf-t-00",
+      "german": "-t",
+      "english": "RULE — a -t on the stem also makes a feminine noun. There are fewer of these than -ung nouns, and several change the vowel, so they are worth learning one by one.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "fahren → die Fahrt",
+        "english": "Stem plus -t, feminine."
+      },
+      "tags": [
+        "wortfamilie",
+        "t",
+        "regel"
+      ]
+    },
+    {
+      "id": "wf-t-01",
+      "german": "fahren → die Fahrt",
+      "english": "to drive → the journey",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Wir fahren morgen früh los.",
+        "english": "Verb · We are setting off early tomorrow."
+      },
+      "example2": {
+        "german": "Die Fahrt dauert etwa zwei Stunden.",
+        "english": "Nomen · The journey takes about two hours."
+      },
+      "tags": [
+        "wortfamilie",
+        "t"
+      ]
+    },
+    {
+      "id": "wf-t-02",
+      "german": "ankommen → die Ankunft",
+      "english": "to arrive → the arrival",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Wir kommen um acht Uhr an.",
+        "english": "Verb · We arrive at eight."
+      },
+      "example2": {
+        "german": "Die Ankunft verzögert sich um eine Stunde.",
+        "english": "Nomen · The arrival is delayed by an hour."
+      },
+      "tags": [
+        "wortfamilie",
+        "t"
+      ]
+    },
+    {
+      "id": "wf-t-03",
+      "german": "abfahren → die Abfahrt",
+      "english": "to depart → the departure",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Der Bus fährt in zehn Minuten ab.",
+        "english": "Verb · The bus leaves in ten minutes."
+      },
+      "example2": {
+        "german": "Die Abfahrt ist für sieben Uhr geplant.",
+        "english": "Nomen · Departure is planned for seven."
+      },
+      "tags": [
+        "wortfamilie",
+        "t"
+      ]
+    },
+    {
+      "id": "wf-t-04",
+      "german": "schreiben → die Schrift",
+      "english": "to write → the handwriting, script",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Er schreibt jeden Tag ein paar Zeilen.",
+        "english": "Verb · He writes a few lines every day."
+      },
+      "example2": {
+        "german": "Seine Schrift kann kaum jemand lesen.",
+        "english": "Nomen · Hardly anyone can read his handwriting."
+      },
+      "tags": [
+        "wortfamilie",
+        "t"
+      ]
+    },
+    {
+      "id": "wf-t-05",
+      "german": "sehen → die Sicht",
+      "english": "to see → the view, visibility",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Von hier sieht man das ganze Tal.",
+        "english": "Verb · From here you can see the whole valley."
+      },
+      "example2": {
+        "german": "Bei Nebel ist die Sicht sehr schlecht.",
+        "english": "Nomen · In fog visibility is very poor."
+      },
+      "tags": [
+        "wortfamilie",
+        "t"
+      ]
+    },
+    {
+      "id": "wf-t-06",
+      "german": "tun → die Tat",
+      "english": "to do → the deed, act",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Was tust du da eigentlich?",
+        "english": "Verb · What are you actually doing there?"
+      },
+      "example2": {
+        "german": "In der Tat hast du völlig recht.",
+        "english": "Nomen · Indeed, you are completely right."
+      },
+      "tags": [
+        "wortfamilie",
+        "t"
+      ]
+    },
+    {
+      "id": "wf-nis-00",
+      "german": "-nis",
+      "english": "RULE — -nis usually gives a neuter noun, but not always: die Erlaubnis, die Kenntnis and die Erkenntnis are feminine. The plural doubles the s: die Ergebnisse.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "ergeben → das Ergebnis",
+        "english": "Mostly das, but check the exceptions."
+      },
+      "tags": [
+        "wortfamilie",
+        "nis",
+        "regel"
+      ]
+    },
+    {
+      "id": "wf-nis-01",
+      "german": "ergeben → das Ergebnis",
+      "english": "to result in → the result",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Die Prüfung ergab nichts Neues.",
+        "english": "Verb · The examination revealed nothing new."
+      },
+      "example2": {
+        "german": "Das Ergebnis liegt morgen vor.",
+        "english": "Nomen · The result will be available tomorrow."
+      },
+      "tags": [
+        "wortfamilie",
+        "nis"
+      ]
+    },
+    {
+      "id": "wf-nis-02",
+      "german": "erleben → das Erlebnis",
+      "english": "to experience → the experience",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "So etwas habe ich noch nie erlebt.",
+        "english": "Verb · I have never experienced anything like it."
+      },
+      "example2": {
+        "german": "Das war ein Erlebnis für die ganze Familie.",
+        "english": "Nomen · That was an experience for the whole family."
+      },
+      "tags": [
+        "wortfamilie",
+        "nis"
+      ]
+    },
+    {
+      "id": "wf-nis-03",
+      "german": "verstehen → das Verständnis",
+      "english": "to understand → understanding",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Ich verstehe deine Entscheidung.",
+        "english": "Verb · I understand your decision."
+      },
+      "example2": {
+        "german": "Dafür fehlt mir das Verständnis.",
+        "english": "Nomen · I have no sympathy for that."
+      },
+      "tags": [
+        "wortfamilie",
+        "nis"
+      ]
+    },
+    {
+      "id": "wf-nis-04",
+      "german": "zeugen → das Zeugnis",
+      "english": "to testify → the certificate, report",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Die Spuren zeugen von einem Kampf.",
+        "english": "Verb · The traces testify to a struggle."
+      },
+      "example2": {
+        "german": "Das Zeugnis kommt am letzten Schultag.",
+        "english": "Nomen · The report comes on the last day of school."
+      },
+      "tags": [
+        "wortfamilie",
+        "nis"
+      ]
+    },
+    {
+      "id": "wf-nis-05",
+      "german": "hindern → das Hindernis",
+      "english": "to hinder → the obstacle",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Niemand hindert dich daran.",
+        "english": "Verb · Nobody is stopping you."
+      },
+      "example2": {
+        "german": "Das größte Hindernis ist die Finanzierung.",
+        "english": "Nomen · The biggest obstacle is the funding."
+      },
+      "tags": [
+        "wortfamilie",
+        "nis"
+      ]
+    },
+    {
+      "id": "wf-nis-06",
+      "german": "erlauben → die Erlaubnis",
+      "english": "to allow → permission (feminine!)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Die Eltern erlauben es ihm nicht.",
+        "english": "Verb · His parents do not allow it."
+      },
+      "example2": {
+        "german": "Die Erlaubnis liegt schriftlich vor.",
+        "english": "Nomen · The permission is available in writing."
+      },
+      "tags": [
+        "wortfamilie",
+        "nis"
+      ]
+    },
+    {
+      "id": "wf-nis-07",
+      "german": "kennen → die Kenntnis",
+      "english": "to know → knowledge (feminine!)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Ich kenne ihn schon seit Jahren.",
+        "english": "Verb · I have known him for years."
+      },
+      "example2": {
+        "german": "Die Kenntnis der Sprache ist Voraussetzung.",
+        "english": "Nomen · A command of the language is a requirement."
+      },
+      "tags": [
+        "wortfamilie",
+        "nis"
+      ]
+    },
+    {
+      "id": "wf-inf-00",
+      "german": "Infinitiv als Nomen",
+      "english": "RULE — the laziest pattern of all: capitalise the infinitive and you have a neuter noun. It works with every verb in the language and never fails, but it names the activity rather than a thing.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "essen → das Essen",
+        "english": "Any infinitive at all, always das."
+      },
+      "tags": [
+        "wortfamilie",
+        "inf",
+        "regel"
+      ]
+    },
+    {
+      "id": "wf-inf-01",
+      "german": "essen → das Essen",
+      "english": "to eat → the food, the meal",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "Wir essen meistens um sieben.",
+        "english": "Verb · We usually eat at seven."
+      },
+      "example2": {
+        "german": "Das Essen war wirklich ausgezeichnet.",
+        "english": "Nomen · The food was really excellent."
+      },
+      "tags": [
+        "wortfamilie",
+        "inf"
+      ]
+    },
+    {
+      "id": "wf-inf-02",
+      "german": "leben → das Leben",
+      "english": "to live → life",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Sie lebt seit zehn Jahren in Köln.",
+        "english": "Verb · She has lived in Cologne for ten years."
+      },
+      "example2": {
+        "german": "Das Leben in der Stadt ist teurer.",
+        "english": "Nomen · Life in the city is more expensive."
+      },
+      "tags": [
+        "wortfamilie",
+        "inf"
+      ]
+    },
+    {
+      "id": "wf-inf-03",
+      "german": "lernen → das Lernen",
+      "english": "to learn → learning",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Ich lerne gerade Deutsch.",
+        "english": "Verb · I am learning German at the moment."
+      },
+      "example2": {
+        "german": "Das Lernen fällt ihm sehr leicht.",
+        "english": "Nomen · Learning comes very easily to him."
+      },
+      "tags": [
+        "wortfamilie",
+        "inf"
+      ]
+    },
+    {
+      "id": "wf-inf-04",
+      "german": "wissen → das Wissen",
+      "english": "to know → knowledge",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Ich weiß es leider nicht.",
+        "english": "Verb · Unfortunately I do not know."
+      },
+      "example2": {
+        "german": "Sein Wissen über Autos ist enorm.",
+        "english": "Nomen · His knowledge of cars is enormous."
+      },
+      "tags": [
+        "wortfamilie",
+        "inf"
+      ]
+    },
+    {
+      "id": "wf-inf-05",
+      "german": "sich verhalten → das Verhalten",
+      "english": "to behave → behaviour",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Er verhält sich manchmal seltsam.",
+        "english": "Verb · He sometimes behaves oddly."
+      },
+      "example2": {
+        "german": "Sein Verhalten hat alle überrascht.",
+        "english": "Nomen · His behaviour surprised everyone."
+      },
+      "tags": [
+        "wortfamilie",
+        "inf"
+      ]
+    },
+    {
+      "id": "wf-inf-06",
+      "german": "treffen → das Treffen",
+      "english": "to meet → the meeting",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Wir treffen uns um sechs.",
+        "english": "Verb · We are meeting at six."
+      },
+      "example2": {
+        "german": "Das Treffen wurde auf Freitag verschoben.",
+        "english": "Nomen · The meeting was moved to Friday."
+      },
+      "tags": [
+        "wortfamilie",
+        "inf"
+      ]
+    },
+    {
+      "id": "wf-ion-00",
+      "german": "-ieren → -ion",
+      "english": "RULE — a verb ending in -ieren nearly always builds its noun with -ion or -ation, and every one of them is die. If you know the verb, the noun costs you nothing.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "produzieren → die Produktion",
+        "english": "Verbs on -ieren give -ion nouns, all feminine."
+      },
+      "tags": [
+        "wortfamilie",
+        "ion",
+        "regel"
+      ]
+    },
+    {
+      "id": "wf-ion-01",
+      "german": "produzieren → die Produktion",
+      "english": "to produce → production",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Die Firma produziert in Polen.",
+        "english": "Verb · The company produces in Poland."
+      },
+      "example2": {
+        "german": "Die Produktion steht seit gestern still.",
+        "english": "Nomen · Production has been at a standstill since yesterday."
+      },
+      "tags": [
+        "wortfamilie",
+        "ion"
+      ]
+    },
+    {
+      "id": "wf-ion-02",
+      "german": "diskutieren → die Diskussion",
+      "english": "to discuss → the discussion",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Wir diskutieren das morgen weiter.",
+        "english": "Verb · We will discuss it further tomorrow."
+      },
+      "example2": {
+        "german": "Die Diskussion dauerte zwei Stunden.",
+        "english": "Nomen · The discussion lasted two hours."
+      },
+      "tags": [
+        "wortfamilie",
+        "ion"
+      ]
+    },
+    {
+      "id": "wf-ion-03",
+      "german": "informieren → die Information",
+      "english": "to inform → the information",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "Ich informiere dich, sobald ich mehr weiß.",
+        "english": "Verb · I will let you know as soon as I know more."
+      },
+      "example2": {
+        "german": "Diese Information ist leider veraltet.",
+        "english": "Nomen · This information is unfortunately out of date."
+      },
+      "tags": [
+        "wortfamilie",
+        "ion"
+      ]
+    },
+    {
+      "id": "wf-ion-04",
+      "german": "organisieren → die Organisation",
+      "english": "to organise → the organisation",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Wer organisiert das Sommerfest?",
+        "english": "Verb · Who is organising the summer party?"
+      },
+      "example2": {
+        "german": "Die Organisation der Feier übernimmt sie.",
+        "english": "Nomen · She is taking care of organising the party."
+      },
+      "tags": [
+        "wortfamilie",
+        "ion"
+      ]
+    },
+    {
+      "id": "wf-ion-05",
+      "german": "reagieren → die Reaktion",
+      "english": "to react → the reaction",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Wie hat er darauf reagiert?",
+        "english": "Verb · How did he react to that?"
+      },
+      "example2": {
+        "german": "Seine Reaktion hat mich überrascht.",
+        "english": "Nomen · His reaction surprised me."
+      },
+      "tags": [
+        "wortfamilie",
+        "ion"
+      ]
+    },
+    {
+      "id": "wf-ion-06",
+      "german": "präsentieren → die Präsentation",
+      "english": "to present → the presentation",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Morgen präsentieren wir die Ergebnisse.",
+        "english": "Verb · Tomorrow we present the results."
+      },
+      "example2": {
+        "german": "Die Präsentation dauert zwanzig Minuten.",
+        "english": "Nomen · The presentation lasts twenty minutes."
+      },
+      "tags": [
+        "wortfamilie",
+        "ion"
+      ]
+    },
+    {
+      "id": "wf-ion-07",
+      "german": "funktionieren → die Funktion",
+      "english": "to work → the function",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "Der Drucker funktioniert wieder nicht.",
+        "english": "Verb · The printer is not working again."
+      },
+      "example2": {
+        "german": "Diese Funktion kennt kaum jemand.",
+        "english": "Nomen · Hardly anyone knows about this feature."
+      },
+      "tags": [
+        "wortfamilie",
+        "ion"
+      ]
+    },
+    {
+      "id": "wf-ion-08",
+      "german": "installieren → die Installation",
+      "english": "to install → the installation",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "Können Sie das Programm installieren?",
+        "english": "Verb · Could you install the program?"
+      },
+      "example2": {
+        "german": "Die Installation dauert nur wenige Minuten.",
+        "english": "Nomen · Installation takes only a few minutes."
+      },
+      "tags": [
+        "wortfamilie",
+        "ion"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Learn the pattern, not the pair. Once -ung is automatic, several hundred nouns come free.",
+    "Every card gives the verb in one sentence and the noun in another, because the two rarely fit the same one.",
+    "The article is part of the answer: -ung and -ion are always die, -er is always der, an infinitive as a noun is always das."
+  ]
+}

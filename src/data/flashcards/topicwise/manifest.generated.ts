@@ -443,6 +443,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_work_future_jobs.json'),
   },
   {
+    file: "topic_wortfamilien.json",
+    theme: "Word Families: Verb → Noun (Wortfamilien)",
+    levels: ["A1","A2","B1","B2"],
+    count: 94,
+    load: () => import('./topic_wortfamilien.json'),
+  },
+  {
     file: "topic_wortschatz_aufwerten.json",
     theme: "Vocabulary Upgrade (Wortschatz aufwerten)",
     levels: ["B1","B2","C1"],
