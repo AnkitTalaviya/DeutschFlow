@@ -10,7 +10,7 @@
     {
       "id": "wf-ung-00",
       "german": "-ung",
-      "english": "RULE — hang -ung on the verb stem and you get a noun, and it is always die. This is the most productive pattern in German: if you know the verb, you can usually build the noun.",
+      "english": "RULE — hang -ung on the verb stem and you get a noun, and it is always die. This is the most productive pattern in German: if you know the verb, you can usually build the noun. The trap: der Sprung and der Schwung end in the same letters but nothing was hung on a verb there, so the rule does not reach them. If you cannot see the verb inside, it is not an -ung noun.",
       "phonetics": "",
       "partOfSpeech": "other",
       "level": "A2",
@@ -21,7 +21,8 @@
       "tags": [
         "wortfamilie",
         "ung",
-        "regel"
+        "regel",
+        "regelkarte"
       ]
     },
     {
@@ -507,7 +508,7 @@
     {
       "id": "wf-er-00",
       "german": "-er (die Person)",
-      "english": "RULE — add -er to the verb stem and you get the person who does it, always der. Add -in on top for a woman: der Lehrer, die Lehrerin. The plural of the -er form usually does not change.",
+      "english": "RULE — add -er to the verb stem and you get the person who does it, always der. Add -in on top for a woman: der Lehrer, die Lehrerin. The plural usually does not change: ein Lehrer, zwei Lehrer. Watch for an umlaut on the way: verkaufen becomes der Verkäufer, anfangen becomes der Anfänger.",
       "phonetics": "",
       "partOfSpeech": "other",
       "level": "A2",
@@ -518,7 +519,8 @@
       "tags": [
         "wortfamilie",
         "er",
-        "regel"
+        "regel",
+        "regelkarte"
       ]
     },
     {
@@ -775,7 +777,8 @@
       "tags": [
         "wortfamilie",
         "null",
-        "regel"
+        "regel",
+        "regelkarte"
       ]
     },
     {
@@ -1112,7 +1115,8 @@
       "tags": [
         "wortfamilie",
         "e",
-        "regel"
+        "regel",
+        "regelkarte"
       ]
     },
     {
@@ -1269,7 +1273,8 @@
       "tags": [
         "wortfamilie",
         "t",
-        "regel"
+        "regel",
+        "regelkarte"
       ]
     },
     {
@@ -1406,7 +1411,8 @@
       "tags": [
         "wortfamilie",
         "nis",
-        "regel"
+        "regel",
+        "regelkarte"
       ]
     },
     {
@@ -1563,7 +1569,8 @@
       "tags": [
         "wortfamilie",
         "inf",
-        "regel"
+        "regel",
+        "regelkarte"
       ]
     },
     {
@@ -1689,7 +1696,7 @@
     {
       "id": "wf-ion-00",
       "german": "-ieren → -ion",
-      "english": "RULE — a verb ending in -ieren nearly always builds its noun with -ion or -ation, and every one of them is die. If you know the verb, the noun costs you nothing.",
+      "english": "RULE — a verb ending in -ieren nearly always builds its noun with -ion or -ation, and every one of them is die. If you know the verb, the noun costs you nothing. The exceptions go their own way: studieren gives das Studium, korrigieren gives die Korrektur, probieren gives die Probe.",
       "phonetics": "",
       "partOfSpeech": "other",
       "level": "B1",
@@ -1700,7 +1707,8 @@
       "tags": [
         "wortfamilie",
         "ion",
-        "regel"
+        "regel",
+        "regelkarte"
       ]
     },
     {

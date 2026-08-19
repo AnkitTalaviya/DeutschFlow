@@ -216,11 +216,56 @@ type DeckIndex = Map<string, Map<string, StaticFlashcard[]>>;
 // Module-level so the lazy letter decks can be merged in after the initial build.
 const DECK_INDEX: DeckIndex = new Map();
 
+/**
+ * The same cards keyed by theme alone, in the order they were authored.
+ *
+ * DECK_INDEX groups by CEFR level first, so gathering a theme across levels
+ * hands back blocks — every A1 card, then every A2 card. For a curated deck
+ * whose order carries meaning that is destructive: the Endungen and Wortfamilien
+ * decks open each family with a rule card and then list its words, and those
+ * words are not all at the rule's level. 44 of the 64 topic decks span more than
+ * one level, so this was most of them, and the theme picker defaults to deck
+ * order precisely because that order is supposed to mean something.
+ */
+const THEME_INDEX: Map<string, StaticFlashcard[]> = new Map();
+
+/**
+ * A rule card introduces a family instead of teaching a word, so it has no CEFR
+ * level of its own — it carries one only because every card needs one. Filtering
+ * a theme to a single level would therefore strip families of the very rule that
+ * explains them, which is why these ride along with every level of their theme.
+ *
+ * The marker is 'regelkarte', not 'regel': the auto-verkehr deck already uses
+ * 'regel' as a topic tag for actual traffic rules (rechts vor links), and keying
+ * off that would inject its C1 cards into every level of that deck.
+ */
+const RULE_TAG = 'regelkarte';
+
+function isRuleCard(card: StaticFlashcard): boolean {
+  return card.tags.includes(RULE_TAG);
+}
+
 function add(card: StaticFlashcard) {
   if (!DECK_INDEX.has(card.level)) DECK_INDEX.set(card.level, new Map());
   const lvl = DECK_INDEX.get(card.level)!;
   if (!lvl.has(card.theme)) lvl.set(card.theme, []);
   lvl.get(card.theme)!.push(card);
+
+  if (!THEME_INDEX.has(card.theme)) THEME_INDEX.set(card.theme, []);
+  THEME_INDEX.get(card.theme)!.push(card);
+}
+
+/**
+ * One level of a theme, plus that theme's rule cards from every other level,
+ * back in authored order — so each family still opens with the rule that
+ * explains it. A theme with no rule cards (every chapter and letter deck) is
+ * handed back exactly as it was.
+ */
+function withRuleCards(theme: string, atLevel: StaticFlashcard[]): StaticFlashcard[] {
+  const authored = THEME_INDEX.get(theme);
+  if (!authored || !authored.some(isRuleCard)) return atLevel;
+  const wanted = new Set(atLevel.map((card) => card.id));
+  return authored.filter((card) => wanted.has(card.id) || isRuleCard(card));
 }
 
 /** Add one topic/letter-shaped deck to the index (theme = the deck's label). */
@@ -277,7 +322,11 @@ export async function getStaticFlashcards(
   const lvl = DECK_INDEX.get(level.toUpperCase());
   if (!lvl) return [];
   if (!chapterId) return [...lvl.values()].flat();
-  return lvl.get(chapterId) ?? [];
+  const atLevel = lvl.get(chapterId) ?? [];
+  // A theme with nothing at this level stays empty, so callers can still tell
+  // "no cards here" apart from "rule cards only".
+  if (atLevel.length === 0) return [];
+  return withRuleCards(chapterId, atLevel);
 }
 
 /**
@@ -307,10 +356,6 @@ export async function getStaticFlashcardsForTheme(
   if (level) return getStaticFlashcards(level, theme);
   if (LETTERWISE_THEME_SET.has(theme)) await ensureLetterwise();
   await ensureTopicDecks(undefined, theme);
-  const out: StaticFlashcard[] = [];
-  for (const themes of DECK_INDEX.values()) {
-    const cards = themes.get(theme);
-    if (cards) out.push(...cards);
-  }
-  return out;
+  // Authored order, not level-grouped order — see THEME_INDEX.
+  return [...(THEME_INDEX.get(theme) ?? [])];
 }
