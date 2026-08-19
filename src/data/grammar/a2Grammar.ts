@@ -9,6 +9,7 @@ import { applyA2Depth } from './a2/a2GrammarDepth';
 import { a2GrammarPart1 } from './a2/a2GrammarPart1';
 import { a2GrammarPart2 } from './a2/a2GrammarPart2';
 import { a2GrammarPart3 } from './a2/a2GrammarPart3';
+import { a2GrammarPart4 } from './a2/a2GrammarPart4';
 
 export const A2_CATEGORIES = [
   'A1 Review',
@@ -21,13 +22,15 @@ export const A2_CATEGORIES = [
   'Pronouns',
   'Negation',
   'Everyday Structures',
-  'Infinitive Clauses'
+  'Infinitive Clauses',
+  'Vocabulary Building'
 ];
 
 const a2GrammarBase: GrammarTopic[] = [
   ...a2GrammarPart1,
   ...a2GrammarPart2,
-  ...a2GrammarPart3
+  ...a2GrammarPart3,
+  ...a2GrammarPart4
 ];
 
 /**

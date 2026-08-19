@@ -39,6 +39,7 @@ const CATEGORY_DE: Record<string, string> = {
   Nominalization: 'Nominalisierung',
   Particles: 'Partikeln',
   Collocations: 'Feste Wortverbindungen',
+  'Vocabulary Building': 'Wortschatzaufbau',
   Idioms: 'Redewendungen',
   // Register and use
   'Everyday Structures': 'Alltagsstrukturen',
