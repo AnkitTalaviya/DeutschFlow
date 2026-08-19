@@ -1,3 +1,5 @@
+import { useTranslation } from 'react-i18next';
+
 import { AppView } from '../../types';
 import { colors, fonts, radius, motion } from '../../lib/theme/tokens';
 import { LearnPathPage } from './LearnPathPage';
@@ -11,17 +13,22 @@ interface LernenTabProps {
 /**
  * Tools that had no entry point of their own before. Kept as data so the grid
  * stays one block of markup rather than six near-identical buttons.
+ *
+ * `key` indexes into the `lernen.tools` namespace: this screen used to hardcode
+ * its German, so a learner reading the app in English still met "Redemittel"
+ * and "Werkzeuge".
  */
-const TOOLS: { view: AppView; emoji: string; title: string; hint: string; aria: string }[] = [
-  { view: 'phrasebook', emoji: '💬', title: 'Redemittel', hint: 'Feste Wendungen für Alltag und Prüfung', aria: 'Open phrasebook' },
-  { view: 'starred',    emoji: '⭐', title: 'Markiert',   hint: 'Deine gespeicherten Wörter',            aria: 'Open starred vocabulary' },
-  { view: 'daily-tips', emoji: '💡', title: 'Tipps',      hint: 'Kurze Lerntipps, jeden Tag neu',        aria: 'Open daily tips' },
-  { view: 'story',      emoji: '📖', title: 'Geschichten', hint: 'KI-Geschichten auf deinem Niveau',     aria: 'Open AI story generator' },
-  { view: 'dictionary', emoji: '🔎', title: 'Wörterbuch', hint: 'Nachschlagen und speichern',            aria: 'Open dictionary' },
-  { view: 'games',      emoji: '🎮', title: 'Spiele',     hint: 'Üben, ohne dass es sich so anfühlt',    aria: 'Open games' },
+const TOOLS: { view: AppView; emoji: string; key: string }[] = [
+  { view: 'phrasebook', emoji: '💬', key: 'phrasebook' },
+  { view: 'starred',    emoji: '⭐', key: 'starred' },
+  { view: 'daily-tips', emoji: '💡', key: 'tips' },
+  { view: 'story',      emoji: '📖', key: 'story' },
+  { view: 'dictionary', emoji: '🔎', key: 'dictionary' },
+  { view: 'games',      emoji: '🎮', key: 'games' },
 ];
 
 export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
+  const { t } = useTranslation();
   return (
     <div>
       {/* Persistent search bar. Points at the content search rather than
@@ -30,7 +37,7 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           the deck. The dictionary is the first result inside. */}
       <button
         onClick={() => setView('search')}
-        aria-label="Search decks, grammar, quizzes and training"
+        aria-label={t('lernen.searchAria')}
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -50,14 +57,14 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           <path d="M21 21l-4.35-4.35" />
         </svg>
         <span style={{ fontFamily: fonts.body, fontSize: 14, color: colors.text.tertiary, fontWeight: 400 }}>
-          Decks, Grammatik, Quiz, Training …
+          {t('lernen.searchPlaceholder')}
         </span>
       </button>
 
       {/* SRS review entry — Study/SRS folds into Lernen per nav decision */}
       <button
         onClick={() => setView('srs')}
-        aria-label="Start SRS review"
+        aria-label={t('lernen.srs.aria')}
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -80,10 +87,10 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           </svg>
           <div>
             <div style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.primary }}>
-              Vokabeln üben
+              {t('lernen.srs.title')}
             </div>
             <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
-              Spaced repetition review
+              {t('lernen.srs.hint')}
             </div>
           </div>
         </div>
@@ -95,7 +102,7 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
       {/* Grammar quizzes — true/false, MCQ, fill-in-the-blank & more */}
       <button
         onClick={() => setView('quizzes')}
-        aria-label="Open grammar quizzes"
+        aria-label={t('lernen.quiz.aria')}
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -118,10 +125,10 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           </svg>
           <div>
             <div style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.primary }}>
-              Grammatik-Quiz
+              {t('lernen.quiz.title')}
             </div>
             <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
-              Teste dich — Modalverben und mehr
+              {t('lernen.quiz.hint')}
             </div>
           </div>
         </div>
@@ -133,7 +140,7 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
       {/* Prüfungsplan — countdown to the exam date, with today's share of the work */}
       <button
         onClick={() => setView('exam-plan')}
-        aria-label="Open exam study plan"
+        aria-label={t('lernen.examPlan.aria')}
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -156,10 +163,10 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           </svg>
           <div>
             <div style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.primary }}>
-              Prüfungsplan
+              {t('lernen.examPlan.title')}
             </div>
             <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
-              Countdown zur Prüfung — dein Pensum für heute
+              {t('lernen.examPlan.hint')}
             </div>
           </div>
         </div>
@@ -171,7 +178,7 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
       {/* Zertifikatstraining — exam-format practice, A1–C2, all sections */}
       <button
         onClick={() => setView('training')}
-        aria-label="Open exam training"
+        aria-label={t('lernen.training.aria')}
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -194,10 +201,10 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           </svg>
           <div>
             <div style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.primary }}>
-              Zertifikatstraining
+              {t('lernen.training.title')}
             </div>
             <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
-              Prüfungsformate A1–C2 — Sprachbausteine, Lesen, Hören, Schreiben, Sprechen
+              {t('lernen.training.hint')}
             </div>
           </div>
         </div>
@@ -218,14 +225,14 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.12em',
           textTransform: 'uppercase', color: colors.text.tertiary, marginBottom: 8,
         }}>
-          Werkzeuge
+          {t('lernen.tools.heading')}
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
           {TOOLS.map((tool) => (
             <button
               key={tool.view}
               onClick={() => setView(tool.view)}
-              aria-label={tool.aria}
+              aria-label={t(`lernen.tools.${tool.key}.aria`)}
               style={{
                 display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 4,
                 padding: '12px 14px', width: '100%', textAlign: 'left', cursor: 'pointer',
@@ -239,12 +246,12 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
               <span style={{
                 fontFamily: fonts.body, fontSize: 12.5, fontWeight: 600, color: colors.text.primary,
               }}>
-                {tool.title}
+                {t(`lernen.tools.${tool.key}.title`)}
               </span>
               <span style={{
                 fontFamily: fonts.body, fontSize: 10.5, color: colors.text.tertiary, lineHeight: 1.35,
               }}>
-                {tool.hint}
+                {t(`lernen.tools.${tool.key}.hint`)}
               </span>
             </button>
           ))}

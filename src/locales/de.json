@@ -1430,6 +1430,7 @@
     "hint": "Hinweis anzeigen",
     "thinkAbout": "Denk an",
     "submit": "Antworten abgeben",
+    "check": "Prüfen",
     "fillAll": "Noch {{count}} Lücken offen",
     "answerAll": "Noch {{count}} Fragen offen",
     "reviewThese": "Das solltest du wiederholen",
@@ -1485,5 +1486,62 @@
   },
   "a11y": {
     "skipToContent": "Zum Hauptinhalt springen"
+  },
+  "lernen": {
+    "searchPlaceholder": "Decks, Grammatik, Quiz, Training …",
+    "searchAria": "Decks, Grammatik, Quiz und Training durchsuchen",
+    "srs": {
+      "title": "Vokabeln üben",
+      "hint": "Karten kommen wieder, kurz bevor du sie vergisst",
+      "aria": "Vokabeltraining starten"
+    },
+    "quiz": {
+      "title": "Grammatik-Quiz",
+      "hint": "Teste dich — Modalverben, Fälle und mehr",
+      "aria": "Grammatik-Quiz öffnen"
+    },
+    "examPlan": {
+      "title": "Prüfungsplan",
+      "hint": "Countdown zur Prüfung — dein Pensum für heute",
+      "aria": "Prüfungsplan öffnen"
+    },
+    "training": {
+      "title": "Zertifikatstraining",
+      "hint": "Echte Prüfungsformate, A1–C2: Lesen, Hören, Schreiben, Sprechen",
+      "aria": "Zertifikatstraining öffnen"
+    },
+    "tools": {
+      "heading": "Werkzeuge",
+      "phrasebook": {
+        "title": "Redemittel",
+        "hint": "Feste Wendungen für Alltag und Prüfung",
+        "aria": "Redemittel öffnen"
+      },
+      "starred": {
+        "title": "Markiert",
+        "hint": "Deine gespeicherten Wörter",
+        "aria": "Markierte Vokabeln öffnen"
+      },
+      "tips": {
+        "title": "Tipps",
+        "hint": "Ein kurzer Lerntipp, jeden Tag neu",
+        "aria": "Tipps öffnen"
+      },
+      "story": {
+        "title": "Geschichten",
+        "hint": "KI-Geschichten auf deinem Niveau",
+        "aria": "Geschichten öffnen"
+      },
+      "dictionary": {
+        "title": "Wörterbuch",
+        "hint": "Nachschlagen und speichern",
+        "aria": "Wörterbuch öffnen"
+      },
+      "games": {
+        "title": "Spiele",
+        "hint": "Üben, ohne dass es sich so anfühlt",
+        "aria": "Spiele öffnen"
+      }
+    }
   }
 }

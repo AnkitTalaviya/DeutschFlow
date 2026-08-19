@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { useTranslation } from 'react-i18next';
 import { AlertTriangle, ArrowLeft, CheckCircle2, RotateCcw, SkipForward, X, XCircle } from 'lucide-react';
 
 import type { QuizQuestion } from '../../data/quizzes/types';
@@ -49,6 +50,7 @@ export function QuizRunner({
 }: QuizRunnerProps) {
   useBodyScrollLock(true);
 
+  const { t } = useTranslation();
   const {
     currentQuestion,
     currentIndex,
@@ -218,14 +220,14 @@ export function QuizRunner({
 
               {wrongAnswers.length > 0 && (
                 <div className="space-y-3">
-                  <h3 className="text-[10px] font-black uppercase tracking-[0.22em] text-df-tx4">Deine Fehler ansehen</h3>
+                  <h3 className="text-[10px] font-black uppercase tracking-[0.22em] text-df-tx4">{t('grammarQuiz.reviewWrongAnswers')}</h3>
                   {wrongAnswers.map((answer) => (
                     <div key={answer.questionId} className="rounded-[1.6rem] border border-df-rose/25 bg-df-rose/10 p-4">
                       <p className="text-sm font-black text-df-tx">{answer.prompt}</p>
                       {answer.userAnswer && (
-                        <p className="mt-2 text-sm font-medium text-df-rose">Deine Antwort: {answer.userAnswer}</p>
+                        <p className="mt-2 text-sm font-medium text-df-rose">{t('grammarQuiz.yourAnswer')}: {answer.userAnswer}</p>
                       )}
-                      <p className="mt-1 text-sm font-bold text-df-mint">Richtige Antwort: {answer.correctAnswer}</p>
+                      <p className="mt-1 text-sm font-bold text-df-mint">{t('grammarQuiz.correctAnswer')}: {answer.correctAnswer}</p>
                       <p className="mt-2 text-xs font-medium leading-relaxed text-df-tx3">{answer.explanation}</p>
                     </div>
                   ))}
@@ -352,7 +354,7 @@ export function QuizRunner({
                         ))}
                       </div>
                     ) : (
-                      <p className="text-sm font-medium text-df-tx4">Tippe die Wörter in der richtigen Reihenfolge an</p>
+                      <p className="text-sm font-medium text-df-tx4">{t('grammarQuiz.tapWords')}</p>
                     )}
                   </div>
                   {phase === 'question' && (
@@ -389,13 +391,13 @@ export function QuizRunner({
                   </div>
                   {!currentAnswerRecord.isCorrect && !currentAnswerRecord.skipped && (
                     <div className="space-y-1">
-                      <p className="text-xs font-black uppercase tracking-[0.18em] text-df-rose">Deine Antwort</p>
+                      <p className="text-xs font-black uppercase tracking-[0.18em] text-df-rose">{t('grammarQuiz.yourAnswer')}</p>
                       <p className="text-sm font-medium text-df-rose">{normalizeAnswer(currentAnswerRecord.userAnswer) || '(empty)'}</p>
                     </div>
                   )}
                   {!currentAnswerRecord.isCorrect && (
                     <div className="space-y-1">
-                      <p className="text-xs font-black uppercase tracking-[0.18em] text-df-mint">Richtige Antwort</p>
+                      <p className="text-xs font-black uppercase tracking-[0.18em] text-df-mint">{t('grammarQuiz.correctAnswer')}</p>
                       <p className="text-sm font-bold text-df-mint">{currentAnswerRecord.correctAnswer}</p>
                     </div>
                   )}

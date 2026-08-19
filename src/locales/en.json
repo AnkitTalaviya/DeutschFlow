@@ -1430,6 +1430,7 @@
     "hint": "Give me a hint",
     "thinkAbout": "Think about",
     "submit": "Submit answers",
+    "check": "Check",
     "fillAll": "{{count}} gaps still empty",
     "answerAll": "{{count}} questions unanswered",
     "reviewThese": "Worth reviewing",
@@ -1485,5 +1486,62 @@
   },
   "a11y": {
     "skipToContent": "Skip to main content"
+  },
+  "lernen": {
+    "searchPlaceholder": "Decks, grammar, quizzes, training …",
+    "searchAria": "Search decks, grammar, quizzes and training",
+    "srs": {
+      "title": "Practise vocabulary",
+      "hint": "Cards come back just before you forget them",
+      "aria": "Start vocabulary review"
+    },
+    "quiz": {
+      "title": "Grammar quiz",
+      "hint": "Test yourself — modal verbs, cases and more",
+      "aria": "Open grammar quizzes"
+    },
+    "examPlan": {
+      "title": "Exam plan",
+      "hint": "Countdown to your exam, with today's share of the work",
+      "aria": "Open exam study plan"
+    },
+    "training": {
+      "title": "Exam training",
+      "hint": "Real exam formats, A1–C2: reading, listening, writing, speaking",
+      "aria": "Open exam training"
+    },
+    "tools": {
+      "heading": "Tools",
+      "phrasebook": {
+        "title": "Phrases",
+        "hint": "Set expressions for daily life and exams",
+        "aria": "Open phrasebook"
+      },
+      "starred": {
+        "title": "Starred",
+        "hint": "The words you saved",
+        "aria": "Open starred vocabulary"
+      },
+      "tips": {
+        "title": "Tips",
+        "hint": "A short learning tip, new every day",
+        "aria": "Open daily tips"
+      },
+      "story": {
+        "title": "Stories",
+        "hint": "AI stories at your level",
+        "aria": "Open AI story generator"
+      },
+      "dictionary": {
+        "title": "Dictionary",
+        "hint": "Look a word up and save it",
+        "aria": "Open dictionary"
+      },
+      "games": {
+        "title": "Games",
+        "hint": "Practice that does not feel like practice",
+        "aria": "Open games"
+      }
+    }
   }
 }
