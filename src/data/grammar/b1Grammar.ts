@@ -5,6 +5,7 @@ import { b1GrammarPart3 } from './b1/b1GrammarPart3';
 import { b1GrammarPart4 } from './b1/b1GrammarPart4';
 import { b1GrammarPart5 } from './b1/b1GrammarPart5';
 import { b1GrammarPart6 } from './b1/b1GrammarPart6';
+import { b1GrammarPart7 } from './b1/b1GrammarPart7';
 
 export const B1_CATEGORIES = [
   'A2 Review',
@@ -20,7 +21,8 @@ export const B1_CATEGORIES = [
   'Adjectives',
   'Pronouns',
   'Everyday Structures',
-  'Satzbausteine'
+  'Satzbausteine',
+  'Wortbausteine'
 ];
 
 export const b1Grammar: GrammarTopic[] = [
@@ -29,7 +31,8 @@ export const b1Grammar: GrammarTopic[] = [
   ...b1GrammarPart3,
   ...b1GrammarPart4,
   ...b1GrammarPart5,
-  ...b1GrammarPart6
+  ...b1GrammarPart6,
+  ...b1GrammarPart7
 ];
 
 export const b1GrammarLearningOrder = b1Grammar.map((topic) => topic.id);

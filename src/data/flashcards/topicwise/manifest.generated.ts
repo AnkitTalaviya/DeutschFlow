@@ -443,6 +443,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_work_future_jobs.json'),
   },
   {
+    file: "topic_wortbausteine.json",
+    theme: "Word Building: What Each Ending Means (Wortbausteine)",
+    levels: ["A1","A2","B1","B2"],
+    count: 94,
+    load: () => import('./topic_wortbausteine.json'),
+  },
+  {
     file: "topic_wortfamilien.json",
     theme: "Word Families: Verb → Noun (Wortfamilien)",
     levels: ["A1","A2","B1","B2"],

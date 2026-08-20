@@ -1322,7 +1322,8 @@
     "next": "Continue",
     "back": "Back",
     "toQuiz": "Practice — {{count}} questions",
-    "checksDone": "{{count}} checks done"
+    "checksDone": "{{count}} checks done",
+    "practiceDeck": "Practise this with a deck"
   },
   "reading": {
     "todayHeading": "Reading today"

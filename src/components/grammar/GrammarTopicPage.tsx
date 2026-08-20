@@ -29,6 +29,7 @@ import { colors, fonts, radius } from '../../lib/theme/tokens';
 import { GrammarLesson } from './GrammarLesson';
 import { QuizHistorySummary } from './QuizHistorySummary';
 import { ReadingControls } from './ReadingControls';
+import { FLASHCARD_THEME_KEY } from '../../lib/search/keys';
 
 export const GRAMMAR_TOPIC_ID_KEY = 'sprako:grammar:topicId';
 
@@ -278,6 +279,20 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
     })
     .filter((x): x is { id: string; title: string } => x !== null);
 
+  /**
+   * Hand the deck generator a theme and jump there — the same one-shot
+   * sessionStorage hand-off the search screen and the exam plan already use,
+   * so arriving at the deck screen any other way does not reopen this deck.
+   */
+  const handleOpenDeck = (theme: string) => {
+    try {
+      window.sessionStorage.setItem(FLASHCARD_THEME_KEY, theme);
+    } catch {
+      // private mode: the deck screen still opens, just without the preselection
+    }
+    setView('srs');
+  };
+
   const handleOpenTopic = (nextId: string) => {
     window.sessionStorage.setItem(GRAMMAR_TOPIC_ID_KEY, nextId);
     setTopicId(nextId);
@@ -480,6 +495,8 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
           quizCount={topic.quiz.length}
           related={relatedLinks}
           onOpenTopic={handleOpenTopic}
+          decks={topic.practiceDecks}
+          onOpenDeck={handleOpenDeck}
         />
       ) : (
         <section style={{

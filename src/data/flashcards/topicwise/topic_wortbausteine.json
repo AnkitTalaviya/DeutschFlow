@@ -1,0 +1,1547 @@
+{
+  "topicId": "wortbausteine",
+  "topicTitle": "Word Building: What Each Ending Means (Wortbausteine)",
+  "theme": "Word Building: What Each Ending Means (Wortbausteine)",
+  "level": "B1",
+  "category": "core",
+  "icon": "🧩",
+  "description": "Not which article an ending takes, but what the ending is FOR: -ung eats a verb and gives you the action, -heit eats an adjective and gives you the quality, -chen makes things small and neuter even when they are girls. Thirteen building blocks, each opening with its job (A1–B2).",
+  "flashcards": [
+    {
+      "id": "wb-ung-00",
+      "german": "-ung",
+      "english": "JOB — eats a verb, produces the action or its result. Always die. prüfen is something you do; die Prüfung is the thing that results.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "prüfen → die Prüfung",
+        "english": "Verb in, action noun out."
+      },
+      "tags": [
+        "wortbaustein",
+        "ung",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-ung-01",
+      "german": "prüfen → die Prüfung",
+      "english": "to test → the exam",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "prüfen + -ung",
+        "english": "the action, or what it results in"
+      },
+      "tags": [
+        "wortbaustein",
+        "ung"
+      ]
+    },
+    {
+      "id": "wb-ung-02",
+      "german": "lösen → die Lösung",
+      "english": "to solve → the solution",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "lösen + -ung",
+        "english": "the action, or what it results in"
+      },
+      "tags": [
+        "wortbaustein",
+        "ung"
+      ]
+    },
+    {
+      "id": "wb-ung-03",
+      "german": "meinen → die Meinung",
+      "english": "to think → the opinion",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "meinen + -ung",
+        "english": "the action, or what it results in"
+      },
+      "tags": [
+        "wortbaustein",
+        "ung"
+      ]
+    },
+    {
+      "id": "wb-ung-04",
+      "german": "wohnen → die Wohnung",
+      "english": "to live → the flat",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "wohnen + -ung",
+        "english": "the action, or what it results in"
+      },
+      "tags": [
+        "wortbaustein",
+        "ung"
+      ]
+    },
+    {
+      "id": "wb-ung-05",
+      "german": "bewegen → die Bewegung",
+      "english": "to move → the movement",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "bewegen + -ung",
+        "english": "the action, or what it results in"
+      },
+      "tags": [
+        "wortbaustein",
+        "ung"
+      ]
+    },
+    {
+      "id": "wb-ung-06",
+      "german": "erklären → die Erklärung",
+      "english": "to explain → the explanation",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "erklären + -ung",
+        "english": "the action, or what it results in"
+      },
+      "tags": [
+        "wortbaustein",
+        "ung"
+      ]
+    },
+    {
+      "id": "wb-heit-00",
+      "german": "-heit",
+      "english": "JOB — eats an adjective, produces the quality of being that. Always die. frei is how something is; die Freiheit is the quality itself.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "frei → die Freiheit",
+        "english": "Adjective in, quality noun out."
+      },
+      "tags": [
+        "wortbaustein",
+        "heit",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-heit-01",
+      "german": "frei → die Freiheit",
+      "english": "free → freedom",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "frei + -heit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "heit"
+      ]
+    },
+    {
+      "id": "wb-heit-02",
+      "german": "schön → die Schönheit",
+      "english": "beautiful → beauty",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "schön + -heit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "heit"
+      ]
+    },
+    {
+      "id": "wb-heit-03",
+      "german": "krank → die Krankheit",
+      "english": "ill → the illness",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "krank + -heit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "heit"
+      ]
+    },
+    {
+      "id": "wb-heit-04",
+      "german": "sicher → die Sicherheit",
+      "english": "safe, certain → safety, certainty",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "sicher + -heit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "heit"
+      ]
+    },
+    {
+      "id": "wb-heit-05",
+      "german": "gesund → die Gesundheit",
+      "english": "healthy → health",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "gesund + -heit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "heit"
+      ]
+    },
+    {
+      "id": "wb-heit-06",
+      "german": "dumm → die Dummheit",
+      "english": "stupid → stupidity",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "dumm + -heit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "heit"
+      ]
+    },
+    {
+      "id": "wb-heit-07",
+      "german": "klug → die Klugheit",
+      "english": "clever → cleverness",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "klug + -heit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "heit"
+      ]
+    },
+    {
+      "id": "wb-heit-08",
+      "german": "faul → die Faulheit",
+      "english": "lazy → laziness",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "faul + -heit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "heit"
+      ]
+    },
+    {
+      "id": "wb-keit-00",
+      "german": "-keit",
+      "english": "JOB — the same job as -heit, but the form -heit cannot follow certain endings. After -ig, -lich, -bar and -sam, German switches to -keit. Also always die. There is no meaning difference at all: only the sound decides.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "möglich → die Möglichkeit",
+        "english": "Adjective on -ig/-lich/-bar/-sam in, quality noun out."
+      },
+      "tags": [
+        "wortbaustein",
+        "keit",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-keit-01",
+      "german": "möglich → die Möglichkeit",
+      "english": "possible → the possibility",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "möglich + -keit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "keit"
+      ]
+    },
+    {
+      "id": "wb-keit-02",
+      "german": "schwierig → die Schwierigkeit",
+      "english": "difficult → the difficulty",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "schwierig + -keit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "keit"
+      ]
+    },
+    {
+      "id": "wb-keit-03",
+      "german": "freundlich → die Freundlichkeit",
+      "english": "friendly → friendliness",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "freundlich + -keit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "keit"
+      ]
+    },
+    {
+      "id": "wb-keit-04",
+      "german": "pünktlich → die Pünktlichkeit",
+      "english": "punctual → punctuality",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "pünktlich + -keit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "keit"
+      ]
+    },
+    {
+      "id": "wb-keit-05",
+      "german": "einsam → die Einsamkeit",
+      "english": "lonely → loneliness (after -sam)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "einsam + -keit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "keit"
+      ]
+    },
+    {
+      "id": "wb-keit-06",
+      "german": "fähig → die Fähigkeit",
+      "english": "able → the ability",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "fähig + -keit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "keit"
+      ]
+    },
+    {
+      "id": "wb-keit-07",
+      "german": "dankbar → die Dankbarkeit",
+      "english": "grateful → gratitude (after -bar)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "dankbar + -keit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "keit"
+      ]
+    },
+    {
+      "id": "wb-keit-08",
+      "german": "höflich → die Höflichkeit",
+      "english": "polite → politeness",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "höflich + -keit",
+        "english": "the quality of being that"
+      },
+      "tags": [
+        "wortbaustein",
+        "keit"
+      ]
+    },
+    {
+      "id": "wb-schaft-00",
+      "german": "-schaft",
+      "english": "JOB — eats a noun (sometimes an adjective) and produces a group, a bond, or a whole field. Always die. One Freund is a person; die Freundschaft is what runs between two of them.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "der Freund → die Freundschaft",
+        "english": "Noun in, group or bond out."
+      },
+      "tags": [
+        "wortbaustein",
+        "schaft",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-schaft-01",
+      "german": "der Freund → die Freundschaft",
+      "english": "the friend → friendship",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "der Freund + -schaft",
+        "english": "the group, the bond, or the whole field"
+      },
+      "tags": [
+        "wortbaustein",
+        "schaft"
+      ]
+    },
+    {
+      "id": "wb-schaft-02",
+      "german": "der Nachbar → die Nachbarschaft",
+      "english": "the neighbour → the neighbourhood",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "der Nachbar + -schaft",
+        "english": "the group, the bond, or the whole field"
+      },
+      "tags": [
+        "wortbaustein",
+        "schaft"
+      ]
+    },
+    {
+      "id": "wb-schaft-03",
+      "german": "das Land → die Landschaft",
+      "english": "the land → the landscape",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "das Land + -schaft",
+        "english": "the group, the bond, or the whole field"
+      },
+      "tags": [
+        "wortbaustein",
+        "schaft"
+      ]
+    },
+    {
+      "id": "wb-schaft-04",
+      "german": "wissen → die Wissenschaft",
+      "english": "to know → science",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "wissen + -schaft",
+        "english": "the group, the bond, or the whole field"
+      },
+      "tags": [
+        "wortbaustein",
+        "schaft"
+      ]
+    },
+    {
+      "id": "wb-schaft-05",
+      "german": "bereit → die Bereitschaft",
+      "english": "ready → readiness (from an adjective)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "bereit + -schaft",
+        "english": "the group, the bond, or the whole field"
+      },
+      "tags": [
+        "wortbaustein",
+        "schaft"
+      ]
+    },
+    {
+      "id": "wb-schaft-06",
+      "german": "eigen → die Eigenschaft",
+      "english": "own → the quality, characteristic",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "eigen + -schaft",
+        "english": "the group, the bond, or the whole field"
+      },
+      "tags": [
+        "wortbaustein",
+        "schaft"
+      ]
+    },
+    {
+      "id": "wb-schaft-07",
+      "german": "der Mann → die Mannschaft",
+      "english": "the man → the team",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "der Mann + -schaft",
+        "english": "the group, the bond, or the whole field"
+      },
+      "tags": [
+        "wortbaustein",
+        "schaft"
+      ]
+    },
+    {
+      "id": "wb-schaft-08",
+      "german": "der Partner → die Partnerschaft",
+      "english": "the partner → the partnership",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "der Partner + -schaft",
+        "english": "the group, the bond, or the whole field"
+      },
+      "tags": [
+        "wortbaustein",
+        "schaft"
+      ]
+    },
+    {
+      "id": "wb-nis-00",
+      "german": "-nis",
+      "english": "JOB — eats a verb and produces a result or a state you end up in. Usually das, but three common ones are die: die Erlaubnis, die Kenntnis, die Erkenntnis. The plural doubles the s: die Ergebnisse.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "erleben → das Erlebnis",
+        "english": "Verb in, result or state out."
+      },
+      "tags": [
+        "wortbaustein",
+        "nis",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-nis-01",
+      "german": "erleben → das Erlebnis",
+      "english": "to experience → the experience",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "erleben + -nis",
+        "english": "the result, or the state you end up in"
+      },
+      "tags": [
+        "wortbaustein",
+        "nis"
+      ]
+    },
+    {
+      "id": "wb-nis-02",
+      "german": "ergeben → das Ergebnis",
+      "english": "to result in → the result",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "ergeben + -nis",
+        "english": "the result, or the state you end up in"
+      },
+      "tags": [
+        "wortbaustein",
+        "nis"
+      ]
+    },
+    {
+      "id": "wb-nis-03",
+      "german": "verstehen → das Verständnis",
+      "english": "to understand → understanding",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "verstehen + -nis",
+        "english": "the result, or the state you end up in"
+      },
+      "tags": [
+        "wortbaustein",
+        "nis"
+      ]
+    },
+    {
+      "id": "wb-nis-04",
+      "german": "hindern → das Hindernis",
+      "english": "to hinder → the obstacle",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "hindern + -nis",
+        "english": "the result, or the state you end up in"
+      },
+      "tags": [
+        "wortbaustein",
+        "nis"
+      ]
+    },
+    {
+      "id": "wb-nis-05",
+      "german": "erlauben → die Erlaubnis",
+      "english": "to allow → permission (die!)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "erlauben + -nis",
+        "english": "the result, or the state you end up in"
+      },
+      "tags": [
+        "wortbaustein",
+        "nis"
+      ]
+    },
+    {
+      "id": "wb-nis-06",
+      "german": "kennen → die Kenntnis",
+      "english": "to know → knowledge (die!)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "kennen + -nis",
+        "english": "the result, or the state you end up in"
+      },
+      "tags": [
+        "wortbaustein",
+        "nis"
+      ]
+    },
+    {
+      "id": "wb-er-00",
+      "german": "-er",
+      "english": "JOB — eats a verb and produces the person doing it. Always der. Sometimes an umlaut appears on the way: backen becomes der Bäcker.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "lehren → der Lehrer",
+        "english": "Verb in, person out."
+      },
+      "tags": [
+        "wortbaustein",
+        "er",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-er-01",
+      "german": "lehren → der Lehrer",
+      "english": "to teach → the teacher",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "lehren + -er",
+        "english": "the person who does it"
+      },
+      "tags": [
+        "wortbaustein",
+        "er"
+      ]
+    },
+    {
+      "id": "wb-er-02",
+      "german": "fahren → der Fahrer",
+      "english": "to drive → the driver",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "fahren + -er",
+        "english": "the person who does it"
+      },
+      "tags": [
+        "wortbaustein",
+        "er"
+      ]
+    },
+    {
+      "id": "wb-er-03",
+      "german": "backen → der Bäcker",
+      "english": "to bake → the baker (umlaut)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "backen + -er",
+        "english": "the person who does it"
+      },
+      "tags": [
+        "wortbaustein",
+        "er"
+      ]
+    },
+    {
+      "id": "wb-er-04",
+      "german": "malen → der Maler",
+      "english": "to paint → the painter",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "malen + -er",
+        "english": "the person who does it"
+      },
+      "tags": [
+        "wortbaustein",
+        "er"
+      ]
+    },
+    {
+      "id": "wb-er-05",
+      "german": "spielen → der Spieler",
+      "english": "to play → the player",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "spielen + -er",
+        "english": "the person who does it"
+      },
+      "tags": [
+        "wortbaustein",
+        "er"
+      ]
+    },
+    {
+      "id": "wb-er-06",
+      "german": "hören → der Hörer",
+      "english": "to listen → the listener",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "hören + -er",
+        "english": "the person who does it"
+      },
+      "tags": [
+        "wortbaustein",
+        "er"
+      ]
+    },
+    {
+      "id": "wb-in-00",
+      "german": "-in",
+      "english": "JOB — eats a person and produces the female one. Always die, and the plural doubles the n: die Lehrerinnen. A short stem vowel often takes an umlaut: der Arzt becomes die Ärztin.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "der Lehrer → die Lehrerin",
+        "english": "Person in, female person out."
+      },
+      "tags": [
+        "wortbaustein",
+        "in",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-in-01",
+      "german": "der Lehrer → die Lehrerin",
+      "english": "the teacher → the female teacher",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "der Lehrer + -in",
+        "english": "the female one"
+      },
+      "tags": [
+        "wortbaustein",
+        "in"
+      ]
+    },
+    {
+      "id": "wb-in-02",
+      "german": "der Arzt → die Ärztin",
+      "english": "the doctor → the female doctor (umlaut)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "der Arzt + -in",
+        "english": "the female one"
+      },
+      "tags": [
+        "wortbaustein",
+        "in"
+      ]
+    },
+    {
+      "id": "wb-in-03",
+      "german": "der Freund → die Freundin",
+      "english": "the friend → the female friend",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "der Freund + -in",
+        "english": "the female one"
+      },
+      "tags": [
+        "wortbaustein",
+        "in"
+      ]
+    },
+    {
+      "id": "wb-in-04",
+      "german": "der Student → die Studentin",
+      "english": "the student → the female student",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "der Student + -in",
+        "english": "the female one"
+      },
+      "tags": [
+        "wortbaustein",
+        "in"
+      ]
+    },
+    {
+      "id": "wb-in-05",
+      "german": "der Koch → die Köchin",
+      "english": "the cook → the female cook (umlaut)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "der Koch + -in",
+        "english": "the female one"
+      },
+      "tags": [
+        "wortbaustein",
+        "in"
+      ]
+    },
+    {
+      "id": "wb-in-06",
+      "german": "der Nachbar → die Nachbarin",
+      "english": "the neighbour → the female neighbour",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "der Nachbar + -in",
+        "english": "the female one"
+      },
+      "tags": [
+        "wortbaustein",
+        "in"
+      ]
+    },
+    {
+      "id": "wb-chen-00",
+      "german": "-chen / -lein",
+      "english": "JOB — eats a noun and makes it small, or fond. ALWAYS das, and this is the ending that proves endings beat meaning: das Mädchen is neuter although a Mädchen is a girl. The stem usually takes an umlaut.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "die Magd → das Mädchen",
+        "english": "Noun in, small thing out — and always das."
+      },
+      "tags": [
+        "wortbaustein",
+        "chen",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-chen-01",
+      "german": "der Hund → das Hündchen",
+      "english": "the dog → the little dog",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "der Hund + -chen/-lein",
+        "english": "a small one - and always das"
+      },
+      "tags": [
+        "wortbaustein",
+        "chen"
+      ]
+    },
+    {
+      "id": "wb-chen-02",
+      "german": "das Brot → das Brötchen",
+      "english": "the bread → the bread roll",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "das Brot + -chen/-lein",
+        "english": "a small one - and always das"
+      },
+      "tags": [
+        "wortbaustein",
+        "chen"
+      ]
+    },
+    {
+      "id": "wb-chen-03",
+      "german": "die Stadt → das Städtchen",
+      "english": "the town → the little town",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "die Stadt + -chen/-lein",
+        "english": "a small one - and always das"
+      },
+      "tags": [
+        "wortbaustein",
+        "chen"
+      ]
+    },
+    {
+      "id": "wb-chen-04",
+      "german": "das Haus → das Häuschen",
+      "english": "the house → the little house",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "das Haus + -chen/-lein",
+        "english": "a small one - and always das"
+      },
+      "tags": [
+        "wortbaustein",
+        "chen"
+      ]
+    },
+    {
+      "id": "wb-chen-05",
+      "german": "die Magd → das Mädchen",
+      "english": "the maid → the girl (neuter, despite the meaning)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "die Magd + -chen/-lein",
+        "english": "a small one - and always das"
+      },
+      "tags": [
+        "wortbaustein",
+        "chen"
+      ]
+    },
+    {
+      "id": "wb-chen-06",
+      "german": "das Buch → das Büchlein",
+      "english": "the book → the booklet (-lein does the same job)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "das Buch + -chen/-lein",
+        "english": "a small one - and always das"
+      },
+      "tags": [
+        "wortbaustein",
+        "chen"
+      ]
+    },
+    {
+      "id": "wb-ei-00",
+      "german": "-ei",
+      "english": "JOB — eats a person or a verb and produces the place where it happens, or an activity that will not stop. Always die. Note the stress: it lands on the -EI.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "backen → die Bäckerei",
+        "english": "Verb or person in, place or endless activity out."
+      },
+      "tags": [
+        "wortbaustein",
+        "ei",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-ei-01",
+      "german": "backen → die Bäckerei",
+      "english": "to bake → the bakery",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "backen + -ei",
+        "english": "the place where it happens, or an activity that will not stop"
+      },
+      "tags": [
+        "wortbaustein",
+        "ei"
+      ]
+    },
+    {
+      "id": "wb-ei-02",
+      "german": "der Metzger → die Metzgerei",
+      "english": "the butcher → the butcher’s shop",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "der Metzger + -ei",
+        "english": "the place where it happens, or an activity that will not stop"
+      },
+      "tags": [
+        "wortbaustein",
+        "ei"
+      ]
+    },
+    {
+      "id": "wb-ei-03",
+      "german": "malen → die Malerei",
+      "english": "to paint → painting (the art)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "malen + -ei",
+        "english": "the place where it happens, or an activity that will not stop"
+      },
+      "tags": [
+        "wortbaustein",
+        "ei"
+      ]
+    },
+    {
+      "id": "wb-ei-04",
+      "german": "das Buch → die Bücherei",
+      "english": "the book → the library",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "das Buch + -ei",
+        "english": "the place where it happens, or an activity that will not stop"
+      },
+      "tags": [
+        "wortbaustein",
+        "ei"
+      ]
+    },
+    {
+      "id": "wb-ei-05",
+      "german": "streiten → die Streiterei",
+      "english": "to argue → constant bickering",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "streiten + -ei",
+        "english": "the place where it happens, or an activity that will not stop"
+      },
+      "tags": [
+        "wortbaustein",
+        "ei"
+      ]
+    },
+    {
+      "id": "wb-tum-00",
+      "german": "-tum",
+      "english": "JOB — eats an adjective or verb and produces a domain, a holding, or a condition. Usually das, but the two most common ones are der: der Reichtum and der Irrtum. Learn those two with the rule.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "eigen → das Eigentum",
+        "english": "Adjective in, domain or holding out."
+      },
+      "tags": [
+        "wortbaustein",
+        "tum",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-tum-01",
+      "german": "eigen → das Eigentum",
+      "english": "own → property",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "eigen + -tum",
+        "english": "the domain, holding or condition"
+      },
+      "tags": [
+        "wortbaustein",
+        "tum"
+      ]
+    },
+    {
+      "id": "wb-tum-02",
+      "german": "wachsen → das Wachstum",
+      "english": "to grow → growth",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "wachsen + -tum",
+        "english": "the domain, holding or condition"
+      },
+      "tags": [
+        "wortbaustein",
+        "tum"
+      ]
+    },
+    {
+      "id": "wb-tum-03",
+      "german": "reich → der Reichtum",
+      "english": "rich → wealth (der!)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "reich + -tum",
+        "english": "the domain, holding or condition"
+      },
+      "tags": [
+        "wortbaustein",
+        "tum"
+      ]
+    },
+    {
+      "id": "wb-tum-04",
+      "german": "irren → der Irrtum",
+      "english": "to err → the error (der!)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "irren + -tum",
+        "english": "the domain, holding or condition"
+      },
+      "tags": [
+        "wortbaustein",
+        "tum"
+      ]
+    },
+    {
+      "id": "wb-ismus-00",
+      "german": "-ismus",
+      "english": "JOB — a borrowed ending that produces a system, a doctrine or an attitude. Always der, with no exception. The plural swaps to -ismen: die Kapitalismen.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "das Kapital → der Kapitalismus",
+        "english": "A system or a belief, always masculine."
+      },
+      "tags": [
+        "wortbaustein",
+        "ismus",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-ismus-01",
+      "german": "das Kapital → der Kapitalismus",
+      "english": "capital → capitalism",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "das Kapital + -ismus",
+        "english": "the system, doctrine or attitude"
+      },
+      "tags": [
+        "wortbaustein",
+        "ismus"
+      ]
+    },
+    {
+      "id": "wb-ismus-02",
+      "german": "der Tourist → der Tourismus",
+      "english": "the tourist → tourism",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "der Tourist + -ismus",
+        "english": "the system, doctrine or attitude"
+      },
+      "tags": [
+        "wortbaustein",
+        "ismus"
+      ]
+    },
+    {
+      "id": "wb-ismus-03",
+      "german": "der Journalist → der Journalismus",
+      "english": "the journalist → journalism",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "der Journalist + -ismus",
+        "english": "the system, doctrine or attitude"
+      },
+      "tags": [
+        "wortbaustein",
+        "ismus"
+      ]
+    },
+    {
+      "id": "wb-ismus-04",
+      "german": "der Egoist → der Egoismus",
+      "english": "the egoist → egoism",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "der Egoist + -ismus",
+        "english": "the system, doctrine or attitude"
+      },
+      "tags": [
+        "wortbaustein",
+        "ismus"
+      ]
+    },
+    {
+      "id": "wb-ismus-05",
+      "german": "real → der Realismus",
+      "english": "real → realism",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "real + -ismus",
+        "english": "the system, doctrine or attitude"
+      },
+      "tags": [
+        "wortbaustein",
+        "ismus"
+      ]
+    },
+    {
+      "id": "wb-ge-00",
+      "german": "Ge- (vorne)",
+      "english": "JOB — the only one that goes at the FRONT, not the end. It gathers many of something into one word, and the result is nearly always das. Often paired with -e: der Berg becomes das Gebirge.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "der Berg → das Gebirge",
+        "english": "A prefix, not a suffix — and it collects."
+      },
+      "tags": [
+        "wortbaustein",
+        "ge",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-ge-01",
+      "german": "der Berg → das Gebirge",
+      "english": "the mountain → the mountain range",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "der Berg + Ge- davor",
+        "english": "many of them gathered into one"
+      },
+      "tags": [
+        "wortbaustein",
+        "ge"
+      ]
+    },
+    {
+      "id": "wb-ge-02",
+      "german": "backen → das Gebäck",
+      "english": "to bake → pastries",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "backen + Ge- davor",
+        "english": "many of them gathered into one"
+      },
+      "tags": [
+        "wortbaustein",
+        "ge"
+      ]
+    },
+    {
+      "id": "wb-ge-03",
+      "german": "reden → das Gerede",
+      "english": "to talk → idle chatter",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B2",
+      "example1": {
+        "german": "reden + Ge- davor",
+        "english": "many of them gathered into one"
+      },
+      "tags": [
+        "wortbaustein",
+        "ge"
+      ]
+    },
+    {
+      "id": "wb-ge-04",
+      "german": "bauen → das Gebäude",
+      "english": "to build → the building",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "bauen + Ge- davor",
+        "english": "many of them gathered into one"
+      },
+      "tags": [
+        "wortbaustein",
+        "ge"
+      ]
+    },
+    {
+      "id": "wb-ge-05",
+      "german": "fühlen → das Gefühl",
+      "english": "to feel → the feeling",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "fühlen + Ge- davor",
+        "english": "many of them gathered into one"
+      },
+      "tags": [
+        "wortbaustein",
+        "ge"
+      ]
+    },
+    {
+      "id": "wb-adj-00",
+      "german": "Endungen für Adjektive",
+      "english": "JOB — the same logic runs backwards: these endings eat a noun or a verb and produce an ADJECTIVE. -bar says it is possible, -los says it is missing, -ig and -lich say it belongs to, -voll and -reich say there is a lot, -arm says there is little.",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "machen → machbar",
+        "english": "Noun or verb in, adjective out."
+      },
+      "tags": [
+        "wortbaustein",
+        "adj",
+        "regel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wb-adj-01",
+      "german": "machen → machbar",
+      "english": "to do → doable (-bar = possible)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "machen + eine Adjektiv-Endung",
+        "english": "an adjective describing the thing"
+      },
+      "tags": [
+        "wortbaustein",
+        "adj"
+      ]
+    },
+    {
+      "id": "wb-adj-02",
+      "german": "essen → essbar",
+      "english": "to eat → edible",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "essen + eine Adjektiv-Endung",
+        "english": "an adjective describing the thing"
+      },
+      "tags": [
+        "wortbaustein",
+        "adj"
+      ]
+    },
+    {
+      "id": "wb-adj-03",
+      "german": "die Arbeit → arbeitslos",
+      "english": "work → unemployed (-los = without)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "die Arbeit + eine Adjektiv-Endung",
+        "english": "an adjective describing the thing"
+      },
+      "tags": [
+        "wortbaustein",
+        "adj"
+      ]
+    },
+    {
+      "id": "wb-adj-04",
+      "german": "die Kosten → kostenlos",
+      "english": "costs → free of charge",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A2",
+      "example1": {
+        "german": "die Kosten + eine Adjektiv-Endung",
+        "english": "an adjective describing the thing"
+      },
+      "tags": [
+        "wortbaustein",
+        "adj"
+      ]
+    },
+    {
+      "id": "wb-adj-05",
+      "german": "die Ruhe → ruhig",
+      "english": "calm (noun) → calm (adjective)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "die Ruhe + eine Adjektiv-Endung",
+        "english": "an adjective describing the thing"
+      },
+      "tags": [
+        "wortbaustein",
+        "adj"
+      ]
+    },
+    {
+      "id": "wb-adj-06",
+      "german": "der Freund → freundlich",
+      "english": "the friend → friendly",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "A1",
+      "example1": {
+        "german": "der Freund + eine Adjektiv-Endung",
+        "english": "an adjective describing the thing"
+      },
+      "tags": [
+        "wortbaustein",
+        "adj"
+      ]
+    },
+    {
+      "id": "wb-adj-07",
+      "german": "der Wert → wertvoll",
+      "english": "the value → valuable (-voll = full of)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "der Wert + eine Adjektiv-Endung",
+        "english": "an adjective describing the thing"
+      },
+      "tags": [
+        "wortbaustein",
+        "adj"
+      ]
+    },
+    {
+      "id": "wb-adj-08",
+      "german": "der Erfolg → erfolgreich",
+      "english": "the success → successful (-reich = rich in)",
+      "phonetics": "",
+      "partOfSpeech": "other",
+      "level": "B1",
+      "example1": {
+        "german": "der Erfolg + eine Adjektiv-Endung",
+        "english": "an adjective describing the thing"
+      },
+      "tags": [
+        "wortbaustein",
+        "adj"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "The ending is not decoration. Each one has a job, and the job is why the gender is fixed.",
+    "Read the front as a machine: what goes in on the left, what comes out on the right.",
+    "Endings that build abstract nouns from verbs and adjectives are feminine. That is why -ung, -heit, -keit, -schaft and -ei all take die.",
+    "das Mädchen is the proof: when ending and meaning disagree, the ending wins."
+  ]
+}

@@ -91,6 +91,8 @@ export interface GrammarTopicDefinition {
   exampleNotes?: Record<string, string>;
   /** Ids of topics to offer as the next step once the lesson is finished. */
   relatedTopics?: string[];
+  /** Flashcard deck theme labels to offer alongside them. */
+  practiceDecks?: string[];
 }
 
 function createTopic(topic: GrammarTopicDefinition) {
@@ -217,6 +219,7 @@ export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefin
       builds: topic.practice.sentenceBuild ?? [],
     },
     relatedTopics: topic.relatedTopics ?? [],
+    practiceDecks: topic.practiceDecks ?? [],
     exampleNotes: Object.fromEntries(
       topic.lesson.examples
         .filter((e) => e.breakdown)

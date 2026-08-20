@@ -1322,7 +1322,8 @@
     "next": "Weiter",
     "back": "Zurück",
     "toQuiz": "Üben — {{count}} Fragen",
-    "checksDone": "{{count}} Fragen beantwortet"
+    "checksDone": "{{count}} Fragen beantwortet",
+    "practiceDeck": "Mit einem Deck üben"
   },
   "reading": {
     "todayHeading": "Lesen heute"

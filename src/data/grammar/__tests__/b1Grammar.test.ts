@@ -4,6 +4,7 @@ import type { GrammarTopic } from '../../../types/grammar';
 import { b1Grammar, B1_CATEGORIES } from '../b1Grammar';
 import { b1GrammarPart5 } from '../b1/b1GrammarPart5';
 import { b1GrammarPart6 } from '../b1/b1GrammarPart6';
+import { b1GrammarPart7 } from '../b1/b1GrammarPart7';
 
 /**
  * B1 is the biggest level in the app — 74 topics — and had no test file at all.
@@ -16,7 +17,7 @@ import { b1GrammarPart6 } from '../b1/b1GrammarPart6';
  */
 
 /** Parts written under R3; parts 1–4 predate it. */
-const GERMAN_ONLY = [...b1GrammarPart5, ...b1GrammarPart6];
+const GERMAN_ONLY = [...b1GrammarPart5, ...b1GrammarPart6, ...b1GrammarPart7];
 const PART5_IDS = new Set(GERMAN_ONLY.map((t) => t.id));
 
 /** Same conservative list as the B2 checker. */

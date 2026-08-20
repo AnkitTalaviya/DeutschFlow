@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Blocks, Check, Eye, Layers, Lightbulb, PenLine, RotateCcw, Scale, Sparkles, Target, X } from 'lucide-react';
+import { ArrowRight, Blocks, Check, Eye, Layers, Library, Lightbulb, PenLine, RotateCcw, Scale, Sparkles, Target, X } from 'lucide-react';
 
 import type { GrammarExample, GrammarLessonContent } from '../../data/grammarTopics';
 import { cn } from '../../lib/utils';
@@ -74,6 +74,13 @@ interface GrammarLessonProps {
   /** Resolved neighbours offered after the summary, to keep the run going. */
   related?: RelatedTopicLink[];
   onOpenTopic?: (id: string) => void;
+  /**
+   * Decks that drill this topic, by theme label. A rule the learner has just
+   * read is worth very little until it meets words, so the summary offers the
+   * deck as well as the next topic.
+   */
+  decks?: string[];
+  onOpenDeck?: (theme: string) => void;
 }
 
 // ── Design primitives, lifted from the v3 reference ──────────────────────────
@@ -188,7 +195,7 @@ function DeepDive({ lines, label, textClass }: { lines: string[]; label: string;
 
 export function GrammarLesson({
   lesson, examples, exampleNotes, textClass, onComplete, onStartQuiz, quizCount,
-  related = [], onOpenTopic,
+  related = [], onOpenTopic, decks = [], onOpenDeck,
 }: GrammarLessonProps) {
   const { t } = useTranslation();
 
@@ -440,6 +447,41 @@ export function GrammarLesson({
                   {t('grammarLesson.score', { right: score.right, total: score.total })}
                 </span>
               </GlowNote>
+            )}
+
+            {/* A rule with nowhere to go is a rule that fades by tomorrow.
+                Offered above the next topic on purpose: practising what was
+                just read beats moving straight on to the next rule. */}
+            {decks.length > 0 && onOpenDeck && (
+              <div style={{
+                borderTop: `1px solid ${colors.line.soft}`, paddingTop: 14, marginTop: 2,
+                display: 'flex', flexDirection: 'column', gap: 7,
+              }}>
+                <Eyebrow tone={colors.brand.coral}>
+                  <Library size={11} />{t('grammarLesson.practiceDeck')}
+                </Eyebrow>
+                {decks.map((theme) => (
+                  <button
+                    key={theme}
+                    onClick={() => onOpenDeck(theme)}
+                    style={{
+                      textAlign: 'left', cursor: 'pointer', width: '100%',
+                      borderRadius: 12, padding: '11px 13px',
+                      background: colors.surface.s2,
+                      border: `1px solid ${colors.brand.coral}44`,
+                      display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10,
+                    }}
+                  >
+                    <span
+                      className="wrap-anywhere"
+                      style={{ fontFamily: fonts.display, fontSize: 14.5, color: colors.text.mid }}
+                    >
+                      {theme}
+                    </span>
+                    <ArrowRight size={14} style={{ color: colors.brand.coral, flexShrink: 0 }} />
+                  </button>
+                ))}
+              </div>
             )}
 
             {/* Finishing a topic should hand straight to the next one rather

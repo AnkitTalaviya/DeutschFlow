@@ -58,6 +58,13 @@ export interface GrammarTopic {
     back: string;
   }[];
   relatedTopics?: string[];
+  /**
+   * Flashcard decks that drill this topic, by theme label. Offered at the end
+   * of the lesson so a rule the learner just read has somewhere to go.
+   * Labels must match FLASHCARD_THEMES exactly — a test enforces it, because
+   * a typo here would render as a button that opens nothing.
+   */
+  practiceDecks?: string[];
   tags?: string[];
 }
 
