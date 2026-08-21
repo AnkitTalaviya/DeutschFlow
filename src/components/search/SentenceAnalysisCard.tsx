@@ -49,10 +49,10 @@ export function SentenceAnalysisCard({ sentence, onOpenTopic, onOpenDeck, onResu
         if (live) onResult?.(false);
       });
     return () => { live = false; };
-    // onResult is a fresh closure each render — depending on it would re-analyse
-    // on every keystroke of an unrelated state change.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sentence]);
+    // Deliberately keyed on the sentence alone. onResult is a setState function
+    // and therefore stable, and re-running this for anything else would refetch
+    // the index on unrelated renders.
+  }, [sentence, onResult]);
 
   if (!analysis) return null;
   const { grammar, vocab, decks } = analysis;

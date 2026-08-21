@@ -55,12 +55,19 @@ export interface SentenceAnalysis {
 // ─── Building blocks ─────────────────────────────────────────────────────────
 
 /**
- * Partizip II. Three shapes: ge-…-t/-en for the ordinary case, an inseparable
- * prefix plus -t/-en (verstanden, bekommen, erklärt), and -iert for the
- * borrowed verbs (organisiert). The last two also match some infinitives —
- * bekommen is both — which is exactly why the evidence is shown.
+ * Partizip II, in its four shapes.
+ *
+ * The first alternative is the one that matters most and was missing at first:
+ * a separable verb puts the ge- *inside* the word, so angerufen, ausgefüllt,
+ * eingekauft and aufgestanden do not begin with ge- at all. Without it
+ * "Ich habe ihn gestern angerufen" produced no findings whatsoever, and
+ * separable verbs are among the commonest verbs in the language.
+ *
+ * Then the ordinary ge-…-t/-en, an inseparable prefix plus -t/-en (verstanden,
+ * erklärt) and -iert for borrowed verbs. The last two also match some
+ * infinitives — bekommen is both — which is why the evidence is always shown.
  */
-const PARTIZIP = /\b(?:ge[a-zäöüß]{2,}(?:t|en)|(?:be|er|ver|zer|ent|emp|miss)[a-zäöüß]{3,}(?:t|en)|[a-zäöüß]{3,}iert)\b/i;
+const PARTIZIP = /\b(?:(?:an|auf|aus|ab|ein|mit|vor|nach|zu|her|hin|um|über|unter|durch|weg|bei|los|fest|frei|zurück|zusammen|statt|teil|wieder|hoch|weiter|fort)ge[a-zäöüß]{2,}(?:t|en)|ge[a-zäöüß]{2,}(?:t|en)|(?:be|er|ver|zer|ent|emp|miss)[a-zäöüß]{3,}(?:t|en)|[a-zäöüß]{3,}iert)\b/i;
 
 const HABEN_SEIN_PRESENT = /\b(?:habe|hast|hat|haben|habt|bin|bist|ist|sind|seid)\b/i;
 const HABEN_SEIN_PAST = /\b(?:hatte|hattest|hatten|hattet|war|warst|waren|wart)\b/i;
@@ -68,16 +75,38 @@ const WERDEN = /\b(?:werde|wirst|wird|werden|werdet|wurde|wurdest|wurden|wurdet|
 /** A bare infinitive parked at the end of the clause. */
 const FINAL_INFINITIVE = /\b[a-zäöüß]{3,}en\b\s*[.!?]?\s*$/;
 
+/** Global twin of PARTIZIP, so findPartizip can skip an impostor and continue. */
+const PARTIZIP_ALL = new RegExp(PARTIZIP.source, 'gi');
+
+/**
+ * Words that satisfy the participle shape without being participles.
+ *
+ * angenehm is an+ge+nehm by etymology and a plain adjective today, so the
+ * separable-participle branch matched it and reported "Er hat einen angenehmen
+ * Charakter" as a perfect tense. Genuine participles used as adjectives
+ * (ausgezeichnet, aufgeregt) are *not* listed: those really are participles,
+ * and reading them as a perfect is the documented limit of pattern matching.
+ */
+const PARTIZIP_IMPOSTORS = /^angenehm/i;
+
 function match(text: string, re: RegExp): string | null {
   const m = text.match(re);
   return m ? m[0].trim() : null;
 }
 
-/** Both halves present, reported as one piece of evidence. */
-function pair(text: string, a: RegExp, b: RegExp): string | null {
-  const x = match(text, a);
-  const y = match(text, b);
-  return x && y ? `${x} … ${y}` : null;
+/** The first genuine Partizip II, skipping the impostors. */
+function findPartizip(text: string): string | null {
+  for (const found of text.matchAll(PARTIZIP_ALL)) {
+    if (!PARTIZIP_IMPOSTORS.test(found[0])) return found[0];
+  }
+  return null;
+}
+
+/** An auxiliary and a participle both present, reported as one piece of evidence. */
+function pairWithPartizip(text: string, auxiliary: RegExp): string | null {
+  const aux = match(text, auxiliary);
+  const partizip = findPartizip(text);
+  return aux && partizip ? `${aux} … ${partizip}` : null;
 }
 
 // ─── Rules ───────────────────────────────────────────────────────────────────
@@ -94,24 +123,37 @@ const RULES: Rule[] = [
   {
     id: 'passiv',
     topicIds: ['b1-passive-present-praeteritum', 'b1-passive-perfect', 'b2-passive-advanced'],
-    find: (s) => pair(s, WERDEN, PARTIZIP),
+    find: (s) => pairWithPartizip(s, WERDEN),
     suppresses: ['perfekt', 'plusquamperfekt', 'futur1', 'praeteritum'],
   },
   {
     id: 'plusquamperfekt',
     topicIds: ['b1-plusquamperfekt-intro', 'b2-plusquamperfekt'],
-    find: (s) => pair(s, HABEN_SEIN_PAST, PARTIZIP),
+    find: (s) => pairWithPartizip(s, HABEN_SEIN_PAST),
     suppresses: ['perfekt', 'praeteritum'],
   },
   {
     id: 'perfekt',
     topicIds: ['a1-perfekt-haben', 'a1-perfekt-sein', 'a2-perfekt-depth', 'b1-perfekt-vs-praeteritum'],
-    find: (s) => pair(s, HABEN_SEIN_PRESENT, PARTIZIP),
+    find: (s) => pairWithPartizip(s, HABEN_SEIN_PRESENT),
   },
   {
     id: 'futur1',
     topicIds: ['a2-future-present-werden', 'b2-futur-vermutung'],
-    find: (s) => (PARTIZIP.test(s) ? null : pair(s, WERDEN, FINAL_INFINITIVE)),
+    /*
+     * The werden form has to come *before* the closing infinitive, and cannot
+     * be that infinitive. "Das Formular muss ausgefüllt werden." ends in
+     * werden, which satisfied both halves of a naive pair() and reported a
+     * passive sentence as future.
+     */
+    find: (s) => {
+      if (findPartizip(s)) return null;
+      const infinitive = match(s, FINAL_INFINITIVE);
+      if (!infinitive) return null;
+      const before = s.slice(0, s.lastIndexOf(infinitive));
+      const auxiliary = match(before, WERDEN);
+      return auxiliary ? `${auxiliary} … ${infinitive}` : null;
+    },
   },
   {
     id: 'konjunktiv2',
@@ -252,6 +294,15 @@ export function looksLikeSentence(query: string): boolean {
   return tokenize(query).length >= 4;
 }
 
+/**
+ * Bounds for a pasted wall of text. This is a sentence tool: 600 characters is
+ * roughly ninety words, far more than any one sentence, and without the cap a
+ * pasted article ran twenty-three regexes over nine thousand characters on
+ * every keystroke and rendered forty-five vocabulary chips in a single row.
+ */
+const MAX_INPUT = 600;
+const MAX_VOCAB = 20;
+
 /** Grammar only. Synchronous and free — no index, no network. */
 export function detectGrammar(sentence: string): GrammarFinding[] {
   const found: GrammarFinding[] = [];
@@ -286,7 +337,8 @@ function loadWordIndex() {
   return indexPromise;
 }
 
-export async function analyseSentence(sentence: string): Promise<SentenceAnalysis> {
+export async function analyseSentence(input: string): Promise<SentenceAnalysis> {
+  const sentence = input.slice(0, MAX_INPUT);
   const grammar = detectGrammar(sentence);
   const { EXACT_INDEX, STEM_INDEX, DECK_THEMES, DECK_SIZES, DECK_PATTERN } = await loadWordIndex();
 
@@ -314,7 +366,8 @@ export async function analyseSentence(sentence: string): Promise<SentenceAnalysi
     if (seen.has(entry.w)) continue;
     seen.add(entry.w);
 
-    vocab.push({
+    // Deck scoring still sees every word — only the visible list is capped.
+    if (vocab.length < MAX_VOCAB) vocab.push({
       surface: token,
       headword: entry.w,
       article: entry.g || undefined,

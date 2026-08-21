@@ -27,6 +27,25 @@ describe('is this even a sentence', () => {
   it('takes anything sentence-length', () => {
     expect(looksLikeSentence('Ich gehe heute ins Kino.')).toBe(true);
   });
+
+  it('survives input that is not German at all', () => {
+    for (const junk of ['', '... !!! ???', '1 2 3 4 5 6', 'I would like to buy bread today']) {
+      expect(() => detectGrammar(junk)).not.toThrow();
+    }
+    // English should not trip a single German rule.
+    expect(detectGrammar('I would like to buy some bread today please')).toEqual([]);
+  });
+
+  it('stays bounded when a whole article is pasted in', async () => {
+    // Unbounded, this ran 23 regexes over 9,000 characters on every keystroke
+    // and rendered 45 vocabulary chips in one row.
+    const wall = 'Wir haben gestern im Supermarkt frisches Gemüse und Obst gekauft. '.repeat(80);
+    const started = Date.now();
+    const found = await analyseSentence(wall);
+    expect(Date.now() - started).toBeLessThan(2000);
+    expect(found.vocab.length).toBeLessThanOrEqual(20);
+    expect(found.decks.length).toBeLessThanOrEqual(4);
+  });
 });
 
 describe('tense detection', () => {
@@ -60,6 +79,41 @@ describe('tense detection', () => {
     const found = ids('Ich werde morgen nach Hause gehen.');
     expect(found).toContain('futur1');
     expect(found).not.toContain('passiv');
+  });
+
+  it('sees the participle of a separable verb, where the ge- sits inside', () => {
+    // angerufen, ausgefüllt, eingekauft and aufgestanden do not start with ge-,
+    // so the first version of the pattern found nothing at all in any of these.
+    expect(ids('Ich habe ihn gestern angerufen.')).toContain('perfekt');
+    expect(ids('Wir haben im Supermarkt eingekauft.')).toContain('perfekt');
+    expect(ids('Er ist um sechs Uhr aufgestanden.')).toContain('perfekt');
+    expect(ids('Sie hat mir ein Geschenk mitgebracht.')).toContain('perfekt');
+    expect(ids('Der Termin wurde leider abgesagt.')).toContain('passiv');
+  });
+
+  it('does not let a trailing werden be its own future infinitive', () => {
+    // "… ausgefüllt werden." ends in werden, which satisfied both halves of the
+    // future rule at once and reported a passive sentence as Futur I.
+    const found = ids('Das Formular muss bis Freitag ausgefüllt werden.');
+    expect(found).toContain('passiv');
+    expect(found).toContain('modalverb');
+    expect(found).not.toContain('futur1');
+  });
+
+  it('does not read "angenehm" as a separable participle', () => {
+    // an+ge+nehm fits the shape exactly, but the word is a plain adjective.
+    expect(ids('Er hat einen angenehmen Charakter.')).not.toContain('perfekt');
+    expect(ids('Das war ein sehr angenehmer Abend.')).not.toContain('plusquamperfekt');
+  });
+
+  it('leaves a plain auxiliary alone when no participle is present', () => {
+    for (const s of [
+      'Ich habe heute keine Zeit für dich.',
+      'Wir haben zwei Kinder und einen Hund.',
+      'Sie ist meine beste Freundin.',
+    ]) {
+      expect(ids(s), s).not.toContain('perfekt');
+    }
   });
 });
 
