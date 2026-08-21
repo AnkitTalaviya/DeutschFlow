@@ -194,14 +194,14 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     file: "chapter_5_buy.json",
     theme: "Chapter 5 · What We Buy",
     levels: ["A1","A2","B1","B2","C1","C2"],
-    count: 434,
+    count: 476,
     load: () => import('./chapter_5_buy.json'),
   },
   {
     file: "chapter_6_health.json",
     theme: "Chapter 6 · Health & Fitness",
     levels: ["A1","A2","B1","B2","C1","C2"],
-    count: 354,
+    count: 379,
     load: () => import('./chapter_6_health.json'),
   },
   {
@@ -215,7 +215,7 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     file: "chapter_8_nature.json",
     theme: "Chapter 8 · Nature & Environment",
     levels: ["A1","A2","B1","B2","C1","C2"],
-    count: 216,
+    count: 248,
     load: () => import('./chapter_8_nature.json'),
   },
   {

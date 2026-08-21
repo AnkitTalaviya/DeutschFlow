@@ -8474,6 +8474,556 @@
         "beide",
         "redemittel"
       ]
+    },
+    {
+      "id": "ch6-355",
+      "german": "Nährwert",
+      "english": "nutritional value",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NER-vert",
+      "examples": [
+        {
+          "german": "Achten Sie auf die kritischen Nährwerte.",
+          "english": "Pay attention to the critical nutritional values."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nährwerte",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-356",
+      "german": "Fettsäure",
+      "english": "fatty acid",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FET-zoy-re",
+      "examples": [
+        {
+          "german": "Gesättigte Fettsäuren sollte man begrenzen.",
+          "english": "Saturated fatty acids should be limited."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fettsäuren",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-357",
+      "german": "gesättigt",
+      "english": "saturated",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-ZE-tikht",
+      "examples": [
+        {
+          "german": "Viele Fertiggerichte enthalten gesättigte Fette.",
+          "english": "Many ready meals contain saturated fats."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-358",
+      "german": "ungesättigt",
+      "english": "unsaturated",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "UN-ge-ze-tikht",
+      "examples": [
+        {
+          "german": "Ungesättigte Fette werden schneller ranzig.",
+          "english": "Unsaturated fats go rancid faster."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-359",
+      "german": "Transfettsäure",
+      "english": "trans fat",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TRANS-fet-zoy-re",
+      "examples": [
+        {
+          "german": "Transfettsäuren erhöhen das Risiko für Herzkrankheiten.",
+          "english": "Trans fats raise the risk of heart disease."
+        }
+      ],
+      "gender": "die",
+      "plural": "Transfettsäuren",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-360",
+      "german": "Fettgehalt",
+      "english": "fat content",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FET-ge-halt",
+      "examples": [
+        {
+          "german": "Achten Sie auf einen geringen Fettgehalt.",
+          "english": "Look for a low fat content."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-361",
+      "german": "Salzgehalt",
+      "english": "salt content",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZALTS-ge-halt",
+      "examples": [
+        {
+          "german": "Fertiggerichte haben oft einen hohen Salzgehalt.",
+          "english": "Ready meals often have a high salt content."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-362",
+      "german": "Energiegehalt",
+      "english": "energy content",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-ner-GEE-ge-halt",
+      "examples": [
+        {
+          "german": "Der Energiegehalt steht auf der Verpackung.",
+          "english": "The energy content is on the packaging."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-363",
+      "german": "Bluthochdruck",
+      "english": "high blood pressure",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BLOOT-hokh-druk",
+      "examples": [
+        {
+          "german": "Zu viel Salz kann Bluthochdruck begünstigen.",
+          "english": "Too much salt can encourage high blood pressure."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-364",
+      "german": "nährstoffreich",
+      "english": "nutrient-rich",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NER-shtof-raikh",
+      "examples": [
+        {
+          "german": "Schnelle Küche kann auch nährstoffreich sein.",
+          "english": "Quick cooking can be nutrient-rich too."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-365",
+      "german": "fettarm",
+      "english": "low-fat",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "FET-arm",
+      "examples": [
+        {
+          "german": "Wählen Sie möglichst fettarme Gerichte.",
+          "english": "Choose low-fat dishes where possible."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-366",
+      "german": "kalorienarm",
+      "english": "low-calorie",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ka-lo-REE-en-arm",
+      "examples": [
+        {
+          "german": "Kalorienarme Getränke sind die bessere Wahl.",
+          "english": "Low-calorie drinks are the better choice."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-367",
+      "german": "Nährstoffdichte",
+      "english": "nutrient density",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "NER-shtof-dikh-te",
+      "examples": [
+        {
+          "german": "Fertiggerichte haben oft eine geringe Nährstoffdichte.",
+          "english": "Ready meals often have a low nutrient density."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-368",
+      "german": "Vitaminverlust",
+      "english": "loss of vitamins",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "vi-ta-MEEN-fer-lust",
+      "examples": [
+        {
+          "german": "Zu langes Erhitzen führt zu Vitaminverlusten.",
+          "english": "Heating for too long leads to a loss of vitamins."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vitaminverluste",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-369",
+      "german": "Zwischenmahlzeit",
+      "english": "snack, between-meal",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSVI-shen-mal-tsait",
+      "examples": [
+        {
+          "german": "Essen Sie Obst als Zwischenmahlzeit.",
+          "english": "Eat fruit as a snack."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zwischenmahlzeiten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-370",
+      "german": "Speiseplan",
+      "english": "meal plan",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPAI-ze-plan",
+      "examples": [
+        {
+          "german": "Sehr fettreiche Gerichte passen nur selten in den Speiseplan.",
+          "english": "Very fatty dishes only rarely fit into the meal plan."
+        }
+      ],
+      "gender": "der",
+      "plural": "Speisepläne",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-371",
+      "german": "Vollkorn",
+      "english": "wholegrain",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOL-korn",
+      "examples": [
+        {
+          "german": "Bevorzugen Sie Produkte aus Vollkorn.",
+          "english": "Give preference to wholegrain products."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-372",
+      "german": "Garzeit",
+      "english": "cooking time",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GAR-tsait",
+      "examples": [
+        {
+          "german": "Zucchini und Brokkoli haben eine kurze Garzeit.",
+          "english": "Courgettes and broccoli have a short cooking time."
+        }
+      ],
+      "gender": "die",
+      "plural": "Garzeiten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-373",
+      "german": "erhitzen",
+      "english": "to heat up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-HIT-sen",
+      "examples": [
+        {
+          "german": "Das Menü muss man nur noch erhitzen.",
+          "english": "The meal only needs heating up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-374",
+      "german": "vorkochen",
+      "english": "to cook in advance",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-ko-khen",
+      "examples": [
+        {
+          "german": "Man kann Kartoffeln gut vorkochen.",
+          "english": "Potatoes can be cooked in advance nicely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-375",
+      "german": "paniert",
+      "english": "breaded, in breadcrumbs",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "pa-NEERT",
+      "examples": [
+        {
+          "german": "In panierten Produkten steckt viel Fett.",
+          "english": "There is a lot of fat in breaded products."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-376",
+      "german": "Panade",
+      "english": "breading, batter",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "pa-NA-de",
+      "examples": [
+        {
+          "german": "Bevorzugen Sie Fisch ohne Panade.",
+          "english": "Give preference to fish without breading."
+        }
+      ],
+      "gender": "die",
+      "plural": "Panaden",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-377",
+      "german": "Verzehr",
+      "english": "consumption",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-TSER",
+      "examples": [
+        {
+          "german": "Diese Salate eignen sich zum sofortigen Verzehr.",
+          "english": "These salads are suitable for immediate consumption."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-378",
+      "german": "Emulgator",
+      "english": "emulsifier",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "e-mul-GA-tor",
+      "examples": [
+        {
+          "german": "Emulgatoren halten Zutaten zusammen.",
+          "english": "Emulsifiers hold ingredients together."
+        }
+      ],
+      "gender": "der",
+      "plural": "Emulgatoren",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch6-379",
+      "german": "Mikrowelle",
+      "english": "microwave",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-kro-ve-le",
+      "examples": [
+        {
+          "german": "Das Gericht wird in der Mikrowelle erhitzt.",
+          "english": "The dish is heated in the microwave."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mikrowellen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "lebensmittel"
+      ]
     }
   ],
   "usageNotes": [

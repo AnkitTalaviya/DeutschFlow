@@ -4957,6 +4957,710 @@
         "chapter-8",
         "noun"
       ]
+    },
+    {
+      "id": "ch8-217",
+      "german": "klimafreundlich",
+      "english": "climate-friendly",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "KLEE-ma-froynt-likh",
+      "examples": [
+        {
+          "german": "Zu Fuß einkaufen ist besonders klimafreundlich.",
+          "english": "Shopping on foot is especially climate-friendly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-218",
+      "german": "Treibhaus",
+      "english": "greenhouse",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TRAIP-hows",
+      "examples": [
+        {
+          "german": "Im Treibhaus hält das Glas die Wärme fest.",
+          "english": "In a greenhouse the glass holds the heat in."
+        }
+      ],
+      "gender": "das",
+      "plural": "Treibhäuser",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-219",
+      "german": "Kohlendioxid",
+      "english": "carbon dioxide",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KO-len-di-o-ksit",
+      "examples": [
+        {
+          "german": "Das bekannteste Treibhausgas heißt Kohlendioxid.",
+          "english": "The best-known greenhouse gas is carbon dioxide."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-220",
+      "german": "Viehzucht",
+      "english": "livestock farming",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FEE-tsukht",
+      "examples": [
+        {
+          "german": "Viehzucht kostet viel mehr Energie als Ackerbau.",
+          "english": "Livestock farming costs far more energy than arable farming."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-221",
+      "german": "Ackerbau",
+      "english": "arable farming",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "A-ker-bow",
+      "examples": [
+        {
+          "german": "Ackerbau braucht weniger Energie als Viehzucht.",
+          "english": "Arable farming needs less energy than livestock farming."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-222",
+      "german": "Gletscher",
+      "english": "glacier",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GLET-sher",
+      "examples": [
+        {
+          "german": "Durch die Erwärmung schmelzen die Gletscher.",
+          "english": "Because of the warming the glaciers are melting."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gletscher",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-223",
+      "german": "Dünger",
+      "english": "fertiliser",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DÜN-ger",
+      "examples": [
+        {
+          "german": "Dünger wird oft aus Erdöl gemacht.",
+          "english": "Fertiliser is often made from crude oil."
+        }
+      ],
+      "gender": "der",
+      "plural": "Dünger",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-224",
+      "german": "Erdöl",
+      "english": "crude oil",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ERT-öl",
+      "examples": [
+        {
+          "german": "Die Herstellung von Dünger braucht viel Erdöl.",
+          "english": "Producing fertiliser needs a lot of crude oil."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-225",
+      "german": "verdauen",
+      "english": "to digest",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-DOW-en",
+      "examples": [
+        {
+          "german": "Beim Verdauen entsteht bei Rindern Methan.",
+          "english": "Cattle produce methane when digesting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-226",
+      "german": "ausstoßen",
+      "english": "to emit, to give off",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-shto-sen",
+      "examples": [
+        {
+          "german": "Autos stoßen viele Abgase aus.",
+          "english": "Cars emit a lot of exhaust fumes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-227",
+      "german": "Schutzschicht",
+      "english": "protective layer",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHUTS-shikht",
+      "examples": [
+        {
+          "german": "Treibhausgase bilden eine Schutzschicht um die Erde.",
+          "english": "Greenhouse gases form a protective layer around the earth."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schutzschichten",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-228",
+      "german": "belasten",
+      "english": "to burden, to pollute",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-LAS-ten",
+      "examples": [
+        {
+          "german": "Zu viel Verpackung belastet die Umwelt.",
+          "english": "Too much packaging pollutes the environment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-229",
+      "german": "Tierfutter",
+      "english": "animal feed",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TEER-fu-ter",
+      "examples": [
+        {
+          "german": "Für Tierfutter werden große Flächen gebraucht.",
+          "english": "Large areas are needed for animal feed."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-230",
+      "german": "pflanzlich",
+      "english": "plant-based",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "PFLANTS-likh",
+      "examples": [
+        {
+          "german": "Pflanzliche Lebensmittel sind besser für das Klima.",
+          "english": "Plant-based foods are better for the climate."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-231",
+      "german": "tierisch",
+      "english": "animal (of animal origin)",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "TEE-rish",
+      "examples": [
+        {
+          "german": "Tierische Lebensmittel kosten viel Energie.",
+          "english": "Foods of animal origin cost a lot of energy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-232",
+      "german": "Hülsenfrucht",
+      "english": "pulse, legume",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HÜL-zen-frukht",
+      "examples": [
+        {
+          "german": "Erbsen und Linsen sind Hülsenfrüchte.",
+          "english": "Peas and lentils are pulses."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hülsenfrüchte",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-233",
+      "german": "Mikroplastik",
+      "english": "microplastic",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-kro-plas-tik",
+      "examples": [
+        {
+          "german": "Mikroplastik löst sich nicht in Wasser.",
+          "english": "Microplastic does not dissolve in water."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-234",
+      "german": "Verpackungsmüll",
+      "english": "packaging waste",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-PA-kungs-mül",
+      "examples": [
+        {
+          "german": "Verpackungsmüll schadet der Umwelt.",
+          "english": "Packaging waste harms the environment."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-235",
+      "german": "sich zersetzen",
+      "english": "to decompose, to break down",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh tser-ZET-sen",
+      "examples": [
+        {
+          "german": "Plastik zersetzt sich in feinste Teilchen.",
+          "english": "Plastic breaks down into the finest particles."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-236",
+      "german": "Einwegflasche",
+      "english": "single-use bottle",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-vayk-fla-she",
+      "examples": [
+        {
+          "german": "Fragen Sie nach Mehrweg statt nach einer Einwegflasche.",
+          "english": "Ask for a returnable rather than a single-use bottle."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einwegflaschen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-237",
+      "german": "Abgas",
+      "english": "exhaust fumes",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-gas",
+      "examples": [
+        {
+          "german": "Beim Autofahren entstehen Abgase.",
+          "english": "Driving produces exhaust fumes."
+        }
+      ],
+      "gender": "das",
+      "plural": "Abgase",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-238",
+      "german": "saisonal",
+      "english": "seasonal",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ze-zo-NAL",
+      "examples": [
+        {
+          "german": "Saisonales Gemüse ist frischer und billiger.",
+          "english": "Seasonal vegetables are fresher and cheaper."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-239",
+      "german": "Kreislauf",
+      "english": "cycle",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAIS-lowf",
+      "examples": [
+        {
+          "german": "Ökologische Landwirtschaft fördert den Kreislauf der Natur.",
+          "english": "Organic farming supports nature’s cycle."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kreisläufe",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-240",
+      "german": "Landwirt",
+      "english": "farmer",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LANT-virt",
+      "examples": [
+        {
+          "german": "Regionale Produkte helfen den Landwirten vor Ort.",
+          "english": "Regional products help local farmers."
+        }
+      ],
+      "gender": "der",
+      "plural": "Landwirte",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-241",
+      "german": "Acker",
+      "english": "field, farmland",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "A-ker",
+      "examples": [
+        {
+          "german": "So helfen Sie, Äcker und Wiesen zu erhalten.",
+          "english": "That way you help preserve fields and meadows."
+        }
+      ],
+      "gender": "der",
+      "plural": "Äcker",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-242",
+      "german": "schonen",
+      "english": "to conserve, to go easy on",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHO-nen",
+      "examples": [
+        {
+          "german": "Mit dem Rad einkaufen schont die Umwelt.",
+          "english": "Shopping by bike is easy on the environment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-243",
+      "german": "verschwenden",
+      "english": "to waste",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHVEN-den",
+      "examples": [
+        {
+          "german": "Lebensmittel verwenden, nicht verschwenden!",
+          "english": "Use food, do not waste it!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-244",
+      "german": "Lebensmittelverschwendung",
+      "english": "food waste",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-mi-tel-fer-shven-dung",
+      "examples": [
+        {
+          "german": "Ein guter Einkaufszettel verringert die Lebensmittelverschwendung.",
+          "english": "A good shopping list reduces food waste."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-245",
+      "german": "Pflanzenschutz",
+      "english": "crop protection",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFLAN-tsen-shuts",
+      "examples": [
+        {
+          "german": "Bio-Bauern benutzen anderen Pflanzenschutz.",
+          "english": "Organic farmers use different crop protection."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-246",
+      "german": "Fahrradkurier",
+      "english": "bicycle courier",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAR-rat-ku-reer",
+      "examples": [
+        {
+          "german": "Wer liefert mit dem Fahrradkurier?",
+          "english": "Who delivers by bicycle courier?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Fahrradkuriere",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-247",
+      "german": "Teilchen",
+      "english": "particle, small piece",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAIL-khen",
+      "examples": [
+        {
+          "german": "Plastik zerfällt in feinste Teilchen.",
+          "english": "Plastic disintegrates into the finest particles."
+        }
+      ],
+      "gender": "das",
+      "plural": "Teilchen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch8-248",
+      "german": "wiederverwenden",
+      "english": "to reuse",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VEE-der-fer-ven-den",
+      "examples": [
+        {
+          "german": "Diese Flasche kann man oft wiederverwenden.",
+          "english": "This bottle can be reused many times."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "lebensmittel"
+      ]
     }
   ],
   "usageNotes": [

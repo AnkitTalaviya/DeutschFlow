@@ -10482,6 +10482,930 @@
         "redemittel",
         "termin"
       ]
+    },
+    {
+      "id": "ch5-435",
+      "german": "Fertiggericht",
+      "english": "ready meal",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FER-tikh-ge-rikht",
+      "examples": [
+        {
+          "german": "Fertiggerichte muss man nur noch erhitzen.",
+          "english": "Ready meals only need heating up."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fertiggerichte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-436",
+      "german": "Fertigprodukt",
+      "english": "convenience product",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FER-tikh-pro-dukt",
+      "examples": [
+        {
+          "german": "Fertigprodukte sind nicht grundsätzlich ungesund.",
+          "english": "Convenience products are not inherently unhealthy."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fertigprodukte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-437",
+      "german": "verzehrfertig",
+      "english": "ready to eat",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-TSER-fer-tikh",
+      "examples": [
+        {
+          "german": "Manche Produkte sind sofort verzehrfertig.",
+          "english": "Some products are ready to eat straight away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-438",
+      "german": "Tütensuppe",
+      "english": "packet soup",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TÜ-ten-zu-pe",
+      "examples": [
+        {
+          "german": "Eine Tütensuppe wird mit heißem Wasser aufgegossen.",
+          "english": "A packet soup is made up with hot water."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tütensuppen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-439",
+      "german": "Tiefkühlkost",
+      "english": "frozen food",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TEEF-kül-kost",
+      "examples": [
+        {
+          "german": "Tiefkühlkost hält sich bei minus 18 Grad sehr lange.",
+          "english": "Frozen food keeps a very long time at minus 18 degrees."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-440",
+      "german": "tiefgekühlt",
+      "english": "frozen",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "TEEF-ge-kült",
+      "examples": [
+        {
+          "german": "Tiefgekühltes Gemüse hat oft mehr Vitamine als frisches.",
+          "english": "Frozen vegetables often have more vitamins than fresh ones."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-441",
+      "german": "Kühlkette",
+      "english": "cold chain",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜL-ke-te",
+      "examples": [
+        {
+          "german": "Die Kühlkette darf nicht unterbrochen werden.",
+          "english": "The cold chain must not be broken."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kühlketten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-442",
+      "german": "Kühlregal",
+      "english": "chilled section",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜL-ray-gal",
+      "examples": [
+        {
+          "german": "Chilled Food kommt aus dem Kühlregal.",
+          "english": "Chilled food comes from the chilled section."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kühlregale",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-443",
+      "german": "Konserve",
+      "english": "tin, tinned food",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-ZER-ve",
+      "examples": [
+        {
+          "german": "Konserven eignen sich gut für die Vorratshaltung.",
+          "english": "Tins are well suited to stockpiling."
+        }
+      ],
+      "gender": "die",
+      "plural": "Konserven",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-444",
+      "german": "Zusatzstoff",
+      "english": "additive",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSU-zats-shtof",
+      "examples": [
+        {
+          "german": "Im Zutatenverzeichnis stehen alle Zusatzstoffe.",
+          "english": "All additives are listed in the ingredients list."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zusatzstoffe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-445",
+      "german": "Geschmacksverstärker",
+      "english": "flavour enhancer",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHMAKS-fer-shter-ker",
+      "examples": [
+        {
+          "german": "Hefeextrakt wirkt wie ein Geschmacksverstärker.",
+          "english": "Yeast extract works like a flavour enhancer."
+        }
+      ],
+      "gender": "der",
+      "plural": "Geschmacksverstärker",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-446",
+      "german": "Verdickungsmittel",
+      "english": "thickener",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-DI-kungs-mi-tel",
+      "examples": [
+        {
+          "german": "Verdickungsmittel beeinflussen die Konsistenz.",
+          "english": "Thickeners affect the consistency."
+        }
+      ],
+      "gender": "das",
+      "plural": "Verdickungsmittel",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-447",
+      "german": "Konservierungsmittel",
+      "english": "preservative",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-zer-VEE-rungs-mi-tel",
+      "examples": [
+        {
+          "german": "Tiefkühlgerichte kommen meist ohne Konservierungsmittel aus.",
+          "english": "Frozen meals usually manage without preservatives."
+        }
+      ],
+      "gender": "das",
+      "plural": "Konservierungsmittel",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-448",
+      "german": "Farbstoff",
+      "english": "colouring",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FARP-shtof",
+      "examples": [
+        {
+          "german": "Gegen Farbstoffe treten manchmal Unverträglichkeiten auf.",
+          "english": "Intolerances to colourings sometimes occur."
+        }
+      ],
+      "gender": "der",
+      "plural": "Farbstoffe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-449",
+      "german": "Zutatenverzeichnis",
+      "english": "list of ingredients",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSU-ta-ten-fer-tsaikh-nis",
+      "examples": [
+        {
+          "german": "Das Zutatenverzeichnis ordnet nach Gewichtsanteil.",
+          "english": "The ingredients list is ordered by weight."
+        }
+      ],
+      "gender": "das",
+      "plural": "Zutatenverzeichnisse",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-450",
+      "german": "Nährwerttabelle",
+      "english": "nutrition table",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NER-vert-ta-be-le",
+      "examples": [
+        {
+          "german": "Die Nährwerttabelle gibt Auskunft über Fett und Salz.",
+          "english": "The nutrition table tells you about fat and salt."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nährwerttabellen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-451",
+      "german": "Mindesthaltbarkeitsdatum",
+      "english": "best-before date",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MIN-dest-halt-bar-kaits-da-tum",
+      "examples": [
+        {
+          "german": "Das Mindesthaltbarkeitsdatum ist kein Wegwerfdatum.",
+          "english": "The best-before date is not a throw-away date."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mindesthaltbarkeitsdaten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-452",
+      "german": "Verbrauchsdatum",
+      "english": "use-by date",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BROWKHS-da-tum",
+      "examples": [
+        {
+          "german": "Nach dem Verbrauchsdatum sollte man es nicht mehr essen.",
+          "english": "You should not eat it after the use-by date."
+        }
+      ],
+      "gender": "das",
+      "plural": "Verbrauchsdaten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-453",
+      "german": "Allergen",
+      "english": "allergen",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-ler-GAYN",
+      "examples": [
+        {
+          "german": "Allergene müssen hervorgehoben werden.",
+          "english": "Allergens have to be highlighted."
+        }
+      ],
+      "gender": "das",
+      "plural": "Allergene",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-454",
+      "german": "Haltbarkeit",
+      "english": "shelf life",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HALT-bar-kait",
+      "examples": [
+        {
+          "german": "Achten Sie auf die Haltbarkeit der Lebensmittel.",
+          "english": "Pay attention to the shelf life of the food."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-455",
+      "german": "Lagerung",
+      "english": "storage",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LA-ge-rung",
+      "examples": [
+        {
+          "german": "Achten Sie auf die richtige Lagerung.",
+          "english": "Pay attention to correct storage."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-456",
+      "german": "Lagerhinweis",
+      "english": "storage instruction",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LA-ger-hin-vais",
+      "examples": [
+        {
+          "german": "Befolgen Sie die Lagerhinweise auf der Verpackung.",
+          "english": "Follow the storage instructions on the packaging."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lagerhinweise",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-457",
+      "german": "Zubereitungshinweis",
+      "english": "preparation instruction",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSU-be-rai-tungs-hin-vais",
+      "examples": [
+        {
+          "german": "Beachten Sie die Zubereitungshinweise des Herstellers.",
+          "english": "Observe the manufacturer’s preparation instructions."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zubereitungshinweise",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-458",
+      "german": "Verarbeitungsgrad",
+      "english": "degree of processing",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-AR-bai-tungs-grat",
+      "examples": [
+        {
+          "german": "Mit steigendem Verarbeitungsgrad sinkt der Nährstoffgehalt.",
+          "english": "The higher the degree of processing, the lower the nutrient content."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-459",
+      "german": "hoch verarbeitet",
+      "english": "highly processed",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "hokh fer-AR-bai-tet",
+      "examples": [
+        {
+          "german": "Hoch verarbeitete Produkte enthalten oft viel Salz.",
+          "english": "Highly processed products often contain a lot of salt."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-460",
+      "german": "Vorratshaltung",
+      "english": "stockpiling, keeping supplies",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-rats-hal-tung",
+      "examples": [
+        {
+          "german": "Konserven eignen sich gut zur Vorratshaltung.",
+          "english": "Tins are well suited for keeping supplies."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-461",
+      "german": "vorportioniert",
+      "english": "pre-portioned",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "FOR-por-tsyo-neert",
+      "examples": [
+        {
+          "german": "Fertiggerichte sind meist schon vorportioniert.",
+          "english": "Ready meals are usually already pre-portioned."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-462",
+      "german": "Serviervorschlag",
+      "english": "serving suggestion",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "zer-VEER-for-shlak",
+      "examples": [
+        {
+          "german": "Vorsicht beim Hinweis „Serviervorschlag\".",
+          "english": "Be careful with the note \"serving suggestion\"."
+        }
+      ],
+      "gender": "der",
+      "plural": "Serviervorschläge",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-463",
+      "german": "Bezeichnung",
+      "english": "designation, name",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TSAIKH-nung",
+      "examples": [
+        {
+          "german": "Die Bezeichnung muss das Lebensmittel eindeutig beschreiben.",
+          "english": "The designation must describe the food unambiguously."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bezeichnungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-464",
+      "german": "Hefeextrakt",
+      "english": "yeast extract (der or das)",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAY-fe-eks-trakt",
+      "examples": [
+        {
+          "german": "Hefeextrakt hat eine geschmacksverstärkende Wirkung.",
+          "english": "Yeast extract has a flavour-enhancing effect."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hefeextrakte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-465",
+      "german": "Referenzwert",
+      "english": "reference value",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "re-fe-RENTS-vert",
+      "examples": [
+        {
+          "german": "Die Referenzwerte gelten für 2000 Kalorien am Tag.",
+          "english": "The reference values apply to 2,000 calories a day."
+        }
+      ],
+      "gender": "der",
+      "plural": "Referenzwerte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-466",
+      "german": "Aufschnitt",
+      "english": "cold cuts, sliced meat",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-shnit",
+      "examples": [
+        {
+          "german": "Aufschnitt ist wegen der Hygiene verpackt.",
+          "english": "Cold cuts are packaged for hygiene reasons."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-467",
+      "german": "Backmischung",
+      "english": "baking mix",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAK-mi-shung",
+      "examples": [
+        {
+          "german": "Auch Backmischungen zählen zu den Fertigprodukten.",
+          "english": "Baking mixes also count as convenience products."
+        }
+      ],
+      "gender": "die",
+      "plural": "Backmischungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-468",
+      "german": "verderblich",
+      "english": "perishable",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-DERP-likh",
+      "examples": [
+        {
+          "german": "Hackfleisch ist sehr leicht verderblich.",
+          "english": "Minced meat is highly perishable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-469",
+      "german": "verderben",
+      "english": "to spoil, to go off",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-DER-ben",
+      "examples": [
+        {
+          "german": "Was schnell verdirbt, sollten Sie zuerst essen.",
+          "english": "Eat what spoils quickly first."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-470",
+      "german": "einfrieren",
+      "english": "to freeze",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-free-ren",
+      "examples": [
+        {
+          "german": "Übrige Lebensmittel können Sie einfrieren.",
+          "english": "You can freeze leftover food."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-471",
+      "german": "Resteverwertung",
+      "english": "using up leftovers",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RES-te-fer-ver-tung",
+      "examples": [
+        {
+          "german": "Apps helfen bei der Resteverwertung.",
+          "english": "Apps help with using up leftovers."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-472",
+      "german": "Keim",
+      "english": "germ",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kaim",
+      "examples": [
+        {
+          "german": "Bei langer Lagerung vermehren sich Keime.",
+          "english": "Germs multiply if stored too long."
+        }
+      ],
+      "gender": "der",
+      "plural": "Keime",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-473",
+      "german": "Tafel",
+      "english": "food bank",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-fel",
+      "examples": [
+        {
+          "german": "Übrige Lebensmittel kann man den Tafeln geben.",
+          "english": "You can give leftover food to the food banks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tafeln",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-474",
+      "german": "abgelaufen",
+      "english": "expired, out of date",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "AP-ge-low-fen",
+      "examples": [
+        {
+          "german": "Ist das Datum abgelaufen, prüfen Sie das Produkt.",
+          "english": "If the date has passed, check the product."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-475",
+      "german": "Schutzatmosphäre",
+      "english": "protective atmosphere",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHUTS-at-mo-sfe-re",
+      "examples": [
+        {
+          "german": "Die Verpackung nutzt eine Schutzatmosphäre.",
+          "english": "The packaging uses a protective atmosphere."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
+    },
+    {
+      "id": "ch5-476",
+      "german": "Einkaufszettel",
+      "english": "shopping list",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-kowfs-tse-tel",
+      "examples": [
+        {
+          "german": "Ein guter Einkaufszettel spart Zeit und Geld.",
+          "english": "A good shopping list saves time and money."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einkaufszettel",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "lebensmittel"
+      ]
     }
   ],
   "usageNotes": [
