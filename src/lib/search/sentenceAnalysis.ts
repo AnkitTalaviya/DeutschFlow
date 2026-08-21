@@ -54,6 +54,29 @@ export interface SentenceAnalysis {
 
 // ─── Building blocks ─────────────────────────────────────────────────────────
 
+/*
+ * A German-safe word boundary.
+ *
+ * JavaScript's \b is defined over [A-Za-z0-9_], so ä, ö, ü and ß count as
+ * NON-word characters. That breaks German in both directions at once:
+ *
+ *   · /\bnahmen\b/ matches INSIDE "Maßnahmen", because the ß manufactures a
+ *     boundary mid-word. "Die von der Regierung beschlossenen Maßnahmen treten
+ *     morgen in Kraft" was reported as Präteritum on the strength of it.
+ *   · /\büber\b/ does not match "über" AT ALL, because there is no
+ *     letter-to-non-letter transition in front of the ü. The two-way
+ *     preposition über and the verb sich ärgern were simply undetectable.
+ *
+ * Unicode lookarounds are correct in both directions, and need the u flag.
+ */
+const LEFT = String.raw`(?<!\p{L})`;
+const RIGHT = String.raw`(?!\p{L})`;
+
+/** Any of `alternatives`, matched as a whole German word. */
+function word(alternatives: string, flags = 'iu'): RegExp {
+  return new RegExp(`${LEFT}(?:${alternatives})${RIGHT}`, flags);
+}
+
 /**
  * Partizip II, in its four shapes.
  *
@@ -67,16 +90,25 @@ export interface SentenceAnalysis {
  * erklärt) and -iert for borrowed verbs. The last two also match some
  * infinitives — bekommen is both — which is why the evidence is always shown.
  */
-const PARTIZIP = /\b(?:(?:an|auf|aus|ab|ein|mit|vor|nach|zu|her|hin|um|über|unter|durch|weg|bei|los|fest|frei|zurück|zusammen|statt|teil|wieder|hoch|weiter|fort)ge[a-zäöüß]{2,}(?:t|en)|ge[a-zäöüß]{2,}(?:t|en)|(?:be|er|ver|zer|ent|emp|miss)[a-zäöüß]{3,}(?:t|en)|[a-zäöüß]{3,}iert)\b/i;
+const SEPARABLE = 'an|auf|aus|ab|ein|mit|vor|nach|zu|her|hin|um|über|unter|durch'
+  + '|weg|bei|los|fest|frei|zurück|zusammen|statt|teil|wieder|hoch|weiter|fort';
 
-const HABEN_SEIN_PRESENT = /\b(?:habe|hast|hat|haben|habt|bin|bist|ist|sind|seid)\b/i;
-const HABEN_SEIN_PAST = /\b(?:hatte|hattest|hatten|hattet|war|warst|waren|wart)\b/i;
-const WERDEN = /\b(?:werde|wirst|wird|werden|werdet|wurde|wurdest|wurden|wurdet|worden)\b/i;
+const PARTIZIP = word(
+  `(?:${SEPARABLE})ge[a-zäöüß]{2,}(?:t|en)`
+  + '|ge[a-zäöüß]{2,}(?:t|en)'
+  + '|(?:be|er|ver|zer|ent|emp|miss)[a-zäöüß]{3,}(?:t|en)'
+  + '|[a-zäöüß]{3,}iert',
+);
+
+const HABEN_SEIN_PRESENT = word('habe|hast|hat|haben|habt|bin|bist|ist|sind|seid');
+const HABEN_SEIN_PAST = word('hatte|hattest|hatten|hattet|war|warst|waren|wart');
+const WERDEN = word('werde|wirst|wird|werden|werdet|wurde|wurdest|wurden|wurdet|worden');
+
 /** A bare infinitive parked at the end of the clause. */
-const FINAL_INFINITIVE = /\b[a-zäöüß]{3,}en\b\s*[.!?]?\s*$/;
+const FINAL_INFINITIVE = new RegExp(`${LEFT}[a-zäöüß]{3,}en${RIGHT}\\s*[.!?]?\\s*$`, 'iu');
 
 /** Global twin of PARTIZIP, so findPartizip can skip an impostor and continue. */
-const PARTIZIP_ALL = new RegExp(PARTIZIP.source, 'gi');
+const PARTIZIP_ALL = new RegExp(PARTIZIP.source, 'giu');
 
 /**
  * Words that satisfy the participle shape without being participles.
@@ -108,6 +140,23 @@ function pairWithPartizip(text: string, auxiliary: RegExp): string | null {
   const partizip = findPartizip(text);
   return aux && partizip ? `${aux} … ${partizip}` : null;
 }
+
+/**
+ * Verbs that actually take a reflexive pronoun.
+ *
+ * Only `sich` is unambiguous: mich, dich, uns and euch are ordinary object
+ * pronouns too, so "Ich freue mich" is reflexive while "Er sieht mich" is not.
+ * Matching bare `sich` alone missed every first- and second-person reflexive,
+ * which is most of what a learner actually writes.
+ */
+const REFLEXIVE_STEMS = [
+  'freu', 'treff', 'setz', 'wasch', 'beeil', 'erinner', 'interessier', 'entscheid',
+  'fühl', 'ärger', 'kümmer', 'bewerb', 'gewöhn', 'konzentrier', 'unterhalt', 'verabred',
+  'ausruh', 'entschuldig', 'langweil', 'befind', 'meld', 'umzieh', 'verlieb', 'streit',
+  'bedank', 'wunder', 'schäm', 'leist', 'vorbereit', 'anzieh', 'befass', 'engagier', 'erhol',
+];
+const REFLEXIVE_VERB = word(REFLEXIVE_STEMS.map((root) => `${root}[a-zäöüß]*`).join('|'));
+const REFLEXIVE_PRONOUN = word('mich|dich|uns|euch|mir|dir');
 
 // ─── Rules ───────────────────────────────────────────────────────────────────
 
@@ -143,8 +192,8 @@ const RULES: Rule[] = [
     /*
      * The werden form has to come *before* the closing infinitive, and cannot
      * be that infinitive. "Das Formular muss ausgefüllt werden." ends in
-     * werden, which satisfied both halves of a naive pair() and reported a
-     * passive sentence as future.
+     * werden, which satisfied both halves at once and reported a textbook
+     * passive as Futur I.
      */
     find: (s) => {
       if (findPartizip(s)) return null;
@@ -159,97 +208,145 @@ const RULES: Rule[] = [
     id: 'konjunktiv2',
     // wollte/sollte deliberately absent: they are Präteritum just as often.
     topicIds: ['b1-konjunktiv-ii-polite', 'b1-wuerde-infinitive-fixed-forms', 'b2-konjunktiv2-advanced'],
-    find: (s) => match(s, /\b(?:hätte|hättest|hätten|hättet|wäre|wärst|wären|wärt|würde|würdest|würden|würdet|könnte|könntest|könnten|könntet|müsste|müsstest|müssten|dürfte|dürften|gäbe|käme|kämen|wüsste|ginge|bräuchte|hieße|ließe)\b/i),
+    find: (s) => match(s, word(
+      'hätte|hättest|hätten|hättet|wäre|wärst|wären|wärt|würde|würdest|würden|würdet'
+      + '|könnte|könntest|könnten|könntet|müsste|müsstest|müssten|dürfte|dürften'
+      + '|gäbe|käme|kämen|wüsste|ginge|bräuchte|hieße|ließe',
+    )),
   },
   {
     id: 'praeteritum',
     topicIds: ['a1-praeteritum-sein-haben', 'b1-regular-praeteritum', 'b1-irregular-praeteritum'],
-    find: (s) => match(s, /\b(?:war|warst|waren|wart|hatte|hatten|ging|gingen|kam|kamen|sah|sahen|gab|gaben|fand|fanden|nahm|nahmen|stand|standen|blieb|blieben|sprach|schrieb|las|saß|lag|fuhr|trug|half|wusste|dachte|brachte|konnte|konnten|musste|mussten|wollte|wollten|sollte|sollten|durfte|mochte)\b/i),
+    find: (s) => match(s, word(
+      'war|warst|waren|wart|hatte|hatten|ging|gingen|kam|kamen|sah|sahen|gab|gaben'
+      + '|fand|fanden|nahm|nahmen|stand|standen|blieb|blieben|sprach|schrieb|las|saß|lag'
+      + '|fuhr|trug|half|wusste|dachte|brachte|konnte|konnten|musste|mussten'
+      + '|wollte|wollten|sollte|sollten|durfte|mochte',
+    )),
   },
   {
     id: 'modalverb',
     topicIds: ['a1-modal-koennen', 'a1-modal-muessen', 'a2-modal-verbs-deeper', 'b1-modal-praeteritum'],
-    find: (s) => match(s, /\b(?:muss|musst|müssen|müsst|kann|kannst|können|könnt|darf|darfst|dürfen|dürft|soll|sollst|sollen|sollt|will|willst|wollen|wollt|mag|magst|mögen|mögt|möchte|möchtest|möchten|möchtet)\b/i),
+    find: (s) => match(s, word(
+      'muss|musst|müssen|müsst|kann|kannst|können|könnt|darf|darfst|dürfen|dürft'
+      + '|soll|sollst|sollen|sollt|will|willst|wollen|wollt|mag|magst|mögen|mögt'
+      + '|möchte|möchtest|möchten|möchtet',
+    )),
   },
   {
     id: 'relativsatz',
     topicIds: ['b1-relative-clauses-core', 'b1-relative-dative-plural', 'b2-relative-clauses-advanced'],
     find: (s) =>
-      match(s, /,\s*(?:der|die|das|den|dem|deren|dessen|welche[rmns]?)\b/i)
-      ?? match(s, /,\s*(?:mit|in|auf|für|von|bei|zu|an|über|durch|gegen)\s+(?:dem|der|den|denen|das|die)\b/i),
+      match(s, new RegExp(`,\\s*(?:der|die|das|den|dem|deren|dessen|welche[rmns]?)${RIGHT}`, 'iu'))
+      ?? match(s, new RegExp(
+        `,\\s*(?:mit|in|auf|für|von|bei|zu|an|über|durch|gegen)\\s+(?:dem|der|den|denen|das|die)${RIGHT}`,
+        'iu',
+      )),
   },
   {
     id: 'nebensatz',
     topicIds: ['b1-subordinate-modal-perfect-order', 'b2-subordinate-clause-types'],
-    find: (s) => match(s, /\b(?:weil|dass|wenn|obwohl|damit|während|bevor|nachdem|falls|sobald|solange|seitdem|sodass|indem)\b/i),
+    find: (s) => match(s, word(
+      'weil|dass|wenn|obwohl|damit|während|bevor|nachdem|falls|sobald|solange|seitdem|sodass|indem',
+    )),
   },
   {
     id: 'umzu',
     topicIds: ['a2-um-zu', 'b1-ohne-statt-um-zu', 'b1-damit-vs-umzu-advanced'],
-    find: (s) => match(s, /\b(?:um|ohne|statt|anstatt)\b[^,.;!?]*?\bzu\s+[a-zäöüß]{3,}en\b/i),
+    find: (s) => match(s, new RegExp(
+      `${LEFT}(?:um|ohne|statt|anstatt)${RIGHT}[^,.;!?]*?${LEFT}zu\\s+[a-zäöüß]{3,}en${RIGHT}`,
+      'iu',
+    )),
     suppresses: ['zuinfinitiv'],
   },
   {
     id: 'zuinfinitiv',
-    // "zu Hause" must not count, so the word after zu has to be lower case.
+    // Case-sensitive on purpose: "zu Hause" is a noun, not an infinitive.
     topicIds: ['a2-zu-infinitive-common', 'b1-zu-infinitive-expanded'],
-    find: (s) => match(s, /\bzu\s+[a-zäöüß]{3,}en\b/),
+    find: (s) => match(s, new RegExp(`${LEFT}zu\\s+[a-zäöüß]{3,}en${RIGHT}`, 'u')),
   },
   {
     id: 'trennbar',
     topicIds: ['a1-separable-verbs', 'a2-separable-verbs-present-perfekt', 'b1-verb-prefixes-system'],
-    find: (s) => match(s, /\b(?:an|auf|ab|aus|ein|mit|vor|nach|her|hin|zurück|zusammen|weg|los|fest|teil|wieder)\s*[.!?]\s*$/i),
+    find: (s) => match(s, new RegExp(
+      `${LEFT}(?:an|auf|ab|aus|ein|mit|vor|nach|her|hin|zurück|zusammen|weg|los|fest|teil|wieder)`
+      + `\\s*[.!?]\\s*$`,
+      'iu',
+    )),
   },
   {
     id: 'reflexiv',
     topicIds: ['a2-reflexive-verbs-core', 'a2-reflexive-pronouns-cases', 'b1-reflexive-verbs-with-prepositions'],
-    find: (s) => match(s, /\bsich\b/i),
+    find: (s) => {
+      const sich = match(s, word('sich'));
+      if (sich) return sich;
+      // First and second person reuse the ordinary object pronouns, so they
+      // only count next to a verb that genuinely takes a reflexive.
+      const verb = match(s, REFLEXIVE_VERB);
+      const pronoun = match(s, REFLEXIVE_PRONOUN);
+      return verb && pronoun ? `${verb} … ${pronoun}` : null;
+    },
   },
   {
     id: 'komparativ',
     topicIds: ['a2-comparative-superlative-irregular', 'b1-adjective-comparison-review'],
-    find: (s) => match(s, /\b[a-zäöüß]{3,}er\s+als\b/i) ?? match(s, /\bam\s+[a-zäöüß]{3,}sten\b/i),
+    find: (s) =>
+      match(s, new RegExp(`${LEFT}[a-zäöüß]{3,}er\\s+als${RIGHT}`, 'iu'))
+      ?? match(s, new RegExp(`${LEFT}am\\s+[a-zäöüß]{3,}sten${RIGHT}`, 'iu'))
+      // je … desto is a comparison too, and nothing else was catching it.
+      ?? match(s, new RegExp(`${LEFT}je${RIGHT}[^.!?]*${LEFT}desto${RIGHT}`, 'iu')),
   },
   {
     id: 'genitiv',
     topicIds: ['b1-genitive-intro-articles', 'b1-genitive-names-possession', 'b2-genitiv-kasus'],
-    find: (s) => match(s, /\b(?:des|eines|meines|deines|seines|ihres|unseres|eures)\s+[A-Za-zÄÖÜäöüß]+(?:s|es)\b/),
+    find: (s) => match(s, new RegExp(
+      `${LEFT}(?:des|eines|meines|deines|seines|ihres|unseres|eures)\\s+[A-Za-zÄÖÜäöüß]+(?:s|es)${RIGHT}`,
+      'u',
+    )),
   },
   {
     id: 'praepGenitiv',
     topicIds: ['b2-prepositions-advanced', 'b2-genitiv-kasus', 'c1-advanced-prepositions'],
-    find: (s) => match(s, /\b(?:wegen|trotz|während|statt|anstatt|innerhalb|außerhalb|aufgrund|mittels|seitens)\b/i),
+    find: (s) => match(s, word(
+      'wegen|trotz|während|statt|anstatt|innerhalb|außerhalb|aufgrund|mittels|seitens',
+    )),
   },
   {
     id: 'praepDativ',
     topicIds: ['a1-prepositions-dative', 'a2-dative-prepositions', 'a2-fixed-case-prepositions'],
-    find: (s) => match(s, /\b(?:mit|bei|seit|von|aus|gegenüber|außer|beim|vom|zum|zur)\b/i),
+    find: (s) => match(s, word('mit|bei|seit|von|aus|gegenüber|außer|beim|vom|zum|zur')),
   },
   {
     id: 'praepAkkusativ',
     topicIds: ['a1-prepositions-accusative', 'a2-accusative-prepositions', 'a2-fixed-case-prepositions'],
-    find: (s) => match(s, /\b(?:für|ohne|gegen|durch|fürs|ums|durchs)\b/i),
+    find: (s) => match(s, word('für|ohne|gegen|durch|fürs|ums|durchs')),
   },
   {
     id: 'wechselpraeposition',
     topicIds: ['a1-two-way-prepositions', 'a2-two-way-prepositions-depth', 'a2-two-way-preposition-set'],
-    find: (s) => match(s, /\b(?:in|an|auf|über|unter|vor|hinter|neben|zwischen|im|ins|am|ans|aufs|übers|unterm|vorm)\b/i),
+    find: (s) => match(s, word(
+      'in|an|auf|über|unter|vor|hinter|neben|zwischen|im|ins|am|ans|aufs|übers|unterm|vorm',
+    )),
   },
   {
     id: 'adjektivendung',
     topicIds: ['a1-adjective-attributive', 'a2-adjective-endings-definite', 'b1-adjective-endings-all-patterns'],
-    find: (s) =>
-      match(s, /\b(?:der|die|das|den|dem|ein|eine|einen|einem|einer|meine?[nmrs]?|keine?[nmrs]?)\s+[a-zäöüß]{3,}(?:e|en|er|es|em)\s+[A-ZÄÖÜ][a-zäöüß]+/),
+    // Case-sensitive: the noun after the adjective has to be capitalised.
+    find: (s) => match(s, new RegExp(
+      `${LEFT}(?:der|die|das|den|dem|ein|eine|einen|einem|einer|meine?[nmrs]?|keine?[nmrs]?)`
+      + `\\s+[a-zäöüß]{3,}(?:e|en|er|es|em)\\s+[A-ZÄÖÜ][a-zäöüß]+`,
+      'u',
+    )),
   },
   {
     id: 'negation',
     topicIds: ['a1-nicht-negation', 'a1-kein-negation', 'b2-negation-advanced'],
-    find: (s) => match(s, /\b(?:nicht|keine?[nmrs]?)\b/i),
+    find: (s) => match(s, word('nicht|keine?[nmrs]?')),
   },
   {
     id: 'indirekterede',
     topicIds: ['b2-reported-speech', 'c1-konjunktiv-i-advanced'],
-    find: (s) => match(s, /\b(?:sei|seien)\b/i),
+    find: (s) => match(s, word('sei|seien')),
   },
 ];
 
@@ -258,30 +355,30 @@ const RULES: Rule[] = [
  * because the two halves can sit far apart — "Ich warte seit einer Stunde auf
  * den Bus". Worth its own rule: the pairing has to be learned, never derived.
  */
-const REKTION: [RegExp, RegExp, string][] = [
-  [/\bwart\w*\b/i, /\bauf\b/i, 'warten auf'],
-  [/\bdenk\w*\b/i, /\ban\b/i, 'denken an'],
-  [/\bfreu\w*\b/i, /\b(?:auf|über)\b/i, 'sich freuen auf/über'],
-  [/\bkümmer\w*\b/i, /\bum\b/i, 'sich kümmern um'],
-  [/\bgehör\w*\b/i, /\bzu\b/i, 'gehören zu'],
-  [/\bhoff\w*\b/i, /\bauf\b/i, 'hoffen auf'],
-  [/\binteressier\w*\b/i, /\bfür\b/i, 'sich interessieren für'],
-  [/\babhäng\w*|\bhängt\b/i, /\bvon\b/i, 'abhängen von'],
-  [/\bteilnehm\w*|\bnimmt teil\b/i, /\ban\b/i, 'teilnehmen an'],
-  [/\berinner\w*\b/i, /\ban\b/i, 'sich erinnern an'],
-  [/\bbesteh\w*|\bbesteht\b/i, /\baus\b/i, 'bestehen aus'],
-  [/\bacht\w*\b/i, /\bauf\b/i, 'achten auf'],
-  [/\bbewerb\w*\b/i, /\bum\b/i, 'sich bewerben um'],
-  [/\bbeschäftig\w*\b/i, /\bmit\b/i, 'sich beschäftigen mit'],
-  [/\bbitt\w*\b/i, /\bum\b/i, 'bitten um'],
-  [/\bdank\w*\b/i, /\bfür\b/i, 'danken für'],
-  [/\bträum\w*\b/i, /\bvon\b/i, 'träumen von'],
-  [/\bsorg\w*\b/i, /\bfür\b/i, 'sorgen für'],
-  [/\bärger\w*\b/i, /\büber\b/i, 'sich ärgern über'],
-  [/\bgewöhn\w*\b/i, /\ban\b/i, 'sich gewöhnen an'],
-  [/\bglaub\w*\b/i, /\ban\b/i, 'glauben an'],
-  [/\bvereinbar\w*\b/i, /\bmit\b/i, 'etwas vereinbaren mit'],
-];
+const REKTION: [RegExp, RegExp, string][] = ([
+  ['wart', 'auf', 'warten auf'],
+  ['denk', 'an', 'denken an'],
+  ['freu', 'auf|über', 'sich freuen auf/über'],
+  ['kümmer', 'um', 'sich kümmern um'],
+  ['gehör', 'zu', 'gehören zu'],
+  ['hoff', 'auf', 'hoffen auf'],
+  ['interessier', 'für', 'sich interessieren für'],
+  ['abhäng|hängt', 'von', 'abhängen von'],
+  ['teilnehm|nimmt', 'an', 'teilnehmen an'],
+  ['erinner', 'an', 'sich erinnern an'],
+  ['besteh|besteht', 'aus', 'bestehen aus'],
+  ['acht', 'auf', 'achten auf'],
+  ['bewerb', 'um', 'sich bewerben um'],
+  ['beschäftig', 'mit', 'sich beschäftigen mit'],
+  ['bitt', 'um', 'bitten um'],
+  ['dank', 'für', 'danken für'],
+  ['träum', 'von', 'träumen von'],
+  ['sorg', 'für', 'sorgen für'],
+  ['ärger', 'über', 'sich ärgern über'],
+  ['gewöhn', 'an', 'sich gewöhnen an'],
+  ['glaub', 'an', 'glauben an'],
+] as [string, string, string][])
+  .map(([verb, prep, label]) => [word(`(?:${verb})[a-zäöüß]*`), word(prep), label]);
 
 // ─── Public API ──────────────────────────────────────────────────────────────
 
@@ -297,8 +394,8 @@ export function looksLikeSentence(query: string): boolean {
 /**
  * Bounds for a pasted wall of text. This is a sentence tool: 600 characters is
  * roughly ninety words, far more than any one sentence, and without the cap a
- * pasted article ran twenty-three regexes over nine thousand characters on
- * every keystroke and rendered forty-five vocabulary chips in a single row.
+ * pasted article ran every rule over nine thousand characters on each keystroke
+ * and rendered forty-five vocabulary chips in a single row.
  */
 const MAX_INPUT = 600;
 const MAX_VOCAB = 20;
@@ -331,10 +428,22 @@ export function detectGrammar(sentence: string): GrammarFinding[] {
 
 let indexPromise: Promise<typeof import('../../data/search/wordIndex.generated')> | null = null;
 
-/** 78 KB gzipped, so it is fetched only once a sentence is actually analysed. */
+/** ~100 KB gzipped, so it is fetched only once a sentence is actually analysed. */
 function loadWordIndex() {
   indexPromise ??= import('../../data/search/wordIndex.generated');
   return indexPromise;
+}
+
+/**
+ * German capitalises its nouns, so a lower-case word matching a capitalised
+ * headword through the *lossy* stem is almost always a coincidence: "gegangen"
+ * stems onto the noun "Gang" and was being offered as vocabulary to study.
+ * Exact matches are trusted as they are; only stem matches face this check.
+ */
+function capitalisationAgrees(surface: string, headword: string): boolean {
+  const surfaceIsNoun = surface[0] === surface[0].toUpperCase();
+  const headwordIsNoun = headword[0] === headword[0].toUpperCase();
+  return surfaceIsNoun === headwordIsNoun;
 }
 
 export async function analyseSentence(input: string): Promise<SentenceAnalysis> {
@@ -363,17 +472,20 @@ export async function analyseSentence(input: string): Promise<SentenceAnalysis> 
     const key = stem(token);
     const entry = exact ?? STEM_INDEX[key] ?? EXACT_INDEX[key];
     if (!entry) continue;
+    if (!exact && !capitalisationAgrees(token, entry.w)) continue;
     if (seen.has(entry.w)) continue;
     seen.add(entry.w);
 
     // Deck scoring still sees every word — only the visible list is capped.
-    if (vocab.length < MAX_VOCAB) vocab.push({
-      surface: token,
-      headword: entry.w,
-      article: entry.g || undefined,
-      themes: entry.d.map((i) => DECK_THEMES[i]),
-      approximate: !exact,
-    });
+    if (vocab.length < MAX_VOCAB) {
+      vocab.push({
+        surface: token,
+        headword: entry.w,
+        article: entry.g || undefined,
+        themes: entry.d.map((i) => DECK_THEMES[i]),
+        approximate: !exact,
+      });
+    }
 
     // A word sitting in 40 decks says nothing about which deck to study, so
     // rarity is the whole signal. Dividing by deck size stops a 449-card

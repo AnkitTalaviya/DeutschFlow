@@ -117,6 +117,42 @@ describe('tense detection', () => {
   });
 });
 
+describe('German word boundaries', () => {
+  /*
+   * JavaScript's \b is defined over [A-Za-z0-9_], so ä, ö, ü and ß read as
+   * non-word characters. Both of these were live bugs before the rules moved
+   * to Unicode lookarounds.
+   */
+  it('does not match a verb form hiding inside a longer word', () => {
+    // /\bnahmen\b/ matched inside "Maß|nahmen" and reported a past tense for a
+    // present-tense sentence.
+    expect(ids('Die beschlossenen Maßnahmen treten morgen in Kraft.')).not.toContain('praeteritum');
+    expect(ids('Wir kaufen gern Süßwaren in diesem Laden.')).not.toContain('praeteritum');
+  });
+
+  it('matches words that begin with an umlaut', () => {
+    // /\büber\b/ never matched "über" at all: there is no letter-to-non-letter
+    // transition in front of the ü, so the preposition was undetectable.
+    expect(ids('Wir sprechen heute über das Wetter.')).toContain('wechselpraeposition');
+    expect(ids('Ich ärgere mich sehr über den Lärm.')).toContain('rektion');
+  });
+});
+
+describe('reflexive verbs', () => {
+  it('finds first and second person reflexives, not just sich', () => {
+    // mich/uns/mir are ordinary object pronouns too, so matching bare `sich`
+    // missed most of what a learner actually writes.
+    expect(ids('Ich freue mich schon sehr auf den Urlaub.')).toContain('reflexiv');
+    expect(ids('Wir treffen uns um acht vor dem Kino.')).toContain('reflexiv');
+    expect(ids('Er interessiert sich für Geschichte.')).toContain('reflexiv');
+  });
+
+  it('leaves a plain object pronoun alone', () => {
+    // No reflexive verb here, so "mich" is just an accusative object.
+    expect(ids('Er sieht mich jeden Tag im Bus.')).not.toContain('reflexiv');
+  });
+});
+
 describe('Konjunktiv II', () => {
   it('finds the unambiguous forms', () => {
     expect(ids('Wenn ich Zeit hätte, käme ich mit.')).toContain('konjunktiv2');
@@ -156,6 +192,11 @@ describe('clauses and cases', () => {
     const found = detectGrammar('Ich warte seit einer Stunde auf den Bus.');
     const rektion = found.find((f) => f.id === 'rektion');
     expect(rektion?.evidence).toBe('warten auf');
+  });
+
+  it('reads je … desto as a comparison', () => {
+    // Nothing else was catching this: the sentence produced no findings at all.
+    expect(ids('Je mehr ich lerne, desto besser verstehe ich.')).toContain('komparativ');
   });
 });
 
@@ -243,6 +284,13 @@ describe('the word index', () => {
     const regen = found.vocab.find((v) => v.headword === 'Regen');
     expect(regen).toBeDefined();
     expect(regen!.approximate).toBe(true);
+  });
+
+  it('refuses a stem match that crosses German capitalisation', async () => {
+    // "gegangen" stems onto the noun "Gang", which was being offered as a word
+    // to study. German capitalises nouns, so the mismatch is the giveaway.
+    const found = await analyseSentence('Obwohl es regnete, sind wir spazieren gegangen.');
+    expect(found.vocab.map((v) => v.headword)).not.toContain('Gang');
   });
 });
 
