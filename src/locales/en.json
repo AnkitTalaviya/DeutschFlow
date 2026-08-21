@@ -1369,7 +1369,40 @@
     "tryDictionary": "Look it up in the dictionary",
     "corrected": "No exact match for „{{query}}“ — showing the closest results.",
     "showAll": "Show all {{count}}",
-    "showLess": "Show fewer"
+    "showLess": "Show fewer",
+    "sentence": {
+      "title": "Sentence breakdown",
+      "grammarHeading": "Grammar in this sentence",
+      "vocabHeading_one": "{{count}} word is already in your decks",
+      "vocabHeading_other": "{{count}} words are already in your decks",
+      "deckHeading": "Decks worth studying",
+      "hint": "Spotted from patterns in the text, so it can miss things or overreach. The quoted words show what triggered each one.",
+      "grammar": {
+        "passiv": "Passive",
+        "plusquamperfekt": "Past perfect (Plusquamperfekt)",
+        "perfekt": "Perfect tense (Perfekt)",
+        "futur1": "Future (Futur I)",
+        "konjunktiv2": "Subjunctive II (Konjunktiv II)",
+        "praeteritum": "Simple past (Präteritum)",
+        "modalverb": "Modal verb",
+        "relativsatz": "Relative clause",
+        "nebensatz": "Subordinate clause (verb at the end)",
+        "umzu": "um … zu / ohne … zu",
+        "zuinfinitiv": "zu + infinitive",
+        "trennbar": "Separable verb",
+        "reflexiv": "Reflexive verb",
+        "komparativ": "Comparative / superlative",
+        "genitiv": "Genitive",
+        "praepGenitiv": "Preposition + genitive",
+        "praepDativ": "Preposition + dative",
+        "praepAkkusativ": "Preposition + accusative",
+        "wechselpraeposition": "Two-way preposition",
+        "adjektivendung": "Adjective ending",
+        "negation": "Negation",
+        "indirekterede": "Reported speech",
+        "rektion": "Verb with a fixed preposition"
+      }
+    }
   },
   "training": {
     "dashboardEyebrow": "Exam practice",

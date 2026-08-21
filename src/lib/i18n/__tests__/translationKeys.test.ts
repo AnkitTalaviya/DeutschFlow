@@ -42,13 +42,33 @@ function walk(dir: string): string[] {
 const T_CALL = /(?<![A-Za-z0-9_$.])t\(\s*'([a-zA-Z0-9_.]+)'/g;
 
 /** Arrays are legitimate: t(key, { returnObjects: true }) — streak.dow is one. */
-function resolves(root: Json, key: string): boolean {
+function lookup(root: Json, key: string): Json | undefined {
   let cur: Json = root;
   for (const part of key.split('.')) {
-    if (typeof cur !== 'object' || Array.isArray(cur) || !(part in cur)) return false;
+    if (typeof cur !== 'object' || Array.isArray(cur) || !(part in cur)) return undefined;
     cur = cur[part];
   }
-  return typeof cur === 'string' || Array.isArray(cur);
+  return cur;
+}
+
+/**
+ * i18next stores a counted key under its plural forms — `x_one`, `x_other` —
+ * and the bare `x` never exists. Asking for the bare key with a count option is
+ * still correct, so a guard that only looked for the bare key reported a false
+ * miss on the first plural the app ever used.
+ *
+ * (Written without a literal call example on purpose: the scanner below reads
+ * every file including this one, and would have matched the example itself.)
+ */
+const PLURAL_SUFFIXES = ['_other', '_one', '_zero', '_two', '_few', '_many'];
+
+function resolves(root: Json, key: string): boolean {
+  const direct = lookup(root, key);
+  if (typeof direct === 'string' || Array.isArray(direct)) return true;
+  // `_other` is the form every language must define, so its presence is what
+  // proves the key was authored as a plural rather than simply forgotten.
+  return PLURAL_SUFFIXES.some((suffix) => typeof lookup(root, key + suffix) === 'string')
+    && typeof lookup(root, `${key}_other`) === 'string';
 }
 
 function paths(node: Json, prefix = ''): Set<string> {

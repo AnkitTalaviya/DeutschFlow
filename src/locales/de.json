@@ -1369,7 +1369,40 @@
     "tryDictionary": "Im Wörterbuch nachschlagen",
     "corrected": "Keine genaue Übereinstimmung für „{{query}}“ — hier sind die nächstliegenden Treffer.",
     "showAll": "Alle {{count}} anzeigen",
-    "showLess": "Weniger anzeigen"
+    "showLess": "Weniger anzeigen",
+    "sentence": {
+      "title": "Satzanalyse",
+      "grammarHeading": "Grammatik in diesem Satz",
+      "vocabHeading_one": "{{count}} Wort ist schon in deinen Decks",
+      "vocabHeading_other": "{{count}} Wörter sind schon in deinen Decks",
+      "deckHeading": "Passende Decks",
+      "hint": "Aus Mustern im Text erkannt — das kann etwas übersehen oder zu viel finden. Die zitierten Wörter zeigen, was den Treffer ausgelöst hat.",
+      "grammar": {
+        "passiv": "Passiv",
+        "plusquamperfekt": "Plusquamperfekt",
+        "perfekt": "Perfekt",
+        "futur1": "Futur I",
+        "konjunktiv2": "Konjunktiv II",
+        "praeteritum": "Präteritum",
+        "modalverb": "Modalverb",
+        "relativsatz": "Relativsatz",
+        "nebensatz": "Nebensatz (Verb am Ende)",
+        "umzu": "um … zu / ohne … zu",
+        "zuinfinitiv": "zu + Infinitiv",
+        "trennbar": "Trennbares Verb",
+        "reflexiv": "Reflexives Verb",
+        "komparativ": "Komparativ / Superlativ",
+        "genitiv": "Genitiv",
+        "praepGenitiv": "Präposition mit Genitiv",
+        "praepDativ": "Präposition mit Dativ",
+        "praepAkkusativ": "Präposition mit Akkusativ",
+        "wechselpraeposition": "Wechselpräposition",
+        "adjektivendung": "Adjektivendung",
+        "negation": "Negation",
+        "indirekterede": "Indirekte Rede",
+        "rektion": "Verb mit fester Präposition"
+      }
+    }
   },
   "training": {
     "dashboardEyebrow": "Prüfungstraining",

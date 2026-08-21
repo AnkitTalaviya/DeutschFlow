@@ -9,6 +9,8 @@ import type { SearchEntry } from '../../data/search/index.generated';
 import {
   indexSize, searchContent, searchSuggestions, type ResultKind, type SearchHit,
 } from '../../lib/search/contentSearch';
+import { looksLikeSentence } from '../../lib/search/sentenceAnalysis';
+import { SentenceAnalysisCard } from './SentenceAnalysisCard';
 import { colors, fonts } from '../../lib/theme/tokens';
 import { FLASHCARD_THEME_KEY, TRAINING_TASK_ID_KEY } from '../../lib/search/keys';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
@@ -47,11 +49,15 @@ export function SearchPage({ setView, onBack }: SearchPageProps) {
   const { t } = useTranslation();
   const [query, setQuery] = useState('');
   const [expanded, setExpanded] = useState<Set<ResultKind>>(new Set());
+  // Whether the sentence breakdown found anything. A full sentence scores zero
+  // against the title index, so without this the screen would show a "nothing
+  // found" card directly above a populated breakdown.
+  const [sentenceFindings, setSentenceFindings] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => { inputRef.current?.focus(); }, []);
   // A new query invalidates whatever was expanded for the old one.
-  useEffect(() => { setExpanded(new Set()); }, [query]);
+  useEffect(() => { setExpanded(new Set()); setSentenceFindings(false); }, [query]);
 
   const outcome = useMemo(() => searchContent(query), [query]);
   const suggestions = useMemo(() => searchSuggestions(), []);
@@ -85,6 +91,8 @@ export function SearchPage({ setView, onBack }: SearchPageProps) {
   };
 
   const searching = query.trim().length >= 2;
+  const trimmed = query.trim();
+  const isSentence = looksLikeSentence(trimmed);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14, paddingBottom: 32 }}>
@@ -167,8 +175,24 @@ export function SearchPage({ setView, onBack }: SearchPageProps) {
         </>
       )}
 
+      {/* ── What the sentence is made of ─────────────────────────────────── */}
+      {searching && isSentence && (
+        <SentenceAnalysisCard
+          sentence={trimmed}
+          onOpenTopic={(topicId) => {
+            try { window.sessionStorage.setItem(GRAMMAR_TOPIC_ID_KEY, topicId); } catch { /* private mode */ }
+            setView('grammar-topic');
+          }}
+          onOpenDeck={(theme) => {
+            try { window.sessionStorage.setItem(FLASHCARD_THEME_KEY, theme); } catch { /* private mode */ }
+            setView('srs');
+          }}
+          onResult={setSentenceFindings}
+        />
+      )}
+
       {/* ── Nothing found ────────────────────────────────────────────────── */}
-      {searching && outcome.total === 0 && (
+      {searching && outcome.total === 0 && !sentenceFindings && (
         <div style={{
           borderRadius: 16, padding: 18, background: colors.surface.s1,
           border: `1px solid ${colors.line.soft}`, display: 'flex', flexDirection: 'column', gap: 6,
