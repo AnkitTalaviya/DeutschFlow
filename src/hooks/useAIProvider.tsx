@@ -20,7 +20,6 @@ import {
   clearStoredAIProviderConfig,
   createGeminiKeyEntry,
   getAIStorageMediumLabel,
-  isNativePlatform,
   loadStoredAIProviderConfig,
   normalizeGeminiConfig,
   saveStoredAIProviderConfig,
@@ -198,26 +197,14 @@ function buildProfileMetadataFromConfig({
   };
 }
 
-// Use Capacitor Preferences on native (same as Gemini key storage) so the flag
-// survives app restarts on Android; fall back to localStorage on web.
+// Stored alongside the Gemini key (same medium) so the "already seen the setup
+// prompt" flag survives reloads for this user in this browser.
 async function isSetupSeen(userId: string): Promise<boolean> {
-  const key = `ai_setup_seen_${userId}`;
-  if (isNativePlatform()) {
-    const { Preferences } = await import('@capacitor/preferences');
-    const { value } = await Preferences.get({ key });
-    return value === '1';
-  }
-  return window.localStorage.getItem(key) === '1';
+  return window.localStorage.getItem(`ai_setup_seen_${userId}`) === '1';
 }
 
 async function markSetupSeen(userId: string): Promise<void> {
-  const key = `ai_setup_seen_${userId}`;
-  if (isNativePlatform()) {
-    const { Preferences } = await import('@capacitor/preferences');
-    await Preferences.set({ key, value: '1' });
-  } else {
-    window.localStorage.setItem(key, '1');
-  }
+  window.localStorage.setItem(`ai_setup_seen_${userId}`, '1');
 }
 
 export function AIProviderProvider({ children }: { children: ReactNode }) {

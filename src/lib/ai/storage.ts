@@ -4,7 +4,6 @@ export {
   createGeminiKeyEntry,
   getAIStorageMediumLabel,
   getGeminiStorageSecurityNote,
-  isNativePlatform,
   loadStoredAIProviderConfig,
   loadStoredGeminiConfig,
   maskGeminiApiKey,

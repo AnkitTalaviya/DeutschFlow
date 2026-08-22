@@ -7,10 +7,8 @@ import {
 } from 'lucide-react';
 import { motion } from 'motion/react';
 
-import { Capacitor } from '@capacitor/core';
 import { getDailyVocabularyCacheKey, getLegacyDailyVocabularyCacheKey } from '../lib/date';
 import { useAIProvider } from '../hooks/useAIProvider';
-import { VocabWidget } from '../plugins/VocabWidget';
 import { useAuth } from '../hooks/useAuth';
 import { listResumePoints, type ResumePoint } from '../lib/progress/resumeStore';
 import { clearResumePoint } from '../lib/progress/resumeStore';
@@ -162,9 +160,6 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
       const words = Array.isArray(parsed) ? parsed : [];
       setDailyWords(words);
       setDailyWordIndex(0);
-      if (Capacitor.isNativePlatform() && words.length > 0) {
-        VocabWidget.setWords({ wordsJson: JSON.stringify(words) }).catch(() => undefined);
-      }
     } catch { setDailyWords([]); setDailyWordIndex(0); }
   }, [profile?.level]);
 
@@ -180,23 +175,6 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     }
   }, [vocabBrowseCount, dailyWords.length, user]);
 
-  useEffect(() => {
-    if (!Capacitor.isNativePlatform()) return;
-    VocabWidget.getStarredWords()
-      .then(({ starredJson }) => {
-        const words: Array<{ word: string; translation: string }> = JSON.parse(starredJson);
-        if (!words.length) return;
-        const existing = new Set<string>(
-          JSON.parse(window.localStorage.getItem('sprako:starred') ?? '[]'),
-        );
-        let changed = false;
-        words.forEach(({ word }) => { if (!existing.has(word)) { existing.add(word); changed = true; } });
-        if (changed) window.localStorage.setItem('sprako:starred', JSON.stringify([...existing]));
-      })
-      .catch(() => undefined);
-  // Run once on mount
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
 
   if (!profile) {
     return (

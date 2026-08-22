@@ -1,10 +1,12 @@
-import { CapacitorHttp } from '@capacitor/core';
+import { httpGet, serviceBase, type HttpResponse } from '../http';
 import type { ExampleProviderResult, ExampleSentence } from '../types';
 import { ProviderUnavailableError, ProviderTimeoutError } from '../types';
 import { buildGermanLookupVariants } from '../normalizers/wordNormalizer';
 
-const BASE_URL =
-  (import.meta.env.VITE_TATOEBA_BASE_URL as string | undefined) ?? 'https://tatoeba.org';
+// Tatoeba sends no CORS headers, so the browser cannot call it directly.
+// serviceBase() returns the same-origin path that is proxied to tatoeba.org
+// by the Vite dev server in development and by Express in production.
+const BASE_URL = serviceBase('tatoeba');
 
 const TIMEOUT = 8000;
 const MAX_RESULTS = 5;
@@ -31,9 +33,9 @@ export async function fetchExamples(word: string): Promise<ExampleProviderResult
       `&orphans=no&unapproved=no` +
       `&limit=${MAX_RESULTS}`;
 
-    let response: Awaited<ReturnType<typeof CapacitorHttp.get>>;
+    let response: HttpResponse;
     try {
-      response = await CapacitorHttp.get({ url, readTimeout: TIMEOUT, connectTimeout: TIMEOUT });
+      response = await httpGet(url, { timeout: TIMEOUT });
     } catch (err) {
       if ((err as Error).name === 'AbortError') throw new ProviderTimeoutError('Tatoeba');
       throw new ProviderUnavailableError('Tatoeba', (err as Error).message);

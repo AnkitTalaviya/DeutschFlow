@@ -1,10 +1,9 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Capacitor } from '@capacitor/core';
-import { Browser } from '@capacitor/browser';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowUpCircle, X } from 'lucide-react';
 import { useVersion } from '../../context/VersionContext';
+import { applyUpdate } from '../../lib/version/applyUpdate';
 
 const BANNER_DISMISS_KEY = 'df_update_banner_dismissed_at';
 const BANNER_DISMISS_TTL_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
@@ -30,17 +29,7 @@ export function UpdateBanner() {
     setDismissed(true);
   };
 
-  const handleUpdate = async () => {
-    const url =
-      config?.playStoreUrl ??
-      'https://play.google.com/store/apps/details?id=com.sprako.ai';
-
-    if (Capacitor.isNativePlatform()) {
-      await Browser.open({ url });
-    } else {
-      window.location.reload();
-    }
-  };
+  const handleUpdate = () => void applyUpdate();
 
   return (
     <AnimatePresence>

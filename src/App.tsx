@@ -1,10 +1,6 @@
 import { useState, useEffect, useCallback, useRef, lazy, Suspense } from 'react';
 import './lib/i18n'; // initialise i18next before anything renders
 import { useTranslation } from 'react-i18next';
-import { Capacitor } from '@capacitor/core';
-import { App as CapacitorApp } from '@capacitor/app';
-import { Browser } from '@capacitor/browser';
-import { PROD_BACKEND } from './lib/api/auth';
 import { AuthProvider, useAuth } from './hooks/useAuth';
 import { VersionProvider } from './context/VersionContext';
 import { VersionGate } from './components/update/VersionGate';
@@ -171,20 +167,17 @@ function AuthenticatedApp() {
   const historyRef = useRef<AppView[]>([]);
   const viewRef = useRef<AppView>('dashboard');
 
-  // URL ↔ view sync runs on the web build only. Native (Capacitor) keeps its
-  // existing in-app stack + hardware back button untouched.
-  const urlSync = !Capacitor.isNativePlatform();
+  // The address bar mirrors the current view, so deep links, refresh, and the
+  // browser back/forward buttons all work against the in-app view stack.
   const pushUrl = useCallback((next: AppView) => {
-    if (!urlSync) return;
     const path = pathForView(next);
     if (window.location.pathname !== path) {
       window.history.pushState({ view: next }, '', path);
     }
-  }, [urlSync]);
+  }, []);
   const replaceUrl = useCallback((next: AppView) => {
-    if (!urlSync) return;
     window.history.replaceState({ view: next }, '', pathForView(next));
-  }, [urlSync]);
+  }, []);
 
   // ── Auth-requiring hooks — safe here since ToS is already accepted ──────────
   const ls = useLearningSession();
@@ -207,10 +200,9 @@ function AuthenticatedApp() {
     }
   }, []);
 
-  // Web: restore the view from the URL on a cold load (deep link / refresh) and
+  // Restore the view from the URL on a cold load (deep link / refresh) and
   // normalise the address bar to the canonical path for whatever we render.
   useEffect(() => {
-    if (!urlSync) return;
     if (new URLSearchParams(window.location.search).get('payment')) return; // payment effect owns this load
     const initial = resolveViewFromPath(window.location.pathname);
     window.history.replaceState({ view: initial }, '', pathForView(initial));
@@ -218,11 +210,10 @@ function AuthenticatedApp() {
       viewRef.current = initial;
       setViewRaw(initial);
     }
-  }, [urlSync]);
+  }, []);
 
-  // Web: keep the browser back/forward buttons in sync with the view.
+  // Keep the browser back/forward buttons in sync with the view.
   useEffect(() => {
-    if (!urlSync) return;
     const onPopState = () => {
       const next = resolveViewFromPath(window.location.pathname);
       if (window.location.pathname !== pathForView(next)) {
@@ -233,7 +224,7 @@ function AuthenticatedApp() {
     };
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
-  }, [urlSync]);
+  }, []);
 
   const handleGameToastTap = useCallback((t: GameToastData) => {
     const data = parseChallengeResultFromMeta(t.meta, t.actorDisplayName ?? '', t.actorUid ?? '');
@@ -315,41 +306,15 @@ function AuthenticatedApp() {
     return () => { cancelled = true; };
   }, [openSocialProfile]);
 
-  // Android back button: close modal → navigate back → go to dashboard → exit app
+  // Escape closes the topmost modal. Suppressed while a force update is
+  // blocking, so the user cannot dismiss their way past that screen.
   useEffect(() => {
-    if (!Capacitor.isNativePlatform()) return;
-    let handle: { remove: () => void } | null = null;
-    CapacitorApp.addListener('backButton', () => {
-      if (isForceUpdateBlocking) return;
-      if (modalRegistry.tryCloseTop()) return;
-      if (goBack()) return;
-      if (viewRef.current !== 'dashboard') { replaceView('dashboard'); return; }
-      CapacitorApp.exitApp();
-    }).then(h => { handle = h; });
-    return () => { handle?.remove(); };
-  }, [goBack, replaceView]);
-
-  // OAuth deep-link: sprako://auth?t=BRIDGE_TOKEN
-  // After Google OAuth in Chrome Custom Tab, the backend redirects to this scheme.
-  // We redeem the bridge token to get the session cookie into the WebView.
-  useEffect(() => {
-    if (!Capacitor.isNativePlatform()) return;
-    let handle: { remove: () => void } | null = null;
-    CapacitorApp.addListener('appUrlOpen', async ({ url }) => {
-      if (!url.startsWith('sprako://auth')) return;
-      try {
-        const params = new URL(url).searchParams;
-        const bridgeToken = params.get('t');
-        if (bridgeToken) {
-          await fetch(`${PROD_BACKEND}/api/auth/mobile/redeem?t=${encodeURIComponent(bridgeToken)}`, {
-            credentials: 'include',
-          });
-        }
-      } catch { /* silent — reload will show login if it failed */ }
-      await Browser.close().catch(() => undefined);
-      window.location.reload();
-    }).then(h => { handle = h; });
-    return () => { handle?.remove(); };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape' || isForceUpdateBlocking) return;
+      modalRegistry.tryCloseTop();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
   const renderView = () => {

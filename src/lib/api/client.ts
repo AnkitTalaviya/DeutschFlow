@@ -1,12 +1,7 @@
-import { Capacitor } from '@capacitor/core';
-
-// Native Capacitor apps can't use same-origin requests — they have no server.
-// Always point native builds to the production backend directly.
-// Web builds use VITE_BACKEND_URL (empty = same-origin on Heroku).
-const PROD_BACKEND = 'https://sprako.app';
-const BASE = Capacitor.isNativePlatform()
-  ? PROD_BACKEND
-  : (import.meta.env.VITE_BACKEND_URL ?? '').replace(/\/$/, '');
+// Empty = same-origin, which is what production uses: Express serves the built
+// frontend and the API from one host. A separate origin (a preview deploy
+// pointed at the shared backend) sets VITE_BACKEND_URL.
+const BASE = (import.meta.env.VITE_BACKEND_URL ?? '').replace(/\/$/, '');
 
 export class ApiError extends Error {
   constructor(

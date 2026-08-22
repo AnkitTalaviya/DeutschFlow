@@ -30,21 +30,38 @@ export default defineConfig(({ mode }) => {
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modify - file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
-      proxy: ponsApiKey
-        ? {
-            '/api/pons': {
-              target: 'https://api.pons.com',
-              changeOrigin: true,
-              secure: true,
-              rewrite: (requestPath) => requestPath.replace(/^\/api\/pons/, '/v1/dictionary'),
-              configure: (proxy) => {
-                proxy.on('proxyReq', (proxyReq) => {
-                  proxyReq.setHeader('X-Secret', ponsApiKey);
-                });
+      // Third-party dictionary sources send no CORS headers, so the browser
+      // cannot call them directly. Everything goes through a same-origin path
+      // here in dev; backend/src/index.ts mirrors these routes in production.
+      proxy: {
+        '/api/tatoeba': {
+          target: env.VITE_TATOEBA_BASE_URL || 'https://tatoeba.org',
+          changeOrigin: true,
+          secure: true,
+          rewrite: (requestPath) => requestPath.replace(/^\/api\/tatoeba/, ''),
+        },
+        '/api/openthesaurus': {
+          target: env.VITE_OPENTHESAURUS_BASE_URL || 'https://www.openthesaurus.de',
+          changeOrigin: true,
+          secure: true,
+          rewrite: (requestPath) => requestPath.replace(/^\/api\/openthesaurus/, ''),
+        },
+        ...(ponsApiKey
+          ? {
+              '/api/pons': {
+                target: 'https://api.pons.com',
+                changeOrigin: true,
+                secure: true,
+                rewrite: (requestPath) => requestPath.replace(/^\/api\/pons/, '/v1/dictionary'),
+                configure: (proxy) => {
+                  proxy.on('proxyReq', (proxyReq) => {
+                    proxyReq.setHeader('X-Secret', ponsApiKey);
+                  });
+                },
               },
-            },
-          }
-        : undefined,
+            }
+          : {}),
+      },
     },
   };
 });

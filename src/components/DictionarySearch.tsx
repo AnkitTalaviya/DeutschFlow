@@ -22,8 +22,6 @@ import { useFeatureToggle } from '../hooks/useAIFeatureToggles';
 import { FeatureOffBanner } from './billing/FeatureOffBanner';
 import { readContentCache, writeContentCache } from '../lib/content/contentCache';
 
-const PONS_API_KEY = import.meta.env.VITE_PONS_API_KEY as string | undefined;
-
 type SearchResult = AIDictionaryEntry & { allTranslations?: string[] };
 
 const INITIAL_DAILY_BATCH_SIZE = 20;
@@ -693,10 +691,10 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     try {
       let publicResult: SearchResult | null = null;
 
-      // 1. PONS lookup (runs always when key is present)
-      if (isPonsSearchConfigured(PONS_API_KEY)) {
+      // 1. PONS lookup (runs whenever the server-side proxy is configured)
+      if (isPonsSearchConfigured()) {
         try {
-          publicResult = await searchPons(searchTerm, PONS_API_KEY);
+          publicResult = await searchPons(searchTerm);
         } catch (e) {
           console.warn('PONS error:', e);
         }

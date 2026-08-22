@@ -1,4 +1,4 @@
-import { CapacitorHttp } from '@capacitor/core';
+import { httpGet, type HttpResponse } from '../http';
 import type { ConjugationProviderResult } from '../types';
 import { ProviderUnavailableError, ProviderTimeoutError } from '../types';
 import { normalizeConjugation } from '../normalizers/conjugationNormalizer';
@@ -17,9 +17,9 @@ export async function fetchConjugation(verb: string): Promise<ConjugationProvide
   const lookup = buildGermanLookupVariants(verb).at(-1) ?? verb.trim().toLocaleLowerCase();
   const url = `${BASE_URL}/conjugate/${encodeURIComponent(lookup)}`;
 
-  let response: Awaited<ReturnType<typeof CapacitorHttp.get>>;
+  let response: HttpResponse;
   try {
-    response = await CapacitorHttp.get({ url, readTimeout: TIMEOUT, connectTimeout: TIMEOUT });
+    response = await httpGet(url, { timeout: TIMEOUT });
   } catch (err) {
     if ((err as Error).name === 'AbortError') throw new ProviderTimeoutError('GermanVerbsAPI');
     throw new ProviderUnavailableError('GermanVerbsAPI', (err as Error).message);

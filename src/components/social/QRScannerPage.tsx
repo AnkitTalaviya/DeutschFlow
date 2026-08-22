@@ -2,8 +2,6 @@ import type { IScannerControls } from '@zxing/browser';
 import { ArrowLeft, Camera, Keyboard } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Camera as CapacitorCamera } from '@capacitor/camera';
-import { Capacitor } from '@capacitor/core';
 
 import { parseInviteTarget } from '../../lib/social/inviteService';
 import { findUserByInviteTarget } from '../../lib/social/userSearchService';
@@ -23,46 +21,33 @@ export function QRScannerPage({
   const [scanning, setScanning] = useState(true);
   const [permissionGranted, setPermissionGranted] = useState<boolean | null>(null);
 
+  /**
+   * getUserMedia is the permission prompt — there is no separate "check" step
+   * on the web, and the Permissions API cannot request access. Asking here (and
+   * releasing the track immediately) means the browser dialog appears once,
+   * before zxing spins up, so a denial produces a clear message instead of a
+   * silently blank video element.
+   */
   const requestCameraPermission = async () => {
-    if (!Capacitor.isNativePlatform()) {
-      // Web platform will request permission through browser API
-      setPermissionGranted(true);
-      return true;
-    }
-
-    try {
-      const result = await CapacitorCamera.requestPermissions({ permissions: ['camera'] });
-      const granted = result.camera === 'granted';
-      setPermissionGranted(granted);
-      if (!granted) {
-        setStatus(t('social.cameraPermissionDenied'));
-        setScanning(false);
-      } else {
-        setStatus(t('social.pointCameraAtQR'));
-        setScanning(true);
-      }
-      return granted;
-    } catch (err) {
-      console.error('Failed to request camera permission:', err);
+    if (!navigator.mediaDevices?.getUserMedia) {
       setPermissionGranted(false);
       setStatus(t('social.couldNotRequestCamera'));
       setScanning(false);
       return false;
     }
-  };
-
-  const checkCameraPermission = async () => {
-    if (!Capacitor.isNativePlatform()) {
-      setPermissionGranted(true);
-      return true;
-    }
 
     try {
-      const result = await CapacitorCamera.checkPermissions();
-      const granted = result.camera === 'granted';
-      setPermissionGranted(granted);
-      return granted;
-    } catch {
+      const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } });
+      stream.getTracks().forEach((track) => track.stop());
+      setPermissionGranted(true);
+      setStatus(t('social.pointCameraAtQR'));
+      setScanning(true);
+      return true;
+    } catch (err) {
+      const denied = (err as Error)?.name === 'NotAllowedError';
+      setPermissionGranted(false);
+      setStatus(denied ? t('social.cameraPermissionDenied') : t('social.couldNotRequestCamera'));
+      setScanning(false);
       return false;
     }
   };
@@ -89,18 +74,11 @@ export function QRScannerPage({
     let mounted = true;
 
     const initScanner = async () => {
-      // First check if permission is already granted
-      const hasPermission = await checkCameraPermission();
+      const granted = await requestCameraPermission();
       if (!mounted) return;
-
-      if (!hasPermission && Capacitor.isNativePlatform()) {
-        // If on native and no permission, request it
-        const granted = await requestCameraPermission();
-        if (!mounted) return;
-        if (!granted) {
-          setScanning(false);
-          return;
-        }
+      if (!granted) {
+        setScanning(false);
+        return;
       }
 
       // Now start the scanner

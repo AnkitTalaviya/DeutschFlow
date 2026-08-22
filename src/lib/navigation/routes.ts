@@ -1,13 +1,10 @@
 // Web URL ↔ in-app view mapping.
 //
 // The app uses a custom view stack in App.tsx (setView / goBack / historyRef) —
-// NOT a router library. This module is a thin reflection layer that lets the web
-// build mirror the current view in the address bar, so deep links, page refresh,
-// and the browser back/forward buttons all work. It does not change navigation
-// logic; App.tsx calls pushState/replaceState alongside its existing setView.
-//
-// Native (Capacitor) does NOT use this — it keeps its existing stack and the
-// hardware back button. URL syncing is gated to the web platform in App.tsx.
+// NOT a router library. This module is a thin reflection layer that mirrors the
+// current view in the address bar, so deep links, page refresh, and the browser
+// back/forward buttons all work. It does not change navigation logic; App.tsx
+// calls pushState/replaceState alongside its existing setView.
 
 import type { AppView } from '../../types';
 

@@ -1,15 +1,12 @@
-import { Capacitor } from '@capacitor/core';
-
 import { buildDeckPdf, type DeckExportMeta, type ExportCard } from './pdfExport';
 
 // ─── Getting the built PDF to the user ───────────────────────────────────────
 //
-// Web: object URL + anchor download.
-// Native: the WebView can't download, so write into the app's cache dir and
-// hand the file to the OS share sheet ("Save to Drive", "Print", "Open in…").
-// The Capacitor plugins are dynamically imported so web builds never pull them.
+// Object URL + a synthetic anchor click. Every current browser, desktop and
+// mobile, honours the `download` attribute and either saves the file or opens
+// its own PDF viewer.
 
-export type DeckPdfOutcome = 'downloaded' | 'shared' | 'cancelled';
+export type DeckPdfOutcome = 'downloaded';
 
 /** `Meine Karten (A1).pdf` → `meine-karten-a1.pdf` */
 export function toPdfFilename(title: string): string {
@@ -30,37 +27,8 @@ export async function exportDeckPdf(
   cards: ExportCard[],
 ): Promise<DeckPdfOutcome> {
   const blob = await buildDeckPdf(meta, cards);
-  const filename = toPdfFilename(meta.title);
-
-  if (!Capacitor.isNativePlatform()) {
-    downloadBlob(blob, filename);
-    return 'downloaded';
-  }
-
-  const [{ Filesystem, Directory }, { Share }] = await Promise.all([
-    import('@capacitor/filesystem'),
-    import('@capacitor/share'),
-  ]);
-
-  const base64 = await blobToBase64(blob);
-  const written = await Filesystem.writeFile({
-    path: filename,
-    data: base64,
-    directory: Directory.Cache,
-  });
-
-  try {
-    await Share.share({
-      title: meta.title,
-      files: [written.uri],
-    });
-    return 'shared';
-  } catch (error) {
-    // The share sheet throws on user dismissal — that isn't a failure worth
-    // surfacing as an error toast.
-    if (isShareDismissal(error)) return 'cancelled';
-    throw error;
-  }
+  downloadBlob(blob, toPdfFilename(meta.title));
+  return 'downloaded';
 }
 
 function downloadBlob(blob: Blob, filename: string) {
@@ -74,22 +42,4 @@ function downloadBlob(blob: Blob, filename: string) {
   // Revoke on the next tick — revoking synchronously can abort the download
   // in some browsers before it has read the blob.
   setTimeout(() => URL.revokeObjectURL(url), 10_000);
-}
-
-function isShareDismissal(error: unknown): boolean {
-  const message = error instanceof Error ? error.message : String(error);
-  return /cancel|dismiss|abort/i.test(message);
-}
-
-/** Filesystem.writeFile wants raw base64, without the data-URL prefix. */
-function blobToBase64(blob: Blob): Promise<string> {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onerror = () => reject(reader.error ?? new Error('Failed to read PDF blob'));
-    reader.onload = () => {
-      const result = reader.result as string;
-      resolve(result.slice(result.indexOf(',') + 1));
-    };
-    reader.readAsDataURL(blob);
-  });
 }

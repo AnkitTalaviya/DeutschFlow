@@ -12,8 +12,8 @@ import { UpdateModal } from './UpdateModal';
  * - OK / loading  → renders nothing extra
  *
  * It also keeps the module-level `isForceUpdateBlocking` flag in sync so the
- * Android back-button handler in MainLayout can check it without needing
- * context access inside a Capacitor listener closure.
+ * global Escape handler in App.tsx can check it from outside the React tree,
+ * without a context read inside a window listener closure.
  */
 export function VersionGate() {
   const { needsForceUpdate, needsSoftUpdate, versionStatus } = useVersion();

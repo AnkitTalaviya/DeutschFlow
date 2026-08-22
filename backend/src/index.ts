@@ -26,7 +26,7 @@ import tipsRouter          from './routes/tips.js';
 import deleteAccountRouter from './routes/deleteAccount.js';
 import apiKeysRouter          from './routes/api-keys.js';
 import conversationsRouter     from './routes/conversations.js';
-import mobileAuthRouter        from './routes/mobileAuth.js';
+import { tatoebaRouter, openThesaurusRouter } from './routes/dictionaryProxy.js';
 import { validateEncryptionSecret } from './lib/crypto.js';
 import { requireTosAccepted } from './middleware/requireTosAccepted.js';
 
@@ -201,9 +201,6 @@ app.use('/api/grammar/quiz/attempt', quizAttemptLimiter);
 // ── better-auth handler ────────────────────────────────────────────────────────
 app.all('/api/auth/*', toNodeHandler(auth));
 
-// ── Mobile OAuth bridge (must be after better-auth so its session cookie exists)
-app.use('/api/auth', mobileAuthRouter);
-
 // ── ToS enforcement — blocks users who haven't accepted the current policy ─────
 // Applied only to routes that process personal data or consume credits.
 // Exempt: /api/user (/me + /accept-tos must work before consent),
@@ -229,6 +226,21 @@ app.use('/api/content',       contentRouter);
 app.use('/api/tips',          tipsRouter);
 app.use('/api/conversations', conversationsRouter);
 app.use('/delete-account',    deleteAccountRouter);
+
+// ── Dictionary upstreams (public, read-only, CORS-less) ───────────────────────
+// Mirrors the Vite dev-server proxy so the browser uses one URL shape in both
+// environments. Rate-limited on its own budget so a stuck lookup loop cannot
+// eat the global allowance.
+const dictionaryLimiter = rateLimit({
+  windowMs:        60 * 1000,
+  max:             60,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:dict:'),
+  message:         { error: 'Dictionary lookup rate limit reached. Please slow down.' },
+});
+app.use('/api/tatoeba',       dictionaryLimiter, tatoebaRouter);
+app.use('/api/openthesaurus', dictionaryLimiter, openThesaurusRouter);
 
 // ── Health check ───────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => res.json({ ok: true }));

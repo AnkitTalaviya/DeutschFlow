@@ -1,11 +1,10 @@
-import { CapacitorHttp } from '@capacitor/core';
+import { httpGet, serviceBase, type HttpResponse } from '../http';
 import type { SynonymProviderResult, Synonym } from '../types';
 import { ProviderUnavailableError, ProviderTimeoutError } from '../types';
 import { buildGermanLookupVariants } from '../normalizers/wordNormalizer';
 
-const BASE_URL =
-  (import.meta.env.VITE_OPENTHESAURUS_BASE_URL as string | undefined) ??
-  'https://www.openthesaurus.de';
+// OpenThesaurus sends no CORS headers — go through the same-origin proxy.
+const BASE_URL = serviceBase('openthesaurus');
 
 const TIMEOUT = 8000;
 
@@ -32,9 +31,9 @@ export async function fetchSynonyms(word: string): Promise<SynonymProviderResult
   for (const lookup of buildGermanLookupVariants(word)) {
     const url = `${BASE_URL}/synonyme/search?q=${encodeURIComponent(lookup)}&format=application/json`;
 
-    let response: Awaited<ReturnType<typeof CapacitorHttp.get>>;
+    let response: HttpResponse;
     try {
-      response = await CapacitorHttp.get({ url, readTimeout: TIMEOUT, connectTimeout: TIMEOUT });
+      response = await httpGet(url, { timeout: TIMEOUT });
     } catch (err) {
       if ((err as Error).name === 'AbortError') throw new ProviderTimeoutError('OpenThesaurus');
       throw new ProviderUnavailableError('OpenThesaurus', (err as Error).message);

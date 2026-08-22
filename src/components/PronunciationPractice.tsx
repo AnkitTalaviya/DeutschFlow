@@ -2,8 +2,7 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import { Mic, MicOff, Volume2, CheckCircle2, XCircle, ArrowRight } from 'lucide-react';
-import { Capacitor } from '@capacitor/core';
-import { SpeechRecognition } from '@capacitor-community/speech-recognition';
+import { createRecognizer, isSpeechRecognitionSupported, type Recognizer } from '../lib/speech/recognition';
 import { cn } from '../lib/utils';
 import { useAuth } from '../hooks/useAuth';
 import { useLearningSession } from '../hooks/useLearningSession';
@@ -33,7 +32,6 @@ export function PronunciationPractice() {
   const { profile, user } = useAuth();
   const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
   const ls = useLearningSession();
-  const nativeSpeechRecognition = Capacitor.isNativePlatform();
   const level = (profile?.level as CEFRLevel) ?? 'A1';
 
   const [difficulty, setDifficulty] = useState<PronunciationDifficulty>('normal');
@@ -46,9 +44,9 @@ export function PronunciationPractice() {
   const [transcript, setTranscript] = useState('');
   const [recognitionGuesses, setRecognitionGuesses] = useState<string[]>([]);
   const [result, setResult] = useState<'success' | 'fail' | null>(null);
-  const [recognitionSupported, setRecognitionSupported] = useState(nativeSpeechRecognition);
+  const [recognitionSupported, setRecognitionSupported] = useState(isSpeechRecognitionSupported);
   const [recognitionError, setRecognitionError] = useState<string | null>(null);
-  const recognitionRef = useRef<any>(null);
+  const recognitionRef = useRef<Recognizer | null>(null);
   // Batch Appwrite writes: fire once per PRONUNCIATION_BATCH successes (avoid write spam)
   const pronunciationSuccessRef = useRef(0);
   const pronunciationAwardCountRef = useRef(0);
@@ -159,31 +157,8 @@ export function PronunciationPractice() {
   }, [currentItem.word, ls, user]);
 
   useEffect(() => {
-    if (nativeSpeechRecognition) {
-      let cancelled = false;
-
-      SpeechRecognition.available()
-        .then(({ available }) => {
-          if (cancelled) return;
-          setRecognitionSupported(available);
-          if (!available) {
-            setRecognitionError(t('pronunciation.speechUnavailable'));
-          }
-        })
-        .catch(() => {
-          if (cancelled) return;
-          setRecognitionSupported(false);
-          setRecognitionError(t('pronunciation.speechUnavailable'));
-        });
-
-      return () => {
-        cancelled = true;
-        void SpeechRecognition.stop().catch(() => undefined);
-      };
-    }
-
-    const WebSpeechRecognition = (window as any).webkitSpeechRecognition || (window as any).SpeechRecognition;
-    if (!WebSpeechRecognition) {
+    const recognizer = createRecognizer({ lang: 'de-DE', maxAlternatives: 3 });
+    if (!recognizer) {
       recognitionRef.current = null;
       setRecognitionSupported(false);
       return;
@@ -191,92 +166,36 @@ export function PronunciationPractice() {
 
     setRecognitionSupported(true);
 
-    const recognition = new WebSpeechRecognition();
-    recognition.lang = 'de-DE';
-    recognition.continuous = false;
-    recognition.interimResults = false;
-
-    recognition.onresult = (event: any) => {
-      const spoken = event.results[0][0].transcript;
-      evaluateTranscript(spoken);
+    recognizer.onResult = (alternatives) => {
+      // The engine ranks its guesses; the rest are shown as "did you mean",
+      // which is what makes a near-miss on ö/ü legible to the learner.
+      evaluateTranscript(
+        alternatives[0]?.transcript ?? '',
+        alternatives.map((alt) => alt.transcript),
+      );
       setIsListening(false);
     };
 
-    recognition.onerror = (event: any) => {
+    recognizer.onError = (kind) => {
       setIsListening(false);
-      const errorCode = typeof event?.error === 'string' ? event.error : '';
-      if (errorCode === 'not-allowed' || errorCode === 'service-not-allowed') {
-        setRecognitionError(t('pronunciation.micBlocked'));
-        return;
-      }
-
-      if (errorCode === 'no-speech') {
-        setRecognitionError(t('pronunciation.noSpeechDetected'));
-        return;
-      }
-
+      if (kind === 'blocked') return setRecognitionError(t('pronunciation.micBlocked'));
+      if (kind === 'no-speech') return setRecognitionError(t('pronunciation.noSpeechDetected'));
       setRecognitionError(t('pronunciation.speechFailed'));
     };
-    recognition.onend = () => setIsListening(false);
 
-    recognitionRef.current = recognition;
-  }, [evaluateTranscript, nativeSpeechRecognition]);
+    recognizer.onEnd = () => setIsListening(false);
 
-  const toggleListening = async () => {
-    if (nativeSpeechRecognition) {
-      if (isListening) {
-        await SpeechRecognition.stop().catch(() => undefined);
-        setIsListening(false);
-        return;
-      }
+    recognitionRef.current = recognizer;
+    return () => {
+      recognizer.onResult = null;
+      recognizer.onError = null;
+      recognizer.onEnd = null;
+      recognizer.abort();
+      recognitionRef.current = null;
+    };
+  }, [evaluateTranscript, t]);
 
-      setTranscript('');
-      setRecognitionGuesses([]);
-      setResult(null);
-      setRecognitionError(null);
-
-      try {
-        const { available } = await SpeechRecognition.available();
-        if (!available) {
-          setRecognitionSupported(false);
-          setRecognitionError(t('pronunciation.speechUnavailable'));
-          return;
-        }
-
-        const currentPermission = await SpeechRecognition.checkPermissions();
-        let speechPermission = currentPermission.speechRecognition;
-
-        if (speechPermission !== 'granted') {
-          const requestedPermission = await SpeechRecognition.requestPermissions();
-          speechPermission = requestedPermission.speechRecognition;
-        }
-
-        if (speechPermission !== 'granted') {
-          setRecognitionError(t('pronunciation.micBlocked'));
-          return;
-        }
-
-        setRecognitionSupported(true);
-        setIsListening(true);
-
-        const response = await SpeechRecognition.start({
-          language: 'de-DE',
-          maxResults: 3,
-          prompt: 'Sprechen Sie jetzt',
-          partialResults: false,
-          popup: false,
-        });
-
-        evaluateTranscript(response.matches?.[0] ?? '', response.matches ?? []);
-      } catch (error) {
-        console.error('Native speech recognition failed:', error);
-        setRecognitionError(error instanceof Error ? error.message : t('pronunciation.speechFailed'));
-      } finally {
-        setIsListening(false);
-      }
-      return;
-    }
-
+  const toggleListening = () => {
     if (!recognitionRef.current) {
       setRecognitionSupported(false);
       setRecognitionError(t('pronunciation.speechUnavailableYet'));
@@ -284,19 +203,20 @@ export function PronunciationPractice() {
     }
 
     if (isListening) {
-      recognitionRef.current?.stop();
-    } else {
-      setTranscript('');
-      setRecognitionGuesses([]);
-      setResult(null);
-      setRecognitionError(null);
-      try {
-        recognitionRef.current.start();
-        setIsListening(true);
-      } catch {
-        setIsListening(false);
-        setRecognitionError(t('pronunciation.speechCouldNotStart'));
-      }
+      recognitionRef.current.stop();
+      return;
+    }
+
+    setTranscript('');
+    setRecognitionGuesses([]);
+    setResult(null);
+    setRecognitionError(null);
+    try {
+      recognitionRef.current.start();
+      setIsListening(true);
+    } catch {
+      setIsListening(false);
+      setRecognitionError(t('pronunciation.speechCouldNotStart'));
     }
   };
 

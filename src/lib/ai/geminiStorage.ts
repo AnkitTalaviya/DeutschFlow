@@ -1,5 +1,3 @@
-import { Capacitor } from '@capacitor/core';
-
 import { getDefaultProviderModel, resolveProviderModel } from './capabilities';
 import type { GeminiApiKeyEntry, GeminiKeyStatus, StoredAIProviderConfig, StoredGeminiApiKeyEntry } from './types';
 
@@ -26,18 +24,12 @@ function randomId() {
   return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
 }
 
-export function isNativePlatform() {
-  return Capacitor.isNativePlatform();
-}
-
 export function getAIStorageMediumLabel() {
-  return isNativePlatform()
-    ? 'Capacitor Preferences on this device'
-    : 'browser local storage on this device';
+  return 'your browser’s local storage on this device';
 }
 
 export function getGeminiStorageSecurityNote() {
-  return `Gemini API keys are saved in ${getAIStorageMediumLabel()}. They stay on this device only and are never stored in Firestore. This is local persistence, not a secure backend vault.`;
+  return `Gemini API keys are saved in ${getAIStorageMediumLabel()}. They stay in this browser only and are never sent to our servers. This is local persistence, not a secure vault — clearing site data removes them.`;
 }
 
 export function maskGeminiApiKey(apiKey: string) {
@@ -225,33 +217,17 @@ function migrateStoredConfig(rawValue: unknown): StoredAIProviderConfig | null {
   return null;
 }
 
+// These stay async: every call site awaits them, and keeping the signatures
+// lets the storage medium change again without touching the callers.
 async function readStorageValue(storageKey: string) {
-  if (isNativePlatform()) {
-    const { Preferences } = await import('@capacitor/preferences');
-    const { value } = await Preferences.get({ key: storageKey });
-    return value;
-  }
-
   return window.localStorage.getItem(storageKey);
 }
 
 async function writeStorageValue(storageKey: string, value: string) {
-  if (isNativePlatform()) {
-    const { Preferences } = await import('@capacitor/preferences');
-    await Preferences.set({ key: storageKey, value });
-    return;
-  }
-
   window.localStorage.setItem(storageKey, value);
 }
 
 async function removeStorageValue(storageKey: string) {
-  if (isNativePlatform()) {
-    const { Preferences } = await import('@capacitor/preferences');
-    await Preferences.remove({ key: storageKey });
-    return;
-  }
-
   window.localStorage.removeItem(storageKey);
 }
 

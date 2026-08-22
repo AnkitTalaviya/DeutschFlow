@@ -1,4 +1,4 @@
-import { CapacitorHttp } from '@capacitor/core';
+import { httpGet } from '../http';
 import type { KaikkiProviderResult, Antonym, RelatedWord } from '../types';
 import { ProviderUnavailableError } from '../types';
 import { buildGermanLookupVariants } from '../normalizers/wordNormalizer';
@@ -95,10 +95,8 @@ function parseGermanWikitext(
 }
 
 async function fetchRestDetails(lookup: string, result: KaikkiProviderResult) {
-  const response = await CapacitorHttp.get({
-    url: `${WIKTIONARY_REST}/${encodeURIComponent(lookup)}`,
-    readTimeout: TIMEOUT,
-    connectTimeout: TIMEOUT,
+  const response = await httpGet(`${WIKTIONARY_REST}/${encodeURIComponent(lookup)}`, {
+    timeout: TIMEOUT,
   });
 
   if (response.status !== 200) {
@@ -143,11 +141,7 @@ async function fetchWikitextDetails(lookup: string, result: KaikkiProviderResult
     `${WIKTIONARY_MW}?action=query&prop=revisions&rvprop=content` +
     `&rvslots=main&titles=${encodeURIComponent(lookup)}&format=json&origin=*`;
 
-  const response = await CapacitorHttp.get({
-    url,
-    readTimeout: TIMEOUT,
-    connectTimeout: TIMEOUT,
-  });
+  const response = await httpGet(url, { timeout: TIMEOUT });
 
   if (response.status !== 200) {
     return false;

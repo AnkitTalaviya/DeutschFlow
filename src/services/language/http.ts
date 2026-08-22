@@ -1,34 +1,23 @@
-import { CapacitorHttp } from '@capacitor/core';
-
 /**
- * True only when running inside the Capacitor Android/iOS WebView.
- * False in every browser context (dev server, desktop Chrome, etc.).
+ * Browser HTTP helpers for the third-party language services.
+ *
+ * Tatoeba and OpenThesaurus do not send permissive CORS headers, so the browser
+ * never talks to them directly. Every request goes through a same-origin path
+ * that is proxied server-side — the Vite dev server in development, the Express
+ * backend in production. `serviceBase()` is what keeps those two spellings in
+ * one place.
  */
-export const isNativePlatform: boolean = (() => {
-  try {
-    return (
-      typeof window !== 'undefined' &&
-      Boolean((window as unknown as Record<string, unknown>)['Capacitor']) &&
-      (
-        (window as { Capacitor?: { isNativePlatform?: () => boolean } })
-          .Capacitor?.isNativePlatform?.() ?? false
-      )
-    );
-  } catch {
-    return false;
-  }
-})();
 
 /**
- * Vite dev-server proxy paths (browser-only).
- * Each maps to a route defined in vite.config.ts.
+ * Same-origin proxy paths. Each maps to a route defined in vite.config.ts
+ * (dev) and backend/src/index.ts (production).
  */
 export const PROXY = {
   tatoeba: '/api/tatoeba',
   openthesaurus: '/api/openthesaurus',
 } as const;
 
-/** Direct base URLs used on the native platform (CapacitorHttp bypasses CORS). */
+/** Upstream origins, kept for reference and for the server-side proxy config. */
 export const DIRECT = {
   tatoeba:
     (import.meta.env.VITE_TATOEBA_BASE_URL as string | undefined) ??
@@ -38,25 +27,43 @@ export const DIRECT = {
     'https://www.openthesaurus.de',
 } as const;
 
-/** Pick the right base URL for a service based on the current runtime environment. */
+/** Base URL a service should be called on. Always the same-origin proxy. */
 export function serviceBase(service: keyof typeof PROXY): string {
-  return isNativePlatform ? DIRECT[service] : PROXY[service];
+  return PROXY[service];
+}
+
+export interface HttpResponse {
+  status: number;
+  data: unknown;
 }
 
 /**
- * Platform-aware GET request.
- * - Native: CapacitorHttp (CORS bypassed at the OS level)
- * - Browser: standard fetch (routes through Vite proxy in dev)
+ * GET a JSON resource, returning the status alongside the parsed body.
+ *
+ * `timeout` aborts the request rather than letting a hung upstream stall a
+ * dictionary lookup forever; the rejection is a DOMException named
+ * `AbortError`, which the providers translate into ProviderTimeoutError.
+ * A non-JSON body resolves with `data: null` so callers can branch on status
+ * alone instead of catching a parse error.
  */
 export async function httpGet(
   url: string,
-  options: { headers?: Record<string, string>; readTimeout?: number; connectTimeout?: number } = {},
-): Promise<{ status: number; data: unknown }> {
-  if (isNativePlatform) {
-    return CapacitorHttp.get({ url, ...options });
-  }
+  options: { headers?: Record<string, string>; timeout?: number } = {},
+): Promise<HttpResponse> {
+  const controller = new AbortController();
+  const timer =
+    options.timeout != null
+      ? setTimeout(() => controller.abort(), options.timeout)
+      : undefined;
 
-  const resp = await fetch(url, { headers: options.headers });
-  const data = (await resp.json()) as unknown;
-  return { status: resp.status, data };
+  try {
+    const resp = await fetch(url, {
+      headers: options.headers,
+      signal: controller.signal,
+    });
+    const data = await resp.json().catch(() => null);
+    return { status: resp.status, data };
+  } finally {
+    if (timer !== undefined) clearTimeout(timer);
+  }
 }
