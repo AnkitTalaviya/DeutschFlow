@@ -14,6 +14,7 @@ import { SentenceAnalysisCard } from './SentenceAnalysisCard';
 import { colors, fonts } from '../../lib/theme/tokens';
 import { FLASHCARD_THEME_KEY, TRAINING_TASK_ID_KEY } from '../../lib/search/keys';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
+import { SEARCH_SEED_KEY } from '../layout/TopBar';
 
 /**
  * One search box over everything: decks, grammar, quizzes, exam training and
@@ -47,7 +48,17 @@ const PREVIEW = 5;
 
 export function SearchPage({ setView, onBack }: SearchPageProps) {
   const { t } = useTranslation();
-  const [query, setQuery] = useState('');
+  // Opening this screen from the top-bar field should not make the user retype
+  // what they already typed, so the bar stashes it and this consumes it once.
+  const [query, setQuery] = useState(() => {
+    try {
+      const seed = window.sessionStorage.getItem(SEARCH_SEED_KEY);
+      if (seed) window.sessionStorage.removeItem(SEARCH_SEED_KEY);
+      return seed ?? '';
+    } catch {
+      return '';
+    }
+  });
   const [expanded, setExpanded] = useState<Set<ResultKind>>(new Set());
   // Whether the sentence breakdown found anything. A full sentence scores zero
   // against the title index, so without this the screen would show a "nothing

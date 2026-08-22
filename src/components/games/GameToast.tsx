@@ -38,7 +38,7 @@ export function GameToast({ toast, onDismiss, onTap }: GameToastProps) {
     <div
       aria-live="polite"
       aria-atomic="true"
-      className="pointer-events-none fixed inset-x-0 top-[calc(env(safe-area-inset-top)+4.5rem)] z-[80] flex justify-center px-4"
+      className="pointer-events-none fixed inset-x-0 top-20 z-[80] flex justify-center px-4 lg:left-60 xl:left-64"
     >
       <AnimatePresence mode="wait">
         {toast && (

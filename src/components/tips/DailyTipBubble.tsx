@@ -344,8 +344,9 @@ export function DailyTipBubble({ setView }: { setView: (v: AppView) => void }) {
         aria-label="Today's German tip"
         className={cn(
           'fixed z-[75] flex h-12 w-12 items-center justify-center rounded-2xl shadow-lg transition-all active:scale-95',
-          // Position: bottom-right, above the nav bar
-          'bottom-[calc(4rem+env(safe-area-inset-bottom)+1rem)] right-4',
+          // Bottom-right, clear of the tab bar. From lg there is no tab bar,
+          // so it drops to the corner it would otherwise float above.
+          'bottom-[calc(4rem+env(safe-area-inset-bottom)+1rem)] right-4 lg:bottom-6 lg:right-6',
           // Colours
           'bg-df-coral text-white bg-df-coral/10',
           // Lift on hover

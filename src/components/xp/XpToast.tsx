@@ -47,7 +47,7 @@ export function XpToast({ award }: XpToastProps) {
     <div
       aria-live="polite"
       aria-atomic="true"
-      className="pointer-events-none fixed left-1/2 top-[4.5rem] z-[70] -translate-x-1/2"
+      className="pointer-events-none fixed left-1/2 top-20 z-[70] -translate-x-1/2 lg:left-[calc(50%+7.5rem)] xl:left-[calc(50%+8rem)]"
     >
       <AnimatePresence mode="wait">
         {current && (

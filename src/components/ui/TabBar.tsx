@@ -69,7 +69,9 @@ export function TabBar({ activeTab, onTabChange, className }: TabBarProps) {
     <nav
       className={cn('flex items-end justify-around pb-safe', className)}
       style={{
-        background: 'rgba(11,11,15,0.85)',
+        // Theme token, not a literal — the bar sits over four themes, and a
+        // hardcoded near-black read as a dark slab in light and paper mode.
+        background: colors.background.glass,
         backdropFilter: 'blur(20px)',
         WebkitBackdropFilter: 'blur(20px)',
         borderTop: `1px solid ${colors.line.soft}`,

@@ -25,6 +25,11 @@ import { StreakBadge } from './components/xp/StreakBadge';
 import { useLearningSession } from './hooks/useLearningSession';
 import { modalRegistry } from './lib/navigation/modalRegistry';
 import { BACK_PARENT, pathForView, resolveViewFromPath } from './lib/navigation/routes';
+import { resolvePublicRoute } from './lib/navigation/publicRoutes';
+import { LandingPage } from './components/marketing/LandingPage';
+import { Sidebar } from './components/layout/Sidebar';
+import { TopBar } from './components/layout/TopBar';
+import { ScreenErrorBoundary } from './components/ScreenErrorBoundary';
 import { AppView } from './types';
 import { cn } from './lib/utils';
 import { applyThemePreference, getStoredThemePreference } from './lib/preferences';
@@ -32,11 +37,9 @@ import { parseInviteTarget } from './lib/social/inviteService';
 import { findUserByInviteTarget } from './lib/social/userSearchService';
 import { OnboardingFlow } from './components/onboarding/OnboardingFlow';
 import { userApi } from './lib/api/index';
-import { LogIn, ArrowLeft, WifiOff } from 'lucide-react';
+import { ArrowLeft, WifiOff } from 'lucide-react';
 import { useOfflineStatus } from './hooks/useOfflineStatus';
-import logo from './assets/icon-mark.svg?url';
 import { motion, AnimatePresence } from 'motion/react';
-import { InstallAppButton } from './components/InstallAppButton';
 import { OpenInPWABanner } from './components/OpenInPWABanner';
 
 // ─── Route-level code splitting ──────────────────────────────────────────────
@@ -78,82 +81,39 @@ function ViewFallback() {
   );
 }
 
-function SystemStatusBarBackdrop() {
-  return (
-    <div
-      aria-hidden="true"
-      className="pointer-events-none fixed inset-x-0 top-0 z-[60] bg-[#0E2547]"
-      style={{ height: 'env(safe-area-inset-top)' }}
-    />
-  );
-}
+/**
+ * Everything a signed-out visitor can see: the marketing site, plus the legal
+ * pages, which must stay reachable without an account.
+ */
+function PublicSite() {
+  const route = resolvePublicRoute(window.location.pathname);
+  const backToHome = () => { window.location.href = '/'; };
 
-function Landing() {
-  const { t } = useTranslation();
-  const { signInWithGoogle, authError, clearAuthError } = useAuth();
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-
-  const handleSignIn = async () => {
-    setLoading(true);
-    setError(null);
-    clearAuthError();
-    try {
-      await signInWithGoogle();
-    } catch (e: any) {
-      setLoading(false);
-      setError(e.message || t('landing.signInFailed'));
-    }
-  };
-
-  return (
-    <div className="min-h-dvh bg-df-bg flex flex-col items-center justify-center p-6 sm:p-8 space-y-12 text-center w-full max-w-lg mx-auto overflow-hidden transition-colors duration-300">
-      <div className="space-y-6">
-        <motion.div
-          initial={{ scale: 0.5, opacity: 0 }}
-          animate={{ scale: 1, opacity: 1 }}
-          className="w-20 h-20 sm:w-24 sm:h-24 mx-auto"
-        >
-          <img src={logo} alt="Sprako AI" className="w-full h-full object-contain dark:brightness-0 dark:invert" />
-        </motion.div>
-        <div className="space-y-2">
-          <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-df-tx leading-tight">
-            Sprako <span className="text-df-coral">AI</span>
-          </h1>
-          <p className="text-lg sm:text-xl font-medium text-df-tx3">
-            {t('landing.tagline')}
-          </p>
+  if (route === 'privacy-policy') {
+    return (
+      <div className="min-h-dvh bg-df-bg px-4 py-8 sm:px-6">
+        <div className="mx-auto max-w-3xl">
+          <Suspense fallback={<ViewFallback />}>
+            <PrivacyPolicyPage onBack={backToHome} />
+          </Suspense>
         </div>
       </div>
+    );
+  }
 
-      <motion.div
-        initial={{ scale: 0.9, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ delay: 0.2 }}
-        className="w-full space-y-4"
-      >
-        <button
-          onClick={handleSignIn}
-          disabled={loading}
-          className="w-full bg-df-tx text-df-bg hover:opacity-90 disabled:bg-df-s3 disabled:text-df-tx4 p-5 rounded-3xl font-black text-lg flex items-center justify-center space-x-3 transition-all active:scale-95 shadow-xl"
-        >
-          <LogIn size={24} />
-          <span>{loading ? t('landing.entering') : t('landing.getStarted')}</span>
-        </button>
-        {(error || authError) && <p className="text-df-rose text-sm font-medium text-center">{error || authError}</p>}
-        <InstallAppButton variant="landing" />
-        <p className="text-xs font-bold text-df-tx4 uppercase tracking-[0.2em]">
-          {t('landing.signInHint')}
-        </p>
-      </motion.div>
-
-      <div className="absolute bottom-12 left-0 right-0 flex justify-center space-x-12 opacity-30 grayscale pointer-events-none">
-        <span className="text-2xl font-black italic text-df-tx">A1</span>
-        <span className="text-2xl font-black italic text-df-tx">B2</span>
-        <span className="text-2xl font-black italic text-df-tx">C1</span>
+  if (route === 'terms-of-service') {
+    return (
+      <div className="min-h-dvh bg-df-bg px-4 py-8 sm:px-6">
+        <div className="mx-auto max-w-3xl">
+          <Suspense fallback={<ViewFallback />}>
+            <TermsOfServicePage onBack={backToHome} />
+          </Suspense>
+        </div>
       </div>
-    </div>
-  );
+    );
+  }
+
+  return <LandingPage />;
 }
 
 // ── AuthenticatedApp ──────────────────────────────────────────────────────────
@@ -396,23 +356,47 @@ function AuthenticatedApp() {
       <a href="#main-content" className="skip-link">
         {t('a11y.skipToContent')}
       </a>
-      <main
-        id="main-content"
-        tabIndex={-1}
-        className={cn(
-        'max-w-4xl mx-auto px-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:px-6',
-        'pb-[calc(3.5rem+env(safe-area-inset-bottom)+1.5rem)]',
-      )}>
-        <AnimatePresence mode="wait">
-          <motion.div key={view} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.2 }}>
-            <Suspense fallback={<ViewFallback />}>
-              {renderView()}
-            </Suspense>
-          </motion.div>
-        </AnimatePresence>
-      </main>
 
-      <NotificationBell onOpenProfile={openSocialProfile} onOpenGames={() => setView('games')} onGameResult={handleGameResult} />
+      {/* ≥lg: a persistent rail. Below that it renders nothing and the bottom
+          tab bar takes over — the two are never both on screen. */}
+      <Sidebar currentView={view} setView={setView} />
+
+      <div className="lg:pl-60 xl:pl-64">
+        <TopBar
+          setView={setView}
+          actions={
+            <NotificationBell
+              onOpenProfile={openSocialProfile}
+              onOpenGames={() => setView('games')}
+              onGameResult={handleGameResult}
+            />
+          }
+        />
+
+        <main
+          id="main-content"
+          tabIndex={-1}
+          className={cn(
+            'mx-auto w-full max-w-4xl px-4 pt-6 sm:px-6 xl:max-w-5xl',
+            // Clears the fixed tab bar on mobile; on lg there is no tab bar,
+            // so the padding drops back to ordinary page bottom spacing.
+            'pb-[calc(4.5rem+env(safe-area-inset-bottom)+1.5rem)] lg:pb-16',
+          )}
+        >
+          <AnimatePresence mode="wait">
+            <motion.div key={view} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.2 }}>
+              {/* Scoped to the screen, not the app: a crash here leaves the
+                  sidebar and tab bar alive so the user can navigate out. */}
+              <ScreenErrorBoundary resetKey={view} onGoHome={() => replaceView('dashboard')}>
+                <Suspense fallback={<ViewFallback />}>
+                  {renderView()}
+                </Suspense>
+              </ScreenErrorBoundary>
+            </motion.div>
+          </AnimatePresence>
+        </main>
+      </div>
+
       <Navigation currentView={view} setView={setView} />
       <DailyTipBubble setView={setView} />
       <AIProviderSetup />
@@ -478,7 +462,7 @@ function MainLayout() {
   }
 
   // ── Gate 2: must be signed in ─────────────────────────────────────────────
-  if (!user) return <Landing />;
+  if (!user) return <PublicSite />;
 
   // ── Gate 3: must accept current ToS ──────────────────────────────────────
   // profile is guaranteed non-null here because loading includes profileLoading
@@ -498,7 +482,6 @@ function MainLayout() {
 export default function App() {
   return (
     <VersionProvider>
-      <SystemStatusBarBackdrop />
       <AuthProvider>
         <CreditsProvider>
           <AIProviderProvider>

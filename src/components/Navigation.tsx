@@ -60,8 +60,10 @@ const TAB_ROOT: Record<DFTab, AppView> = {
 export function Navigation({ currentView, setView }: NavigationProps) {
   const activeTab: DFTab = VIEW_TO_TAB[currentView] ?? 'heute';
 
+  // Hidden from lg up, where Sidebar provides the same four sections expanded
+  // into their destinations. Exactly one of the two is on screen at any width.
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-[70]">
+    <div className="fixed bottom-0 left-0 right-0 z-[70] lg:hidden">
       <TabBar
         activeTab={activeTab}
         onTabChange={(tab) => setView(TAB_ROOT[tab])}

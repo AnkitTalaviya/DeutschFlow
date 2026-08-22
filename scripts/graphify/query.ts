@@ -123,7 +123,7 @@ function meta(key: string): string {
 function cmdOverview(): void {
   say(`Deutschflow · ${meta('files')} files · ${Number(meta('loc')).toLocaleString('en-US')} LOC · graph built ${meta('generatedAt').slice(0, 16).replace('T', ' ')}${meta('commit') ? ` at ${meta('commit')}` : ''}`);
   say('');
-  say('React 19 + Vite + Tailwind 4 + Capacitor 8 · Express 4 + Drizzle/Postgres on Heroku · Gemini · better-auth');
+  say('React 19 + Vite + Tailwind 4 (responsive website, no native shell) · Express 4 + Drizzle/Postgres on Heroku · Gemini · better-auth');
   say('Navigation is a custom view stack in src/App.tsx (setView/goBack) — there is no router library.');
   say('');
   say('WHERE CODE LIVES');
@@ -155,7 +155,7 @@ function cmdOverview(): void {
  *  session (see the SessionStart hook in .claude/settings.json). */
 function cmdBrief(): void {
   say(`Deutschflow code graph: ${meta('files')} files · ${Math.round(Number(meta('loc')) / 1000)}k LOC · ${meta('routes')} API routes · ${meta('views')} screens · ${meta('tables')} tables.`);
-  say('React 19 + Vite + Tailwind 4 + Capacitor 8 · Express 4 + Drizzle/Postgres · Gemini · better-auth · custom view stack in src/App.tsx (no router lib).');
+  say('React 19 + Vite + Tailwind 4, website only · Express 4 + Drizzle/Postgres · Gemini · better-auth · custom view stack in src/App.tsx (no router lib).');
   say('Query the graph instead of reading files: npm run graph -- <file|find|impact|routes|schema|feature|views|hot|sql>');
   say('Written map: graph/MAP.md · docs: docs/graphify.md · run `npm run graph` for the full overview.');
 }

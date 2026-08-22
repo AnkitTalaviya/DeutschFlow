@@ -24,6 +24,7 @@ import { StreakCalendarModal } from './dashboard/StreakCalendarModal';
 import { WeeklyLearningChart } from './dashboard/WeeklyLearningChart';
 import { WeakAreasCard } from './dashboard/WeakAreasCard';
 import { colors, fonts, radius } from '../lib/theme/tokens';
+import { cn } from '../lib/utils';
 import { CEFRBadge, StreakPill } from './ui/Badge';
 import logo from '../assets/icon-mark.svg?url';
 
@@ -178,7 +179,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
 
   if (!profile) {
     return (
-      <div className="mx-auto max-w-lg px-1 pt-2 pb-28 flex flex-col gap-3">
+      <div className="mx-auto max-w-lg px-1 pt-2 pb-28 flex flex-col gap-3 lg:max-w-none">
         <div className="h-44 animate-pulse rounded-[1.75rem] bg-df-s2" />
         <div className="h-20 animate-pulse rounded-[1.75rem] bg-df-s2" />
         <div className="grid grid-cols-3 gap-3">
@@ -246,15 +247,24 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     },
   ];
 
+  // One reading column on a phone; two on a wide screen, where a single 512px
+  // ribbon down the middle of a 1440px window wastes the space the desktop has.
+  // The greeting and the primary "review now" action stay full-width — they are
+  // the two things that must not be missed, and a half-width CTA reads as
+  // secondary. Everything below them is a card that stands alone, so letting
+  // the grid pack them two-up costs nothing.
   return (
     <div
-      className="mx-auto max-w-lg px-1 pt-2 pb-28"
-      style={{ display: 'flex', flexDirection: 'column', gap: 12 }}
+      className={cn(
+        'mx-auto flex max-w-lg flex-col gap-3 px-1 pt-2 pb-28',
+        'lg:grid lg:max-w-none lg:grid-cols-2 lg:items-start lg:gap-3',
+      )}
     >
 
       {/* ── Continue where you left off ──────────────────────────────── */}
       {resumePoints.length > 0 && (
         <motion.section
+          className="lg:col-span-2"
           initial={{ opacity: 0, y: -6 }}
           animate={{ opacity: 1, y: 0 }}
           style={{
@@ -322,6 +332,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
 
       {/* ── Hero ─────────────────────────────────────────────────────── */}
       <motion.section
+        className="lg:col-span-2"
         initial={{ opacity: 0, y: -8 }}
         animate={{ opacity: 1, y: 0 }}
         style={{
@@ -434,6 +445,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
 
       {/* ── Primary CTA — due-cards / all-clear ──────────────────────── */}
       <motion.button
+        className="lg:col-span-2"
         initial={{ opacity: 0, y: 6 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.05 }}
