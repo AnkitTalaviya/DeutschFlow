@@ -1,5 +1,7 @@
 import { aiApi, billingApi, gamesApi, sessionsApi, srsApi } from '../api/index.js';
+import { ApiError } from '../api/client.js';
 import { extractJsonFromText } from '../ai/geminiClient';
+import { announceCreditsExhausted, announceCreditsSpent, InsufficientCreditsError } from './creditEvents';
 import type { AIGenerateJsonInput, AIGenerateTextInput } from '../ai/types';
 import type { SRSRating, SRSStatus, SRSReviewHistoryEntry } from '../../types';
 
@@ -16,30 +18,58 @@ export async function createCreditCheckout(
 
 // ─── AI proxy ─────────────────────────────────────────────────────────────────
 
+/**
+ * Both proxy calls go through here, which is why the out-of-credits case can be
+ * handled once. A 402 is not really an error the calling screen can act on — it
+ * is a billing state — so it is announced globally (App.tsx shows the prompt)
+ * and rethrown as a recognisable type rather than a bare ApiError.
+ */
+async function withCreditGuard<T>(feature: string, run: () => Promise<T>): Promise<T> {
+  try {
+    const result = await run();
+    // The balance is only fetched on mount, so say so and let it refresh —
+    // otherwise the number in the top bar never moves and means nothing.
+    announceCreditsSpent();
+    return result;
+  } catch (error) {
+    if (error instanceof ApiError && error.status === 402) {
+      announceCreditsExhausted({ feature, message: error.message });
+      throw new InsufficientCreditsError(error.message, feature);
+    }
+    throw error;
+  }
+}
+
 export async function aiProxyGenerateText(
   input: AIGenerateTextInput & { feature?: string },
 ): Promise<string> {
-  const result = await aiApi.generate({
-    prompt: input.prompt,
-    systemInstruction: input.systemInstruction,
-    model: input.model,
-    json: false,
-    feature: input.feature ?? 'default',
-  });
+  const feature = input.feature ?? 'default';
+  const result = await withCreditGuard(feature, () =>
+    aiApi.generate({
+      prompt: input.prompt,
+      systemInstruction: input.systemInstruction,
+      model: input.model,
+      json: false,
+      feature,
+    }),
+  );
   return result.text;
 }
 
 export async function aiProxyGenerateJSON<T>(
   input: AIGenerateJsonInput & { feature?: string },
 ): Promise<T> {
-  const result = await aiApi.generate({
-    prompt: input.prompt,
-    systemInstruction: input.systemInstruction,
-    model: input.model,
-    json: true,
-    responseSchema: input.responseSchema as Record<string, unknown> | undefined,
-    feature: input.feature ?? 'default',
-  });
+  const feature = input.feature ?? 'default';
+  const result = await withCreditGuard(feature, () =>
+    aiApi.generate({
+      prompt: input.prompt,
+      systemInstruction: input.systemInstruction,
+      model: input.model,
+      json: true,
+      responseSchema: input.responseSchema as Record<string, unknown> | undefined,
+      feature,
+    }),
+  );
   return extractJsonFromText<T>(result.text);
 }
 

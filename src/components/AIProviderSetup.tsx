@@ -25,6 +25,7 @@ import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
 import { getGeminiPublicStatusLabel } from '../lib/ai/geminiKeyManager';
 import { AI_PROVIDERS, resolveProviderModel } from '../lib/ai/providers';
 import { validateGeminiApiKeyFormat } from '../lib/ai/validation';
+import { modalRegistry } from '../lib/navigation/modalRegistry';
 import { cn } from '../lib/utils';
 
 const GOOGLE_AI_STUDIO_API_KEYS_URL = 'https://aistudio.google.com/app/apikey';
@@ -81,13 +82,26 @@ export function AIProviderSetup() {
   } | null>(null);
 
   const isOpen = setupState !== 'hidden';
-  const canClose = setupState === 'manual';
+  // Every mode closes. This was 'manual' only, which meant a full-screen sheet
+  // with no X, no Escape and one low-contrast footer link — for a state the
+  // user had not asked to be in and did not need to resolve.
+  const canClose = isOpen;
   const models = AI_PROVIDERS.gemini.models;
   const keyValidation = validateGeminiApiKeyFormat(apiKey);
   const suggestedKeyLabel = geminiKeys.length === 0 ? t('aiSetup.mainKeyLabel') : t('aiSetup.backupKeyLabel', { n: geminiKeys.length });
   const saveButtonRef = useRef<HTMLButtonElement>(null);
 
   useBodyScrollLock(isOpen);
+
+  // Escape closes it, as it does for every other overlay in the app. This one
+  // never registered, so it was the single sheet the key could not dismiss.
+  useEffect(() => {
+    if (!isOpen) return;
+    return modalRegistry.push(() => {
+      closeSetup();
+      return true;
+    });
+  }, [isOpen, closeSetup]);
 
   useEffect(() => {
     if (!isOpen) {

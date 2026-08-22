@@ -1,5 +1,6 @@
-// Global registry for modal/sheet close callbacks used by the Android back handler.
-// Components that render a dismissible overlay should push a close function while mounted.
+// Global registry for modal/sheet close callbacks, driven by the Escape key
+// handler in App.tsx. Components that render a dismissible overlay should push
+// a close function while mounted, so Escape closes the topmost one.
 
 const stack: Array<() => boolean> = [];
 

@@ -4,7 +4,7 @@ import { useAIProvider } from './useAIProvider';
 import { generateTip, pickTipCategory } from '../lib/tips/tipGenerator';
 import { tipsApi, type BackendDailyTip } from '../lib/api/index';
 import type { DailyTip, TipCategory } from '../types';
-import { getFeatureToggle, setFeatureToggle, canAutoFetch, incrementDailyCallCount, resetDailyCallCount } from '../lib/ai/aiFeatureToggles';
+import { getFeatureToggle, setFeatureToggle, incrementDailyCallCount, resetDailyCallCount } from '../lib/ai/aiFeatureToggles';
 
 function todayDate(): string {
   return new Date().toISOString().slice(0, 10);
@@ -28,7 +28,9 @@ function backendToFrontend(row: BackendDailyTip): DailyTip {
   };
 }
 
-export type TipState = 'loading' | 'ready' | 'generating' | 'no-ai' | 'disabled' | 'error';
+// 'offer' = there is no tip for today yet and generating one costs credits,
+// so the user is asked rather than charged silently on a dashboard load.
+export type TipState = 'loading' | 'ready' | 'generating' | 'offer' | 'no-ai' | 'disabled' | 'error';
 
 export interface UseDailyTipReturn {
   tip: DailyTip | null;
@@ -38,6 +40,8 @@ export interface UseDailyTipReturn {
   markHelpful: (helpful: boolean) => Promise<void>;
   toggleSaved: () => Promise<void>;
   regenerate: () => Promise<void>;
+  /** Generate today's tip on demand. Spends credits, so call it from a tap. */
+  generate: () => Promise<void>;
 }
 
 export function useDailyTip(): UseDailyTipReturn {
@@ -57,7 +61,11 @@ export function useDailyTip(): UseDailyTipReturn {
 
   const generate = useCallback(async () => {
     if (!user || !profile || !client || generatingRef.current) return;
-    if (!canAutoFetch('dailyTip')) return;
+    // The daily cap existed to bound *unattended* spending, back when this ran
+    // itself on dashboard load. Generation is a deliberate tap now, so the cap
+    // would only silently swallow the button press. The on/off toggle still
+    // applies — someone who turned tips off should not be able to buy one.
+    if (!getFeatureToggle('dailyTip')) return;
     generatingRef.current = true;
     setState('generating');
     try {
@@ -107,8 +115,7 @@ export function useDailyTip(): UseDailyTipReturn {
             if (cancelled) return;
             if (client) {
               resetDailyCallCount('dailyTip');
-              await generate();
-              setState((prev) => (prev === 'loading' ? 'no-ai' : prev));
+              setState('offer');
             } else {
               setState('no-ai');
             }
@@ -117,11 +124,12 @@ export function useDailyTip(): UseDailyTipReturn {
             setState('ready');
           }
         } else if (client) {
-          // No tip exists today — any stored daily count is stale (from a prior failed attempt).
-          // Reset so canAutoFetch passes and generation can proceed.
+          // No tip exists today. Any stored daily count is stale (from a prior
+          // failed attempt), so reset it and offer — generating spends credits,
+          // and this used to happen on first dashboard load with no prompt at
+          // all, which is the worst way for a user to meet the credit system.
           resetDailyCallCount('dailyTip');
-          await generate();
-          setState((prev) => (prev === 'loading' ? 'no-ai' : prev));
+          setState('offer');
         } else {
           setState('no-ai');
         }
@@ -156,7 +164,7 @@ export function useDailyTip(): UseDailyTipReturn {
     await generate();
   }, [tip, generate]);
 
-  return { tip, state, tipsEnabled, setTipsEnabled, markHelpful, toggleSaved, regenerate };
+  return { tip, state, tipsEnabled, setTipsEnabled, markHelpful, toggleSaved, regenerate, generate };
 }
 
 export async function fetchTipHistory(

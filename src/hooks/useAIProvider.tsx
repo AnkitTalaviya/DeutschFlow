@@ -360,23 +360,29 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
 
     let cancelled = false;
 
+    // Only surfaces when something the user themselves configured is broken.
+    //
+    // It used to open full-screen and unclosable for anyone without a local
+    // key — most often the same user on a second browser, since the "seen"
+    // flag is per-device. That demanded a Google API key for features that
+    // already worked for them: proxyClient is created for every signed-in user
+    // and the backend grants 50 free credits. Asking for a key in that state
+    // was simply wrong, so the 'required' branch is gone.
     async function maybePrompt() {
-      const seen = await isSetupSeen(user!.uid);
-      if (cancelled || seen) {
-        autoPromptedRef.current = true;
-        return;
-      }
+      autoPromptedRef.current = true;
 
-      // Persist before showing so next app open is quiet even if user force-quits
+      // Keys were set up on another device and have not synced here — that is
+      // a real broken state, and reconnecting is a closable prompt.
+      if (!profileHasGeminiMetadata(profile)) return;
+
+      const seen = await isSetupSeen(user!.uid);
+      if (cancelled || seen) return;
+
+      // Persist before showing so the next load is quiet even if the tab closes
       await markSetupSeen(user!.uid);
       if (cancelled) return;
 
-      if (profileHasGeminiMetadata(profile)) {
-        setSetupState('reconnect');
-      } else {
-        setSetupState('required');
-      }
-      autoPromptedRef.current = true;
+      setSetupState('reconnect');
     }
 
     void maybePrompt();

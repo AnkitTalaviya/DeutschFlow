@@ -1,4 +1,5 @@
 import { Zap } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { useCredits } from '../../hooks/useCredits';
 import { formatCredits } from '../../lib/billing/creditTypes';
 import { cn } from '../../lib/utils';
@@ -8,7 +9,16 @@ interface CreditBalanceProps {
   onClick?: () => void;
 }
 
+/**
+ * The balance, in the top bar.
+ *
+ * New accounts get 50 free credits (FREE_STARTER, backend/src/lib/ai-gateway.ts)
+ * and nothing in the product ever said so — the first a user heard about
+ * credits was an error. Showing the number before anything is spent is the
+ * cheapest possible fix for that.
+ */
 export function CreditBalance({ className, onClick }: CreditBalanceProps) {
+  const { t } = useTranslation();
   const { balance, loading } = useCredits();
 
   if (loading) return null;
@@ -31,7 +41,11 @@ export function CreditBalance({ className, onClick }: CreditBalanceProps) {
       )}
     >
       <Zap size={10} fill="currentColor" className="shrink-0" />
-      <span>{isOut ? 'Get credits' : `${formatCredits(balance)} credits`}</span>
+      <span>
+        {isOut
+          ? t('billing.getCredits')
+          : t('billing.creditsLabel', { count: balance, formattedCount: formatCredits(balance) })}
+      </span>
     </button>
   );
 }

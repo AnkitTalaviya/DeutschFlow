@@ -7,7 +7,9 @@ import { VersionGate } from './components/update/VersionGate';
 import { isForceUpdateBlocking } from './lib/version/forceUpdateState';
 import { Navigation } from './components/Navigation';
 import { NotificationBell } from './components/social/NotificationBell';
-import { AIProviderProvider } from './hooks/useAIProvider';
+import { AIProviderProvider, useAIProvider } from './hooks/useAIProvider';
+import { CreditBalance } from './components/billing/CreditBalance';
+import { OutOfCreditsSheet } from './components/billing/OutOfCreditsSheet';
 import { PendingChallengeModal } from './components/games/PendingChallengeModal';
 import { GameToast } from './components/games/GameToast';
 import { ChallengeResultModal, parseChallengeResultFromMeta } from './components/games/ChallengeResultModal';
@@ -124,6 +126,7 @@ function PublicSite() {
 function AuthenticatedApp() {
   const { t } = useTranslation();
   const { user, profile } = useAuth();
+  const { openSetup } = useAIProvider();
   const [view, setViewRaw] = useState<AppView>('dashboard');
   const historyRef = useRef<AppView[]>([]);
   const viewRef = useRef<AppView>('dashboard');
@@ -367,11 +370,16 @@ function AuthenticatedApp() {
         <TopBar
           setView={setView}
           actions={
-            <NotificationBell
-              onOpenProfile={openSocialProfile}
-              onOpenGames={() => setView('games')}
-              onGameResult={handleGameResult}
-            />
+            <>
+              {/* New accounts start with 50 free credits and the product never
+                  said so — the first mention was an error message. */}
+              <CreditBalance onClick={() => setView('credits')} />
+              <NotificationBell
+                onOpenProfile={openSocialProfile}
+                onOpenGames={() => setView('games')}
+                onGameResult={handleGameResult}
+              />
+            </>
           }
         />
 
@@ -402,6 +410,12 @@ function AuthenticatedApp() {
       <Navigation currentView={view} setView={setView} />
       <DailyTipBubble setView={setView} />
       <AIProviderSetup />
+      {/* Every AI call funnels through billingService, so one listener here
+          covers all eight call sites that used to show a generic error. */}
+      <OutOfCreditsSheet
+        onBuyCredits={() => setView('credits')}
+        onAddKey={() => openSetup('manual')}
+      />
       <XpToast award={ls.latestAward} />
       <GameToast toast={gameToast} onDismiss={dismissGameToast} onTap={handleGameToastTap} />
       <StreakBadge streak={profile?.streak ?? 0} />

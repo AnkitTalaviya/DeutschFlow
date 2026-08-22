@@ -857,7 +857,12 @@
     "viewTipHistory": "View tip history",
     "shareHeader": "🇩🇪 Daily German Tip ({{level}} level)",
     "shareExamples": "Examples:",
-    "shareAppName": "Learn German with Sprako AI"
+    "shareAppName": "Learn German with Sprako AI",
+    "offerTitle": "Today’s tip is ready to write",
+    "offerDesc": "One short German tip, picked for your level. It is written by AI, so it costs a few credits.",
+    "offerAction": "Get today’s tip · {{cost}} credits",
+    "errorTitle": "That did not work",
+    "errorDesc": "The tip could not be written just now. Nothing was charged — try again in a moment."
   },
   "streak": {
     "achieved": "Streak Achieved",
@@ -953,7 +958,10 @@
     "startLearning": "Start learning",
     "usernameSaveFailed": "Could not save username. Please try again.",
     "avatarSaveFailed": "Could not save avatar. Please try again.",
-    "selectedAvatar": "Selected avatar"
+    "selectedAvatar": "Selected avatar",
+    "aiTitle": "How AI works here",
+    "aiDesc": "Sprako teaches you German without any AI at all — the whole grammar library, your review schedule, the dictionary and the games are free. AI only writes the extras: stories, explanations, feedback. Choose how you want to pay for those.",
+    "aiChangeLater": "You can change this any time in Du → Credits."
   },
   "aiStory": {
     "title": "Geschichten",
@@ -1307,11 +1315,11 @@
     "pricingFooter": "All payments via Stripe. Cancel anytime from Billing settings. AI requests are counted per calendar month and reset on the 1st. BYO Gemini API key always works for free.",
     "aiRequestsThisMonth": "AI requests this month",
     "nearLimit": "Approaching your monthly limit — top up credits to keep AI features running.",
-    "byoKey": "BYO Gemini Key",
+    "byoKey": "Bring your own Gemini key",
     "byoKeyActive": "✓ Active",
-    "byoKeyDesc": "Unlimited AI, free. Requires your own Google AI Studio API key.",
-    "sprakoPro": "Sprako Pro",
-    "proDesc": "500 AI requests/month. No key required. $7.99/mo.",
+    "byoKeyDesc": "Unlimited AI, no credits spent. Free from Google AI Studio; stays in this browser.",
+    "sprakoPro": "Use Sprako credits",
+    "proDesc": "Start with 50 free. Top up with a one-time pack when you run out — no subscription.",
     "perMonth": "/mo",
     "aiCreditsTitle": "AI Credits",
     "creditPacksSubtitle": "Buy once, use anytime. No subscriptions, no expiry. Prices in EUR.",
@@ -1345,7 +1353,12 @@
     "confirming": "Confirming…",
     "viewMyCredits": "View My Credits",
     "tryAgain": "Try Again",
-    "backToCredits": "Back to Credits"
+    "backToCredits": "Back to Credits",
+    "outOfCreditsTitle": "You are out of AI credits",
+    "buyCredits": "Get credits",
+    "useOwnKeyInstead": "Use my own Gemini key instead",
+    "creditsLabel": "{{count}} credits",
+    "getCredits": "Get credits"
   },
   "grammarLesson": {
     "recall": "Do you remember?",

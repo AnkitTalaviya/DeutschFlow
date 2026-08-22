@@ -857,7 +857,12 @@
     "viewTipHistory": "Tippverlauf anzeigen",
     "shareHeader": "🇩🇪 Täglicher Deutschtipp ({{level}}-Niveau)",
     "shareExamples": "Beispiele:",
-    "shareAppName": "Deutsch lernen mit Sprako AI"
+    "shareAppName": "Deutsch lernen mit Sprako AI",
+    "offerTitle": "Dein Tipp für heute wartet",
+    "offerDesc": "Ein kurzer Tipp auf Deutsch, passend zu deinem Niveau. Er wird von KI geschrieben und kostet ein paar Credits.",
+    "offerAction": "Tipp holen · {{cost}} Credits",
+    "errorTitle": "Das hat nicht geklappt",
+    "errorDesc": "Der Tipp konnte gerade nicht geschrieben werden. Es wurde nichts abgebucht — versuch es gleich noch einmal."
   },
   "streak": {
     "achieved": "Serie erreicht",
@@ -953,7 +958,10 @@
     "startLearning": "Mit dem Lernen beginnen",
     "usernameSaveFailed": "Benutzername konnte nicht gespeichert werden. Bitte versuche es erneut.",
     "avatarSaveFailed": "Avatar konnte nicht gespeichert werden. Bitte versuche es erneut.",
-    "selectedAvatar": "Ausgewählter Avatar"
+    "selectedAvatar": "Ausgewählter Avatar",
+    "aiTitle": "So funktioniert KI hier",
+    "aiDesc": "Sprako bringt dir Deutsch auch ganz ohne KI bei — die komplette Grammatik, dein Wiederholungsplan, das Wörterbuch und die Spiele sind kostenlos. KI schreibt nur die Extras: Geschichten, Erklärungen, Feedback. Wähle, wie du dafür zahlen möchtest.",
+    "aiChangeLater": "Du kannst das jederzeit unter Du → Credits ändern."
   },
   "aiStory": {
     "title": "Geschichten",
@@ -1307,11 +1315,11 @@
     "pricingFooter": "Alle Zahlungen über Stripe. Jederzeit kündbar über Abrechnungseinstellungen. KI-Anfragen werden pro Kalendermonat gezählt und am 1. zurückgesetzt. Eigener Gemini-API-Schlüssel ist immer kostenlos.",
     "aiRequestsThisMonth": "KI-Anfragen diesen Monat",
     "nearLimit": "Fast am monatlichen Limit — lade Credits auf, damit KI-Funktionen weiter laufen.",
-    "byoKey": "Eigener Gemini-Schlüssel",
+    "byoKey": "Eigenen Gemini-Schlüssel nutzen",
     "byoKeyActive": "✓ Aktiv",
-    "byoKeyDesc": "Unbegrenzte KI, kostenlos. Erfordert deinen eigenen Google AI Studio API-Schlüssel.",
-    "sprakoPro": "Sprako Pro",
-    "proDesc": "500 KI-Anfragen/Monat. Kein Schlüssel erforderlich. 7,99 €/Mo.",
+    "byoKeyDesc": "Unbegrenzte KI, keine Credits. Kostenlos bei Google AI Studio; bleibt in diesem Browser.",
+    "sprakoPro": "Sprako-Credits nutzen",
+    "proDesc": "Starte mit 50 gratis. Bei Bedarf einmalig aufladen — kein Abo.",
     "perMonth": "/Mo.",
     "aiCreditsTitle": "KI-Credits",
     "creditPacksSubtitle": "Einmal kaufen, jederzeit nutzen. Keine Abos, kein Ablaufdatum. Preise in EUR.",
@@ -1345,7 +1353,12 @@
     "confirming": "Wird bestätigt…",
     "viewMyCredits": "Meine Credits ansehen",
     "tryAgain": "Erneut versuchen",
-    "backToCredits": "Zurück zu Credits"
+    "backToCredits": "Zurück zu Credits",
+    "outOfCreditsTitle": "Keine KI-Credits mehr",
+    "buyCredits": "Credits holen",
+    "useOwnKeyInstead": "Lieber eigenen Gemini-Schlüssel nutzen",
+    "creditsLabel": "{{count}} Credits",
+    "getCredits": "Credits holen"
   },
   "grammarLesson": {
     "recall": "Weißt du es noch?",
