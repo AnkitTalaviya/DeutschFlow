@@ -5,7 +5,69 @@
     "study": "Üben",
     "dict": "Lexikon",
     "games": "Spiele",
-    "profile": "Profil"
+    "profile": "Profil",
+    "section": {
+      "heute": "Heute",
+      "lernen": "Lernen",
+      "sprechen": "Sprechen",
+      "du": "Du"
+    },
+    "view": {
+      "billing": "Credits",
+      "credits": "Credits",
+      "daily-tips": "Tipps",
+      "dashboard": "Übersicht",
+      "dictionary": "Wörterbuch",
+      "exam-plan": "Prüfungsplan",
+      "games": "Spiele",
+      "grammar-browser": "Grammatik",
+      "grammar-quiz": "Quiz",
+      "grammar-topic": "Grammatik",
+      "learn": "Lernen",
+      "learn-path": "Lernpfad",
+      "payment-result": "Zahlung",
+      "phrasebook": "Redemittel",
+      "privacy-policy": "Datenschutz",
+      "profile": "Profil",
+      "qr-scanner": "QR-Code",
+      "quiz": "Aussprache",
+      "quizzes": "Quiz",
+      "search": "Suchen",
+      "sprechen": "Gespräche",
+      "srs": "Wiederholen",
+      "starred": "Wortschatz",
+      "story": "Geschichten",
+      "terms-of-service": "Nutzungsbedingungen",
+      "training": "Zertifikatstraining"
+    },
+    "sub": {
+      "billing": "Guthaben, Pakete und KI-Einstellungen",
+      "credits": "Guthaben, Pakete und KI-Einstellungen",
+      "daily-tips": "Jeden Tag ein Tipp",
+      "dashboard": "Wo du stehst und was heute dran ist",
+      "dictionary": "Wort nachschlagen und speichern",
+      "exam-plan": "Ein Plan, rückwärts von deinem Prüfungstermin",
+      "games": "Üben, das sich nicht danach anfühlt",
+      "grammar-browser": "Jede Regel, A1 bis C2",
+      "grammar-quiz": "Übungsfragen zu diesem Thema",
+      "grammar-topic": "Eine Regel, erklärt",
+      "learn": "Dein Kurs und alle Übungswerkzeuge",
+      "learn-path": "Der Kurs, Kapitel für Kapitel",
+      "payment-result": "Dein Kauf",
+      "phrasebook": "Fertige Wendungen für echte Situationen",
+      "privacy-policy": "Wie wir mit deinen Daten umgehen",
+      "profile": "Dein Fortschritt und deine Einstellungen",
+      "qr-scanner": "Einladungscode scannen",
+      "quiz": "Sprich, hör zu, korrigiere",
+      "quizzes": "Übungsfragen nach Niveau und Thema",
+      "search": "Alles finden: Grammatik, Decks, Quiz, Bereiche",
+      "sprechen": "Sprich es durch mit einem KI-Partner",
+      "srs": "Karten kommen zurück, kurz bevor du sie vergisst",
+      "starred": "Alle Wörter, die du gespeichert hast",
+      "story": "KI-Geschichten auf deinem Niveau",
+      "terms-of-service": "Die Regeln für die Nutzung von Sprako",
+      "training": "Echte Prüfungsformate, A1 bis C2"
+    }
   },
   "common": {
     "save": "Speichern",
@@ -101,8 +163,8 @@
     "oneFocusedDrill": "Eine fokussierte Übung"
   },
   "games": {
-    "title": "Sprachspiele",
-    "subtitle": "Spiele & konkurriere mit Wörtern aus deinem Deck",
+    "title": "Spiele",
+    "subtitle": "Üben, das sich nicht danach anfühlt",
     "playNow": "Jetzt spielen",
     "dashboardDesc": "Wortduell · Buchstabierwettbewerb · Wortmischung",
     "new": "Neu",
@@ -170,8 +232,8 @@
     "challengeSendFailed": "Herausforderung konnte nicht gesendet werden. Bitte versuche es erneut."
   },
   "srs": {
-    "title": "Lernkarten",
-    "subtitle": "Lernen mit Abstandswiederholung",
+    "title": "Wiederholen",
+    "subtitle": "Karten kommen zurück, kurz bevor du sie vergisst",
     "startStudying": "Lernen starten",
     "dueToday": "Heute fällig",
     "newCards": "Neue Karten",
@@ -481,7 +543,7 @@
     "leaderboardRejoin": "Anzeigen"
   },
   "dictionary": {
-    "title": "Lexikon",
+    "title": "Wörterbuch",
     "starred": "Favoriten",
     "dictionary": "Wörterbuch",
     "realLifeScenarios": "Alltagssituationen",
@@ -500,7 +562,8 @@
     "suggestion": "Vorschlag",
     "noGeminiResult": "Kein Vokabular von Gemini zurückgekommen.",
     "starredBadge": "{{count}} Markiert",
-    "speechTip": "Aussprache-Audio ist in diesem Browser oder Gerät nicht verfügbar."
+    "speechTip": "Aussprache-Audio ist in diesem Browser oder Gerät nicht verfügbar.",
+    "subtitle": "Wort nachschlagen und speichern"
   },
   "wordDetail": {
     "meaning": "Bedeutung",
@@ -522,8 +585,8 @@
     "cacheHit": "Cache-Treffer: {{hit}} · Abgerufen: {{time}}"
   },
   "learningPath": {
-    "title": "Grammatikbibliothek",
-    "subtitle": "Jedes Thema, dein Tempo",
+    "title": "Jede Regel, A1 bis C2",
+    "subtitle": "Grammatik",
     "backToCourse": "Zurück zum Kurs",
     "searchPlaceholder": "Grammatikthemen suchen…",
     "searching": "Suche läuft…",
@@ -732,7 +795,7 @@
     "type_sentence_order": "Satzbausteine"
   },
   "phrasebook": {
-    "title": "Phrasenbuch",
+    "title": "Redemittel",
     "searchPlaceholder": "In diesem Szenario suchen…",
     "loading": "Phrasen werden geladen…",
     "comingSoon": "Diese Aktivität ist demnächst verfügbar.",
@@ -748,11 +811,12 @@
       "public-transport": "Verkehr",
       "work": "Arbeit",
       "emergencies": "Notfälle"
-    }
+    },
+    "subtitle": "Fertige Wendungen für echte Situationen"
   },
   "starred": {
-    "title": "Favoritenvokabular",
-    "subtitle": "Deine persönliche Bibliothek",
+    "title": "Wortschatz",
+    "subtitle": "Alle Wörter, die du gespeichert hast",
     "searchPlaceholder": "Favoriten durchsuchen…",
     "loading": "Favoriten werden geladen…",
     "noStars": "Noch keine Favoriten",
@@ -892,7 +956,7 @@
     "selectedAvatar": "Ausgewählter Avatar"
   },
   "aiStory": {
-    "title": "KI-Geschichte",
+    "title": "Geschichten",
     "subtitle": "Lies eine Geschichte, die deinem Niveau angepasst ist.",
     "generate": "Geschichte erstellen",
     "generating": "Wird erstellt…",
@@ -929,7 +993,7 @@
     "composeNew": "Neue Geschichte verfassen"
   },
   "pronunciation": {
-    "title": "Wie ein Muttersprachler",
+    "title": "Aussprache",
     "subtitle": "Perfektioniere deinen deutschen Akzent mit KI-Analyse.",
     "startRecording": "Aufnahme starten",
     "stopRecording": "Aufnahme stoppen",
@@ -1519,7 +1583,8 @@
     "dismiss": "Ausblenden"
   },
   "a11y": {
-    "skipToContent": "Zum Hauptinhalt springen"
+    "skipToContent": "Zum Hauptinhalt springen",
+    "mainNav": "Hauptnavigation"
   },
   "lernen": {
     "searchPlaceholder": "Decks, Grammatik, Quiz, Training …",

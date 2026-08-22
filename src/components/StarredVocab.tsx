@@ -61,15 +61,15 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
     <div className="space-y-8 pb-32 animate-in fade-in slide-in-from-bottom-4 duration-500">
       <header className="flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <button 
-            onClick={() => (onBack ? onBack() : setView('dictionary'))}
+          <button
+            onClick={() => onBack?.()}
             className="w-10 h-10 rounded-2xl bg-df-s1 border border-df-line flex items-center justify-center text-df-tx4 hover:text-df-coral transition-all shadow-sm"
           >
             <ArrowLeft size={18} />
           </button>
           <div>
             <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('starred.title')}</h1>
-            <p className="text-[10px] font-bold text-df-tx4 uppercase tracking-[0.2em]">{t('starred.subtitle')}</p>
+            <p className="mt-1 text-sm font-medium text-df-tx4">{t('starred.subtitle')}</p>
           </div>
         </div>
         <div className="w-10 h-10 bg-df-amber/10 rounded-2xl flex items-center justify-center text-df-amber shadow-sm border border-df-amber/25 border-df-amber">

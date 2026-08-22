@@ -930,9 +930,12 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     <div className="mx-auto max-w-lg space-y-5 px-1 pt-2 pb-28">
 
       {/* ── Header ─────────────────────────────────────────────────── */}
-      <header className="flex items-center justify-between">
-        <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('srs.title')}</h1>
-        <div className="flex items-center gap-2">
+      <header className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('srs.title')}</h1>
+          <p className="mt-1 text-sm font-medium text-df-tx4">{t('srs.subtitle')}</p>
+        </div>
+        <div className="flex shrink-0 items-center gap-2">
           <button
             type="button"
             onClick={handleExportPdf}

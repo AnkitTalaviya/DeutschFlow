@@ -5,7 +5,69 @@
     "study": "Study",
     "dict": "Dict",
     "games": "Games",
-    "profile": "Profile"
+    "profile": "Profile",
+    "section": {
+      "heute": "Heute",
+      "lernen": "Lernen",
+      "sprechen": "Sprechen",
+      "du": "Du"
+    },
+    "view": {
+      "billing": "Credits",
+      "credits": "Credits",
+      "daily-tips": "Tipps",
+      "dashboard": "Übersicht",
+      "dictionary": "Wörterbuch",
+      "exam-plan": "Prüfungsplan",
+      "games": "Spiele",
+      "grammar-browser": "Grammatik",
+      "grammar-quiz": "Quiz",
+      "grammar-topic": "Grammatik",
+      "learn": "Lernen",
+      "learn-path": "Lernpfad",
+      "payment-result": "Zahlung",
+      "phrasebook": "Redemittel",
+      "privacy-policy": "Datenschutz",
+      "profile": "Profil",
+      "qr-scanner": "QR-Code",
+      "quiz": "Aussprache",
+      "quizzes": "Quiz",
+      "search": "Suchen",
+      "sprechen": "Gespräche",
+      "srs": "Wiederholen",
+      "starred": "Wortschatz",
+      "story": "Geschichten",
+      "terms-of-service": "Nutzungsbedingungen",
+      "training": "Zertifikatstraining"
+    },
+    "sub": {
+      "billing": "Balance, packs and AI settings",
+      "credits": "Balance, packs and AI settings",
+      "daily-tips": "One German tip a day",
+      "dashboard": "Where you are, and what to do today",
+      "dictionary": "Look a word up, save it to your deck",
+      "exam-plan": "A schedule counting back from your exam date",
+      "games": "Practice that does not feel like it",
+      "grammar-browser": "Every rule, A1 to C2",
+      "grammar-quiz": "Practice questions on this topic",
+      "grammar-topic": "One rule, explained",
+      "learn": "Your course and every practice tool",
+      "learn-path": "The course, chapter by chapter",
+      "payment-result": "Your purchase",
+      "phrasebook": "Ready-made phrases for real situations",
+      "privacy-policy": "How we handle your data",
+      "profile": "Your progress and settings",
+      "qr-scanner": "Scan a friend’s invite code",
+      "quiz": "Say it, hear it back, correct it",
+      "quizzes": "Practice questions by level and topic",
+      "search": "Find anything: grammar, decks, quizzes, screens",
+      "sprechen": "Talk it through with an AI partner",
+      "srs": "Flashcards that come back just before you forget them",
+      "starred": "Every word you have saved",
+      "story": "AI stories at your level",
+      "terms-of-service": "The rules for using Sprako",
+      "training": "Real exam formats, A1 to C2"
+    }
   },
   "common": {
     "save": "Save",
@@ -101,8 +163,8 @@
     "oneFocusedDrill": "One focused drill"
   },
   "games": {
-    "title": "Language Games",
-    "subtitle": "Play & compete with words from your deck",
+    "title": "Spiele",
+    "subtitle": "Practice that does not feel like it",
     "playNow": "Play Now",
     "dashboardDesc": "Word Duel · Spelling Bee · Scramble",
     "new": "New",
@@ -170,8 +232,8 @@
     "challengeSendFailed": "Could not send challenge. Please try again."
   },
   "srs": {
-    "title": "Flashcards",
-    "subtitle": "Spaced repetition study",
+    "title": "Wiederholen",
+    "subtitle": "Flashcards that come back just before you forget them",
     "startStudying": "Start Studying",
     "dueToday": "Due today",
     "newCards": "New cards",
@@ -481,7 +543,7 @@
     "leaderboardRejoin": "Show me"
   },
   "dictionary": {
-    "title": "Lexikon",
+    "title": "Wörterbuch",
     "starred": "Starred",
     "dictionary": "Dictionary",
     "realLifeScenarios": "Real Life Scenarios",
@@ -500,7 +562,8 @@
     "suggestion": "Suggestion",
     "noGeminiResult": "No fresh vocabulary came back from Gemini.",
     "starredBadge": "{{count}} Starred",
-    "speechTip": "Pronunciation audio is not available on this browser or device."
+    "speechTip": "Pronunciation audio is not available on this browser or device.",
+    "subtitle": "Look a word up, save it to your deck"
   },
   "wordDetail": {
     "meaning": "Meaning",
@@ -522,8 +585,8 @@
     "cacheHit": "Cache hit: {{hit}} · Fetched: {{time}}"
   },
   "learningPath": {
-    "title": "Grammar library",
-    "subtitle": "Every topic, your pace",
+    "title": "Every rule, A1 to C2",
+    "subtitle": "Grammatik",
     "backToCourse": "Back to course",
     "searchPlaceholder": "Search grammar topics…",
     "searching": "Searching…",
@@ -732,7 +795,7 @@
     "type_sentence_order": "Sentence Builder"
   },
   "phrasebook": {
-    "title": "Phrasebook",
+    "title": "Redemittel",
     "searchPlaceholder": "Search within this scenario…",
     "loading": "Loading phrases…",
     "comingSoon": "This activity is coming soon.",
@@ -748,11 +811,12 @@
       "public-transport": "Transport",
       "work": "Work",
       "emergencies": "Emergencies"
-    }
+    },
+    "subtitle": "Ready-made phrases for real situations"
   },
   "starred": {
-    "title": "Starred Vocab",
-    "subtitle": "Your Personal Library",
+    "title": "Wortschatz",
+    "subtitle": "Every word you have saved",
     "searchPlaceholder": "Search your favorites…",
     "loading": "Loading favorites…",
     "noStars": "No stars yet",
@@ -892,7 +956,7 @@
     "selectedAvatar": "Selected avatar"
   },
   "aiStory": {
-    "title": "AI Story",
+    "title": "Geschichten",
     "subtitle": "Read a story tailored to your level.",
     "generate": "Generate Story",
     "generating": "Generating…",
@@ -929,7 +993,7 @@
     "composeNew": "Compose New Story"
   },
   "pronunciation": {
-    "title": "Speak Native",
+    "title": "Aussprache",
     "subtitle": "Perfect your German accent with AI analysis.",
     "startRecording": "Start Recording",
     "stopRecording": "Stop Recording",
@@ -1519,7 +1583,8 @@
     "dismiss": "Dismiss"
   },
   "a11y": {
-    "skipToContent": "Skip to main content"
+    "skipToContent": "Skip to main content",
+    "mainNav": "Main navigation"
   },
   "lernen": {
     "searchPlaceholder": "Decks, grammar, quizzes, training …",

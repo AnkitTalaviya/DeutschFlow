@@ -146,12 +146,15 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
 
   return (
     <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
-      <header className="flex items-center justify-between">
-        <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('phrasebook.title')}</h1>
+      <header className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('phrasebook.title')}</h1>
+          <p className="mt-1 text-sm font-medium text-df-tx4">{t('phrasebook.subtitle')}</p>
+        </div>
         <button
-          onClick={() => (onBack ? onBack() : setView('dashboard'))}
-          className="rounded-2xl bg-df-s2 p-3 text-df-tx3 transition-colors hover:bg-df-s3"
-          aria-label="Go back"
+          onClick={() => onBack?.()}
+          className="shrink-0 rounded-2xl bg-df-s2 p-3 text-df-tx3 transition-colors hover:bg-df-s3"
+          aria-label={t('common.back')}
         >
           <ArrowLeft size={18} />
         </button>

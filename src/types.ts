@@ -168,6 +168,7 @@ export interface Story {
 export type AppView =
   | 'dashboard'
   | 'learn'
+  | 'learn-path'
   | 'grammar-browser'
   | 'grammar-topic'
   | 'grammar-quiz'

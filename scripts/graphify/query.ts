@@ -416,14 +416,38 @@ function cmdFeature(name?: string): void {
 }
 
 function cmdViews(): void {
-  say('AppView                URL              Component / file        (restorable? cold fallback)');
-  for (const v of all<{ name: string; url: string; component: string; file: string; restorable: number; fallback: string }>(
-    'SELECT * FROM view ORDER BY name')) {
-    say(`  ${v.name.padEnd(20)} ${(v.url ?? '—').padEnd(15)} ${v.file ?? '—'}`);
-    if (!v.restorable) say(`  ${' '.repeat(20)} cold load falls back to ${v.fallback ?? 'dashboard'}`);
+  type V = {
+    name: string; url: string; component: string; file: string;
+    restorable: number; fallback: string; section: string; parent: string; rail: number;
+  };
+  const rows = all<V>('SELECT * FROM view ORDER BY section, rail DESC, name');
+  const sections = ['heute', 'lernen', 'sprechen', 'du'];
+
+  for (const section of sections) {
+    const inSection = rows.filter((v) => v.section === section);
+    if (inSection.length === 0) continue;
+    say('');
+    say(section.toUpperCase());
+    for (const v of inSection) {
+      const mark = v.rail ? '▸' : ' ';
+      say(`  ${mark} ${v.name.padEnd(18)} ${(v.url ?? '—').padEnd(15)} ${v.file ?? '—'}`);
+      const notes: string[] = [];
+      if (v.parent) notes.push(`back → ${v.parent}`);
+      if (!v.restorable) notes.push(`cold load → ${v.fallback ?? 'dashboard'}`);
+      if (notes.length) say(`  ${' '.repeat(20)} ${notes.join(' · ')}`);
+    }
   }
+
+  const orphans = rows.filter((v) => !v.section);
+  if (orphans.length) {
+    say('');
+    say('NO SECTION — not declared in viewRegistry.ts');
+    for (const v of orphans) say(`    ${v.name.padEnd(18)} ${v.file ?? '—'}`);
+  }
+
   say('');
-  say('Navigation is src/App.tsx setView()/goBack(); URL mirroring is src/lib/navigation/routes.ts (web only).');
+  say('▸ = listed in the desktop sidebar. Section and parent come from');
+  say('src/lib/navigation/viewRegistry.ts, which is the only place a view is declared.');
 }
 
 function cmdHot(): void {

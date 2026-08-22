@@ -57,6 +57,7 @@ const Profile = lazy(() => import('./components/Profile').then((m) => ({ default
 const QRScannerPage = lazy(() => import('./components/social/QRScannerPage').then((m) => ({ default: m.QRScannerPage })));
 const LearningPath = lazy(() => import('./components/LearningPath').then((m) => ({ default: m.LearningPath })));
 const LernenTab = lazy(() => import('./components/learn/LernenTab').then((m) => ({ default: m.LernenTab })));
+const LearnPathPage = lazy(() => import('./components/learn/LearnPathPage').then((m) => ({ default: m.LearnPathPage })));
 const SprechenPage = lazy(() => import('./components/sprechen/SprechenPage').then((m) => ({ default: m.SprechenPage })));
 const GrammarTopicPage = lazy(() => import('./components/grammar/GrammarTopicPage').then((m) => ({ default: m.GrammarTopicPage })));
 const GrammarQuizPage = lazy(() => import('./components/grammar/GrammarQuizPage').then((m) => ({ default: m.GrammarQuizPage })));
@@ -291,6 +292,7 @@ function AuthenticatedApp() {
       case 'story':       return <AIStoryGenerator />;
       case 'sprechen':    return <SprechenPage />;
       case 'learn':       return <LernenTab setView={setView} onShowGrammarBrowser={() => setView('grammar-browser')} />;
+      case 'learn-path':  return <LearnPathPage setView={setView} onShowGrammarBrowser={() => setView('grammar-browser')} />;
       case 'grammar-browser': return <LearningPath setView={setView} onBack={() => goBack()} />;
       case 'grammar-topic':   return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
       case 'grammar-quiz':    return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
@@ -317,13 +319,13 @@ function AuthenticatedApp() {
         return (
           <div className="max-w-lg mx-auto space-y-4 pt-2 px-1">
             <header className="text-center space-y-1.5">
-              <h1 className="text-3xl font-black text-df-tx tracking-tighter italic">Speak Native</h1>
-              <p className="text-df-tx4 font-medium text-sm">Perfect your German accent with AI analysis.</p>
+              <h1 className="text-3xl font-black text-df-tx tracking-tight">{t('pronunciation.title')}</h1>
+              <p className="text-df-tx4 font-medium text-sm">{t('nav.sub.quiz')}</p>
             </header>
             <PronunciationPractice />
             <div className="flex justify-center pb-2">
               <button onClick={() => goBack()} className="flex items-center space-x-2 text-df-tx4 font-black uppercase tracking-widest text-[10px] hover:text-df-coral dark:hover:text-df-coral transition-colors">
-                <ArrowLeft size={14} /><span>EXIT SESSION</span>
+                <ArrowLeft size={14} /><span>{t('common.back')}</span>
               </button>
             </div>
           </div>
