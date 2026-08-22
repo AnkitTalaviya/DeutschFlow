@@ -484,12 +484,14 @@ export const auditLog = pgTable('audit_log', {
   index('audit_log_action_idx').on(t.action),
 ]);
 
-// ── Mobile OAuth bridge tokens ────────────────────────────────────────────────
-// One-time, short-lived tokens that hand a better-auth session from the system
-// browser (where Google OAuth completes) to the Capacitor WebView. Previously
-// stored in Redis; moved to Postgres so native sign-in works without Redis.
-// Rows are single-use (deleted on redeem) and expire after ~2 minutes; expired
-// rows are cleaned opportunistically on read.
+// ── Mobile OAuth bridge tokens — DEPRECATED, no longer read or written ───────
+// These handed a better-auth session from the system browser (where Google
+// OAuth completed) into the native WebView. The app is a website now: sign-in
+// is an ordinary same-origin redirect, and the route that used this table is
+// gone. The table stays because dropping one is a destructive migration and
+// this project only does additive ones — retire it deliberately, not as a side
+// effect. Rows were single-use and expired after ~2 minutes, so whatever is
+// left in here is already dead.
 
 export const mobileBridgeToken = pgTable('mobile_bridge_token', {
   token:        text('token').primaryKey(),

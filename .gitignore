@@ -14,7 +14,6 @@ pnpm-debug.log*
 .vscode/*
 !.vscode/extensions.json
 .idea/
-android/.idea/
 
 # Environment variables — never commit real keys
 .env
@@ -24,19 +23,12 @@ android/.idea/
 # Firebase config files with real credentials
 firebase-applet-config.json
 !firebase-applet-config.example.json
-android/app/google-services.json
 google-services.json
 
-# Android / Capacitor generated outputs
-android/.gradle/
-android/local.properties
-android/**/build/
-android/app/src/main/assets/public/
 
 # Local signing material
 *.jks
 *.keystore
-android/keystore.properties
 
 # Scratch / test scripts
 test-gemini.js
