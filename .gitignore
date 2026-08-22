@@ -73,3 +73,9 @@ content/db/*.db-shm
 # top level only, so PDFs dropped into a subfolder were staged by `git add -A`.
 src/data/flashcards/**/*.pdf
 *.pdf
+
+# Local code graph — generated from source by `npm run graph:build`.
+# The schema, the builder and MAP.md are committed; the binary is not.
+graph/db/*.db
+graph/db/*.db-wal
+graph/db/*.db-shm

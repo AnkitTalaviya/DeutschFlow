@@ -24,6 +24,33 @@ This is an **existing, shipping German-learning app with real users and real dat
 
 ---
 
+## Discover with Graphify, not by reading 540 files
+
+The repo keeps a **generated graph of its own structure** — files, exports, import
+edges, API routes, screens, DB tables, and a feature map. It rebuilds itself from
+source whenever it is stale, so it never lies. Query it before you Grep or Read.
+
+```bash
+npm run graph                     # overview: areas, screens, API, features
+npm run graph -- feature srs      # every file, route and screen behind a feature
+npm run graph -- file <name>      # purpose, exports, imports, importers
+npm run graph -- find <term>      # files, symbols, routes, columns, screens
+npm run graph -- impact <name>    # blast radius + PRESERVE-LIST warnings
+npm run graph -- routes|schema|views|hot|sql "SELECT ..."
+```
+
+**`impact` is how you honour the prime directive.** Run it before editing anything:
+it tells you which screens, routes and 🔒 PRESERVE-LIST features a change reaches.
+
+Written snapshot: `graph/MAP.md` · docs: `docs/graphify.md` · the one hand-maintained
+input is `graph/features.json` (feature → globs, status, preserve flag) — keep it in
+sync with the PRESERVE LIST below when you add a feature area.
+
+Static learning content (`src/data/**`) and i18n are **not** structural — for those
+use the content database (`npm run content:query`, `docs/content-database.md`).
+
+---
+
 ## Stack (do not change without approval)
 
 | Layer | Tech |

@@ -46,7 +46,11 @@
     "test:ui": "vitest --ui",
     "content:build": "tsx scripts/content/build-db.ts",
     "content:query": "tsx scripts/content/query.ts",
-    "content:tables": "tsx scripts/content/query.ts --tables"
+    "content:tables": "tsx scripts/content/query.ts --tables",
+    "graph": "tsx scripts/graphify/query.ts",
+    "graph:build": "tsx scripts/graphify/build.ts",
+    "graph:map": "tsx scripts/graphify/query.ts map",
+    "graph:impact": "tsx scripts/graphify/query.ts impact"
   },
   "dependencies": {
     "@capacitor-community/speech-recognition": "^7.0.1",

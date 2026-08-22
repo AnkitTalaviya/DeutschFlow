@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(npm run graph*)",
+      "Bash(npm run content:query*)",
+      "Bash(npm run content:tables*)",
+      "Bash(npm run lint*)",
+      "Bash(npm run test:run*)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/graphify/session-brief.mjs",
+            "timeout": 60,
+            "statusMessage": "Loading code graph"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "$comment": "The one hand-maintained input to Graphify. Everything else is derived from source. Keep this in sync with the PRESERVE LIST and roadmap in CLAUDE.md - status and preserve come straight from there. A file may belong to several features.",
+  "preserveTables": [
+    "user", "profile", "srs_item", "study_session", "credits", "user_streak",
+    "grammar_progress", "session", "user_following", "notification"
+  ],
+  "features": [
+    {
+      "name": "auth",
+      "summary": "Google OAuth2 via better-auth; HTTP-only session cookies, Capacitor native sign-in bridge.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/hooks/useAuth.tsx", "src/lib/api/auth.ts", "src/lib/account/**", "backend/src/auth.ts", "backend/src/routes/mobileAuth.ts", "backend/src/middleware/auth.ts", "backend/src/routes/deleteAccount.ts"]
+    },
+    {
+      "name": "srs",
+      "summary": "The review loop. SM-2 plus v2 fields, upgrading to FSRS. Upgrade only, never rewrite the scheduler.",
+      "status": "upgrade",
+      "preserve": true,
+      "phase": "5",
+      "globs": ["src/lib/srs/**", "src/components/SRSStudy.tsx", "src/hooks/useSRSDeck.ts", "backend/src/routes/srs.ts", "backend/src/lib/sm2.ts", "backend/src/lib/fsrs.ts"]
+    },
+    {
+      "name": "dashboard",
+      "summary": "Heute screen: streak, XP, weekly chart, weak areas, daily plan, games card.",
+      "status": "shipping",
+      "preserve": true,
+      "phase": "2",
+      "globs": ["src/components/Dashboard.tsx", "src/components/dashboard/**", "src/hooks/useProgress.ts", "src/hooks/useDailyPlan.ts", "src/hooks/useRecommendations.ts", "src/lib/progress/**"]
+    },
+    {
+      "name": "grammar",
+      "summary": "A1-C2 static grammar browser and quizzes. B1+ is taught in German only (docs/german-only-plan.md).",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/grammar/**", "src/data/grammar/**", "src/lib/grammar/**", "src/hooks/useGrammar*.ts", "src/data/grammarTopics.ts", "backend/src/routes/grammar.ts", "backend/src/content/grammar/**", "backend/src/content/*/grammar.ts"]
+    },
+    {
+      "name": "learn-path",
+      "summary": "Lernen tab: chapter unlock logic, units, curriculum content, persistent dictionary search bar.",
+      "status": "shipping",
+      "preserve": true,
+      "phase": "3",
+      "globs": ["src/components/learn/**", "src/components/LearningPath.tsx", "src/data/learn/**", "src/lib/learn/**", "src/data/curriculum.ts", "src/hooks/useLearningPath.ts", "src/hooks/useChapterDetail.ts", "src/hooks/useUnitProgress.ts", "backend/src/content/learn/**", "backend/src/content/*/chapters.ts"]
+    },
+    {
+      "name": "flashcards",
+      "summary": "Decks and cards. Curated order and rule cards matter; cross-deck repetition is intentional.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/flashcards/**", "src/data/flashcards/**", "src/lib/flashcards/**", "src/hooks/useFlashcard*.ts", "src/lib/content/**", "backend/src/content/flashcards/**", "backend/src/content/*/flashcards.ts"]
+    },
+    {
+      "name": "ai",
+      "summary": "Gemini story generator and AI gateway. BYOK plus server proxy, credit-metered.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/AIStoryGenerator.tsx", "src/components/AIProvider*.tsx", "src/lib/ai/**", "src/hooks/useAI*.ts*", "src/hooks/useStoryReading.ts", "backend/src/routes/ai.ts", "backend/src/lib/ai-gateway.ts", "backend/src/lib/gemini.ts", "backend/src/routes/api-keys.ts"]
+    },
+    {
+      "name": "dictionary",
+      "summary": "PONS-backed lookup plus OpenThesaurus/Kaikki, and the word detail sheet.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/DictionarySearch.tsx", "src/components/WordDetail.tsx", "src/lib/dictionaryQueries.ts", "src/lib/pons.ts", "src/components/search/**", "src/lib/search/**", "src/data/search/**", "src/hooks/useContentSearch.ts", "src/hooks/useUserSearch.ts", "backend/src/routes/content.ts"]
+    },
+    {
+      "name": "pronunciation",
+      "summary": "Capacitor speech recognition plus TTS. Word-level today; phoneme-level is a planned extension.",
+      "status": "extend",
+      "preserve": true,
+      "globs": ["src/components/PronunciationPractice.tsx", "src/data/pronunciationWords.ts", "src/hooks/usePronunciationPack.ts", "src/hooks/useSpeechSynthesis.ts", "src/plugins/**"]
+    },
+    {
+      "name": "sprechen",
+      "summary": "Voice conversation tab: briefing, orb, transcript with corrections; Lena, Max and Sophie.",
+      "status": "build",
+      "preserve": false,
+      "phase": "4",
+      "globs": ["src/components/sprechen/**", "src/hooks/useConversation.ts", "src/data/characters.ts", "backend/src/routes/conversations.ts", "backend/src/data/characters.ts"]
+    },
+    {
+      "name": "games",
+      "summary": "SpellingBee, WordDuel, WordScramble and multiplayer challenges. Navy #0E2547 is deliberate here.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/games/**", "src/lib/games/**", "src/hooks/useGame*.ts", "backend/src/routes/games.ts"]
+    },
+    {
+      "name": "social",
+      "summary": "Follow graph, notifications, QR invite. Leaderboard becomes friends-only and opt-in.",
+      "status": "shipping",
+      "preserve": true,
+      "phase": "7",
+      "globs": ["src/components/social/**", "src/components/Social.tsx", "src/components/Leaderboard.tsx", "src/lib/social/**", "src/lib/contacts/**", "src/hooks/useFollow*.ts", "src/hooks/useNotifications.ts", "src/hooks/useSuggestedUsers.ts", "src/hooks/useRelationshipCounts.ts", "backend/src/routes/social.ts"]
+    },
+    {
+      "name": "billing",
+      "summary": "Stripe credit packs, credit ledger, usage meter, Razorpay modal. Provider does not change.",
+      "status": "shipping",
+      "preserve": true,
+      "phase": "6",
+      "globs": ["src/components/billing/**", "src/lib/billing/**", "src/hooks/useBilling.ts", "src/hooks/useCredits.ts", "src/hooks/useEntitlements.ts", "backend/src/routes/billing.ts"]
+    },
+    {
+      "name": "tips",
+      "summary": "Daily tips generated asynchronously through BullMQ.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/tips/**", "src/lib/tips/**", "src/hooks/useDailyTip.ts", "backend/src/routes/tips.ts", "backend/src/jobs/**"]
+    },
+    {
+      "name": "phrasebook",
+      "summary": "Phrasebook with starred phrases.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/phrasebook/**", "src/data/phrasebook.ts", "src/hooks/usePhrasebookStars.ts", "backend/src/content/phrasebook/**"]
+    },
+    {
+      "name": "vocab",
+      "summary": "Starred vocabulary library on top of srs_item.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/StarredVocab.tsx"]
+    },
+    {
+      "name": "quizzes",
+      "summary": "Quiz library and training formats; B1+ quizzes are German-only.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/quizzes/**", "src/data/quizzes/**", "src/lib/quizzes/**", "src/components/training/**", "src/data/training/**", "src/lib/training/**"]
+    },
+    {
+      "name": "exam-plan",
+      "summary": "Exam plan screen: daily reading and listening plan generation.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/components/plan/**", "src/lib/plan/**", "src/data/plan/**"]
+    },
+    {
+      "name": "analytics",
+      "summary": "Learning session tracking, XP, streak, badges: backend session logging and anomaly detection.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["src/hooks/useLearningSession.ts", "src/components/xp/**", "src/data/badges.ts", "backend/src/routes/sessions.ts", "backend/src/lib/xp.ts", "backend/src/lib/streak.ts"]
+    },
+    {
+      "name": "platform",
+      "summary": "Navigation stack, i18n, theming, version gate, offline, onboarding, consent, design primitives.",
+      "status": "shipping",
+      "preserve": true,
+      "phase": "1",
+      "globs": ["src/App.tsx", "src/main.tsx", "src/components/Navigation.tsx", "src/lib/navigation/**", "src/lib/i18n.ts", "src/lib/i18n/**", "src/lib/theme/**", "src/lib/preferences.ts", "src/lib/version/**", "src/components/update/**", "src/context/**", "src/components/ui/**", "src/components/onboarding/**", "src/components/ConsentGate.tsx", "src/components/legal/**", "src/components/settings/**", "src/hooks/useOfflineStatus.ts", "src/hooks/usePWAInstall.ts", "src/lib/tos.ts", "backend/src/index.ts", "backend/src/worker.ts"]
+    },
+    {
+      "name": "infra",
+      "summary": "Security middleware, rate limiting, idempotency, Redis/BullMQ, logging, DB client and migrations.",
+      "status": "shipping",
+      "preserve": true,
+      "globs": ["backend/src/middleware/**", "backend/src/db/**", "backend/src/lib/redis*.ts", "backend/src/lib/queue.ts", "backend/src/lib/cache.ts", "backend/src/lib/logger.ts", "backend/src/lib/crypto.ts", "backend/src/lib/security-events.ts", "src/lib/api/**", "src/lib/logger.ts"]
+    }
+  ]
+}
