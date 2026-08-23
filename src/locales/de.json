@@ -259,7 +259,7 @@
     "filterByLevel": "Nach Niveau filtern",
     "allLevels": "Alle Niveaus",
     "exitSession": "Sitzung beenden",
-    "noCardsFilter": "Keine Karten für diesen Filter.",
+    "noCardsFilter": "Keine Karten passen zu diesem Filter. Setz ihn zurück, um den Rest zu sehen.",
     "masteredBadge": "Beherrscht",
     "newBadge": "Neu",
     "reviewBadge": "Wiederholung",
@@ -268,7 +268,7 @@
     "deckLabel": "Lernkarten-Stapel",
     "cardsCount": "{{count}} Karten",
     "dueCount": "{{count}} fällig",
-    "noCardsDue": "Keine fälligen Karten",
+    "noCardsDue": "Gerade nichts fällig — du bist voraus. Neue Karten kommen, wenn der Plan sie vorsieht.",
     "masteryStats": "{{mastery}}% beherrscht · {{new}} neu · {{revisit}} zum Wiederholen",
     "reviewDue": "{{count}} fällige wiederholen",
     "studyAll": "Alle lernen ({{count}})",
@@ -337,8 +337,8 @@
     "generatingChapterCards": "Lernkarten werden mit KI erstellt…",
     "generatingChapterCardsDesc": "Keine statischen Karten für dieses Kapitel gefunden – sie werden jetzt erstellt.",
     "deckUnavailable": "Stapel nicht verfügbar",
-    "deckEmpty": "Dein Lernkarten-Stapel ist leer",
-    "deckEmptyDesc": "Erstelle deine erste Karte manuell oder generiere ein thematisches Paket.",
+    "deckEmpty": "Noch nichts zu wiederholen",
+    "deckEmptyDesc": "Das ist dein Wiederholungsstapel: Karten kommen zurück, kurz bevor du sie vergessen würdest. Speichere ein Wort aus dem Wörterbuch oder einer Lektion — oder leg hier eins an.",
     "createFirstCard": "Erste Karte erstellen",
     "aiReview": "KI-Wiederholung",
     "generateReviewStory": "Wiederholungsgeschichte erstellen",
@@ -965,7 +965,15 @@
     "selectedAvatar": "Ausgewählter Avatar",
     "aiTitle": "So funktioniert KI hier",
     "aiDesc": "Sprako bringt dir Deutsch auch ganz ohne KI bei — die komplette Grammatik, dein Wiederholungsplan, das Wörterbuch und die Spiele sind kostenlos. KI schreibt nur die Extras: Geschichten, Erklärungen, Feedback. Wähle, wie du dafür zahlen möchtest.",
-    "aiChangeLater": "Du kannst das jederzeit unter Du → Credits ändern."
+    "aiChangeLater": "Du kannst das jederzeit unter Du → Credits ändern.",
+    "tourTitle": "So ist die App aufgebaut",
+    "tourDesc": "Vier Bereiche, auf Deutsch benannt — diese Wörter begegnen dir ständig, also fangen wir gleich damit an.",
+    "tour": {
+      "heute": "Wo du heute stehst: deine Serie, was ansteht und eine Sache zum Loslegen.",
+      "lernen": "Der Kurs selbst, dazu Grammatik, dein Wortschatz, Quiz und Prüfungsvorbereitung.",
+      "sprechen": "Laut sprechen — Ausspracheübungen und Gespräche mit einem KI-Partner.",
+      "du": "Dein Profil, Fortschritt, Einstellungen und Credits."
+    }
   },
   "aiStory": {
     "title": "Geschichten",

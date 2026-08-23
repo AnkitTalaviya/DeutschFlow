@@ -259,7 +259,7 @@
     "filterByLevel": "Filter by level",
     "allLevels": "All levels",
     "exitSession": "Exit session",
-    "noCardsFilter": "No cards match this filter.",
+    "noCardsFilter": "No cards match this filter. Clear it to see the rest of your deck.",
     "masteredBadge": "Mastered",
     "newBadge": "New",
     "reviewBadge": "Review",
@@ -268,7 +268,7 @@
     "deckLabel": "SRS Deck",
     "cardsCount": "{{count}} cards",
     "dueCount": "{{count}} due",
-    "noCardsDue": "No cards due",
+    "noCardsDue": "Nothing due right now — you are ahead. New cards unlock as the schedule comes round.",
     "masteryStats": "{{mastery}}% mastered · {{new}} new · {{revisit}} to revisit",
     "reviewDue": "Review {{count}} due",
     "studyAll": "Study All ({{count}})",
@@ -337,8 +337,8 @@
     "generatingChapterCards": "Generating flashcards with AI…",
     "generatingChapterCardsDesc": "No static cards found for this chapter — creating them now.",
     "deckUnavailable": "Deck unavailable",
-    "deckEmpty": "Your flashcard deck is empty",
-    "deckEmptyDesc": "Create your first card manually, or generate a themed pack below.",
+    "deckEmpty": "Nothing to review yet",
+    "deckEmptyDesc": "This is your spaced-repetition deck: cards come back just before you would forget them. Save a word from the dictionary or a lesson, or make one here.",
     "createFirstCard": "Create first card",
     "aiReview": "AI Review",
     "generateReviewStory": "Generate a review story",
@@ -965,7 +965,15 @@
     "selectedAvatar": "Selected avatar",
     "aiTitle": "How AI works here",
     "aiDesc": "Sprako teaches you German without any AI at all — the whole grammar library, your review schedule, the dictionary and the games are free. AI only writes the extras: stories, explanations, feedback. Choose how you want to pay for those.",
-    "aiChangeLater": "You can change this any time in Du → Credits."
+    "aiChangeLater": "You can change this any time in Du → Credits.",
+    "tourTitle": "How the app is laid out",
+    "tourDesc": "Four sections, named in German — you will meet these words constantly, so you may as well start here.",
+    "tour": {
+      "heute": "Where you stand today: your streak, what is due, and one thing to get on with.",
+      "lernen": "The course itself, plus grammar, your vocabulary, quizzes and exam practice.",
+      "sprechen": "Saying it out loud — pronunciation drills and conversations with an AI partner.",
+      "du": "Your profile, progress, settings and credits."
+    }
   },
   "aiStory": {
     "title": "Geschichten",

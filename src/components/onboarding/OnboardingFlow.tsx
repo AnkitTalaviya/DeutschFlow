@@ -23,6 +23,7 @@ import { useSuggestedUsers } from '../../hooks/useSuggestedUsers';
 import { validateUsername, normalizeUsername, changeUsernameOnce, suggestUsernameFromIdentity } from '../../lib/social/usernameService';
 import { validateGeminiApiKeyFormat } from '../../lib/ai/validation';
 import { resolveProviderModel } from '../../lib/ai/providers';
+import { SECTION_LABEL_KEY, type DFSection } from '../../lib/navigation/viewRegistry';
 import { CEFR_LEVELS, CEFR_LEVEL_DETAILS } from '../../data/cefrLevels';
 import { userApi } from '../../lib/api/index';
 import { FollowButton } from '../social/FollowButton';
@@ -88,7 +89,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-8">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-          {t('onboarding.step', { current: 1, total: 5 })}
+          {t('onboarding.step', { current: 1, total: 6 })}
         </p>
         <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.chooseUsername')}
@@ -190,7 +191,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
       <div className="space-y-8">
         <div className="space-y-2">
           <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-            {t('onboarding.step', { current: 2, total: 5 })}
+            {t('onboarding.step', { current: 2, total: 6 })}
           </p>
           <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
             {t('onboarding.setAvatar')}
@@ -282,7 +283,7 @@ function LevelStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-8">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-          {t('onboarding.step', { current: 3, total: 5 })}
+          {t('onboarding.step', { current: 3, total: 6 })}
         </p>
         <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.whatsYourLevel')}
@@ -331,6 +332,65 @@ function LevelStep({ onNext }: { onNext: () => void }) {
       >
         {saving ? <Loader2 size={16} className="animate-spin" /> : <ArrowRight size={16} />}
         {saving ? t('common.saving') : t('onboarding.continueAsLevel', { level: selected })}
+      </button>
+    </div>
+  );
+}
+
+// ── Step 4: what the four tabs are for ────────────────────────────────────────
+//
+// Onboarding collected five settings and explained nothing. A learner arrived
+// at a four-tab app in German having never been told what any of the tabs
+// contained, which is a large part of why the app felt confusing before they
+// had done anything wrong.
+
+const SECTIONS: { section: DFSection; emoji: string }[] = [
+  { section: 'heute',    emoji: '📅' },
+  { section: 'lernen',   emoji: '📚' },
+  { section: 'sprechen', emoji: '🎙️' },
+  { section: 'du',       emoji: '👤' },
+];
+
+function TourStep({ onNext }: { onNext: () => void }) {
+  const { t } = useTranslation();
+
+  return (
+    <div className="space-y-6">
+      <div className="space-y-2">
+        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
+          {t('onboarding.step', { current: 4, total: 6 })}
+        </p>
+        <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
+          {t('onboarding.tourTitle')}
+        </h2>
+        <p className="text-sm font-medium leading-relaxed text-df-tx3">
+          {t('onboarding.tourDesc')}
+        </p>
+      </div>
+
+      <div className="space-y-2.5">
+        {SECTIONS.map(({ section, emoji }) => (
+          <div
+            key={section}
+            className="flex items-start gap-3 rounded-2xl border border-df-line bg-df-s1 p-4"
+          >
+            <span className="text-xl leading-none" aria-hidden="true">{emoji}</span>
+            <div className="min-w-0">
+              <p className="text-sm font-black text-df-tx">{t(SECTION_LABEL_KEY[section])}</p>
+              <p className="mt-0.5 text-[12px] font-medium leading-relaxed text-df-tx4">
+                {t(`onboarding.tour.${section}`)}
+              </p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <button
+        onClick={onNext}
+        className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-df-coral-dim"
+      >
+        <ArrowRight size={16} />
+        {t('common.continue')}
       </button>
     </div>
   );
@@ -390,7 +450,7 @@ function KeysStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-6">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-          {t('onboarding.step', { current: 4, total: 5 })}
+          {t('onboarding.step', { current: 5, total: 6 })}
         </p>
         <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.aiTitle')}
@@ -534,7 +594,7 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
     <div className="space-y-6">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-          {t('onboarding.step', { current: 5, total: 5 })}
+          {t('onboarding.step', { current: 6, total: 6 })}
         </p>
         <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.findYourPeople')}
@@ -613,7 +673,8 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
     { label: 'Username' },
     { label: 'Avatar' },
     { label: 'Level' },
-    { label: 'API Keys' },
+    { label: 'Tour' },
+    { label: 'AI' },
     { label: 'Friends' },
   ];
 
@@ -664,8 +725,9 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
               {step === 1 && <UsernameStep onNext={() => setStep(2)} />}
               {step === 2 && <AvatarStep onNext={() => setStep(3)} />}
               {step === 3 && <LevelStep onNext={() => setStep(4)} />}
-              {step === 4 && <KeysStep onNext={() => setStep(5)} />}
-              {step === 5 && <FriendsStep onComplete={onComplete} />}
+              {step === 4 && <TourStep onNext={() => setStep(5)} />}
+              {step === 5 && <KeysStep onNext={() => setStep(6)} />}
+              {step === 6 && <FriendsStep onComplete={onComplete} />}
             </motion.div>
           </AnimatePresence>
         </div>
