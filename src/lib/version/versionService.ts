@@ -62,9 +62,22 @@ function isCacheValid(stored: StoredCache | null): stored is StoredCache {
   return stored !== null && Date.now() - stored.cachedAt < CACHE_TTL_MS;
 }
 
-// ─── Appwrite fetch ──────────────────────────────────────────────────────────
+// ─── Remote config ───────────────────────────────────────────────────────────
+
+/**
+ * The config lives in Appwrite, which does not allow this origin, so the
+ * request is CORS-blocked in the browser. It fails open — the gate simply
+ * reports 'ok' — but it used to retry on every page load, every 4h poll and
+ * every time a tab regained focus, putting a red error in the console each
+ * time and spending a round trip to learn nothing.
+ *
+ * One attempt per session is enough to find out. A fresh load tries again, so
+ * this costs nothing if the source is ever made reachable.
+ */
+let configSourceUnavailable = false;
 
 async function fetchRemoteConfig(): Promise<VersionConfig | null> {
+  if (configSourceUnavailable) return null;
   try {
     const doc = await databases.getDocument({
       databaseId: DATABASE_ID,
@@ -92,8 +105,14 @@ async function fetchRemoteConfig(): Promise<VersionConfig | null> {
       updatedAt: String(updatedAt ?? new Date().toISOString()),
     };
   } catch {
+    configSourceUnavailable = true;
     return null;
   }
+}
+
+/** Test seam — lets a test re-arm the one-shot probe. */
+export function resetVersionConfigProbe(): void {
+  configSourceUnavailable = false;
 }
 
 // ─── Main check ──────────────────────────────────────────────────────────────
