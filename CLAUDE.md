@@ -63,7 +63,7 @@ use the content database (`npm run content:query`, `docs/content-database.md`).
 | Icons | lucide-react |
 | i18n | i18next (en.json + de.json) |
 | State | **React Context + custom hooks** (no Redux/Zustand): AuthProvider, CreditsProvider, AIProviderProvider, VersionProvider |
-| Navigation | **Custom stack in App.tsx** — `setView()` / `goBack()` / history (no React Router). Chrome is a left sidebar ≥1024px and a bottom tab bar below; exactly one is on screen at any width. |
+| Navigation | **Custom stack in App.tsx** — `setView()` / `goBack()` / history (no React Router). Chrome is a left sidebar ≥1024px and a bottom tab bar below; exactly one is on screen at any width. **`src/lib/navigation/viewRegistry.ts` is the single source** for every view's section, path, parent, label and rail position — `routes.ts`, `Navigation.tsx` and `Sidebar.tsx` all derive from it, and adding an `AppView` is a compile error until it is declared there. |
 | Backend | Express 4 + TS on Heroku (web + worker dynos) |
 | DB | PostgreSQL + **Drizzle ORM** |
 | Auth | **better-auth** — Google OAuth2, HTTP-only session cookies |
@@ -87,7 +87,7 @@ use the content database (`npm run content:query`, `docs/content-database.md`).
 
 **Navigation — 4 German tabs:** Heute · Lernen · Sprechen · Du.
 - **Study/SRS** folds into **Lernen**.
-- **Dictionary** = persistent **search bar at top of Lernen** (not a tab).
+- **Dictionary** = its own destination (**Wörterbuch**) plus the persistent search bar at the top of Lernen. The search bar finds *things in the app* (grammar, decks, quizzes); the Dictionary is the *word tool*.
 - **Games** = **card on the Heute dashboard** (keep one tap from home — do NOT bury in overflow).
 - **Sprechen** = new voice-conversation tab (Phase 4).
 - **Profile → Du**.
@@ -95,6 +95,11 @@ use the content database (`npm run content:query`, `docs/content-database.md`).
 **Leaderboard:** Keep it, but **friends-only and opt-in.** Remove only the global/public ranking. Do not delete.
 
 **SpellingBee hearts/lives:** Remove (no lives system per design).
+
+**Naming — one name per concept.** A screen's `<h1>` is the *same German word* as its
+sidebar/tab label; an explanation in the reader's UI language sits underneath as a
+subtitle. Nav chrome is always German (it is part of the lesson). Never introduce a
+second name for a destination — check `nav.view.*` in the locale files first.
 
 **FSRS upgrade (Phase 5):** SM2 → FSRS v4.5 math must be **backward-compatible** — migrate existing stability/difficulty/reviewHistory, never reset schedules.
 
