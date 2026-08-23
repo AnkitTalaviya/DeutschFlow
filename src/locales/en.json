@@ -589,7 +589,7 @@
     "title": "Every rule, A1 to C2",
     "subtitle": "Grammatik",
     "backToCourse": "Back to course",
-    "searchPlaceholder": "Search grammar topics…",
+    "searchPlaceholder": "Filter these topics…",
     "searching": "Searching…",
     "searchingContent": "Searching content…",
     "noResults": "No results",
@@ -797,7 +797,7 @@
   },
   "phrasebook": {
     "title": "Redemittel",
-    "searchPlaceholder": "Search within this scenario…",
+    "searchPlaceholder": "Filter these phrases…",
     "loading": "Loading phrases…",
     "comingSoon": "This activity is coming soon.",
     "noResults": "No phrases match your search.",
@@ -818,15 +818,18 @@
   "starred": {
     "title": "Wortschatz",
     "subtitle": "Every word you have saved",
-    "searchPlaceholder": "Search your favorites…",
+    "searchPlaceholder": "Filter this list…",
     "loading": "Loading favorites…",
-    "noStars": "No stars yet",
-    "noStarsDesc": "Flashcards you star during study sessions will appear here for quick reference.",
+    "noStars": "No saved words yet",
+    "noStarsDesc": "Words you save from the dictionary, stories or a lesson land here.",
     "startStudying": "Start Studying",
     "entries": "{{count}} ENTRIES",
     "masteryTip": "Mastery Tip",
     "masteryTipDesc": "These words are your personal priorities. Focus on them during your next review session.",
-    "launchReview": "Launch Focused Review"
+    "launchReview": "Launch Focused Review",
+    "filterStarred": "Starred · {{count}}",
+    "filterAll": "All words · {{count}}",
+    "practiseThese": "Practise these"
   },
   "tips": {
     "dailyTip": "Today's Tip",
@@ -1480,7 +1483,8 @@
         "indirekterede": "Reported speech",
         "rektion": "Verb with a fixed preposition"
       }
-    }
+    },
+    "groupAreas": "Areas"
   },
   "training": {
     "dashboardEyebrow": "Exam practice",
@@ -1604,57 +1608,71 @@
     "searchPlaceholder": "Decks, grammar, quizzes, training …",
     "searchAria": "Search decks, grammar, quizzes and training",
     "srs": {
-      "title": "Practise vocabulary",
+      "title": "Wiederholen",
       "hint": "Cards come back just before you forget them",
       "aria": "Start vocabulary review"
     },
     "quiz": {
-      "title": "Grammar quiz",
+      "title": "Quiz",
       "hint": "Test yourself — modal verbs, cases and more",
       "aria": "Open grammar quizzes"
     },
     "examPlan": {
-      "title": "Exam plan",
+      "title": "Prüfungsplan",
       "hint": "Countdown to your exam, with today's share of the work",
       "aria": "Open exam study plan"
     },
     "training": {
-      "title": "Exam training",
+      "title": "Zertifikatstraining",
       "hint": "Real exam formats, A1–C2: reading, listening, writing, speaking",
       "aria": "Open exam training"
     },
     "tools": {
       "heading": "Tools",
       "phrasebook": {
-        "title": "Phrases",
+        "title": "Redemittel",
         "hint": "Set expressions for daily life and exams",
         "aria": "Open phrasebook"
       },
       "starred": {
-        "title": "Starred",
+        "title": "Wortschatz",
         "hint": "The words you saved",
         "aria": "Open starred vocabulary"
       },
       "tips": {
-        "title": "Tips",
+        "title": "Tipps",
         "hint": "A short learning tip, new every day",
         "aria": "Open daily tips"
       },
       "story": {
-        "title": "Stories",
+        "title": "Geschichten",
         "hint": "AI stories at your level",
         "aria": "Open AI story generator"
       },
       "dictionary": {
-        "title": "Dictionary",
+        "title": "Wörterbuch",
         "hint": "Look a word up and save it",
         "aria": "Open dictionary"
       },
       "games": {
-        "title": "Games",
+        "title": "Spiele",
         "hint": "Practice that does not feel like practice",
         "aria": "Open games"
       }
     }
+  },
+  "quizzes": {
+    "title": "Quiz",
+    "subtitleSet": "Practise grammar across question types. Pick a level.",
+    "subtitleByTopic": "Every quiz from the grammar topics — by level and area.",
+    "tabSet": "Question sets",
+    "tabByTopic": "By grammar topic",
+    "filterPlaceholder": "Filter this list…",
+    "loadingLevel": "Loading {{level}}…",
+    "noTopicFound": "No topic matches that.",
+    "noneAtLevel": "There are no quiz questions at {{level}} yet.",
+    "countSummary": "{{quizzes}} quizzes · {{questions}} questions at {{level}}",
+    "otherTopics": "More topics",
+    "mixed": "Mixed"
   }
 }

@@ -589,7 +589,7 @@
     "title": "Jede Regel, A1 bis C2",
     "subtitle": "Grammatik",
     "backToCourse": "Zurück zum Kurs",
-    "searchPlaceholder": "Grammatikthemen suchen…",
+    "searchPlaceholder": "Diese Themen filtern…",
     "searching": "Suche läuft…",
     "searchingContent": "Inhalte werden durchsucht…",
     "noResults": "Keine Ergebnisse",
@@ -797,7 +797,7 @@
   },
   "phrasebook": {
     "title": "Redemittel",
-    "searchPlaceholder": "In diesem Szenario suchen…",
+    "searchPlaceholder": "Diese Redemittel filtern…",
     "loading": "Phrasen werden geladen…",
     "comingSoon": "Diese Aktivität ist demnächst verfügbar.",
     "noResults": "Keine Phrasen entsprechen deiner Suche.",
@@ -818,15 +818,18 @@
   "starred": {
     "title": "Wortschatz",
     "subtitle": "Alle Wörter, die du gespeichert hast",
-    "searchPlaceholder": "Favoriten durchsuchen…",
+    "searchPlaceholder": "Diese Liste filtern…",
     "loading": "Favoriten werden geladen…",
-    "noStars": "Noch keine Favoriten",
-    "noStarsDesc": "Lernkarten, die du beim Lernen markierst, erscheinen hier als schnelle Referenz.",
+    "noStars": "Noch keine Wörter gespeichert",
+    "noStarsDesc": "Wörter, die du im Wörterbuch, in Geschichten oder in einer Lektion speicherst, landen hier.",
     "startStudying": "Lernen starten",
     "entries": "{{count}} EINTRÄGE",
     "masteryTip": "Beherrschungstipp",
     "masteryTipDesc": "Diese Wörter sind deine persönlichen Prioritäten. Konzentriere dich in der nächsten Sitzung auf sie.",
-    "launchReview": "Fokussierte Wiederholung starten"
+    "launchReview": "Fokussierte Wiederholung starten",
+    "filterStarred": "Markiert · {{count}}",
+    "filterAll": "Alle Wörter · {{count}}",
+    "practiseThese": "Diese üben"
   },
   "tips": {
     "dailyTip": "Tipp des Tages",
@@ -1480,7 +1483,8 @@
         "indirekterede": "Indirekte Rede",
         "rektion": "Verb mit fester Präposition"
       }
-    }
+    },
+    "groupAreas": "Bereiche"
   },
   "training": {
     "dashboardEyebrow": "Prüfungstraining",
@@ -1604,12 +1608,12 @@
     "searchPlaceholder": "Decks, Grammatik, Quiz, Training …",
     "searchAria": "Decks, Grammatik, Quiz und Training durchsuchen",
     "srs": {
-      "title": "Vokabeln üben",
+      "title": "Wiederholen",
       "hint": "Karten kommen wieder, kurz bevor du sie vergisst",
       "aria": "Vokabeltraining starten"
     },
     "quiz": {
-      "title": "Grammatik-Quiz",
+      "title": "Quiz",
       "hint": "Teste dich — Modalverben, Fälle und mehr",
       "aria": "Grammatik-Quiz öffnen"
     },
@@ -1631,7 +1635,7 @@
         "aria": "Redemittel öffnen"
       },
       "starred": {
-        "title": "Markiert",
+        "title": "Wortschatz",
         "hint": "Deine gespeicherten Wörter",
         "aria": "Markierte Vokabeln öffnen"
       },
@@ -1656,5 +1660,19 @@
         "aria": "Spiele öffnen"
       }
     }
+  },
+  "quizzes": {
+    "title": "Quiz",
+    "subtitleSet": "Übe Grammatik in verschiedenen Aufgabentypen. Wähle eine Stufe.",
+    "subtitleByTopic": "Alle Quiz aus den Grammatikthemen — nach Niveau und Bereich.",
+    "tabSet": "Aufgabensammlung",
+    "tabByTopic": "Nach Grammatikthema",
+    "filterPlaceholder": "Diese Liste filtern…",
+    "loadingLevel": "{{level}} wird geladen…",
+    "noTopicFound": "Kein Thema gefunden.",
+    "noneAtLevel": "Auf {{level}} gibt es noch keine Quizfragen.",
+    "countSummary": "{{quizzes}} Quiz · {{questions}} Fragen auf {{level}}",
+    "otherTopics": "Weitere Themen",
+    "mixed": "Gemischt"
   }
 }

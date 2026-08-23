@@ -1,13 +1,14 @@
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
-import { Star, ArrowLeft, Volume2, Search, Brain, Loader2, Sparkles } from 'lucide-react';
+import { Star, ArrowLeft, Volume2, Search, Brain, Loader2 } from 'lucide-react';
 import { srsApi } from '../lib/api/index';
 import { useAuth } from '../hooks/useAuth';
 import { SRSItem, AppView } from '../types';
 import { cn } from '../lib/utils';
 import { GenderChip } from './ui';
 import { resolveArticle } from '../lib/srs/defaults';
+import { SRS_PRESET_KEY } from '../lib/search/keys';
 
 export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => void; onBack?: () => void }) {
   const { t } = useTranslation();
@@ -15,34 +16,43 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
   const [items, setItems] = useState<SRSItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchQuery, setSearchQuery] = useState('');
+  // Starred-only by default, because that is what this screen used to be and
+  // it is the shorter list. But the whole deck is now reachable: Wiederholen
+  // has presets and filters and no card list at all, so this was the only
+  // place a learner could *see* their words — and it hid most of them.
+  const [starredOnly, setStarredOnly] = useState(true);
 
   useEffect(() => {
-    const fetchStarred = async () => {
+    const fetchDeck = async () => {
       if (!user) return;
       try {
         const all = await srsApi.all();
-        const fetched = all
-          .filter((c) => c.isStarred)
-          .map((c) => c as unknown as SRSItem)
-          .sort((a, b) => a.word.localeCompare(b.word, 'de', { sensitivity: 'base' }));
-        setItems(fetched);
+        setItems(
+          all
+            .map((c) => c as unknown as SRSItem)
+            .sort((a, b) => a.word.localeCompare(b.word, 'de', { sensitivity: 'base' })),
+        );
       } catch (err) {
-        console.error("Error fetching starred vocab:", err);
+        console.error('Error fetching vocabulary:', err);
       } finally {
         setLoading(false);
       }
     };
 
-    fetchStarred();
+    fetchDeck();
   }, [user]);
 
+  // Un-starring keeps the card in the list (it is still a word you saved) and
+  // just clears the mark. It used to vanish, which read like a deletion.
   const toggleStar = async (itemId: string, currentStarred: boolean) => {
     if (!user) return;
     try {
       await srsApi.star(itemId, !currentStarred);
-      setItems(prev => prev.filter(i => i.id !== itemId));
+      setItems((prev) =>
+        prev.map((i) => (i.id === itemId ? { ...i, isStarred: !currentStarred } : i)),
+      );
     } catch (err) {
-      console.error("Error toggling star:", err);
+      console.error('Error toggling star:', err);
     }
   };
 
@@ -52,10 +62,13 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
     window.speechSynthesis.speak(utterance);
   };
 
-  const filteredItems = items.filter(i => 
-    i.word.toLowerCase().includes(searchQuery.toLowerCase()) || 
-    i.translation.toLowerCase().includes(searchQuery.toLowerCase())
-  );
+  const starredCount = items.filter((i) => i.isStarred).length;
+  const query = searchQuery.trim().toLowerCase();
+  const filteredItems = items.filter((i) => {
+    if (starredOnly && !i.isStarred) return false;
+    if (!query) return true;
+    return i.word.toLowerCase().includes(query) || i.translation.toLowerCase().includes(query);
+  });
 
   return (
     <div className="space-y-8 pb-32 animate-in fade-in slide-in-from-bottom-4 duration-500">
@@ -81,7 +94,7 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
         <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-df-tx4 group-focus-within:text-df-coral transition-colors">
           <Search size={18} />
         </div>
-        <input 
+        <input
           type="text"
           placeholder={t('starred.searchPlaceholder')}
           value={searchQuery}
@@ -89,6 +102,44 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
           className="w-full bg-df-s1 border-2 border-df-line focus:border-df-coral dark:focus:border-df-coral rounded-3xl py-4 pl-14 pr-6 text-df-tx2 text-df-tx font-bold transition-all outline-none shadow-sm placeholder:text-df-tx4"
         />
       </div>
+
+      {/* Browse here, drill in Wiederholen. The overlap between this screen and
+          the flashcard screen's Starred preset was never explained; now the two
+          have different jobs and this one says so. */}
+      {items.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2">
+          {([
+            { on: true,  label: t('starred.filterStarred', { count: starredCount }) },
+            { on: false, label: t('starred.filterAll',     { count: items.length }) },
+          ]).map((option) => (
+            <button
+              key={String(option.on)}
+              onClick={() => setStarredOnly(option.on)}
+              aria-pressed={starredOnly === option.on}
+              className={cn(
+                'rounded-xl px-4 py-2 text-[11px] font-black uppercase tracking-widest transition-colors',
+                starredOnly === option.on
+                  ? 'bg-df-coral text-white'
+                  : 'border border-df-line bg-df-s1 text-df-tx3 hover:text-df-tx',
+              )}
+            >
+              {option.label}
+            </button>
+          ))}
+          <button
+            onClick={() => {
+              try {
+                window.sessionStorage.setItem(SRS_PRESET_KEY, starredOnly ? 'starred' : 'due');
+              } catch { /* private mode — Wiederholen opens unfiltered */ }
+              setView('srs');
+            }}
+            className="ml-auto inline-flex items-center gap-1.5 rounded-xl border border-df-line bg-df-s1 px-4 py-2 text-[11px] font-black uppercase tracking-widest text-df-tx3 transition-colors hover:text-df-coral"
+          >
+            <Brain size={13} />
+            {t('starred.practiseThese')}
+          </button>
+        </div>
+      )}
 
       {loading ? (
         <div className="py-20 flex flex-col items-center justify-center space-y-4">
@@ -162,24 +213,9 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
         </div>
       )}
 
-      {filteredItems.length > 0 && (
-         <div className="bg-df-coral dark:bg-df-coral-dim rounded-[2.5rem] p-8 text-white relative overflow-hidden shadow-2xl">
-            <Sparkles className="absolute top-0 right-0 -translate-y-4 translate-x-4 opacity-10 w-32 h-32" />
-            <div className="relative z-10 space-y-4">
-              <div className="flex items-center gap-2">
-                 <Brain size={18} />
-                 <h3 className="text-[10px] font-black uppercase tracking-[0.3em]">{t('starred.masteryTip')}</h3>
-              </div>
-              <p className="text-lg font-bold leading-tight">{t('starred.masteryTipDesc')}</p>
-              <button
-                onClick={() => setView('srs')}
-                className="bg-white text-df-coral px-6 py-3 rounded-2xl font-black text-[10px] uppercase tracking-widest shadow-lg hover:scale-105 active:scale-95 transition-all"
-              >
-                {t('starred.launchReview')}
-              </button>
-            </div>
-         </div>
-      )}
+      {/* The full-width "Launch focused review" banner that used to sit here did
+          exactly what "Practise these" above the list does. One screen, one way
+          to start a session. */}
     </div>
   );
 }

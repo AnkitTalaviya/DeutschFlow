@@ -2,11 +2,11 @@ import { useTranslation } from 'react-i18next';
 
 import { AppView } from '../../types';
 import { colors, fonts, radius, motion } from '../../lib/theme/tokens';
-import { LearnPathPage } from './LearnPathPage';
+import { useLearningPath } from '../../hooks/useLearningPath';
+import { ProgressBar } from '../ui/ProgressBar';
 
 interface LernenTabProps {
   setView: (view: AppView) => void;
-  onShowGrammarBrowser: () => void;
 }
 
 
@@ -27,8 +27,17 @@ const TOOLS: { view: AppView; emoji: string; key: string }[] = [
   { view: 'games',      emoji: '🎮', key: 'games' },
 ];
 
-export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
+export function LernenTab({ setView }: LernenTabProps) {
   const { t } = useTranslation();
+  // Just enough of the path to say where the learner is. The full chaptered
+  // course is its own destination now (Lernpfad) — it used to be rendered
+  // inline as the eighth block of this launcher menu, below four buttons and
+  // six tool tiles, which is a lot of scrolling to reach the actual course.
+  const { recommendedChapter, progressMap } = useLearningPath();
+  const continuePct = recommendedChapter
+    ? progressMap.get(recommendedChapter.id)?.completionPercent ?? 0
+    : 0;
+
   return (
     <div>
       {/* Persistent search bar. Points at the content search rather than
@@ -59,6 +68,44 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
         <span style={{ fontFamily: fonts.body, fontSize: 14, color: colors.text.tertiary, fontWeight: 400 }}>
           {t('lernen.searchPlaceholder')}
         </span>
+      </button>
+
+      {/* Where you are in the course, and one tap back into it. */}
+      <button
+        onClick={() => setView('learn-path')}
+        style={{
+          display: 'flex',
+          flexDirection: 'column',
+          gap: 8,
+          width: '100%',
+          padding: '14px 16px',
+          marginBottom: 10,
+          background: `${colors.brand.coral}12`,
+          border: `1px solid ${colors.brand.coral}40`,
+          borderRadius: radius.xl,
+          cursor: 'pointer',
+          textAlign: 'left',
+        }}
+      >
+        <span style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 10 }}>
+          <span style={{
+            fontFamily: fonts.body, fontSize: 10, fontWeight: 700,
+            letterSpacing: '0.18em', textTransform: 'uppercase', color: colors.brand.coral,
+          }}>
+            {t('nav.view.learn-path')}
+          </span>
+          {continuePct > 0 && (
+            <span style={{ fontFamily: fonts.mono, fontSize: 11, color: colors.text.tertiary }}>
+              {continuePct}%
+            </span>
+          )}
+        </span>
+        <span style={{
+          fontFamily: fonts.body, fontSize: 14.5, fontWeight: 600, color: colors.text.primary,
+        }}>
+          {recommendedChapter?.title ?? t('nav.sub.learn-path')}
+        </span>
+        {continuePct > 0 && <ProgressBar value={continuePct / 100} />}
       </button>
 
       {/* SRS review entry — Study/SRS folds into Lernen per nav decision */}
@@ -258,7 +305,6 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
         </div>
       </div>
 
-      <LearnPathPage setView={setView} onShowGrammarBrowser={onShowGrammarBrowser} />
     </div>
   );
 }

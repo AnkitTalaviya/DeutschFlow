@@ -294,7 +294,7 @@ function AuthenticatedApp() {
       case 'starred':     return <StarredVocab setView={setView} onBack={() => goBack()} />;
       case 'story':       return <AIStoryGenerator />;
       case 'sprechen':    return <SprechenPage />;
-      case 'learn':       return <LernenTab setView={setView} onShowGrammarBrowser={() => setView('grammar-browser')} />;
+      case 'learn':       return <LernenTab setView={setView} />;
       case 'learn-path':  return <LearnPathPage setView={setView} onShowGrammarBrowser={() => setView('grammar-browser')} />;
       case 'grammar-browser': return <LearningPath setView={setView} onBack={() => goBack()} />;
       case 'grammar-topic':   return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;

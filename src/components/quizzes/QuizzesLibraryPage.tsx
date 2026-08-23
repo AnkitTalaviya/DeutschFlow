@@ -9,6 +9,7 @@ import {
   type QuizDifficulty,
 } from '../../data/quizzes';
 import { DIFFICULTY_LABELS, DIFFICULTY_ORDER } from '../../data/quizzes/types';
+import { useTranslation } from 'react-i18next';
 import { useGrammarTopics } from '../../hooks/useGrammarTopics';
 import { getBestScore, recordBestScore, type QuizRunBucket } from '../../lib/quizzes/quizStorage';
 import { cn } from '../../lib/utils';
@@ -30,6 +31,7 @@ const GRAMMAR_TAB_LEVEL_KEY = 'sprako:quizzes:grammarLevel';
  * uses, so scores and behaviour stay identical wherever you start from.
  */
 function GrammarQuizList({ setView }: { setView: (view: AppView) => void }) {
+  const { t } = useTranslation();
   const [level, setLevel] = useState<CEFRLevel>(() => {
     try {
       const saved = localStorage.getItem(GRAMMAR_TAB_LEVEL_KEY);
@@ -63,7 +65,7 @@ function GrammarQuizList({ setView }: { setView: (view: AppView) => void }) {
 
     const byCategory = new Map<string, typeof matching>();
     for (const topic of matching) {
-      const key = topic.category || 'Weitere Themen';
+      const key = topic.category || t('quizzes.otherTopics');
       if (!byCategory.has(key)) byCategory.set(key, []);
       byCategory.get(key)!.push(topic);
     }
@@ -97,22 +99,22 @@ function GrammarQuizList({ setView }: { setView: (view: AppView) => void }) {
       <input
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        placeholder="Thema suchen …"
+        placeholder={t('quizzes.filterPlaceholder')}
         className="w-full rounded-2xl border border-df-line bg-df-s1 px-4 py-2.5 text-sm text-df-tx placeholder:text-df-tx4 focus:border-df-coral focus:outline-none"
       />
 
       {loading ? (
         <div className="flex items-center justify-center gap-2 py-10 text-sm font-medium text-df-tx4">
-          <Loader2 size={15} className="animate-spin" /> {level} wird geladen …
+          <Loader2 size={15} className="animate-spin" /> {t('quizzes.loadingLevel', { level })}
         </div>
       ) : totalQuizzes === 0 ? (
         <p className="py-10 text-center text-sm font-medium text-df-tx4">
-          {query ? 'Kein Thema gefunden.' : `Auf ${level} gibt es noch keine Quizfragen.`}
+          {query ? t('quizzes.noTopicFound') : t('quizzes.noneAtLevel', { level })}
         </p>
       ) : (
         <>
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-df-tx4">
-            {totalQuizzes} Quiz · {totalQuestions} Fragen auf {level}
+            {t('quizzes.countSummary', { quizzes: totalQuizzes, questions: totalQuestions, level })}
           </p>
 
           {sections.map(([category, list]) => (
@@ -164,6 +166,7 @@ export function QuizzesLibraryPage({ onBack, setView }: {
   onBack: () => void;
   setView: (view: AppView) => void;
 }) {
+  const { t } = useTranslation();
   const [activeRun, setActiveRun] = useState<ActiveRun | null>(null);
   const [runNonce, setRunNonce] = useState(0);
   const [bestsVersion, setBestsVersion] = useState(0);
@@ -180,7 +183,7 @@ export function QuizzesLibraryPage({ onBack, setView }: {
 
   const startRun = (quiz: QuizDefinition, difficulty: QuizDifficulty | null) => {
     const bucket: QuizRunBucket = difficulty ?? 'mixed';
-    setActiveRun({ quiz, difficulty, bucket, label: difficulty ? DIFFICULTY_LABELS[difficulty] : 'Gemischt' });
+    setActiveRun({ quiz, difficulty, bucket, label: difficulty ? DIFFICULTY_LABELS[difficulty] : t('quizzes.mixed') });
     setRunNonce((n) => n + 1);
   };
 
@@ -210,23 +213,21 @@ export function QuizzesLibraryPage({ onBack, setView }: {
         <button
           onClick={onBack}
           className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-df-s2 text-df-tx3 transition-colors hover:bg-df-s3"
-          aria-label="Zurück"
+          aria-label={t('common.back')}
         >
           <ArrowLeft size={18} />
         </button>
         <div>
-          <h1 className="text-2xl font-black tracking-tight text-df-tx">Quiz</h1>
+          <h1 className="text-2xl font-black tracking-tight text-df-tx">{t('quizzes.title')}</h1>
           <p className="text-sm font-medium text-df-tx3">
-            {tab === 'sammlung'
-              ? 'Übe Grammatik in verschiedenen Aufgabentypen. Wähle eine Stufe.'
-              : 'Alle Quiz aus den Grammatikthemen — nach Niveau und Bereich.'}
+            {tab === 'sammlung' ? t('quizzes.subtitleSet') : t('quizzes.subtitleByTopic')}
           </p>
         </div>
       </div>
 
       {/* Tabs */}
       <div className="flex gap-1.5 rounded-2xl border border-df-line bg-df-s1 p-1">
-        {([['sammlung', 'Quiz-Sammlung'], ['grammatik', 'Grammatik-Quiz']] as const).map(([id, label]) => (
+        {([['sammlung', t('quizzes.tabSet')], ['grammatik', t('quizzes.tabByTopic')]] as const).map(([id, label]) => (
           <button
             key={id}
             onClick={() => setTab(id)}
