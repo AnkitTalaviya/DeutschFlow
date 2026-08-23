@@ -19,6 +19,7 @@ import { useLearningPath } from '../../hooks/useLearningPath';
 import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { LEARN_RETURN_CHAPTER_KEY } from '../../lib/learn/activityIntents';
 import { modalRegistry } from '../../lib/navigation/modalRegistry';
+import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
 import { colors, fonts, radius } from '../../lib/theme/tokens';
 import type { AppView } from '../../types';
 import { ProgressBar } from '../ui/ProgressBar';
@@ -445,18 +446,27 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
             </p>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+            {/* Chips, not labels: naming a weak topic without a way to open it
+                leaves the learner with a verdict and no lesson. */}
             {weakTopics.map((wt) => (
-              <span
+              <button
                 key={wt.id}
+                type="button"
+                onClick={() => {
+                  try {
+                    window.sessionStorage.setItem(GRAMMAR_TOPIC_ID_KEY, wt.id);
+                  } catch { /* private mode — the browser opens unfiltered */ }
+                  setView('grammar-topic');
+                }}
                 style={{
                   borderRadius: radius.lg, border: `1px solid ${colors.semantic.attention}30`,
                   background: colors.surface.s2, padding: '5px 12px',
                   fontFamily: fonts.body, fontSize: 12, fontWeight: 600,
-                  color: colors.semantic.attention,
+                  color: colors.semantic.attention, cursor: 'pointer',
                 }}
               >
                 {wt.title}
-              </span>
+              </button>
             ))}
           </div>
         </section>

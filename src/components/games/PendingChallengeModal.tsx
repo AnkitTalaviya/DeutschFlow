@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import { Gamepad2, Pencil, Shuffle, Swords, X } from 'lucide-react';
@@ -6,6 +7,7 @@ import type { GameChallengeDoc } from '../../lib/social/socialTypes';
 import type { GameDifficulty, GameType } from '../../lib/games/gameTypes';
 import { GAME_CHALLENGE_ACCEPT_KEY, type AcceptedChallengeIntent } from '../../lib/games/gameTypes';
 import { UserAvatar } from '../social/UserListItem';
+import { modalRegistry } from '../../lib/navigation/modalRegistry';
 
 const GAME_ICONS: Record<string, React.ComponentType<{ size: number; className?: string }>> = {
   'word-duel': Swords,
@@ -28,6 +30,14 @@ interface PendingChallengeModalProps {
 export function PendingChallengeModal({ challenges, onAccept, onDismiss }: PendingChallengeModalProps) {
   const { t } = useTranslation();
   const challenge = challenges[0];
+
+  // Escape dismisses the challenge on top, as it does every other overlay.
+  // Declared before the early return so the hook order stays stable.
+  useEffect(() => {
+    if (!challenge) return;
+    return modalRegistry.push(() => { onDismiss(challenge.id); return true; });
+  }, [challenge, onDismiss]);
+
   if (!challenge) return null;
 
   const Icon = GAME_ICONS[challenge.gameType] ?? Gamepad2;

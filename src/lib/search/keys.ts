@@ -26,3 +26,12 @@ export function takeHandoff(key: string): string | null {
     return null; // private mode / storage disabled
   }
 }
+
+/**
+ * Quick-practice preset to apply on arrival at Wiederholen.
+ *
+ * Lets a screen that *names* a problem — the weak-areas card, the learn path's
+ * trouble spots — hand the user straight into drilling it, rather than listing
+ * their weaknesses with nothing to click.
+ */
+export const SRS_PRESET_KEY = 'sprako:srs:preset';

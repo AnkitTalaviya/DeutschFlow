@@ -37,6 +37,7 @@ import { convertContentFlashcardToSRSItem } from '../lib/flashcards/contentDeck'
 import { srsItemToExportCard } from '../lib/flashcards/pdfExport';
 import { FRIEND_WORDS_INTENT_KEY, LEARN_DECK_INTENT_KEY, type FriendWordsIntent, type LearnDeckIntent } from '../lib/learn/activityIntents';
 import { recordLearningActivityProgress } from '../lib/learn/progressService';
+import { SRS_PRESET_KEY, takeHandoff } from '../lib/search/keys';
 import type { AppView, FlashcardDraft, SRSItem, SRSRating } from '../types';
 import { FlashcardCreateModal } from './flashcards/FlashcardCreateModal';
 import { FlashcardEmptyState } from './flashcards/FlashcardEmptyState';
@@ -356,6 +357,19 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     setActiveQuickPreset(null);
     setFilters({ ...DEFAULT_DECK_FILTERS });
   }, [user]);
+
+  // Arrived here from a screen that named a specific problem (the weak-areas
+  // card, the learn path's trouble spots). Drill that, rather than dropping the
+  // user on a generic deck and making them rebuild the filter themselves.
+  useEffect(() => {
+    if (typeof window === 'undefined' || loading || session.currentItem) return;
+    const preset = takeHandoff(SRS_PRESET_KEY);
+    if (preset === 'due' || preset === 'new' || preset === 'starred' || preset === 'learn_again') {
+      applyQuickPracticePreset(preset);
+    }
+  // Runs on arrival; applyQuickPracticePreset is recreated every render.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [loading, session.currentItem]);
 
   useEffect(() => {
     if (typeof window === 'undefined' || session.currentItem || createModalOpen || editingCard) {

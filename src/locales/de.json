@@ -229,7 +229,8 @@
     "howStep1": "Spiele ein Spiel und beende es, um dein Ergebnis zu sehen.",
     "howStep2": "Wähle Freunde aus deiner Folgeliste aus, um sie herauszufordern.",
     "howStep3": "Sie spielen später – wer mehr Punkte hat, gewinnt. Ihr beide bekommt eine Benachrichtigung!",
-    "challengeSendFailed": "Herausforderung konnte nicht gesendet werden. Bitte versuche es erneut."
+    "challengeSendFailed": "Herausforderung konnte nicht gesendet werden. Bitte versuche es erneut.",
+    "viewResult": "Ansehen"
   },
   "srs": {
     "title": "Wiederholen",

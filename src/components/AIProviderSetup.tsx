@@ -26,6 +26,7 @@ import { getGeminiPublicStatusLabel } from '../lib/ai/geminiKeyManager';
 import { AI_PROVIDERS, resolveProviderModel } from '../lib/ai/providers';
 import { validateGeminiApiKeyFormat } from '../lib/ai/validation';
 import { modalRegistry } from '../lib/navigation/modalRegistry';
+import { layer } from '../lib/theme/layers';
 import { cn } from '../lib/utils';
 
 const GOOGLE_AI_STUDIO_API_KEYS_URL = 'https://aistudio.google.com/app/apikey';
@@ -213,7 +214,10 @@ export function AIProviderSetup() {
   return (
     <AnimatePresence>
       {isOpen && (
-        <div className="fixed inset-0 z-[70] flex items-end justify-center bg-df-bg/75 p-0 backdrop-blur-md sm:items-center sm:p-4">
+        <div
+          style={{ zIndex: layer.sheet }}
+          className="fixed inset-0 flex items-end justify-center bg-df-bg/75 p-0 backdrop-blur-md sm:items-center sm:p-4"
+        >
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}

@@ -738,7 +738,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.25 }}
         >
-          <WeakAreasCard weakWords={progress.weakWords} weakGrammar={progress.weakGrammar} />
+          <WeakAreasCard weakWords={progress.weakWords} weakGrammar={progress.weakGrammar} setView={setView} />
         </motion.div>
       )}
 

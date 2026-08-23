@@ -28,6 +28,7 @@ import { useLearningSession } from './hooks/useLearningSession';
 import { modalRegistry } from './lib/navigation/modalRegistry';
 import { BACK_PARENT, pathForView, resolveViewFromPath } from './lib/navigation/routes';
 import { resolvePublicRoute } from './lib/navigation/publicRoutes';
+import { VIEWS } from './lib/navigation/viewRegistry';
 import { LandingPage } from './components/marketing/LandingPage';
 import { Sidebar } from './components/layout/Sidebar';
 import { TopBar } from './components/layout/TopBar';
@@ -195,13 +196,9 @@ function AuthenticatedApp() {
     if (data) setResultModal(data);
   }, []);
 
-  // Auto-open result modal the moment a game_challenge_result notification arrives
-  useEffect(() => {
-    if (gameToast?.type === 'game_challenge_result' && !resultModal) {
-      handleGameToastTap(gameToast);
-    }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [gameToast?.id]);
+  // A challenge result used to throw a full-screen modal over whatever the
+  // learner was doing, unprompted — the classic "the app did something and I
+  // don't know why". The toast announces it; tapping the toast opens it.
 
   const handleGameResult = useCallback((meta: string | undefined, actorDisplayName: string, actorUid: string) => {
     const data = parseChallengeResultFromMeta(meta, actorDisplayName, actorUid);
@@ -280,6 +277,9 @@ function AuthenticatedApp() {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
+
+  // The parent to offer as "back", for the handful of screens that draw none.
+  const chromeBackParent = VIEWS[view].chromeBack ? VIEWS[view].parent ?? null : null;
 
   const renderView = () => {
     switch (view) {
@@ -395,6 +395,20 @@ function AuthenticatedApp() {
         >
           <AnimatePresence mode="wait">
             <motion.div key={view} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.2 }}>
+              {/* Four screens render no back control of their own — a learner
+                  who opened Wiederholen or the Dictionary had no route out
+                  except the tab bar. The registry marks exactly those, so the
+                  chrome can supply one without touching the components (and
+                  without giving the other twenty-two a second back button). */}
+              {chromeBackParent && (
+                <button
+                  onClick={() => goBack()}
+                  className="mb-4 -ml-1 inline-flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium text-df-tx4 transition-colors hover:text-df-tx"
+                >
+                  <ArrowLeft size={15} />
+                  {t(VIEWS[chromeBackParent].navLabelKey)}
+                </button>
+              )}
               {/* Scoped to the screen, not the app: a crash here leaves the
                   sidebar and tab bar alive so the user can navigate out. */}
               <ScreenErrorBoundary resetKey={view} onGoHome={() => replaceView('dashboard')}>
@@ -420,7 +434,9 @@ function AuthenticatedApp() {
       <GameToast toast={gameToast} onDismiss={dismissGameToast} onTap={handleGameToastTap} />
       <StreakBadge streak={profile?.streak ?? 0} />
       <AnimatePresence>
-        {challenges.length > 0 && view !== 'games' && (
+        {/* Suppressed while a result is up: both are z-dialog, so without this
+            they stack and the learner answers a challenge they cannot read. */}
+        {challenges.length > 0 && view !== 'games' && !resultModal && (
           <PendingChallengeModal challenges={challenges} onAccept={() => setView('games')} onDismiss={dismissChallenge} />
         )}
       </AnimatePresence>

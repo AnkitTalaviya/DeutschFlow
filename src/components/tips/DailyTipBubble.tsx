@@ -9,6 +9,7 @@ import type { AppView } from '../../types';
 import { cn } from '../../lib/utils';
 import { modalRegistry } from '../../lib/navigation/modalRegistry';
 import { CREDIT_COSTS } from '../../lib/billing/creditTypes';
+import { layer } from '../../lib/theme/layers';
 
 const APP_LINK = 'https://sprako-ai.vercel.app/';
 
@@ -379,8 +380,12 @@ export function DailyTipBubble({ setView }: { setView: (v: AppView) => void }) {
         type="button"
         onClick={handleOpen}
         aria-label="Today's German tip"
+        // Page furniture, so it belongs under every overlay. It used to sit at
+        // 75 — above the AI setup sheet at 70 — which put a modal underneath a
+        // floating button.
+        style={{ zIndex: layer.fab }}
         className={cn(
-          'fixed z-[75] flex h-12 w-12 items-center justify-center rounded-2xl shadow-lg transition-all active:scale-95',
+          'fixed flex h-12 w-12 items-center justify-center rounded-2xl shadow-lg transition-all active:scale-95',
           // Bottom-right, clear of the tab bar. From lg there is no tab bar,
           // so it drops to the corner it would otherwise float above.
           'bottom-[calc(4rem+env(safe-area-inset-bottom)+1rem)] right-4 lg:bottom-6 lg:right-6',

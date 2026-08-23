@@ -5,6 +5,7 @@ import { ChevronLeft, ChevronRight, Flame, X } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { getLocalISODate } from '../../lib/date';
 import type { StudySessionSummary } from '../../lib/progress/metrics';
+import { modalRegistry } from '../../lib/navigation/modalRegistry';
 
 interface Props {
   open: boolean;
@@ -49,6 +50,12 @@ function toDateStr(year: number, month: number, day: number): string {
 }
 
 export function StreakCalendarModal({ open, onClose, streak, studySessions }: Props) {
+  // Escape dismisses it, as it does every other overlay.
+  useEffect(() => {
+    if (!open) return;
+    return modalRegistry.push(() => { onClose(); return true; });
+  }, [open, onClose]);
+
   const { t } = useTranslation();
   const MONTHS    = MONTH_KEYS.map((k) => t(`streak.months.${k}`));
   const DOW_LABELS: string[] = t('streak.dow', { returnObjects: true }) as string[];

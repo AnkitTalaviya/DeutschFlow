@@ -229,7 +229,8 @@
     "howStep1": "Play any game and finish to see your score.",
     "howStep2": "Pick friends from your following list to challenge them.",
     "howStep3": "They play later — whoever scores higher wins. You both get a notification!",
-    "challengeSendFailed": "Could not send challenge. Please try again."
+    "challengeSendFailed": "Could not send challenge. Please try again.",
+    "viewResult": "View"
   },
   "srs": {
     "title": "Wiederholen",

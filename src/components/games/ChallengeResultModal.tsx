@@ -1,8 +1,9 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'motion/react';
 import { Gamepad2, Pencil, Shuffle, Swords, Trophy, X } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { sendGameReaction } from '../../lib/games/challengeService';
+import { modalRegistry } from '../../lib/navigation/modalRegistry';
 
 export interface ChallengeResultData {
   gameType: string;
@@ -36,6 +37,9 @@ export function ChallengeResultModal({
 }) {
   const [reactionSent, setReactionSent] = useState(false);
   const [sending, setSending] = useState(false);
+
+  // Escape dismisses it, as it does every other overlay.
+  useEffect(() => modalRegistry.push(() => { onClose(); return true; }), [onClose]);
 
   const Icon = GAME_ICONS[result.gameType] ?? Gamepad2;
   const gameLabel = GAME_LABELS[result.gameType] ?? result.gameType;
