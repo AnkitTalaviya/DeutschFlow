@@ -14,7 +14,7 @@ import {
   type AcceptedChallengeIntent,
   GAME_CHALLENGE_ACCEPT_KEY,
 } from '../../lib/games/gameTypes';
-import { buildGamePool, GAME_WORD_POOL } from '../../lib/games/wordPool';
+import { buildChallengePool, buildGamePool, GAME_WORD_POOL } from '../../lib/games/wordPool';
 import { completeChallenge, sendGameReaction } from '../../lib/games/challengeService';
 import type { GameWord } from '../../lib/games/gameTypes';
 import { WordDuel } from './WordDuel';
@@ -105,7 +105,8 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     catch { return; }
 
     const meta = GAME_META[intent.gameType];
-    const words = buildGamePool(items, meta.wordCount, intent.seed);
+    // Shared pool, not the player's own deck — both sides must get the same round.
+    const words = buildChallengePool(meta.wordCount, intent.seed);
     challengeCompletedRef.current = false;
     setReactionSent(false);
     setSession({
@@ -122,7 +123,11 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
   const startGame = useCallback((gameType: GameType, mode: GameMode) => {
     const seed = Math.floor(Math.random() * 999999);
     const meta = GAME_META[gameType];
-    const words = buildGamePool(items, meta.wordCount, seed);
+    // A challenge round has to be reproducible on someone else's device, so it
+    // cannot include this player's saved words. Solo play still gets them.
+    const words = mode === 'challenge'
+      ? buildChallengePool(meta.wordCount, seed)
+      : buildGamePool(items, meta.wordCount, seed);
     const difficulty = selectedDifficulty[gameType];
     challengeCompletedRef.current = false;
     setReactionSent(false);
