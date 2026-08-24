@@ -13,6 +13,8 @@ interface WordDuelProps {
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number) => void;
+  /** Score so far, so a live opponent can watch it climb. */
+  onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
 }
 
@@ -43,7 +45,7 @@ function buildOptions(correct: GameWord, pool: GameWord[]): GameWord[] {
   return all;
 }
 
-export function WordDuel({ words, allWords, mode, difficulty, opponentName, opponentScore, onComplete, onBack }: WordDuelProps) {
+export function WordDuel({ words, allWords, mode, difficulty, opponentName, opponentScore, onComplete, onProgress, onBack }: WordDuelProps) {
   const { t } = useTranslation();
 
   const questions = words.slice(0, QUESTION_COUNT);
@@ -87,6 +89,8 @@ export function WordDuel({ words, allWords, mode, difficulty, opponentName, oppo
       onComplete(playerScore);
     }
   }, [finished, onComplete, playerScore]);
+
+  useEffect(() => { onProgress?.(playerScore); }, [playerScore, onProgress]);
 
   // Timer
   useEffect(() => {

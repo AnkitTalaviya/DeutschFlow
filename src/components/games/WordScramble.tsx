@@ -12,6 +12,8 @@ interface WordScrambleProps {
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number) => void;
+  /** Score so far, so a live opponent can watch it climb. */
+  onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
 }
 
@@ -51,7 +53,7 @@ interface LetterTile {
   id: number;
 }
 
-export function WordScramble({ words, mode, difficulty, opponentName, opponentScore, onComplete, onBack }: WordScrambleProps) {
+export function WordScramble({ words, mode, difficulty, opponentName, opponentScore, onComplete, onProgress, onBack }: WordScrambleProps) {
   const { t } = useTranslation();
 
   const questions = useMemo(
@@ -108,6 +110,8 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
       onComplete(playerScore);
     }
   }, [finished, onComplete, playerScore]);
+
+  useEffect(() => { onProgress?.(playerScore); }, [playerScore, onProgress]);
 
   // Timer
   useEffect(() => {

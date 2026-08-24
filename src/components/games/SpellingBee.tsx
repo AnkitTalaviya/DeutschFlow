@@ -12,6 +12,8 @@ interface SpellingBeeProps {
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number) => void;
+  /** Score so far, so a live opponent can watch it climb. */
+  onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
 }
 
@@ -39,7 +41,7 @@ function buildHint(word: string): string {
   return word[0] + ' ' + word.slice(1).split('').map(() => '_').join(' ');
 }
 
-export function SpellingBee({ words, mode, difficulty, opponentName, opponentScore, onComplete, onBack }: SpellingBeeProps) {
+export function SpellingBee({ words, mode, difficulty, opponentName, opponentScore, onComplete, onProgress, onBack }: SpellingBeeProps) {
   const { t } = useTranslation();
 
   const questions = words.slice(0, WORD_COUNT);
@@ -73,6 +75,8 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
       onComplete(playerScore);
     }
   }, [finished, onComplete, playerScore]);
+
+  useEffect(() => { onProgress?.(playerScore); }, [playerScore, onProgress]);
 
   // Reset per word
   useEffect(() => {

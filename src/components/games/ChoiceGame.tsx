@@ -32,6 +32,8 @@ interface ChoiceGameProps {
   /** Tints the option chips — the gender game uses the der/die/das colours. */
   optionColor?: (option: string) => string | undefined;
   onComplete: (score: number) => void;
+  /** Score so far, so a live opponent can watch it climb. */
+  onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
 }
 
@@ -55,6 +57,7 @@ export function ChoiceGame({
   opponentScore,
   optionColor,
   onComplete,
+  onProgress,
   onBack,
 }: ChoiceGameProps) {
   const { t } = useTranslation();
@@ -118,6 +121,8 @@ export function ChoiceGame({
   useEffect(() => {
     if (finished) onComplete(score);
   }, [finished, onComplete, score]);
+
+  useEffect(() => { onProgress?.(score); }, [score, onProgress]);
 
   if (!question) return null;
 

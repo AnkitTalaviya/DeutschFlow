@@ -25,6 +25,8 @@ interface WortsucheProps {
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number) => void;
+  /** Score so far, so a live opponent can watch it climb. */
+  onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
 }
 
@@ -37,6 +39,7 @@ export function Wortsuche({
   difficulty,
   opponentScore,
   onComplete,
+  onProgress,
   onBack,
 }: WortsucheProps) {
   const { t } = useTranslation();
@@ -74,6 +77,8 @@ export function Wortsuche({
     setDone(true);
     onComplete(found.size);
   }, [timeLeft, done, found.size, onComplete]);
+
+  useEffect(() => { onProgress?.(found.size); }, [found.size, onProgress]);
 
   /**
    * Tapping the first and last letter is the whole interaction. A drag would

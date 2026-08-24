@@ -23,6 +23,8 @@ interface PluralMeisterProps {
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number) => void;
+  /** Score so far, so a live opponent can watch it climb. */
+  onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
 }
 
@@ -34,6 +36,7 @@ export function PluralMeister({
   opponentName,
   opponentScore,
   onComplete,
+  onProgress,
   onBack,
 }: PluralMeisterProps) {
   const questions = useMemo(
@@ -58,6 +61,7 @@ export function PluralMeister({
       opponentName={opponentName}
       opponentScore={opponentScore}
       onComplete={onComplete}
+      onProgress={onProgress}
       onBack={onBack}
     />
   );

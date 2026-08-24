@@ -31,6 +31,8 @@ interface SatzbauProps {
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number) => void;
+  /** Score so far, so a live opponent can watch it climb. */
+  onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
 }
 
@@ -50,6 +52,7 @@ export function Satzbau({
   difficulty,
   opponentScore,
   onComplete,
+  onProgress,
   onBack,
 }: SatzbauProps) {
   const { t } = useTranslation();
@@ -120,6 +123,8 @@ export function Satzbau({
   useEffect(() => {
     if (finished) onComplete(score);
   }, [finished, onComplete, score]);
+
+  useEffect(() => { onProgress?.(score); }, [score, onProgress]);
 
   if (!question) return null;
 

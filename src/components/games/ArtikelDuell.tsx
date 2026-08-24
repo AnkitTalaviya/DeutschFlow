@@ -31,6 +31,8 @@ interface ArtikelDuellProps {
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number) => void;
+  /** Score so far, so a live opponent can watch it climb. */
+  onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
 }
 
@@ -42,6 +44,7 @@ export function ArtikelDuell({
   opponentName,
   opponentScore,
   onComplete,
+  onProgress,
   onBack,
 }: ArtikelDuellProps) {
   // Built from the seed alone, so a challenger and their friend answer the
@@ -67,6 +70,7 @@ export function ArtikelDuell({
       opponentScore={opponentScore}
       optionColor={(option) => ARTICLE_COLOR[option]}
       onComplete={onComplete}
+      onProgress={onProgress}
       onBack={onBack}
     />
   );

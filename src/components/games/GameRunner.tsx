@@ -10,7 +10,7 @@
  * the seed alone, so this renders identically for a signed-in learner and for
  * someone who just opened a link.
  */
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { buildChallengePool } from '../../lib/games/wordPool';
 import { GAME_WORD_POOL } from '../../lib/games/wordPool';
 import { WordDuel } from './WordDuel';
@@ -20,6 +20,7 @@ import { ArtikelDuell } from './ArtikelDuell';
 import { PluralMeister } from './PluralMeister';
 import { Wortsuche } from './Wortsuche';
 import { Satzbau } from './Satzbau';
+import { useLiveRace } from '../../hooks/useLiveRace';
 import type { GameDifficulty, GameMode, GameType, GameWord } from '../../lib/games/gameTypes';
 
 export interface GameRunnerProps {
@@ -33,6 +34,13 @@ export interface GameRunnerProps {
   words?: GameWord[];
   opponentName?: string;
   opponentScore?: number;
+  /**
+   * Set when this round is one side of a real challenge, which turns the
+   * opponent's number into a live one. Null for a solo round, and for a round
+   * played from a shared link — reporting progress needs a session, and the
+   * whole point of the link is that it does not require one.
+   */
+  liveChallengeId?: number | null;
   onComplete: (score: number) => void;
   onBack: () => void;
 }
@@ -46,9 +54,12 @@ export function GameRunner({
   words,
   opponentName,
   opponentScore,
+  liveChallengeId = null,
   onComplete,
   onBack,
 }: GameRunnerProps) {
+  const [myProgress, setMyProgress] = useState(0);
+  const live = useLiveRace(liveChallengeId, myProgress);
   // The word games take a list; the German ones build their own from the seed.
   const list = useMemo(
     () => words ?? buildChallengePool(count, seed),
@@ -59,7 +70,27 @@ export function GameRunner({
     [list],
   );
 
-  const shared = { mode, difficulty, opponentName, opponentScore, onComplete, onBack };
+  // The highest of everything known, rather than a preference order.
+  //
+  // The progress column defaults to 0 instead of null, so a ??-chain that
+  // consulted it first would show "0" as the score to beat to anyone accepting
+  // a finished challenge. A max cannot: in-progress score never exceeds the
+  // final score it becomes, and the number a player is chasing never drops.
+  const rivalScore = Math.max(
+    live.opponentScore ?? 0,
+    live.opponentProgress ?? 0,
+    opponentScore ?? 0,
+  ) || opponentScore;
+
+  const shared = {
+    mode,
+    difficulty,
+    opponentName,
+    opponentScore: rivalScore,
+    onProgress: liveChallengeId === null ? undefined : setMyProgress,
+    onComplete,
+    onBack,
+  };
 
   switch (gameType) {
     case 'word-duel':

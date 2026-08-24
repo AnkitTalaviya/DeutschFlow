@@ -14,18 +14,12 @@ import {
   type AcceptedChallengeIntent,
   GAME_CHALLENGE_ACCEPT_KEY,
 } from '../../lib/games/gameTypes';
-import { buildChallengePool, buildGamePool, GAME_WORD_POOL } from '../../lib/games/wordPool';
-import { GAME_CATALOG, GAME_TYPES } from '../../lib/games/gameCatalog';
+import { buildChallengePool, buildGamePool } from '../../lib/games/wordPool';
+import { GameRunner } from './GameRunner';
+import { GAME_CATALOG, GAME_ROUND_SIZE, GAME_TYPES } from '../../lib/games/gameCatalog';
 import { ShareChallenge } from './ShareChallenge';
-import { ArtikelDuell } from './ArtikelDuell';
-import { PluralMeister } from './PluralMeister';
-import { Wortsuche } from './Wortsuche';
-import { Satzbau } from './Satzbau';
 import { completeChallenge, sendGameReaction } from '../../lib/games/challengeService';
 import type { GameWord } from '../../lib/games/gameTypes';
-import { WordDuel } from './WordDuel';
-import { SpellingBee } from './SpellingBee';
-import { WordScramble } from './WordScramble';
 import { ChallengeFriendPicker } from './ChallengeFriendPicker';
 import type { AppView } from '../../types';
 
@@ -306,95 +300,26 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
 
   // ── Playing screen ─────────────────────────────────────────────────────────
   if (screen === 'playing' && session) {
-    const allWords = [...session.words, ...GAME_WORD_POOL].filter(
-      (w, i, arr) => arr.findIndex((x) => x.de === w.de) === i,
-    );
     const accepted = session.acceptedChallenge;
+    // A numeric id means the backend is tracking this challenge, so both sides
+    // can watch each other's score move. Link challenges carry no id here.
+    const liveId = accepted ? Number(accepted.challengeId) : NaN;
 
     return (
       <div className="pt-2 pb-6">
-        {session.gameType === 'word-duel' && (
-          <WordDuel
-            words={session.words}
-            allWords={allWords}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
-        {session.gameType === 'spelling-bee' && (
-          <SpellingBee
-            words={session.words}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
-        {session.gameType === 'artikel-duell' && (
-          <ArtikelDuell
-            seed={session.seed}
-            questionCount={GAME_META['artikel-duell'].roundSize}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
-        {session.gameType === 'plural-meister' && (
-          <PluralMeister
-            seed={session.seed}
-            questionCount={GAME_META['plural-meister'].roundSize}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
-        {session.gameType === 'wortsuche' && (
-          <Wortsuche
-            seed={session.seed}
-            wordCount={GAME_META['wortsuche'].roundSize}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
-        {session.gameType === 'satzbau' && (
-          <Satzbau
-            seed={session.seed}
-            questionCount={GAME_META['satzbau'].roundSize}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
-        {session.gameType === 'word-scramble' && (
-          <WordScramble
-            words={session.words}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
+        <GameRunner
+          gameType={session.gameType}
+          seed={session.seed}
+          count={GAME_ROUND_SIZE[session.gameType]}
+          mode={session.mode}
+          difficulty={session.difficulty}
+          words={session.words}
+          opponentName={accepted?.challengerName}
+          opponentScore={accepted?.challengerScore}
+          liveChallengeId={Number.isFinite(liveId) ? liveId : null}
+          onComplete={(score) => void handleComplete(score)}
+          onBack={() => setScreen('hub')}
+        />
       </div>
     );
   }
