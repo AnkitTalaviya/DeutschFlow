@@ -6,7 +6,8 @@ export type GameType =
   | 'word-scramble'
   | 'artikel-duell'
   | 'plural-meister'
-  | 'wortsuche';
+  | 'wortsuche'
+  | 'satzbau';
 export type GameDifficulty = 'easy' | 'medium' | 'hard';
 export type GameMode = 'computer' | 'challenge';
 
@@ -37,6 +38,7 @@ const GAME_CODES: Record<GameType, string> = {
   'artikel-duell':  'AD',
   'plural-meister': 'PM',
   'wortsuche':      'WG',
+  'satzbau':        'SZ',
 };
 
 const GAME_BY_CODE: Record<string, GameType> = Object.fromEntries(

@@ -18,6 +18,7 @@ import { buildChallengePool, buildGamePool, GAME_WORD_POOL } from '../../lib/gam
 import { ArtikelDuell } from './ArtikelDuell';
 import { PluralMeister } from './PluralMeister';
 import { Wortsuche } from './Wortsuche';
+import { Satzbau } from './Satzbau';
 import { completeChallenge, sendGameReaction } from '../../lib/games/challengeService';
 import type { GameWord } from '../../lib/games/gameTypes';
 import { WordDuel } from './WordDuel';
@@ -85,6 +86,12 @@ const GAME_META: Record<GameType, {
     bgClass: 'from-rose-500 to-rose-800',
     wordCount: 7,
   },
+  'satzbau': {
+    labelKey: 'games.satzbau',
+    emoji: '🧩',
+    bgClass: 'from-teal-500 to-teal-800',
+    wordCount: 8,
+  },
   'word-scramble': {
     labelKey: 'games.wordScramble',
     emoji: '🔀',
@@ -119,6 +126,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     'artikel-duell': 'medium',
     'plural-meister': 'medium',
     'wortsuche': 'medium',
+    'satzbau': 'medium',
   });
 
   // On mount: check if we're arriving from a PendingChallengeModal "Accept & Play"
@@ -393,6 +401,18 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
           <Wortsuche
             seed={session.seed}
             wordCount={GAME_META['wortsuche'].wordCount}
+            mode={session.mode}
+            difficulty={session.difficulty}
+            opponentName={accepted?.challengerName}
+            opponentScore={accepted?.challengerScore}
+            onComplete={(score) => void handleComplete(score)}
+            onBack={() => setScreen('hub')}
+          />
+        )}
+        {session.gameType === 'satzbau' && (
+          <Satzbau
+            seed={session.seed}
+            questionCount={GAME_META['satzbau'].wordCount}
             mode={session.mode}
             difficulty={session.difficulty}
             opponentName={accepted?.challengerName}

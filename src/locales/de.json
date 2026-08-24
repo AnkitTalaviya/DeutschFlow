@@ -238,7 +238,14 @@
     "wortsuche": "Wortsuche",
     "wortsucheDesc": "Finde die deutschen Wörter im Gitter",
     "wortsucheHint": "Tippe auf den ersten Buchstaben, dann auf den letzten.",
-    "correctWas": "Richtig war {{answer}}"
+    "correctWas": "Richtig war {{answer}}",
+    "satzbau": "Satzbau",
+    "satzbauDesc": "Bring den deutschen Satz in die richtige Reihenfolge",
+    "satzbauPrompt": "Tippe die Wörter an, um den Satz zu bauen",
+    "satzbauUndo": "Zurück",
+    "satzbauRuleV2": "Im Hauptsatz steht das Verb an zweiter Stelle — egal, was vorne steht.",
+    "satzbauRuleFinal": "Nach weil, dass, wenn und Co. wandert das Verb ans Ende.",
+    "satzbauRuleBracket": "haben oder sein an zweiter Stelle, das Partizip ganz hinten, alles andere dazwischen."
   },
   "srs": {
     "title": "Wiederholen",

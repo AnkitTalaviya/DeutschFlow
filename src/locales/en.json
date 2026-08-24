@@ -238,7 +238,14 @@
     "wortsuche": "Wortsuche",
     "wortsucheDesc": "Find the German words hidden in the grid",
     "wortsucheHint": "Tap the first letter, then the last.",
-    "correctWas": "It was {{answer}}"
+    "correctWas": "It was {{answer}}",
+    "satzbau": "Satzbau",
+    "satzbauDesc": "Put the German sentence in the right order",
+    "satzbauPrompt": "Tap the words to build the sentence",
+    "satzbauUndo": "Undo",
+    "satzbauRuleV2": "In a main clause the verb comes second — whatever starts the sentence.",
+    "satzbauRuleFinal": "After weil, dass, wenn and their kind, the verb goes right to the end.",
+    "satzbauRuleBracket": "haben or sein second, the participle last, everything else in between."
   },
   "srs": {
     "title": "Wiederholen",
