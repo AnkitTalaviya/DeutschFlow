@@ -307,18 +307,31 @@ export const challengeStatusEnum = pgEnum('challenge_status', ['pending', 'compl
 export const gameChallenge = pgTable('game_challenge', {
   id:               serial('id').primaryKey(),
   challengerId:     text('challenger_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
-  challengeeId:     text('challengee_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  // Null until someone claims it. A challenge shared as a link has no
+  // addressee when it is created — that is the point of sharing a link — so
+  // this widened from NOT NULL. Direct friend challenges still set it up front.
+  challengeeId:     text('challengee_id').references(() => user.id, { onDelete: 'cascade' }),
   gameType:         text('game_type').notNull(),
   difficulty:       text('difficulty').notNull().default('medium'),
   seed:             integer('seed').notNull(),
   challengerScore:  integer('challenger_score').notNull(),
   challengeeScore:  integer('challengee_score'),
   status:           challengeStatusEnum('status').notNull().default('pending'),
+  // The public token in a shared link. Unguessable rather than sequential: an
+  // id would let anyone walk other people's challenges by counting.
+  shareCode:        text('share_code').unique(),
+  // Live racing. Both sides write their own question count as they go and read
+  // the other's, which is what makes an opponent's score move during a round
+  // without a socket.
+  challengerProgress: integer('challenger_progress').notNull().default(0),
+  challengeeProgress: integer('challengee_progress').notNull().default(0),
+  liveStartedAt:      timestamp('live_started_at'),
   createdAt:        timestamp('created_at').notNull().defaultNow(),
   completedAt:      timestamp('completed_at'),
 }, (t) => [
   index('challenge_challengee_idx').on(t.challengeeId, t.status),
   index('challenge_challenger_idx').on(t.challengerId),
+  index('challenge_share_code_idx').on(t.shareCode),
 ]);
 
 // ── Content (saved stories, phrasebook, etc.) ─────────────────────────────────

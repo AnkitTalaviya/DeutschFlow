@@ -15,6 +15,8 @@ import {
   GAME_CHALLENGE_ACCEPT_KEY,
 } from '../../lib/games/gameTypes';
 import { buildChallengePool, buildGamePool, GAME_WORD_POOL } from '../../lib/games/wordPool';
+import { GAME_CATALOG, GAME_TYPES } from '../../lib/games/gameCatalog';
+import { ShareChallenge } from './ShareChallenge';
 import { ArtikelDuell } from './ArtikelDuell';
 import { PluralMeister } from './PluralMeister';
 import { Wortsuche } from './Wortsuche';
@@ -50,60 +52,8 @@ const DIFFICULTY_EMOJI: Record<GameDifficulty, string> = {
   hard: '🔴',
 };
 
-const GAME_META: Record<GameType, {
-  labelKey: string;
-  emoji: string;
-  bgClass: string;
-  wordCount: number;
-}> = {
-  'word-duel': {
-    labelKey: 'games.wordDuel',
-    emoji: '⚔️',
-    bgClass: 'from-indigo-500 to-indigo-800',
-    wordCount: 10,
-  },
-  'spelling-bee': {
-    labelKey: 'games.spellingBee',
-    emoji: '🐝',
-    bgClass: 'from-amber-400 to-amber-700',
-    wordCount: 8,
-  },
-  'artikel-duell': {
-    labelKey: 'games.artikelDuell',
-    emoji: '🎯',
-    bgClass: 'from-violet-500 to-violet-800',
-    wordCount: 12,
-  },
-  'plural-meister': {
-    labelKey: 'games.pluralMeister',
-    emoji: '➕',
-    bgClass: 'from-sky-500 to-sky-800',
-    wordCount: 10,
-  },
-  'wortsuche': {
-    labelKey: 'games.wortsuche',
-    emoji: '🔎',
-    bgClass: 'from-rose-500 to-rose-800',
-    wordCount: 7,
-  },
-  'satzbau': {
-    labelKey: 'games.satzbau',
-    emoji: '🧩',
-    bgClass: 'from-teal-500 to-teal-800',
-    wordCount: 8,
-  },
-  'word-scramble': {
-    labelKey: 'games.wordScramble',
-    emoji: '🔀',
-    bgClass: 'from-emerald-500 to-emerald-800',
-    wordCount: 8,
-  },
-};
+const GAME_META = GAME_CATALOG;
 
-// Derived from the registry, so adding a game to GAME_META is the only step —
-// this list used to be a second hand-written copy, and three new games landed
-// in the registry without ever appearing on the hub.
-const GAME_TYPES = Object.keys(GAME_META) as GameType[];
 const DIFFICULTIES: GameDifficulty[] = ['easy', 'medium', 'hard'];
 
 export function GamesHub({ setView, onBack }: GamesHubProps) {
@@ -141,7 +91,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
 
     const meta = GAME_META[intent.gameType];
     // Shared pool, not the player's own deck — both sides must get the same round.
-    const words = buildChallengePool(meta.wordCount, intent.seed);
+    const words = buildChallengePool(meta.roundSize, intent.seed);
     challengeCompletedRef.current = false;
     setReactionSent(false);
     setSession({
@@ -161,8 +111,8 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     // A challenge round has to be reproducible on someone else's device, so it
     // cannot include this player's saved words. Solo play still gets them.
     const words = mode === 'challenge'
-      ? buildChallengePool(meta.wordCount, seed)
-      : buildGamePool(items, meta.wordCount, seed);
+      ? buildChallengePool(meta.roundSize, seed)
+      : buildGamePool(items, meta.roundSize, seed);
     const difficulty = selectedDifficulty[gameType];
     challengeCompletedRef.current = false;
     setReactionSent(false);
@@ -241,6 +191,19 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
           <ArrowLeft size={16} />
           {t('games.backToGames')}
         </button>
+
+        {/* Any finished round can be sent to anyone — the link carries the seed
+            and the score, so the recipient plays the identical round without
+            needing an account. Not shown when you were the one answering a
+            challenge; that result goes back to the challenger already. */}
+        {!accepted && (
+          <ShareChallenge
+            gameType={session.gameType}
+            seed={session.seed}
+            score={lastScore}
+            playerName={profile?.displayName ?? 'Someone'}
+          />
+        )}
 
         {/* Score card */}
         <motion.div
@@ -376,7 +339,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         {session.gameType === 'artikel-duell' && (
           <ArtikelDuell
             seed={session.seed}
-            questionCount={GAME_META['artikel-duell'].wordCount}
+            questionCount={GAME_META['artikel-duell'].roundSize}
             mode={session.mode}
             difficulty={session.difficulty}
             opponentName={accepted?.challengerName}
@@ -388,7 +351,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         {session.gameType === 'plural-meister' && (
           <PluralMeister
             seed={session.seed}
-            questionCount={GAME_META['plural-meister'].wordCount}
+            questionCount={GAME_META['plural-meister'].roundSize}
             mode={session.mode}
             difficulty={session.difficulty}
             opponentName={accepted?.challengerName}
@@ -400,7 +363,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         {session.gameType === 'wortsuche' && (
           <Wortsuche
             seed={session.seed}
-            wordCount={GAME_META['wortsuche'].wordCount}
+            wordCount={GAME_META['wortsuche'].roundSize}
             mode={session.mode}
             difficulty={session.difficulty}
             opponentName={accepted?.challengerName}
@@ -412,7 +375,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         {session.gameType === 'satzbau' && (
           <Satzbau
             seed={session.seed}
-            questionCount={GAME_META['satzbau'].wordCount}
+            questionCount={GAME_META['satzbau'].roundSize}
             mode={session.mode}
             difficulty={session.difficulty}
             opponentName={accepted?.challengerName}

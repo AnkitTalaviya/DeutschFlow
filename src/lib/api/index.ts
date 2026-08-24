@@ -304,10 +304,35 @@ export const grammarApi = {
 
 // ── Games ─────────────────────────────────────────────────────────────────────
 
+export interface SharedChallenge {
+  id: number;
+  gameType: string;
+  difficulty: string;
+  seed: number;
+  challengerScore: number;
+  challengerName: string;
+  status: string;
+}
+
+export interface LiveState {
+  status: string;
+  myProgress: number;
+  opponentProgress: number;
+  opponentScore: number | null;
+  opponentJoined: boolean;
+}
+
 export const gamesApi = {
   pendingChallenges: () => api.get<GameChallenge[]>('/api/games/challenges/pending'),
   sendChallenge:     (data: unknown) => api.post<GameChallenge>('/api/games/challenge', data),
   submitScore:       (data: unknown) => api.post<{ score: number; won?: boolean; tied?: boolean }>('/api/games/score', data),
+  /** A challenge addressed to nobody — playable by whoever opens the link. */
+  openChallenge:     (data: unknown) => api.post<{ id: number; shareCode: string }>('/api/games/challenge/open', data),
+  /** Unauthenticated on purpose: a link has to work without an account. */
+  byCode:            (code: string) => api.get<SharedChallenge>(`/api/games/code/${encodeURIComponent(code)}`),
+  reportProgress:    (id: number, progress: number) =>
+    api.patch<{ ok: boolean; progress: number }>(`/api/games/challenge/${id}/progress`, { progress }),
+  liveState:         (id: number) => api.get<LiveState>(`/api/games/challenge/${id}/live`),
 };
 
 // ── Social ────────────────────────────────────────────────────────────────────

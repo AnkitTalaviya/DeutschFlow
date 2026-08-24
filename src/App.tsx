@@ -27,7 +27,7 @@ import { StreakBadge } from './components/xp/StreakBadge';
 import { useLearningSession } from './hooks/useLearningSession';
 import { modalRegistry } from './lib/navigation/modalRegistry';
 import { BACK_PARENT, pathForView, resolveViewFromPath } from './lib/navigation/routes';
-import { resolvePublicRoute } from './lib/navigation/publicRoutes';
+import { challengeCodeFromPath, resolvePublicRoute } from './lib/navigation/publicRoutes';
 import { VIEWS } from './lib/navigation/viewRegistry';
 import { LandingPage } from './components/marketing/LandingPage';
 import { Sidebar } from './components/layout/Sidebar';
@@ -74,6 +74,7 @@ const CreditsPage = lazy(() => import('./components/billing/CreditsPage').then((
 const PaymentResultPage = lazy(() => import('./components/billing/PaymentResultPage').then((m) => ({ default: m.PaymentResultPage })));
 const PrivacyPolicyPage = lazy(() => import('./components/legal/PrivacyPolicyPage').then((m) => ({ default: m.PrivacyPolicyPage })));
 const TermsOfServicePage = lazy(() => import('./components/legal/TermsOfServicePage').then((m) => ({ default: m.TermsOfServicePage })));
+const ChallengeLandingPage = lazy(() => import('./components/games/ChallengeLandingPage').then((m) => ({ default: m.ChallengeLandingPage })));
 
 /** Shown while a screen's chunk is being fetched. Deliberately minimal — the
  *  chunks are local assets on native, so this is usually a single frame. */
@@ -92,6 +93,19 @@ function ViewFallback() {
 function PublicSite() {
   const route = resolvePublicRoute(window.location.pathname);
   const backToHome = () => { window.location.href = '/'; };
+
+  // A shared challenge link. Playable with no account: the round comes from the
+  // code, so nothing here needs a session.
+  if (route === 'challenge') {
+    const code = challengeCodeFromPath(window.location.pathname);
+    if (code) {
+      return (
+        <Suspense fallback={<ViewFallback />}>
+          <ChallengeLandingPage code={code} onSignIn={() => { window.location.href = '/'; }} />
+        </Suspense>
+      );
+    }
+  }
 
   if (route === 'privacy-policy') {
     return (
@@ -483,6 +497,19 @@ function MainLayout() {
     }
     setIsOnboarding(false);
   }, [profile]);
+
+  // A shared challenge link is playable by anyone, signed in or not, so it is
+  // answered before the auth gates rather than after them. Without this a
+  // signed-in learner following a friend's link would land on their own
+  // dashboard instead of the challenge.
+  const challengeCode = challengeCodeFromPath(window.location.pathname);
+  if (challengeCode) {
+    return (
+      <Suspense fallback={<ViewFallback />}>
+        <ChallengeLandingPage code={challengeCode} onSignIn={() => { window.location.href = '/'; }} />
+      </Suspense>
+    );
+  }
 
   // ── Gate 1: session + profile loading ────────────────────────────────────
   if (loading) {

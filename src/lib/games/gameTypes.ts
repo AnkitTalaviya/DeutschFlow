@@ -59,8 +59,14 @@ export function encodeChallengeCode(payload: ChallengePayload): string {
 
 export function decodeChallengeCode(code: string): ChallengePayload | null {
   try {
-    const padded = code.replace(/-/g, '+').replace(/_/g, '/');
-    const json = atob(padded + '==='.slice((padded.length * 3) % 4));
+    const urlSafe = code.replace(/-/g, '+').replace(/_/g, '/');
+    // Restore the '=' padding that encodeChallengeCode strips to keep links
+    // short. The previous arithmetic — '==='.slice((len * 3) % 4) — added three
+    // '=' whenever the length was already a multiple of four, so every code of
+    // that length failed to decode. This was never noticed because nothing
+    // imported these helpers until now.
+    const padding = (4 - (urlSafe.length % 4)) % 4;
+    const json = atob(urlSafe + '='.repeat(padding));
     const p = JSON.parse(json) as ChallengePayload;
     // A hand-typed or truncated code must fail cleanly rather than start a
     // round with a NaN seed, which would desync the two players silently.

@@ -4,19 +4,38 @@ import { z } from 'zod';
 import { db } from '../db/client.js';
 import { gameChallenge, notification, profile } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
+import { randomBytes } from 'node:crypto';
 
 const router = Router();
 
-const GAME_TYPES  = ['word-duel', 'spelling-bee', 'word-scramble'] as const;
+// Kept in step with src/lib/games/gameTypes.ts. Three new games shipped to the
+// client before this list grew, which would have made every challenge for them
+// fail validation with a 400.
+const GAME_TYPES = [
+  'word-duel', 'spelling-bee', 'word-scramble',
+  'artikel-duell', 'plural-meister', 'wortsuche', 'satzbau',
+] as const;
 const DIFFICULTIES = ['easy', 'medium', 'hard'] as const;
 const GAME_LABELS: Record<string, string> = {
-  'word-duel':    'Word Duel',
-  'spelling-bee': 'Spelling Bee',
-  'word-scramble':'Word Scramble',
+  'word-duel':      'Word Duel',
+  'spelling-bee':   'Spelling Bee',
+  'word-scramble':  'Word Scramble',
+  'artikel-duell':  'Artikel-Duell',
+  'plural-meister': 'Plural-Meister',
+  'wortsuche':      'Wortsuche',
+  'satzbau':        'Satzbau',
 };
 const MAX_SCORE_PER_WORD  = 300;  // games award 100-125 base + time bonus per word
 const MAX_WORD_COUNT      = 50;
 const MAX_PENDING_CHALLENGES = 3;
+
+const OpenSchema = z.object({
+  gameType:        z.enum(GAME_TYPES),
+  difficulty:      z.enum(DIFFICULTIES),
+  seed:            z.number().int().min(0).max(999_999),
+  challengerScore: z.number().int().min(0),
+  wordCount:       z.number().int().min(1).max(MAX_WORD_COUNT),
+});
 
 // ── GET /api/games/challenges/pending — incoming challenges ───────────────────
 
@@ -209,6 +228,175 @@ router.post('/score', requireAuth, async (req, res) => {
   } catch (err) {
     console.error('[POST /games/score]', err);
     res.status(500).json({ error: 'Failed to submit score.' });
+  }
+});
+
+// ── Live racing ───────────────────────────────────────────────────────────────
+//
+// Two people play the same seeded round at the same time and watch each other's
+// progress climb. There is no socket layer in this app, so each side writes its
+// own question count and reads the other's — which is enough for a race, needs
+// no new infrastructure, and degrades into a slightly laggy race rather than a
+// broken one on a poor connection.
+
+const ProgressSchema = z.object({
+  progress: z.number().int().min(0).max(MAX_WORD_COUNT),
+});
+
+/** Only the two players in a challenge may read or write its live state. */
+async function loadForPlayer(challengeId: number, userId: string) {
+  const [row] = await db.select().from(gameChallenge)
+    .where(eq(gameChallenge.id, challengeId)).limit(1);
+  if (!row) return null;
+  if (row.challengerId !== userId && row.challengeeId !== userId) return null;
+  return row;
+}
+
+// PATCH /api/games/challenge/:id/progress — report how far along I am
+router.patch('/challenge/:id/progress', requireAuth, async (req, res) => {
+  try {
+    const challengeId = Number(req.params.id);
+    if (!Number.isInteger(challengeId)) {
+      res.status(400).json({ error: 'Invalid challenge id.' });
+      return;
+    }
+    const parsed = ProgressSchema.safeParse(req.body);
+    if (!parsed.success) {
+      res.status(400).json({ error: parsed.error.flatten().fieldErrors });
+      return;
+    }
+
+    const row = await loadForPlayer(challengeId, req.userId);
+    if (!row) {
+      res.status(404).json({ error: 'Challenge not found.' });
+      return;
+    }
+
+    const isChallenger = row.challengerId === req.userId;
+    // Progress only ever moves forward. A retried request arriving out of order
+    // would otherwise make the opponent's score visibly jump backwards.
+    const current = isChallenger ? row.challengerProgress : row.challengeeProgress;
+    const next = Math.max(current, parsed.data.progress);
+
+    await db.update(gameChallenge)
+      .set(isChallenger ? { challengerProgress: next } : { challengeeProgress: next })
+      .where(eq(gameChallenge.id, challengeId));
+
+    res.json({ ok: true, progress: next });
+  } catch (err) {
+    console.error('[PATCH /games/challenge/:id/progress]', err);
+    res.status(500).json({ error: 'Failed to record progress.' });
+  }
+});
+
+// GET /api/games/challenge/:id/live — how the other side is doing
+router.get('/challenge/:id/live', requireAuth, async (req, res) => {
+  try {
+    const challengeId = Number(req.params.id);
+    if (!Number.isInteger(challengeId)) {
+      res.status(400).json({ error: 'Invalid challenge id.' });
+      return;
+    }
+
+    const row = await loadForPlayer(challengeId, req.userId);
+    if (!row) {
+      res.status(404).json({ error: 'Challenge not found.' });
+      return;
+    }
+
+    const isChallenger = row.challengerId === req.userId;
+    res.json({
+      status:            row.status,
+      myProgress:        isChallenger ? row.challengerProgress : row.challengeeProgress,
+      opponentProgress:  isChallenger ? row.challengeeProgress : row.challengerProgress,
+      opponentScore:     isChallenger ? row.challengeeScore : row.challengerScore,
+      opponentJoined:    row.challengeeId !== null,
+    });
+  } catch (err) {
+    console.error('[GET /games/challenge/:id/live]', err);
+    res.status(500).json({ error: 'Failed to read live state.' });
+  }
+});
+
+// ── Shared links ──────────────────────────────────────────────────────────────
+
+/**
+ * POST /api/games/challenge/open — a challenge addressed to nobody in
+ * particular, playable by whoever opens the link.
+ *
+ * The code is random rather than the row id: sequential ids would let anyone
+ * walk other people's challenges by counting.
+ */
+router.post('/challenge/open', requireAuth, async (req, res) => {
+  try {
+    const parsed = OpenSchema.safeParse(req.body);
+    if (!parsed.success) {
+      res.status(400).json({ error: parsed.error.flatten().fieldErrors });
+      return;
+    }
+    const { gameType, difficulty, seed, challengerScore, wordCount } = parsed.data;
+
+    if (challengerScore > wordCount * MAX_SCORE_PER_WORD) {
+      res.status(400).json({ error: 'Score exceeds plausible maximum.' });
+      return;
+    }
+
+    const shareCode = randomBytes(9).toString('base64url');
+    const [row] = await db.insert(gameChallenge).values({
+      challengerId: req.userId,
+      challengeeId: null,
+      gameType, difficulty, seed, challengerScore,
+      shareCode,
+      challengerProgress: wordCount,
+      liveStartedAt: new Date(),
+    }).returning({ id: gameChallenge.id });
+
+    res.json({ id: row.id, shareCode });
+  } catch (err) {
+    console.error('[POST /games/challenge/open]', err);
+    res.status(500).json({ error: 'Failed to create challenge.' });
+  }
+});
+
+/**
+ * GET /api/games/code/:code — what a shared link points at.
+ *
+ * Deliberately unauthenticated: the whole point of a link is that someone
+ * without an account can open it. It returns only what the game needs to run
+ * and the challenger's public display name — no user ids, no email.
+ */
+router.get('/code/:code', async (req, res) => {
+  try {
+    const code = String(req.params.code ?? '');
+    if (!/^[A-Za-z0-9_-]{6,32}$/.test(code)) {
+      res.status(400).json({ error: 'Invalid code.' });
+      return;
+    }
+
+    const [row] = await db
+      .select({
+        id:              gameChallenge.id,
+        gameType:        gameChallenge.gameType,
+        difficulty:      gameChallenge.difficulty,
+        seed:            gameChallenge.seed,
+        challengerScore: gameChallenge.challengerScore,
+        challengerName:  profile.displayName,
+        status:          gameChallenge.status,
+      })
+      .from(gameChallenge)
+      .leftJoin(profile, eq(profile.id, gameChallenge.challengerId))
+      .where(eq(gameChallenge.shareCode, code))
+      .limit(1);
+
+    if (!row) {
+      res.status(404).json({ error: 'That challenge link is not valid.' });
+      return;
+    }
+
+    res.json({ ...row, challengerName: row.challengerName ?? 'Someone' });
+  } catch (err) {
+    console.error('[GET /games/code/:code]', err);
+    res.status(500).json({ error: 'Failed to load challenge.' });
   }
 });
 
