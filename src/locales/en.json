@@ -230,7 +230,15 @@
     "howStep2": "Pick friends from your following list to challenge them.",
     "howStep3": "They play later — whoever scores higher wins. You both get a notification!",
     "challengeSendFailed": "Could not send challenge. Please try again.",
-    "viewResult": "View"
+    "viewResult": "View",
+    "artikelDuell": "Artikel-Duell",
+    "artikelDuellDesc": "der, die or das — against the clock",
+    "pluralMeister": "Plural-Meister",
+    "pluralMeisterDesc": "Pick the right plural form",
+    "wortsuche": "Wortsuche",
+    "wortsucheDesc": "Find the German words hidden in the grid",
+    "wortsucheHint": "Tap the first letter, then the last.",
+    "correctWas": "It was {{answer}}"
   },
   "srs": {
     "title": "Wiederholen",

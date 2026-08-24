@@ -15,6 +15,9 @@ import {
   GAME_CHALLENGE_ACCEPT_KEY,
 } from '../../lib/games/gameTypes';
 import { buildChallengePool, buildGamePool, GAME_WORD_POOL } from '../../lib/games/wordPool';
+import { ArtikelDuell } from './ArtikelDuell';
+import { PluralMeister } from './PluralMeister';
+import { Wortsuche } from './Wortsuche';
 import { completeChallenge, sendGameReaction } from '../../lib/games/challengeService';
 import type { GameWord } from '../../lib/games/gameTypes';
 import { WordDuel } from './WordDuel';
@@ -64,6 +67,24 @@ const GAME_META: Record<GameType, {
     bgClass: 'from-amber-400 to-amber-700',
     wordCount: 8,
   },
+  'artikel-duell': {
+    labelKey: 'games.artikelDuell',
+    emoji: '🎯',
+    bgClass: 'from-violet-500 to-violet-800',
+    wordCount: 12,
+  },
+  'plural-meister': {
+    labelKey: 'games.pluralMeister',
+    emoji: '➕',
+    bgClass: 'from-sky-500 to-sky-800',
+    wordCount: 10,
+  },
+  'wortsuche': {
+    labelKey: 'games.wortsuche',
+    emoji: '🔎',
+    bgClass: 'from-rose-500 to-rose-800',
+    wordCount: 7,
+  },
   'word-scramble': {
     labelKey: 'games.wordScramble',
     emoji: '🔀',
@@ -72,7 +93,10 @@ const GAME_META: Record<GameType, {
   },
 };
 
-const GAME_TYPES: GameType[] = ['word-duel', 'spelling-bee', 'word-scramble'];
+// Derived from the registry, so adding a game to GAME_META is the only step —
+// this list used to be a second hand-written copy, and three new games landed
+// in the registry without ever appearing on the hub.
+const GAME_TYPES = Object.keys(GAME_META) as GameType[];
 const DIFFICULTIES: GameDifficulty[] = ['easy', 'medium', 'hard'];
 
 export function GamesHub({ setView, onBack }: GamesHubProps) {
@@ -92,6 +116,9 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     'word-duel': 'medium',
     'spelling-bee': 'medium',
     'word-scramble': 'medium',
+    'artikel-duell': 'medium',
+    'plural-meister': 'medium',
+    'wortsuche': 'medium',
   });
 
   // On mount: check if we're arriving from a PendingChallengeModal "Accept & Play"
@@ -330,6 +357,42 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         {session.gameType === 'spelling-bee' && (
           <SpellingBee
             words={session.words}
+            mode={session.mode}
+            difficulty={session.difficulty}
+            opponentName={accepted?.challengerName}
+            opponentScore={accepted?.challengerScore}
+            onComplete={(score) => void handleComplete(score)}
+            onBack={() => setScreen('hub')}
+          />
+        )}
+        {session.gameType === 'artikel-duell' && (
+          <ArtikelDuell
+            seed={session.seed}
+            questionCount={GAME_META['artikel-duell'].wordCount}
+            mode={session.mode}
+            difficulty={session.difficulty}
+            opponentName={accepted?.challengerName}
+            opponentScore={accepted?.challengerScore}
+            onComplete={(score) => void handleComplete(score)}
+            onBack={() => setScreen('hub')}
+          />
+        )}
+        {session.gameType === 'plural-meister' && (
+          <PluralMeister
+            seed={session.seed}
+            questionCount={GAME_META['plural-meister'].wordCount}
+            mode={session.mode}
+            difficulty={session.difficulty}
+            opponentName={accepted?.challengerName}
+            opponentScore={accepted?.challengerScore}
+            onComplete={(score) => void handleComplete(score)}
+            onBack={() => setScreen('hub')}
+          />
+        )}
+        {session.gameType === 'wortsuche' && (
+          <Wortsuche
+            seed={session.seed}
+            wordCount={GAME_META['wortsuche'].wordCount}
             mode={session.mode}
             difficulty={session.difficulty}
             opponentName={accepted?.challengerName}

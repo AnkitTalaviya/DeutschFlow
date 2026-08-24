@@ -230,7 +230,15 @@
     "howStep2": "Wähle Freunde aus deiner Folgeliste aus, um sie herauszufordern.",
     "howStep3": "Sie spielen später – wer mehr Punkte hat, gewinnt. Ihr beide bekommt eine Benachrichtigung!",
     "challengeSendFailed": "Herausforderung konnte nicht gesendet werden. Bitte versuche es erneut.",
-    "viewResult": "Ansehen"
+    "viewResult": "Ansehen",
+    "artikelDuell": "Artikel-Duell",
+    "artikelDuellDesc": "der, die oder das — gegen die Uhr",
+    "pluralMeister": "Plural-Meister",
+    "pluralMeisterDesc": "Wähle die richtige Pluralform",
+    "wortsuche": "Wortsuche",
+    "wortsucheDesc": "Finde die deutschen Wörter im Gitter",
+    "wortsucheHint": "Tippe auf den ersten Buchstaben, dann auf den letzten.",
+    "correctWas": "Richtig war {{answer}}"
   },
   "srs": {
     "title": "Wiederholen",

@@ -1,6 +1,12 @@
 export const GAME_CHALLENGE_ACCEPT_KEY = 'sprako:game:acceptedChallenge';
 
-export type GameType = 'word-duel' | 'spelling-bee' | 'word-scramble';
+export type GameType =
+  | 'word-duel'
+  | 'spelling-bee'
+  | 'word-scramble'
+  | 'artikel-duell'
+  | 'plural-meister'
+  | 'wortsuche';
 export type GameDifficulty = 'easy' | 'medium' | 'hard';
 export type GameMode = 'computer' | 'challenge';
 
@@ -19,9 +25,27 @@ export interface GameWord {
   en: string;
 }
 
+/**
+ * Short codes keep a shared link small enough to paste into a chat message.
+ * They are persisted inside challenge codes, so a code is never reused for a
+ * different game.
+ */
+const GAME_CODES: Record<GameType, string> = {
+  'word-duel':      'WD',
+  'spelling-bee':   'SB',
+  'word-scramble':  'WS',
+  'artikel-duell':  'AD',
+  'plural-meister': 'PM',
+  'wortsuche':      'WG',
+};
+
+const GAME_BY_CODE: Record<string, GameType> = Object.fromEntries(
+  Object.entries(GAME_CODES).map(([game, code]) => [code, game as GameType]),
+);
+
 export interface ChallengePayload {
   v: 1;
-  t: 'WD' | 'SB' | 'WS';
+  t: string;  // game code, see GAME_CODES
   s: number;  // seed
   sc: number; // creator score
   n: string;  // creator name (max 15 chars)
@@ -36,17 +60,22 @@ export function decodeChallengeCode(code: string): ChallengePayload | null {
     const padded = code.replace(/-/g, '+').replace(/_/g, '/');
     const json = atob(padded + '==='.slice((padded.length * 3) % 4));
     const p = JSON.parse(json) as ChallengePayload;
+    // A hand-typed or truncated code must fail cleanly rather than start a
+    // round with a NaN seed, which would desync the two players silently.
     if (p.v !== 1) return null;
+    if (!gameTypeFromCode(p.t)) return null;
+    if (!Number.isFinite(p.s) || !Number.isFinite(p.sc)) return null;
     return p;
   } catch { return null; }
 }
 
-export function gameTypeFromCode(t: ChallengePayload['t']): GameType {
-  return t === 'WD' ? 'word-duel' : t === 'SB' ? 'spelling-bee' : 'word-scramble';
+/** null for an unknown code — a link from a newer build, or a typo. */
+export function gameTypeFromCode(t: string): GameType | null {
+  return GAME_BY_CODE[t] ?? null;
 }
 
-export function gameTypeToCode(gt: GameType): ChallengePayload['t'] {
-  return gt === 'word-duel' ? 'WD' : gt === 'spelling-bee' ? 'SB' : 'WS';
+export function gameTypeToCode(gt: GameType): string {
+  return GAME_CODES[gt];
 }
 
 export function seededShuffle<T>(arr: T[], seed: number): T[] {
