@@ -58,9 +58,20 @@ export function buildWeeklyReviewData(
   });
 }
 
+/**
+ * A card the learner keeps getting wrong.
+ *
+ * Exported so the dashboard's weak-areas card and the Wortschatz "difficult"
+ * filter mean the same thing by construction. Two hand-written definitions of
+ * one concept is how a screen ends up disagreeing with itself.
+ */
+export function isWeakCard(item: SRSItem): boolean {
+  return (item.mistakeCount ?? 0) > 0 || item.status === 'learn_again';
+}
+
 export function buildWeakWords(items: SRSItem[]) {
   return [...items]
-    .filter((item) => (item.mistakeCount ?? 0) > 0 || item.status === 'learn_again')
+    .filter(isWeakCard)
     .sort((left, right) => {
       const mistakeDelta = (right.mistakeCount ?? 0) - (left.mistakeCount ?? 0);
       if (mistakeDelta !== 0) {

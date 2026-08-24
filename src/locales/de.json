@@ -828,8 +828,17 @@
     "masteryTipDesc": "Diese Wörter sind deine persönlichen Prioritäten. Konzentriere dich in der nächsten Sitzung auf sie.",
     "launchReview": "Fokussierte Wiederholung starten",
     "filterStarred": "Markiert · {{count}}",
-    "filterAll": "Alle Wörter · {{count}}",
-    "practiseThese": "Diese üben"
+    "filterAll": "Alle gespeicherten · {{count}}",
+    "practiseThese": "Diese üben",
+    "star": "Wort markieren",
+    "unstar": "Markierung entfernen",
+    "filterDifficult": "Schwierig · {{count}}",
+    "emptyStarred": "Noch nichts markiert",
+    "emptyStarredDesc": "Tippe bei einem Wort auf den Stern, um es hier zu behalten — die, die du wiedersehen willst.",
+    "emptyDifficult": "Nichts bereitet dir Probleme",
+    "emptyDifficultDesc": "Wörter, die du beim Wiederholen falsch hast, landen hier — so findest du sie ohne Suchen wieder.",
+    "noMatch": "Kein Wort passt dazu",
+    "noMatchDesc": "Versuch es kürzer — oder lösch die Suche, um wieder alles zu sehen."
   },
   "tips": {
     "dailyTip": "Tipp des Tages",

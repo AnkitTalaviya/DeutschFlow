@@ -827,9 +827,18 @@
     "masteryTip": "Mastery Tip",
     "masteryTipDesc": "These words are your personal priorities. Focus on them during your next review session.",
     "launchReview": "Launch Focused Review",
-    "filterStarred": "Starred · {{count}}",
-    "filterAll": "All words · {{count}}",
-    "practiseThese": "Practise these"
+    "filterStarred": "Markiert · {{count}}",
+    "filterAll": "Alle gespeicherten · {{count}}",
+    "practiseThese": "Practise these",
+    "star": "Mark this word",
+    "unstar": "Remove the mark",
+    "filterDifficult": "Schwierig · {{count}}",
+    "emptyStarred": "Nothing marked yet",
+    "emptyStarredDesc": "Tap the star on any word to keep it here — the ones you want back in front of you.",
+    "emptyDifficult": "Nothing giving you trouble",
+    "emptyDifficultDesc": "Words you get wrong in a review land here, so you can find them again without hunting.",
+    "noMatch": "No word matches that",
+    "noMatchDesc": "Try a shorter search, or clear it to see the whole list again."
   },
   "tips": {
     "dailyTip": "Today's Tip",
