@@ -5,7 +5,7 @@ import helmet from 'helmet';
 import path from 'path';
 import rateLimit from 'express-rate-limit';
 import { toNodeHandler } from 'better-auth/node';
-import { auth } from './auth.js';
+import { auth, cookiePolicy, validateAuthConfig } from './auth.js';
 import { logger } from './lib/logger.js';
 import { correlationId } from './middleware/correlation.js';
 import { requestLogger } from './middleware/request-logger.js';
@@ -321,6 +321,16 @@ app.use((err: Error, req: Request, res: Response, _next: NextFunction) => {
 // ── Startup ────────────────────────────────────────────────────────────────────
 // Fail fast if required secrets are missing — catch config errors before first request.
 validateEncryptionSecret();
+validateAuthConfig();
+
+// The cookie policy is derived from the deploy topology rather than hardcoded,
+// so log what it resolved to — otherwise "is this deploy same-origin?" is a
+// question nobody can answer from the outside.
+logger.info('auth:cookie-policy', {
+  sameSite: cookiePolicy.sameSite,
+  secure:   cookiePolicy.secure,
+  baseUrl:  process.env.BASE_URL,
+});
 
 // Eagerly initialise Redis connection so the first request isn't slow.
 const _redis = getRedis();

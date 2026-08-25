@@ -244,7 +244,7 @@ router.patch('/:id', requireAuth, async (req, res) => {
         ...(examples !== undefined ? { examples: examples as Array<{ de: string; en: string }> } : {}),
         updatedAt: new Date(),
       })
-      .where(eq(srsItem.id, id))
+      .where(and(eq(srsItem.id, id), eq(srsItem.userId, req.userId)))
       .returning();
 
     res.json(updated);
@@ -267,7 +267,7 @@ router.delete('/:id', requireAuth, async (req, res) => {
       return;
     }
 
-    await db.delete(srsItem).where(eq(srsItem.id, id));
+    await db.delete(srsItem).where(and(eq(srsItem.id, id), eq(srsItem.userId, req.userId)));
     res.json({ deleted: true });
   } catch (err) {
     console.error('[DELETE /srs/:id]', err);
@@ -291,7 +291,7 @@ router.post('/:id/star', requireAuth, async (req, res) => {
     const next = typeof req.body.value === 'boolean' ? req.body.value : !existing.isStarred;
     const [updated] = await db.update(srsItem)
       .set({ isStarred: next, updatedAt: new Date() })
-      .where(eq(srsItem.id, id))
+      .where(and(eq(srsItem.id, id), eq(srsItem.userId, req.userId)))
       .returning({ isStarred: srsItem.isStarred });
 
     res.json({ isStarred: updated.isStarred });
@@ -383,7 +383,7 @@ router.post('/:id/review', requireAuth, async (req, res) => {
     const reviewHistory = [...((card.reviewHistory as never[]) ?? []), historyEntry].slice(-100);
 
     if (nextStatus === 'mastered') {
-      await db.delete(srsItem).where(eq(srsItem.id, id));
+      await db.delete(srsItem).where(and(eq(srsItem.id, id), eq(srsItem.userId, req.userId)));
       res.json({
         status:         nextStatus,
         stability:      fsrsResult.stability,
@@ -415,7 +415,7 @@ router.post('/:id/review', requireAuth, async (req, res) => {
         reviewHistory,
         updatedAt:       now,
       })
-      .where(eq(srsItem.id, id))
+      .where(and(eq(srsItem.id, id), eq(srsItem.userId, req.userId)))
       .returning();
 
     res.json({
