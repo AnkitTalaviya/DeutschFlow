@@ -962,6 +962,22 @@
     "openLibrary": "Grammatikbibliothek öffnen, um dieses Thema neu zu laden.",
     "markDifficult": "Markiere schwierige Grammatikthemen und sie erscheinen hier."
   },
+  "dailyFocus": {
+    "eyebrow": "TAGESTHEMA",
+    "kindGrammar": "Grammatikthema",
+    "kindDeck": "Kartenset",
+    "cardCount": "{{count}} Karten",
+    "start": "Loslegen",
+    "finished": "Kann ich",
+    "later": "Später",
+    "tomorrow": "Morgen nochmal",
+    "settled": "Für heute erledigt",
+    "undo": "Rückgängig",
+    "remaining_other": "Noch {{count}}, bevor sich etwas wiederholt",
+    "remaining_one": "Noch 1, bevor sich etwas wiederholt",
+    "allDone": "Du hast alles durch",
+    "allDoneHint": "Auf diesem Niveau ist nichts mehr offen. Unter Du kannst du dein Niveau anheben."
+  },
   "leaderboard": {
     "title": "Freundesliga",
     "subtitle": "Erklimme die Rangliste und meistere Deutsch!",

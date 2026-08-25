@@ -962,6 +962,22 @@
     "openLibrary": "Open the grammar library to reload this backend topic.",
     "markDifficult": "Mark tricky grammar topics as difficult and they will appear here."
   },
+  "dailyFocus": {
+    "eyebrow": "TODAY'S FOCUS",
+    "kindGrammar": "Grammar topic",
+    "kindDeck": "Vocabulary set",
+    "cardCount": "{{count}} cards",
+    "start": "Start",
+    "finished": "Got it",
+    "later": "Not now",
+    "tomorrow": "Again tomorrow",
+    "settled": "Done for today",
+    "undo": "Undo",
+    "remaining_other": "{{count}} more before anything repeats",
+    "remaining_one": "1 more before anything repeats",
+    "allDone": "You've been through it all",
+    "allDoneHint": "Nothing left at this level. Raise your level in Du to keep going."
+  },
   "leaderboard": {
     "title": "Friends League",
     "subtitle": "Climb the ranks and master German!",

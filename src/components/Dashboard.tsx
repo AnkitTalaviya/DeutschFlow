@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
-  ArrowRight, BookOpen, Brain, ChevronRight, Gamepad2, GraduationCap, X,
+  ArrowRight, BookOpen, Brain, ChevronRight, Gamepad2, X,
 } from 'lucide-react';
 import { motion } from 'motion/react';
 
@@ -14,13 +14,13 @@ import { FLASHCARD_THEME_KEY, TRAINING_TASK_ID_KEY } from '../lib/search/keys';
 import { GRAMMAR_TOPIC_ID_KEY } from './grammar/GrammarTopicPage';
 import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
 import { useDailyPlan } from '../hooks/useDailyPlan';
-import { useGrammarTopics } from '../hooks/useGrammarTopics';
 import { useProgress } from '../hooks/useProgress';
 import { useSRSDeck } from '../hooks/useSRSDeck';
 import type { AppView } from '../types';
 import { StreakCalendarModal } from './dashboard/StreakCalendarModal';
 import { WeeklyLearningChart } from './dashboard/WeeklyLearningChart';
 import { WeakAreasCard } from './dashboard/WeakAreasCard';
+import { DailyFocusCard } from './dashboard/DailyFocusCard';
 import { colors, fonts, radius } from '../lib/theme/tokens';
 import { cn } from '../lib/utils';
 import { CEFRBadge, StreakPill } from './ui/Badge';
@@ -75,7 +75,6 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const { t } = useTranslation();
   const { profile, user } = useAuth();
   const { items } = useSRSDeck();
-  const { topics: dailyGrammarTopics } = useGrammarTopics(profile?.level ?? 'A1');
   const [dailyWords, setDailyWords] = useState<Array<{ word: string; translation: string }>>([]);
   const [dailyWordIndex, setDailyWordIndex] = useState(0);
   const [streakCalendarOpen, setStreakCalendarOpen] = useState(false);
@@ -129,12 +128,6 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     todayReviewCount: progress.todayReviewCount,
     grammarCompletedToday: progress.grammarCompletionsToday,
   });
-  const grammarBite = useMemo(() => {
-    if (!dailyGrammarTopics.length) return null;
-    const dayIndex = Math.floor(Date.now() / (1000 * 60 * 60 * 24));
-    return dailyGrammarTopics[dayIndex % dailyGrammarTopics.length];
-  }, [dailyGrammarTopics]);
-
   useEffect(() => {
     if (!profile?.level) { setDailyWords([]); setDailyWordIndex(0); return; }
     const saved =
@@ -416,6 +409,9 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         <ArrowRight size={18} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
       </motion.button>
 
+      {/* ── Tagesthema — the one thing to learn today ───────────────── */}
+      <DailyFocusCard setView={setView} />
+
       {/* The 3×2 "All features" grid used to sit here: six tiles for Learn
           Path, Dictionary, Phrasebook, AI Stories, Pronunciation and Starred
           — every one of them already a sidebar entry, each under a different
@@ -479,26 +475,12 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           </div>
         </button>
 
-        {/* Grammar bite → learn */}
-        <button onClick={() => setView('learn')} style={cardBase}>
-          <div style={{ ...row, gap: 12, minWidth: 0 }}>
-            <div style={{ width: 40, height: 40, borderRadius: radius.lg, background: ic.learn.bg, color: ic.learn.fg, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-              <GraduationCap size={16} />
-            </div>
-            <div style={{ minWidth: 0 }}>
-              <p style={eyebrow}>{t('dashboard.grammarBite')}</p>
-              <p style={{ ...bodyLg, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                {grammarBite?.title ?? t('dashboard.openLearningPath')}
-              </p>
-              {grammarBite?.summary && (
-                <p style={{ fontFamily: fonts.body, fontSize: 12, color: colors.text.secondary, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                  {grammarBite.summary}
-                </p>
-              )}
-            </div>
-          </div>
-          <ChevronRight size={16} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
-        </button>
+        {/* The "Grammar bite" tile used to sit here. It also picked one topic
+            a day — but you could not tell it you already knew the topic, could
+            not defer it, and it kept offering topics you had completed. The
+            Tagesthema card above does that job properly, and two disagreeing
+            answers to "today's grammar topic" on one screen was the confusion
+            rather than a feature. Its i18n keys are left in place. */}
 
         {/* "Create a flashcard" used to be a fourth route into Wiederholen from
             this one screen. Wiederholen's own header already has a + button. */}
