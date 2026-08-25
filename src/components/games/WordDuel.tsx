@@ -3,11 +3,14 @@ import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowLeft, Monitor, User } from 'lucide-react';
 import { cn } from '../../lib/utils';
+import { seededShuffle } from '../../lib/games/gameTypes';
 import type { GameWord, GameMode, GameDifficulty } from '../../lib/games/gameTypes';
 
 interface WordDuelProps {
   words: GameWord[];
   allWords: GameWord[];
+  /** The round's seed, so both players get identical options. */
+  seed: number;
   mode: GameMode;
   difficulty: GameDifficulty;
   opponentName?: string;
@@ -37,15 +40,21 @@ function getComputerAccuracy(difficulty: GameDifficulty): number {
   }
 }
 
-function buildOptions(correct: GameWord, pool: GameWord[]): GameWord[] {
+/**
+ * The wrong answers, and where the right one sits, both come from the seed.
+ *
+ * These used to use Math.random(), so two people playing "the same" seeded
+ * round were offered different distractors in different positions — which makes
+ * one round measurably harder than the other and their scores incomparable.
+ * Every other game already derives its options from the seed.
+ */
+function buildOptions(correct: GameWord, pool: GameWord[], seed: number): GameWord[] {
   const others = pool.filter((w) => w.de !== correct.de);
-  const shuffled = [...others].sort(() => Math.random() - 0.5);
-  const wrong = shuffled.slice(0, 3);
-  const all = [...wrong, correct].sort(() => Math.random() - 0.5);
-  return all;
+  const wrong = seededShuffle(others, seed).slice(0, 3);
+  return seededShuffle([...wrong, correct], seed + 1);
 }
 
-export function WordDuel({ words, allWords, mode, difficulty, opponentName, opponentScore, onComplete, onProgress, onBack }: WordDuelProps) {
+export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName, opponentScore, onComplete, onProgress, onBack }: WordDuelProps) {
   const { t } = useTranslation();
 
   const questions = words.slice(0, QUESTION_COUNT);
@@ -64,8 +73,13 @@ export function WordDuel({ words, allWords, mode, difficulty, opponentName, oppo
 
   const buildCurrentOptions = useCallback(() => {
     if (!currentQuestion) return;
-    setOptions(buildOptions(currentQuestion, allWords.length >= 4 ? allWords : [...allWords, ...Array(4).fill({ de: '—', en: '—' })]));
-  }, [currentQuestion, allWords]);
+    const pool = allWords.length >= 4
+      ? allWords
+      : [...allWords, ...Array(4).fill({ de: '—', en: '—' })];
+    // Offset by the question index so each question differs, while the whole
+    // sequence stays reproducible from the round's seed.
+    setOptions(buildOptions(currentQuestion, pool, seed + qIndex * 31));
+  }, [currentQuestion, allWords, seed, qIndex]);
 
   useEffect(() => {
     buildCurrentOptions();

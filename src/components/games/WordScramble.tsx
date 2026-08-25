@@ -181,9 +181,18 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
   };
 
   if (!currentWord) {
+    // Nothing survived the >=4-letter filter. This used to render the message
+    // alone: no back button, and onComplete never fires, so the hub stays on
+    // its 'playing' screen and the round is a dead end.
     return (
-      <div className="text-center text-slate-400 py-12">
-        {t('games.noWordsAvailable')}
+      <div className="flex flex-col items-center gap-4 py-12 text-center">
+        <p className="text-slate-400">{t('games.noWordsAvailable')}</p>
+        <button
+          onClick={onBack}
+          className="rounded-2xl bg-df-s2 px-5 py-2.5 text-sm font-bold text-df-tx transition-colors hover:bg-df-s3"
+        >
+          {t('common.back')}
+        </button>
       </div>
     );
   }

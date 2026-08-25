@@ -94,7 +94,7 @@ export function GameRunner({
 
   switch (gameType) {
     case 'word-duel':
-      return <WordDuel words={list} allWords={allWords} {...shared} />;
+      return <WordDuel words={list} allWords={allWords} seed={seed} {...shared} />;
     case 'spelling-bee':
       return <SpellingBee words={list} {...shared} />;
     case 'word-scramble':
