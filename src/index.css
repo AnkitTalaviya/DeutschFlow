@@ -144,6 +144,16 @@
   --color-indigo-950: #030810;
 }
 
+/* The token defaults above are the dark palette, so tell the browser as much.
+   Without this, native UI the app does not paint itself — scrollbars, select
+   dropdowns, date pickers, autofill — renders in its light styling on top of a
+   near-black page. Light, paper and obsidian each declare their own below;
+   dark had no block of its own, so it inherited nothing. */
+:root,
+[data-mode="dark"] {
+  color-scheme: dark;
+}
+
 /* ── Light mode: clean white ─────────────────────────────────── */
 [data-mode="light"] {
   --color-df-bg:       #FBF8F3;
@@ -158,9 +168,30 @@
   --color-df-tx:  #1A1814;
   --color-df-tx2: #3D3830;
   --color-df-tx3: #6B665C;
-  --color-df-tx4: #9A9488;
-  --color-df-tx5: #B8B0A6;
+  /* Darkened from #9A9488 / #B8B0A6, which sat at 2.9:1 and 2.0:1 on this
+     background — below AA for the small mono labels that use them. */
+  --color-df-tx4: #75705F;
+  --color-df-tx5: #8A8378;
   color-scheme: light;
+}
+
+/* ── Semantic and gender colours on light backgrounds ──────────────────────
+   The values in @theme are tuned for a near-black page and were never
+   overridden for the light themes, so on cream they collapsed: mint (and with
+   it the "das" gender chip) measured 1.5:1, amber 1.7:1, rose 2.4:1 — text you
+   could not read. These are the same hues darkened until they clear AA against
+   both light and paper. The dark palette is untouched. */
+[data-mode="light"],
+[data-mode="paper"] {
+  --color-df-mint:    #0F7A55;   /* 5.0:1 */
+  --color-df-mint-dim:#0B6B49;
+  --color-df-amber:   #8A5A00;   /* 5.6:1 */
+  --color-df-indigo:  #3D4CC7;   /* 6.5:1 */
+  --color-df-rose:    #C2334A;   /* 5.1:1 */
+  /* German gender colours — der/die/das keep their identity, readably. */
+  --color-df-der: #3D4CC7;
+  --color-df-die: #C2334A;
+  --color-df-das: #0F7A55;
 }
 
 /* ── Paper mode: warm cream — easiest on eyes for long reading ── */
@@ -177,8 +208,9 @@
   --color-df-tx:  #1A1814;
   --color-df-tx2: #3D3830;
   --color-df-tx3: #6B665C;
-  --color-df-tx4: #9A9488;
-  --color-df-tx5: #B8B0A6;
+  /* Darkened for the same reason as light mode — see the note there. */
+  --color-df-tx4: #75705F;
+  --color-df-tx5: #8A8378;
   /* Existing slate remaps kept for pre-Phase-1 screens */
   --color-white:     #FAF7F2;
   --color-slate-50:  #F5F0E8;

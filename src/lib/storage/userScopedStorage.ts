@@ -16,9 +16,11 @@
  */
 export const DEVICE_KEYS: readonly string[] = [
   // Appearance and playback — a shared tablet should not flip theme per login.
-  'sprako:theme-mode',        // preferences.ts
-  'sprako:theme-accent',      // preferences.ts
-  'sprako:theme-preference',  // preferences.ts (legacy)
+  'sprako:theme-mode',            // preferences.ts
+  'sprako:theme-accent',          // preferences.ts
+  'sprako:theme-preference',      // preferences.ts (legacy)
+  'sprako:theme-light-flavour',   // preferences.ts — which light mode the toggle returns to
+  'sprako:theme-dark-flavour',    // preferences.ts — which dark mode the toggle returns to
   'sprako:audio-rate',        // preferences.ts
   'sprako:language',          // preferences.ts — UI language, re-synced from the profile
   'sprako:reading-prefs',     // useReadingPreferences.ts — text size/spacing

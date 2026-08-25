@@ -1731,5 +1731,9 @@
     "countSummary": "{{quizzes}} Quiz · {{questions}} Fragen auf {{level}}",
     "otherTopics": "Weitere Themen",
     "mixed": "Gemischt"
+  },
+  "theme": {
+    "switchToDark": "Zum dunklen Modus wechseln",
+    "switchToLight": "Zum hellen Modus wechseln"
   }
 }

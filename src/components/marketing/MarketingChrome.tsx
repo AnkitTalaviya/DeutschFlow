@@ -9,6 +9,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import logo from '../../assets/icon-mark.svg?url';
+import { ThemeToggle } from '../ThemeToggle';
 import { cn } from '../../lib/utils';
 
 export interface MarketingNavItem {
@@ -87,6 +88,7 @@ export function MarketingHeader({ onSignIn, signingIn }: MarketingHeaderProps) {
         </nav>
 
         <div className="ml-auto hidden items-center gap-2 md:flex">
+          <ThemeToggle />
           <button
             onClick={onSignIn}
             disabled={signingIn}
@@ -103,14 +105,17 @@ export function MarketingHeader({ onSignIn, signingIn }: MarketingHeaderProps) {
           </button>
         </div>
 
-        <button
-          onClick={() => setMenuOpen((open) => !open)}
-          className="ml-auto rounded-lg p-2 text-df-tx2 md:hidden"
-          aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-          aria-expanded={menuOpen}
-        >
-          {menuOpen ? <X size={20} /> : <Menu size={20} />}
-        </button>
+        <div className="ml-auto flex items-center gap-1 md:hidden">
+          <ThemeToggle />
+          <button
+            onClick={() => setMenuOpen((open) => !open)}
+            className="rounded-lg p-2 text-df-tx2"
+            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={menuOpen}
+          >
+            {menuOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
+        </div>
       </div>
 
       {menuOpen && (

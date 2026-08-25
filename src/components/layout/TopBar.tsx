@@ -9,6 +9,7 @@
 import { useState } from 'react';
 import { Search } from 'lucide-react';
 import logo from '../../assets/icon-mark.svg?url';
+import { ThemeToggle } from '../ThemeToggle';
 import type { AppView } from '../../types';
 
 /** Seed the search screen with what was typed here. Read once on its mount. */
@@ -68,7 +69,10 @@ export function TopBar({ setView, actions }: TopBarProps) {
           </label>
         </form>
 
-        <div className="ml-auto flex shrink-0 items-center gap-1">{actions}</div>
+        <div className="ml-auto flex shrink-0 items-center gap-1">
+          <ThemeToggle />
+          {actions}
+        </div>
       </div>
     </header>
   );
