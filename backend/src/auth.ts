@@ -25,16 +25,32 @@ export const auth = betterAuth({
   secret:  process.env.BETTER_AUTH_SECRET!,
   baseURL: baseUrl,
 
+  // Login is Google-only. Leaving email/password on exposed a live
+  // POST /api/auth/sign-up/email that no screen ever called, and that endpoint
+  // could lock real people out of their own accounts: a signup with someone
+  // else's address lands as emailVerified=false (no mailer is configured, so it
+  // can never become true), and better-auth then refuses to link Google to that
+  // user — permanently, with no reset path. It also handed out FREE_STARTER
+  // credits per throwaway address. Do not re-enable without a verification mailer.
   emailAndPassword: {
-    enabled:          true,
-    requireEmailVerification: false,
-    minPasswordLength: 8,
+    enabled: false,
   },
 
   socialProviders: {
     google: {
       clientId:     process.env.GOOGLE_CLIENT_ID!,
       clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
+    },
+  },
+
+  // Defence in depth for whenever email login does come back: Google is the
+  // authority on its own addresses, so linking it to an existing local user is
+  // safe even when that user is not locally verified. Without this,
+  // trustedProviders defaults to [] and the lockout above returns.
+  account: {
+    accountLinking: {
+      enabled:          true,
+      trustedProviders: ['google'],
     },
   },
 

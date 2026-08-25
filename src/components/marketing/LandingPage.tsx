@@ -23,6 +23,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import { useAuth } from '../../hooks/useAuth';
+import { consumeAuthErrorFromUrl } from '../../lib/api/authErrors';
 import { cn } from '../../lib/utils';
 import { MarketingFooter, MarketingHeader } from './MarketingChrome';
 
@@ -737,7 +738,9 @@ function FinalCta({ onStart, signingIn }: { onStart: () => void; signingIn: bool
 export function LandingPage() {
   const { signInWithGoogle, authError, clearAuthError } = useAuth();
   const [signingIn, setSigningIn] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  // Seeded from ?error= on first render: a failed OAuth round-trip redirects
+  // back here, and without this the failure is invisible.
+  const [error, setError] = useState<string | null>(() => consumeAuthErrorFromUrl());
 
   const handleSignIn = async () => {
     setSigningIn(true);
