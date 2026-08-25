@@ -237,12 +237,24 @@ router.post('/score', requireAuth, async (req, res) => {
 //
 // Two people play the same seeded round at the same time and watch each other's
 // progress climb. There is no socket layer in this app, so each side writes its
-// own question count and reads the other's — which is enough for a race, needs
+// own running score and reads the other's — which is enough for a race, needs
 // no new infrastructure, and degrades into a slightly laggy race rather than a
 // broken one on a poor connection.
 
+/**
+ * Live progress is a SCORE, not a question index.
+ *
+ * It was capped at MAX_WORD_COUNT (50) when it was written to carry a question
+ * count. The client reports the running score instead — that is the number the
+ * scoreboard shows, and it is monotonic, which is what the forward-only rule
+ * below needs. But WordDuel and friends award 100+ per correct answer, so the
+ * very first report already blew past 50 and 400'd. Because useLiveRace
+ * swallows its own errors, the opponent's number simply never moved and nothing
+ * said why. The cap now matches the one POST /score already uses for a final
+ * score, so anything a real round can produce is accepted.
+ */
 const ProgressSchema = z.object({
-  progress: z.number().int().min(0).max(MAX_WORD_COUNT),
+  progress: z.number().int().min(0).max(MAX_SCORE_PER_WORD * MAX_WORD_COUNT),
 });
 
 /** Only the two players in a challenge may read or write its live state. */
