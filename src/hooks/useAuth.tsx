@@ -224,14 +224,22 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const signOut = useCallback(async () => {
+    // Clear local data FIRST, before anything that can hang or fail.
+    //
+    // The reload throws away React state, but browser storage outlives it —
+    // without this the next person on the device inherits the previous learner's
+    // drafts, exam plan, search history and daily XP budget. Doing it after the
+    // network call meant a slow or unreachable server left the data sitting
+    // there, and someone who gave up and closed the tab mid-request never got
+    // cleaned up at all. Wiping first is synchronous and cannot fail; ending the
+    // server session is the part allowed to be best-effort.
+    clearUserScopedStorage();
+    setProfile(null);
+
     try {
       await apiSignOut();
-    } catch { /* ignore */ }
-    setProfile(null);
-    // The reload throws away React state, but browser storage outlives it. Without
-    // this the next person to sign in on this device inherits the previous
-    // learner's drafts, exam plan, search history and daily XP budget.
-    clearUserScopedStorage();
+    } catch { /* the cookie still expires below, and the local data is already gone */ }
+
     window.location.reload();
   }, []);
 

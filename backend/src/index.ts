@@ -47,16 +47,38 @@ app.use(correlationId);
 app.use(requestLogger);
 
 // ── Security headers (Helmet) ─────────────────────────────────────────────────
+// These directives now actually apply to index.html, which they did not while
+// express.static was mounted above Helmet. That means every origin the SPA
+// genuinely loads has to be listed — the app renders a blank page otherwise, and
+// silently, because a CSP violation is a console message rather than an error
+// the app can catch. Anything added here should be an origin we deliberately
+// depend on; `img-src https:` is the one deliberate wildcard, for user avatars
+// and remote lesson imagery.
+const APPWRITE_ORIGIN = new URL(
+  process.env.VITE_APPWRITE_ENDPOINT?.trim() || 'https://fra.cloud.appwrite.io/v1',
+).origin;
+
 app.use(helmet({
   contentSecurityPolicy: {
     directives: {
       defaultSrc:              ["'self'"],
-      scriptSrc:               ["'self'", "'unsafe-inline'"],
-      styleSrc:                ["'self'", "'unsafe-inline'"],
+      // js.stripe.com: the pricing-table web component, loaded from index.html.
+      scriptSrc:               ["'self'", "'unsafe-inline'", 'https://js.stripe.com'],
+      // fonts.googleapis.com serves the stylesheet; the files come from gstatic.
+      styleSrc:                ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
+      fontSrc:                 ["'self'", 'https://fonts.gstatic.com', 'data:'],
       imgSrc:                  ["'self'", 'data:', 'https:'],
-      connectSrc:              ["'self'", 'https://generativelanguage.googleapis.com'],
-      fontSrc:                 ["'self'"],
+      connectSrc: [
+        "'self'",
+        'https://generativelanguage.googleapis.com',  // BYOK Gemini, called from the browser
+        APPWRITE_ORIGIN,                              // version-gate config document
+        'https://api.stripe.com',
+      ],
+      // The Stripe pricing table renders in its own iframe.
+      frameSrc:                ["'self'", 'https://js.stripe.com', 'https://hooks.stripe.com'],
       objectSrc:               ["'none'"],
+      baseUri:                 ["'self'"],
+      formAction:              ["'self'"],
       upgradeInsecureRequests: [],
     },
   },
