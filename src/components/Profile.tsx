@@ -238,15 +238,21 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
     return () => window.removeEventListener('sprako:open-social-profile', openFromEvent);
   }, []);
 
+  // The league is friends-only, so its contents differ per viewer — it has to be
+  // keyed on who is asking rather than fetched once for the tab's lifetime.
   useEffect(() => {
+    if (!user?.uid) { setLeagueUsers([]); return; }
+    let cancelled = false;
     setLoadingLeague(true);
     userApi.leaderboard()
       .then((results) => {
+        if (cancelled) return;
         setLeagueUsers(results.slice(0, 10).map((u) => mapProfileDoc(u.id, u as unknown as Partial<UserProfile>)));
       })
-      .catch((err) => console.error('League load failed:', err))
-      .finally(() => setLoadingLeague(false));
-  }, []);
+      .catch((err) => { if (!cancelled) console.error('League load failed:', err); })
+      .finally(() => { if (!cancelled) setLoadingLeague(false); });
+    return () => { cancelled = true; };
+  }, [user?.uid]);
 
   const updateProfile = async (fields: Record<string, unknown>) => {
     if (!profile) return;

@@ -93,6 +93,11 @@ export function useDailyTip(): UseDailyTipReturn {
   }, [user, profile, client, selectedModel]);
 
   useEffect(() => {
+    // Drop the previous tip before deciding what to do. Both early returns below
+    // used to leave it rendered, so one learner's tip stayed on screen through a
+    // sign-out and through the whole refetch for the next one.
+    setTip(null);
+
     if (!user || !profile) return;
 
     if (!tipsEnabled) {

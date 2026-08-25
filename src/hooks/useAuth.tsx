@@ -10,6 +10,7 @@ import {
 } from 'react';
 
 import { authClient, signInWithGoogle as apiSignInWithGoogle, signOut as apiSignOut } from '../lib/api/auth';
+import { clearUserScopedStorage, syncStorageOwner } from '../lib/storage/userScopedStorage';
 import { userApi } from '../lib/api/index';
 import { DEFAULT_AI_PROFILE_METADATA } from '../lib/ai/types';
 import { CURRENT_TOS_VERSION } from '../lib/tos';
@@ -169,6 +170,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       return;
     }
 
+    // Catches the case sign-out cannot: a session that simply expired, where
+    // nobody ever signed out and the next learner just signs in on top of the
+    // leftovers. Runs before the gates open, so no screen has read storage yet.
+    syncStorageOwner(sessionUserId);
+
     let cancelled = false;
     setProfileLoading(true);
 
@@ -204,6 +210,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       await apiSignOut();
     } catch { /* ignore */ }
     setProfile(null);
+    // The reload throws away React state, but browser storage outlives it. Without
+    // this the next person to sign in on this device inherits the previous
+    // learner's drafts, exam plan, search history and daily XP budget.
+    clearUserScopedStorage();
     window.location.reload();
   }, []);
 
