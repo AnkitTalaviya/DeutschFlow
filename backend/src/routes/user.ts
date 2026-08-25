@@ -7,6 +7,7 @@ import { requireAuth, requireAdmin } from '../middleware/auth.js';
 import { logger } from '../lib/logger.js';
 import { effectiveStreak, isStreakStale } from '../lib/streak.js';
 import { cacheGet, cacheSet, cacheDel, CacheKeys, CacheTTL } from '../lib/cache.js';
+import { endSession } from '../lib/session-cookies.js';
 
 const router = Router();
 
@@ -444,6 +445,13 @@ router.get('/:id', requireAuth, async (req, res) => {
 router.delete('/me', requireAuth, async (req, res) => {
   try {
     await db.delete(user).where(eq(user.id, req.userId));
+
+    // Deleting the row cascades the sessions, but the caller's browser still
+    // holds a valid cookie-cache cookie and would keep passing requireAuth
+    // until it expires — every write in that window hitting a foreign-key error
+    // instead of a clean "signed out". Expire the cookies on the way out.
+    await endSession(req, res);
+
     res.json({ deleted: true });
   } catch (err) {
     console.error('[DELETE /user/me]', err);

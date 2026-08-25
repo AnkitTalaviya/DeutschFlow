@@ -57,7 +57,14 @@ export const auth = betterAuth({
   session: {
     expiresIn:          60 * 60 * 24 * 30,  // 30 days
     updateAge:          60 * 60 * 24,        // refresh if > 1 day old
-    cookieCache: { enabled: true, maxAge: 60 * 5 },
+    // The cookie cache lets getSession answer from a signed cookie without a DB
+    // read — which also means a session deleted server-side keeps working until
+    // the cache expires. At the old 5 minutes, "sign out everywhere else" and
+    // account deletion both left the revoked device usable for that long, which
+    // is the wrong window for the one action people take when they think a
+    // device is compromised. 60s trades one DB read per user per minute for
+    // revocation that lands while they are still looking at the screen.
+    cookieCache: { enabled: true, maxAge: 60 },
   },
 
   trustedOrigins: [

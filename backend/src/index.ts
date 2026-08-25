@@ -229,7 +229,18 @@ const quizAttemptLimiter = rateLimit({
 app.use('/api/grammar/quiz/attempt', quizAttemptLimiter);
 
 // ── better-auth handler ────────────────────────────────────────────────────────
-app.all('/api/auth/*', toNodeHandler(auth));
+// better-auth stamps session.ip_address from x-forwarded-for, and it always
+// takes the FIRST entry. Heroku appends the real client IP to whatever the
+// client sent, so that first entry is attacker-controlled — a user could write
+// any IP they liked into their own session row, which the "your devices" screen
+// then shows as fact. Express already resolves the trusted hop via
+// `trust proxy`, so collapse the header to that value before better-auth reads
+// it. Scoped to the auth handler: the rate limiters and access log keep using
+// the untouched request.
+app.all('/api/auth/*', (req, _res, next) => {
+  if (req.ip) req.headers['x-forwarded-for'] = req.ip;
+  next();
+}, toNodeHandler(auth));
 
 // ── ToS enforcement — blocks users who haven't accepted the current policy ─────
 // Applied only to routes that process personal data or consume credits.

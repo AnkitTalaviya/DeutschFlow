@@ -34,7 +34,12 @@ export const session = pgTable('session', {
   ipAddress:      text('ip_address'),
   userAgent:      text('user_agent'),
   userId:         text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
-});
+}, (t) => [
+  // The device list and "sign out everywhere else" both filter on user_id, and
+  // the FK alone does not index it — without this they sequential-scan every
+  // session on the platform.
+  index('session_user_idx').on(t.userId),
+]);
 
 export const account = pgTable('account', {
   id:                   text('id').primaryKey(),

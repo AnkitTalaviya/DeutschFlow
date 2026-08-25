@@ -59,6 +59,7 @@ import { UserSearchBar } from './social/UserSearchBar';
 import { UserSearchResults } from './social/UserSearchResults';
 import { SuggestedFriends } from './social/SuggestedFriends';
 import { DeleteAccountSection } from './settings/DeleteAccountSection';
+import { ActiveSessionsSection } from './settings/ActiveSessionsSection';
 import { AvatarPicker } from './settings/AvatarPicker';
 import { InstallAppButton } from './InstallAppButton';
 import { useRelationshipCounts } from '../hooks/useRelationshipCounts';
@@ -772,6 +773,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
           <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('profile.account')}</p>
           <div className="flex flex-col gap-3">
             <InstallAppButton variant="settings" />
+            <ActiveSessionsSection />
             <button
               onClick={() => signOut()}
               className="flex w-full items-center justify-between rounded-3xl border border-df-line p-4 text-df-rose shadow-sm transition-colors hover:bg-df-rose/10 bg-df-s1 dark:hover:bg-df-rose/10"

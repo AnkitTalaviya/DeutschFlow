@@ -173,7 +173,19 @@ export const userApi = {
   leaderboard: () => api.get<UserProfile[]>('/api/user/leaderboard'),
   search:      (q: string) => api.get<UserProfile[]>(`/api/user/search?q=${encodeURIComponent(q)}`),
   acceptTos:   (version: string) => api.post<{ ok: boolean; tosAcceptedAt: string; tosVersion: string }>('/api/user/accept-tos', { version }),
+  sessions:    () => api.get<UserSession[]>('/api/user/sessions'),
+  revokeOtherSessions: () => api.delete<{ revokedCount: number }>('/api/user/sessions/others'),
 };
+
+/** One signed-in browser. The session token is never sent to the client. */
+export interface UserSession {
+  id:        string;
+  createdAt: string;
+  expiresAt: string;
+  ipAddress: string | null;
+  userAgent: string | null;
+  isCurrent: boolean;
+}
 
 // ── SRS ───────────────────────────────────────────────────────────────────────
 
