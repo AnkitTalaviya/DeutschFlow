@@ -4,7 +4,6 @@ import { motion } from 'motion/react';
 import { ArrowLeft, Loader2, Users } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { useAuth } from '../../hooks/useAuth';
-import { useSRSDeck } from '../../hooks/useSRSDeck';
 import { useLearningSession } from '../../hooks/useLearningSession';
 import { recordActivity } from '../../lib/progress/activityRewards';
 import {
@@ -14,7 +13,7 @@ import {
   type AcceptedChallengeIntent,
   GAME_CHALLENGE_ACCEPT_KEY,
 } from '../../lib/games/gameTypes';
-import { buildChallengePool, buildGamePool } from '../../lib/games/wordPool';
+import { buildChallengePool } from '../../lib/games/wordPool';
 import { GameRunner } from './GameRunner';
 import { GAME_CATALOG, GAME_ROUND_SIZE, GAME_TYPES } from '../../lib/games/gameCatalog';
 import { ShareChallenge } from './ShareChallenge';
@@ -53,7 +52,6 @@ const DIFFICULTIES: GameDifficulty[] = ['easy', 'medium', 'hard'];
 export function GamesHub({ setView, onBack }: GamesHubProps) {
   const { t } = useTranslation();
   const { profile, user } = useAuth();
-  const { items } = useSRSDeck();
   const ls = useLearningSession();
 
   const [screen, setScreen] = useState<Screen>('hub');
@@ -62,7 +60,17 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
   const [savingChallenge, setSavingChallenge] = useState(false);
   const [reactionSent, setReactionSent] = useState(false);
   const [sendingReaction, setSendingReaction] = useState(false);
-  const challengeCompletedRef = useRef(false);
+  /**
+   * A round can only be finished once.
+   *
+   * Every game calls onComplete from an effect that lists onComplete in its
+   * deps, and this component used to hand it a fresh arrow on every render. Any
+   * re-render while the game was still mounted therefore ran handleComplete
+   * again — and during a live challenge useLiveRace re-renders every 1.5s. The
+   * old guard covered only completeChallenge, so the XP award fired repeatedly
+   * and paid out a single round several times over.
+   */
+  const completedRef = useRef(false);
   const [selectedDifficulty, setSelectedDifficulty] = useState<Record<GameType, GameDifficulty>>({
     'word-duel': 'medium',
     'spelling-bee': 'medium',
@@ -86,7 +94,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     const meta = GAME_META[intent.gameType];
     // Shared pool, not the player's own deck — both sides must get the same round.
     const words = buildChallengePool(meta.roundSize, intent.seed);
-    challengeCompletedRef.current = false;
+    completedRef.current = false;
     setReactionSent(false);
     setSession({
       gameType: intent.gameType,
@@ -97,25 +105,33 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
       acceptedChallenge: intent,
     });
     setScreen('playing');
-  }, [items]);
+  }, []);
 
   const startGame = useCallback((gameType: GameType, mode: GameMode) => {
     const seed = Math.floor(Math.random() * 999999);
     const meta = GAME_META[gameType];
-    // A challenge round has to be reproducible on someone else's device, so it
-    // cannot include this player's saved words. Solo play still gets them.
-    const words = mode === 'challenge'
-      ? buildChallengePool(meta.roundSize, seed)
-      : buildGamePool(items, meta.roundSize, seed);
+    // Every round here is shareable — the result screen offers both "challenge a
+    // friend" and a link — so every round has to be reproducible on someone
+    // else's device. It builds from the shared pool alone.
+    //
+    // This used to be a ternary that picked buildGamePool for solo play, mixing
+    // in the learner's own saved words. The branch that picked the shared pool
+    // was never reached, because startGame is only ever called with 'computer'.
+    // So the round a challenge was issued from came from GAME_WORD_POOL (100
+    // hand-written words) while the recipient played GENERAL_POOL (900
+    // generated ones) — different lists, zero overlap, same seed. Every
+    // challenge ever sent compared two people on different questions.
+    const words = buildChallengePool(meta.roundSize, seed);
     const difficulty = selectedDifficulty[gameType];
-    challengeCompletedRef.current = false;
+    completedRef.current = false;
     setReactionSent(false);
     setSession({ gameType, mode, difficulty, words, seed });
     setScreen('playing');
-  }, [items, selectedDifficulty]);
+  }, [selectedDifficulty]);
 
   const handleComplete = useCallback(async (score: number) => {
-    if (!session) return;
+    if (!session || completedRef.current) return;
+    completedRef.current = true;
     setLastScore(score);
 
     // Award XP — kept low since games are supplementary
@@ -133,10 +149,8 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
       });
     }
 
-    // If this was an accepted challenge, persist the result (guard against double-call)
-    if (session.acceptedChallenge && user && profile && !challengeCompletedRef.current) {
-      challengeCompletedRef.current = true;
-      console.log('[GamesHub] completing challenge, intent:', session.acceptedChallenge);
+    // If this was an accepted challenge, persist the result.
+    if (session.acceptedChallenge && user && profile) {
       setSavingChallenge(true);
       try {
         await completeChallenge({
@@ -196,6 +210,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
             seed={session.seed}
             score={lastScore}
             playerName={profile?.displayName ?? 'Someone'}
+            difficulty={session.difficulty}
           />
         )}
 
@@ -317,7 +332,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
           opponentName={accepted?.challengerName}
           opponentScore={accepted?.challengerScore}
           liveChallengeId={Number.isFinite(liveId) ? liveId : null}
-          onComplete={(score) => void handleComplete(score)}
+          onComplete={handleComplete}
           onBack={() => setScreen('hub')}
         />
       </div>
