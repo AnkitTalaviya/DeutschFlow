@@ -15,16 +15,24 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Check, Copy, Share2 } from 'lucide-react';
 import { encodeChallengeCode, gameTypeToCode } from '../../lib/games/gameTypes';
-import type { GameType } from '../../lib/games/gameTypes';
+import type { GameDifficulty, GameType } from '../../lib/games/gameTypes';
 
 interface ShareChallengeProps {
   gameType: GameType;
   seed: number;
   score: number;
   playerName: string;
+  /** The band the round was drawn from; the recipient must match it. */
+  difficulty: GameDifficulty;
 }
 
-export function buildChallengeUrl(gameType: GameType, seed: number, score: number, playerName: string): string {
+export function buildChallengeUrl(
+  gameType: GameType,
+  seed: number,
+  score: number,
+  playerName: string,
+  difficulty: GameDifficulty = 'medium',
+): string {
   const code = encodeChallengeCode({
     v: 1,
     t: gameTypeToCode(gameType),
@@ -32,15 +40,16 @@ export function buildChallengeUrl(gameType: GameType, seed: number, score: numbe
     sc: score,
     // Kept short so the link stays pasteable into a chat message.
     n: playerName.slice(0, 15),
+    d: difficulty,
   });
   const origin = typeof window !== 'undefined' ? window.location.origin : '';
   return `${origin}/duell/${code}`;
 }
 
-export function ShareChallenge({ gameType, seed, score, playerName }: ShareChallengeProps) {
+export function ShareChallenge({ gameType, seed, score, playerName, difficulty }: ShareChallengeProps) {
   const { t } = useTranslation();
   const [copied, setCopied] = useState(false);
-  const url = buildChallengeUrl(gameType, seed, score, playerName);
+  const url = buildChallengeUrl(gameType, seed, score, playerName, difficulty);
 
   const share = async () => {
     const text = t('games.shareText', { score });

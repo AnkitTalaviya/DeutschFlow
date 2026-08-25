@@ -71,3 +71,53 @@ describe('challenge codes', () => {
     expect(decodeChallengeCode(code.slice(0, code.length - 8))).toBeNull();
   });
 });
+
+/**
+ * The payload carries a display name straight from the user's Google account,
+ * and btoa is Latin-1 only. A single emoji or CJK character used to throw
+ * InvalidCharacterError — from a call in the result screen's render body, so it
+ * took the whole screen down rather than just failing to make a link.
+ */
+describe('names outside Latin-1', () => {
+  const NAMES = [
+    'Ankit 🎮',        // emoji — the common case, people put them in Google names
+    '李明',            // CJK
+    'Ольга',           // Cyrillic
+    'Ünal Öztürk',     // Latin-1, must keep working
+    'Ánh Nguyễn',      // Latin Extended + combining marks
+    '👩‍👩‍👧‍👦 family',  // ZWJ sequence
+  ];
+
+  for (const n of NAMES) {
+    it(`round-trips ${n}`, () => {
+      const code = encodeChallengeCode({ v: 1, t: 'WD', s: 42, sc: 900, n });
+      expect(code).not.toMatch(/[+/=]/);
+      expect(decodeChallengeCode(code)?.n).toBe(n);
+    });
+  }
+
+  it('does not throw while building a code', () => {
+    expect(() => encodeChallengeCode({ v: 1, t: 'WD', s: 1, sc: 1, n: '🎮🎯🔥' })).not.toThrow();
+  });
+});
+
+/**
+ * Difficulty selects the CEFR band the seeded games draw from. Without it in
+ * the payload the landing page forced 'medium', so a sender who played on
+ * 'hard' and their recipient answered different questions from one seed.
+ */
+describe('difficulty travels with the link', () => {
+  for (const d of ['easy', 'medium', 'hard'] as const) {
+    it(`round-trips ${d}`, () => {
+      const code = encodeChallengeCode({ v: 1, t: 'AD', s: 7, sc: 5, n: 'A', d });
+      expect(decodeChallengeCode(code)?.d).toBe(d);
+    });
+  }
+
+  it('a link from an older build still opens, with no difficulty', () => {
+    const code = encodeChallengeCode({ v: 1, t: 'AD', s: 7, sc: 5, n: 'A' });
+    const p = decodeChallengeCode(code);
+    expect(p).not.toBeNull();
+    expect(p?.d).toBeUndefined();
+  });
+});

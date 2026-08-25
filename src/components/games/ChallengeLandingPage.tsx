@@ -58,7 +58,9 @@ export function ChallengeLandingPage({ code, onSignIn }: { code: string; onSignI
           seed={payload.s}
           count={rounds}
           mode="challenge"
-          difficulty="medium"
+          // Older links carry no difficulty; 'medium' is what this page used
+          // to hardcode for everyone, so that stays the fallback.
+          difficulty={payload.d ?? 'medium'}
           opponentName={payload.n}
           opponentScore={target}
           onComplete={(final) => { setScore(final); setPhase('result'); }}

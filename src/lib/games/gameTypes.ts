@@ -51,10 +51,32 @@ export interface ChallengePayload {
   s: number;  // seed
   sc: number; // creator score
   n: string;  // creator name (max 15 chars)
+  /**
+   * Difficulty. Optional so links made by older builds still open — they fall
+   * back to 'medium', which is what the landing page used to hardcode.
+   *
+   * It has to travel with the link: for the four seeded games difficulty picks
+   * the CEFR band the questions are drawn from, so a sender who played on
+   * 'hard' and a recipient forced to 'medium' answered different questions from
+   * the same seed and then compared scores.
+   */
+  d?: GameDifficulty;
 }
 
+/**
+ * btoa is Latin-1 only: it throws on any code point above 255.
+ *
+ * The payload carries a display name straight from the user's Google account,
+ * so a single emoji or CJK character in it — 'Ankit 🎮', '李明' — threw
+ * InvalidCharacterError. buildChallengeUrl is called in the render body of the
+ * result screen, so that took the whole screen down rather than just failing to
+ * produce a link. Encoding UTF-8 to bytes first makes any name safe.
+ */
 export function encodeChallengeCode(payload: ChallengePayload): string {
-  return btoa(JSON.stringify(payload)).replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
+  const bytes = new TextEncoder().encode(JSON.stringify(payload));
+  let binary = '';
+  for (const b of bytes) binary += String.fromCharCode(b);
+  return btoa(binary).replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
 }
 
 export function decodeChallengeCode(code: string): ChallengePayload | null {
@@ -66,7 +88,11 @@ export function decodeChallengeCode(code: string): ChallengePayload | null {
     // that length failed to decode. This was never noticed because nothing
     // imported these helpers until now.
     const padding = (4 - (urlSafe.length % 4)) % 4;
-    const json = atob(urlSafe + '='.repeat(padding));
+    const binary = atob(urlSafe + '='.repeat(padding));
+    // Mirror of the UTF-8 encode above; atob alone would mangle any name
+    // outside Latin-1 back into replacement characters.
+    const bytes = Uint8Array.from(binary, (ch) => ch.charCodeAt(0));
+    const json = new TextDecoder().decode(bytes);
     const p = JSON.parse(json) as ChallengePayload;
     // A hand-typed or truncated code must fail cleanly rather than start a
     // round with a NaN seed, which would desync the two players silently.
