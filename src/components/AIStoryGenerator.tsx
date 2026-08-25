@@ -205,13 +205,29 @@ export function AIStoryGenerator() {
     if (isSaved) {
       const next = savedStories.filter((saved) => saved.title !== story.title);
       setSavedStories(next);
-      localStorage.setItem(localStoriesKey, JSON.stringify(next));
-    } else {
-      const newStory = { ...story, createdAt: new Date().toISOString(), level: profile?.level || 'A1' };
-      const next = [newStory, ...savedStories];
-      setSavedStories(next);
-      localStorage.setItem(localStoriesKey, JSON.stringify(next.slice(0, 50)));
+      // Removing shrinks the entry, so this cannot run out of room — but a
+      // browser with storage disabled still throws, and losing a bookmark is
+      // not worth breaking the button over.
+      try { localStorage.setItem(localStoriesKey, JSON.stringify(next)); } catch { /* ignore */ }
+      return;
     }
+
+    const newStory = { ...story, createdAt: new Date().toISOString(), level: profile?.level || 'A1' };
+    const next = [newStory, ...savedStories].slice(0, 50);
+
+    // Stories are long, and fifty of them is a lot of localStorage. Rather than
+    // let a full quota throw out of a click handler — and leave the star lit
+    // for something that was never saved — keep dropping the oldest until it
+    // fits, and only claim success once the write actually lands.
+    for (let keep = next.length; keep > 0; keep--) {
+      try {
+        localStorage.setItem(localStoriesKey, JSON.stringify(next.slice(0, keep)));
+        setSavedStories(next.slice(0, keep));
+        return;
+      } catch { /* too big — drop the oldest and try again */ }
+    }
+
+    setError(t('story.saveFailed'));
   };
 
   const playStoryAudio = () => {

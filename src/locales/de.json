@@ -1735,5 +1735,8 @@
   "theme": {
     "switchToDark": "Zum dunklen Modus wechseln",
     "switchToLight": "Zum hellen Modus wechseln"
+  },
+  "story": {
+    "saveFailed": "Der Speicher deines Browsers ist voll, deshalb konnte diese Geschichte nicht gespeichert werden. Lösche ein paar gespeicherte Geschichten und versuch es noch einmal."
   }
 }

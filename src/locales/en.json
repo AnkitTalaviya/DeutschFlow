@@ -1735,5 +1735,8 @@
   "theme": {
     "switchToDark": "Switch to dark mode",
     "switchToLight": "Switch to light mode"
+  },
+  "story": {
+    "saveFailed": "Your browser storage is full, so this story could not be saved. Remove a few saved stories and try again."
   }
 }

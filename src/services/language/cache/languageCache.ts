@@ -26,17 +26,65 @@ export function getCached<T>(type: string, normalizedWord: string): T | null {
   }
 }
 
+/**
+ * Deletes expired entries in this cache's namespace.
+ *
+ * Entries are otherwise only dropped when someone happens to look one up again
+ * after it expired, so a word looked up once and never revisited stays forever.
+ * Over time that is what fills the origin's quota — and the cost lands on
+ * whatever writes next, not on this cache.
+ *
+ * @returns how many entries were removed.
+ */
+function pruneExpired(): number {
+  const stale: string[] = [];
+
+  for (let i = 0; i < localStorage.length; i++) {
+    const key = localStorage.key(i);
+    if (!key?.startsWith(CACHE_PREFIX)) continue;
+    try {
+      const raw = localStorage.getItem(key);
+      if (raw && isExpired(JSON.parse(raw) as CacheEntry<unknown>)) stale.push(key);
+    } catch {
+      stale.push(key);   // unparseable — no use to anyone
+    }
+  }
+
+  for (const key of stale) {
+    try { localStorage.removeItem(key); } catch { /* best effort */ }
+  }
+  return stale.length;
+}
+
 export function setCached<T>(
   type: string,
   normalizedWord: string,
   data: T,
   ttlDays: number,
 ): void {
+  const entry: CacheEntry<T> = { data, cachedAt: new Date().toISOString(), ttlDays };
+  const key = cacheKey(type, normalizedWord);
+  let payload: string;
   try {
-    const entry: CacheEntry<T> = { data, cachedAt: new Date().toISOString(), ttlDays };
-    localStorage.setItem(cacheKey(type, normalizedWord), JSON.stringify(entry));
+    payload = JSON.stringify(entry);
   } catch {
-    // localStorage full or unavailable — skip silently
+    return;
+  }
+
+  try {
+    localStorage.setItem(key, payload);
+    return;
+  } catch {
+    // Out of quota. Without the retry below this cache goes permanently cold —
+    // it keeps failing silently and never caches another word.
+  }
+
+  if (pruneExpired() === 0) return;
+
+  try {
+    localStorage.setItem(key, payload);
+  } catch {
+    // Still full. Skip silently — the caller already has its data.
   }
 }
 
