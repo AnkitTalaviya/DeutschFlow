@@ -21,6 +21,7 @@ import { DailyTipBubble } from './components/tips/DailyTipBubble';
 import { CreditsProvider } from './hooks/useCredits';
 import { AIProviderSetup } from './components/AIProviderSetup';
 import { ConsentGate } from './components/ConsentGate';
+import { ProfileLoadError } from './components/ProfileLoadError';
 import { CURRENT_TOS_VERSION } from './lib/tos';
 import { XpToast } from './components/xp/XpToast';
 import { StreakBadge } from './components/xp/StreakBadge';
@@ -471,7 +472,7 @@ function AuthenticatedApp() {
 // Keeps NO hooks that call protected APIs. Renders the correct pre-auth screen
 // or delegates to AuthenticatedApp once every gate is passed.
 function MainLayout() {
-  const { user, loading, profile, acceptTos } = useAuth();
+  const { user, loading, profile, profileError, acceptTos, refreshProfile, signOut } = useAuth();
   const [isOnboarding, setIsOnboarding] = useState(false);
 
   // Theme initialisation — safe here, no API calls
@@ -522,6 +523,15 @@ function MainLayout() {
 
   // ── Gate 2: must be signed in ─────────────────────────────────────────────
   if (!user) return <PublicSite />;
+
+  // ── Gate 2b: the profile could not be loaded ──────────────────────────────
+  // Distinct from "no profile yet", which is normal for a new account. Without
+  // this branch a single failed /api/user/me left the user on the consent gate
+  // for good: no profile means no ToS version, and accepting needs the same API
+  // that just failed. Offer the two ways out instead.
+  if (profileError && !profile) {
+    return <ProfileLoadError message={profileError} onRetry={refreshProfile} onSignOut={signOut} />;
+  }
 
   // ── Gate 3: must accept current ToS ──────────────────────────────────────
   // profile is guaranteed non-null here because loading includes profileLoading

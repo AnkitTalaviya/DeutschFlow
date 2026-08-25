@@ -1,3 +1,5 @@
+import { clearUserScopedStorage } from '../storage/userScopedStorage';
+
 // Empty = same-origin, which is what production uses: Express serves the built
 // frontend and the API from one host. A separate origin (a preview deploy
 // pointed at the shared backend) sets VITE_BACKEND_URL.
@@ -9,6 +11,39 @@ export class ApiError extends Error {
     public status: number,
     public body?: unknown,
   ) { super(message); this.name = 'ApiError'; }
+}
+
+/**
+ * Set for the lifetime of the tab once a 401 has been acted on. Several hooks
+ * poll in parallel, so an expired session produces a burst of 401s — without
+ * this they would each fire their own reload and fight each other.
+ */
+const RELOAD_GUARD_KEY = 'df:session-expired-reload';
+
+let handlingSessionExpiry = false;
+
+function handleSessionExpired(): void {
+  if (handlingSessionExpiry) return;
+  handlingSessionExpiry = true;
+
+  let alreadyReloaded = false;
+  try {
+    alreadyReloaded = sessionStorage.getItem(RELOAD_GUARD_KEY) === '1';
+    sessionStorage.setItem(RELOAD_GUARD_KEY, '1');
+  } catch { /* storage unavailable — fall through to a single reload */ }
+
+  // clearUserScopedStorage empties sessionStorage, so the guard is re-set after.
+  clearUserScopedStorage();
+  try {
+    if (!alreadyReloaded) sessionStorage.setItem(RELOAD_GUARD_KEY, '1');
+  } catch { /* best effort */ }
+
+  // If a reload already happened this tab and we are still getting 401s, the
+  // reload is not fixing anything — stop, and let the auth gate settle on its
+  // own rather than looping the page.
+  if (alreadyReloaded) return;
+
+  window.location.reload();
 }
 
 async function request<T>(
@@ -45,8 +80,24 @@ async function request<T>(
       return undefined as T;
     }
 
+    // The session is gone — expired, or revoked from another device. Callers all
+    // swallow their errors, so without this the app keeps rendering a signed-in
+    // shell whose every write silently fails and whose XP and reviews are lost.
+    // Clearing storage matters as much as the reload: the session ended without
+    // anyone signing out, so this is exactly the path that would otherwise hand
+    // this learner's data to whoever signs in next.
+    if (res.status === 401) {
+      handleSessionExpired();
+      return undefined as T;
+    }
+
     throw new ApiError(message, res.status, errorBody);
   }
+
+  // A call came back fine, so the session works. Drop the guard, otherwise a
+  // later expiry in this same tab would be treated as the loop it is meant to
+  // stop and the app would sit there failing quietly again.
+  try { sessionStorage.removeItem(RELOAD_GUARD_KEY); } catch { /* ignore */ }
 
   if (res.status === 204) return undefined as T;
   return res.json() as Promise<T>;
