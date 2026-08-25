@@ -4,6 +4,8 @@ import { z } from 'zod';
 import { db } from '../db/client.js';
 import { gameChallenge, notification, profile } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
+import rateLimit from 'express-rate-limit';
+import { RedisRateLimitStore } from '../lib/redis-rate-limit-store.js';
 import { randomBytes } from 'node:crypto';
 
 const router = Router();
@@ -252,8 +254,31 @@ async function loadForPlayer(challengeId: number, userId: string) {
   return row;
 }
 
+/**
+ * The live race is the one part of games that polls.
+ *
+ * Two players each read the other's score about once a second and write their
+ * own as it moves, so a single three-minute round is a few hundred requests —
+ * all of them a primary-key read or a single-column write. The general game
+ * limiter is sized for creating and completing challenges and would cut a race
+ * off half a minute in; this budget is sized for the polling itself, and is
+ * still low enough that it cannot be used to hammer anything.
+ *
+ * Sized for two players behind ONE address, because the likeliest pair of
+ * people racing each other is two people in the same house on the same WiFi —
+ * the limit keys on IP, so they share a budget.
+ */
+const raceLimiter = rateLimit({
+  windowMs:        60 * 1000,
+  max:             240,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:race:'),
+  message:         { error: 'Too many game requests. Please slow down.' },
+});
+
 // PATCH /api/games/challenge/:id/progress — report how far along I am
-router.patch('/challenge/:id/progress', requireAuth, async (req, res) => {
+router.patch('/challenge/:id/progress', raceLimiter, requireAuth, async (req, res) => {
   try {
     const challengeId = Number(req.params.id);
     if (!Number.isInteger(challengeId)) {
@@ -290,7 +315,7 @@ router.patch('/challenge/:id/progress', requireAuth, async (req, res) => {
 });
 
 // GET /api/games/challenge/:id/live — how the other side is doing
-router.get('/challenge/:id/live', requireAuth, async (req, res) => {
+router.get('/challenge/:id/live', raceLimiter, requireAuth, async (req, res) => {
   try {
     const challengeId = Number(req.params.id);
     if (!Number.isInteger(challengeId)) {

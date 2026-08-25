@@ -213,6 +213,13 @@ const challengeLimiter = rateLimit({
   legacyHeaders:   false,
   store:           new RedisRateLimitStore('rl:games:'),
   message:         { error: 'Too many game requests. Please slow down.' },
+  // A live race polls /:id/live about once a second and reports progress every
+  // time the score moves — an order of magnitude more requests than creating or
+  // completing a challenge, and far cheaper ones. Twenty a minute is right for
+  // the latter and cuts a race off after thirty seconds; the polling routes
+  // carry their own budget in routes/games.ts instead. `req.path` here is
+  // relative to the mount point, so these are /:id/live and /:id/progress.
+  skip:            (req) => /^\/[^/]+\/(live|progress)$/.test(req.path),
 });
 app.use('/api/games/challenge', challengeLimiter);
 app.use('/api/games/score',     challengeLimiter);
