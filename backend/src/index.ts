@@ -38,9 +38,7 @@ const PORT = Number(process.env.PORT ?? 4000);
 // '1' means trust exactly one hop (the Heroku router). Adjust for your infra.
 app.set('trust proxy', 1);
 
-// ── Serve React frontend FIRST — before middleware so assets skip API overhead
 const FRONTEND = path.join(process.cwd(), 'dist');
-app.use(express.static(FRONTEND));
 
 // ── Correlation ID — attaches X-Request-ID to every request ──────────────────
 app.use(correlationId);
@@ -79,6 +77,12 @@ const allowedOrigins = [
   .map((s) => s?.trim())
   .filter(Boolean) as string[];
 
+// The throwing callback is load-bearing: `cors` turns a callback error into
+// next(err), which short-circuits the request before any route runs. With
+// SameSite=None on the session cookie that rejection is what stops a cross-site
+// form POST to /api/srs/reset or /api/social/follow/:targetId — there is no CSRF
+// token anywhere else. Do NOT "simplify" this to `origin: allowedOrigins` or
+// `origin: true`; both allow the request through and open CSRF app-wide.
 app.use(cors({
   origin:      (origin, cb) => {
     if (!origin || allowedOrigins.includes(origin)) return cb(null, true);
@@ -86,6 +90,13 @@ app.use(cors({
   },
   credentials: true,
 }));
+
+// ── Serve the built React frontend ────────────────────────────────────────────
+// After Helmet, so index.html and the hashed assets carry CSP and HSTS — served
+// before it, serve-static answered `GET /` itself and the app's own HTML shipped
+// with no security headers at all. Still ahead of the body parsers and routers,
+// so static files skip the API middleware chain.
+app.use(express.static(FRONTEND));
 
 // ── Stripe webhook must use raw body BEFORE express.json() ───────────────────
 app.use(
@@ -96,6 +107,25 @@ app.use(
     next();
   },
 );
+
+// ── Never let an API response be cached or shared ─────────────────────────────
+// Responses here are per-user, and almost none of them say so. No CDN sits in
+// front of the origin today, so this is precaution rather than a live fix — but
+// one edge cache in front of GET /api/user/me without it is a cross-user leak.
+// Vary: Cookie also keeps the browser's own back/forward cache honest after a
+// user switch on a shared device.
+// The dictionary proxies are public, identical for everyone and set their own
+// Cache-Control — they are the one part of /api that should stay cacheable.
+const PUBLIC_API_PREFIXES = ['/tatoeba', '/openthesaurus'];
+
+app.use('/api', (req, res, next) => {
+  if (PUBLIC_API_PREFIXES.some((p) => req.path === p || req.path.startsWith(`${p}/`))) {
+    return next();
+  }
+  res.setHeader('Cache-Control', 'no-store, private');
+  res.setHeader('Vary', 'Cookie');
+  next();
+});
 
 // ── Body parsing ───────────────────────────────────────────────────────────────
 app.use(express.json({ limit: '256kb' }));  // reduced from 512kb — APIs don't need large payloads
@@ -213,8 +243,12 @@ app.use(
 );
 
 // ── App routes ─────────────────────────────────────────────────────────────────
-app.use('/api/user',           userRouter);
+// api-keys MUST be mounted before userRouter. userRouter has a GET /:id, and
+// Express matches in registration order — with userRouter first,
+// GET /api/user/api-keys matched /:id with id='api-keys' and answered
+// 404 "User not found." instead of reaching this router at all.
 app.use('/api/user/api-keys',  apiKeysRouter);
+app.use('/api/user',           userRouter);
 app.use('/api/srs',        srsRouter);
 app.use('/api/sessions',   sessionsRouter);
 app.use('/api/ai',         aiRouter);
