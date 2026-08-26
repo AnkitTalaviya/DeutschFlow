@@ -1,7 +1,8 @@
 import { Router } from 'express';
 import { z } from 'zod';
 import { requireAuth } from '../middleware/auth.js';
-import { ALLOWED_MODELS, GeminiError } from '../lib/gemini.js';
+import { ALLOWED_MODELS } from '../lib/gemini.js';
+import { AIProviderError } from '../lib/ai-errors.js';
 import { executeAIRequest, CREDIT_COSTS, InsufficientCreditsError } from '../lib/ai-gateway.js';
 import { logger } from '../lib/logger.js';
 import {
@@ -17,7 +18,7 @@ const router = Router();
 // ── POST /api/ai/generate — AI proxy with automatic provider routing ──────────
 // Provider selection order (handled by ai-gateway):
 //   1. User's own Gemini key (free)
-//   2. Platform key (deducts credits)
+//   2. Platform DeepSeek key (deducts credits; model chosen per feature)
 
 const GenerateSchema = z.object({
   prompt:            z.string().min(1).max(8000),
@@ -104,7 +105,7 @@ router.post('/generate', requireAuth, async (req, res) => {
       });
       return;
     }
-    if (err instanceof GeminiError) {
+    if (err instanceof AIProviderError) {
       res.status(err.status).json({ error: err.message });
       return;
     }

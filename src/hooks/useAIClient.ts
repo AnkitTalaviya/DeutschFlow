@@ -38,13 +38,20 @@ export function useAIClient() {
     return client;
   }, [client]);
 
+  // `feature` tags the call for both billing and server-side model routing. It was
+  // missing here, so writing and speaking feedback fell through to `default` on both.
   const generateText = useCallback(
-    async ({ prompt, level = 'A2' }: { prompt: string; level?: string }) => {
+    async ({
+      prompt,
+      level = 'A2',
+      feature,
+    }: { prompt: string; level?: string; feature?: string }) => {
       const activeClient = requireClient();
 
       return activeClient.generateText({
         prompt,
         systemInstruction: buildStorySystemInstruction(level),
+        feature,
       });
     },
     [requireClient],
@@ -226,7 +233,9 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.grammarQuizQuestion,
         schemaName: aiSchemaNames.grammarQuizQuestion,
-        feature: 'grammarExplanation',
+        // Same price as grammarExplanation, but a short generation rather than long
+        // prose — the split lets it route to the fast model.
+        feature: 'grammarQuiz',
       });
     },
     [requireClient],

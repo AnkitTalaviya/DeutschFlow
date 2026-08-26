@@ -1,3 +1,7 @@
+// Gemini is the BYOK provider: it is only ever reached with a key the user
+// supplied themselves. Credit-metered traffic goes to DeepSeek (see deepseek.ts).
+import { AIProviderError } from './ai-errors.js';
+
 const BASE_URL      = 'https://generativelanguage.googleapis.com/v1beta/models';
 const DEFAULT_MODEL = 'gemini-2.5-flash';
 const MAX_PROMPT    = 8_000;
@@ -16,15 +20,24 @@ export interface GeminiRequest {
   model?:            string;
   json?:             boolean;
   responseSchema?:   unknown;
-  apiKey?:           string;   // overrides GEMINI_API_KEY env var (used by gateway for BYOK)
+  /**
+   * Required: Gemini is BYOK-only, so the key is always one the user supplied —
+   * decrypted from the DB, or the raw key being validated before it is stored.
+   * There is no server-side Gemini key to fall back to, and making this required
+   * means the compiler proves it rather than a runtime check catching it.
+   */
+  apiKey:            string;
 }
 
-export class GeminiError extends Error {
-  constructor(message: string, public status = 500) { super(message); }
+export class GeminiError extends AIProviderError {
+  constructor(message: string, status = 500) {
+    super(message, status);
+    this.name = 'GeminiError';
+  }
 }
 
 export async function callGemini(req: GeminiRequest): Promise<string> {
-  const apiKey = req.apiKey ?? process.env.GEMINI_API_KEY;
+  const apiKey = req.apiKey;
   if (!apiKey) throw new GeminiError('No Gemini API key configured.', 500);
 
   const model = req.model && ALLOWED_MODELS.has(req.model) ? req.model : DEFAULT_MODEL;

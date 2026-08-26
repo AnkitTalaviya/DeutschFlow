@@ -386,6 +386,7 @@ export function ChapterDetailPage({
     try {
       const feedback = await generateText({
         level: chapter.level,
+        feature: 'writingFeedback',
         prompt: [
           `You are a German language teacher grading a CEFR ${chapter.level} writing task.`,
           `Chapter: ${chapter.title}`,
@@ -493,6 +494,7 @@ export function ChapterDetailPage({
     try {
       const feedback = await generateText({
         level: chapter.level,
+        feature: 'pronunciationFeedback',
         prompt: [
           `You are a German language teacher rating a spoken German transcript for CEFR ${chapter.level}.`,
           `Chapter: ${chapter.title}`,
