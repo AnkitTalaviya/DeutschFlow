@@ -603,6 +603,59 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [createModalOpen, editingCard, session, toggleStar]);
 
+  /**
+   * Cards reviewed but never finished still count.
+   *
+   * The completion write below is gated on `session.completed`, so a learner
+   * who reviewed forty cards and closed the tab had the entire session
+   * discarded — no row, no streak credit — while the background focus timer had
+   * already banked their streak day for five minutes of idling. The real work
+   * was the part being thrown away.
+   *
+   * This flushes whatever was reviewed when the screen goes away. It shares
+   * `completionKeyRef` with the completion effect, so a session that finishes
+   * normally and then unmounts is recorded exactly once.
+   */
+  const sessionRef = useRef(session);
+  sessionRef.current = session;
+
+  useEffect(() => {
+    if (!user) return;
+
+    const flushPartial = () => {
+      const live = sessionRef.current;
+      if (live.reviewLog.length === 0) return;
+
+      const key = `${live.sessionTitle}:${live.reviewLog
+        .map((entry) => `${entry.itemId}:${entry.rating}`)
+        .join('|')}`;
+      if (completionKeyRef.current === key) return;
+      completionKeyRef.current = key;
+
+      const xpEarned = sessionXpRef.current > 0 ? sessionXpRef.current : live.stats.xpEarned;
+      sessionXpRef.current = 0;
+      if (xpEarned <= 0) return;
+
+      void recordFlashcardStudyCompletion({
+        uid: user.uid,
+        sessionTitle: live.sessionTitle,
+        totalWords: live.reviewLog.length,
+        forgotCount: live.stats.learnAgainCount,
+        masteredCount: live.stats.knowCount,
+        xpEarned,
+        sessionWords: live.queue.map((item) => ({ word: item.word, translation: item.translation })),
+      }).catch((err) => console.error('Recording a partial flashcard session failed:', err));
+    };
+
+    // pagehide covers closing the tab and mobile backgrounding, where unmount
+    // never runs; the unmount cleanup covers navigating inside the app.
+    window.addEventListener('pagehide', flushPartial);
+    return () => {
+      window.removeEventListener('pagehide', flushPartial);
+      flushPartial();
+    };
+  }, [user]);
+
   useEffect(() => {
     if (!session.completed || session.reviewLog.length === 0 || !user) {
       return;
