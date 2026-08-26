@@ -1,6 +1,6 @@
 # Privacy Policy — Sprako AI
 
-**Last updated:** June 3, 2026  
+**Last updated:** August 26, 2026  
 **Effective date:** June 3, 2026  
 **Developer:** Ankit Talaviya  
 **Contact:** ankittalaviya110@gmail.com  
@@ -116,12 +116,24 @@ store these prompts. Your key is encrypted and stored only on your device — it
 never transmitted to our servers.
 
 ### Credit-Based AI Proxy
-When you use purchased AI credits, prompts are routed through our backend to
-Google's Gemini API. We count requests to enforce credit limits but do not log
-or store the content of your prompts.
+When you use purchased AI credits, prompts are routed through our backend to the
+**DeepSeek API**, operated by Hangzhou DeepSeek Artificial Intelligence Co., Ltd.
+We count requests to enforce credit limits but do not log or store the content of
+your prompts.
+
+DeepSeek processes these prompts on servers in **China**, outside the European
+Economic Area. Submitting a prompt on the credit path therefore involves an
+international transfer of the text you send. We do not send your name, email, or
+account identifiers with the prompt — only the text needed to generate the response.
+
+If you would rather not have prompts processed outside the EEA, add your own Google
+Gemini API key: prompts then go from your device straight to Google and never reach
+our backend or DeepSeek. AI features are free with your own key.
 
 Google's use of data submitted to the Gemini API is governed by
-[Google's AI usage policies](https://ai.google.dev/gemini-api/terms).
+[Google's AI usage policies](https://ai.google.dev/gemini-api/terms). DeepSeek's use
+of data submitted to its API is governed by
+[DeepSeek's privacy policy](https://www.deepseek.com/).
 
 ---
 
@@ -165,7 +177,8 @@ Social features are **entirely optional**. If you use them:
 |---|---|---|---|
 | **Heroku (Salesforce)** | Backend hosting & PostgreSQL database | Account data, learning data | [salesforce.com/privacy](https://www.salesforce.com/company/privacy/) |
 | **Google (OAuth 2.0)** | Authentication | Email, name, Google ID | [policies.google.com/privacy](https://policies.google.com/privacy) |
-| **Google (Gemini API)** | AI features | Prompts you submit | [ai.google.dev/gemini-api/terms](https://ai.google.dev/gemini-api/terms) |
+| **DeepSeek (Hangzhou DeepSeek AI Co., Ltd.)** | AI features on the credit path — processed in China | Prompts you submit | [deepseek.com](https://www.deepseek.com/) |
+| **Google (Gemini API)** | AI features, only if you add your own key — prompts go from your device to Google | Prompts you submit | [ai.google.dev/gemini-api/terms](https://ai.google.dev/gemini-api/terms) |
 | **Stripe** | Payment processing | Credit purchase metadata | [stripe.com/privacy](https://stripe.com/privacy) |
 
 We do **not** sell your data. We do **not** share your data with advertisers.
@@ -299,6 +312,13 @@ country is protected by appropriate safeguards:
 - For EU users: transfers to the US are covered by standard contractual clauses (SCCs)
 - Google and Stripe provide their own approved transfer mechanisms under GDPR and
   applicable data protection laws
+
+AI prompts you submit using credits are additionally transferred to **DeepSeek in
+China**. China has not received an adequacy decision from the European Commission.
+This transfer covers only the prompt text itself — never your name, email, or account
+identifiers. You can avoid it entirely by adding your own Google Gemini API key, which
+keeps prompts on a path from your device to Google and away from both our backend and
+DeepSeek.
 
 ---
 

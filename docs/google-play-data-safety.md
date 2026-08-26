@@ -102,7 +102,8 @@ from our database within 30 days.
 
 | Third party | Data shared | Purpose |
 |---|---|---|
-| **Google (Gemini API)** | AI prompts submitted by user | Generate AI learning content |
+| **DeepSeek** (China) | AI prompts submitted by user, on the credit path | Generate AI learning content |
+| **Google (Gemini API)** | AI prompts, only for users who add their own key | Generate AI learning content |
 | **Appwrite** (EU-hosted) | Account data, learning progress | Backend storage and authentication |
 | **Google (OAuth)** | Login flow only | Authentication via Google Sign-In |
 | **Stripe** | Subscription metadata (user ID, plan) | Payment processing |
