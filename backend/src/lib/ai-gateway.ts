@@ -1,19 +1,28 @@
 /**
- * AI provider gateway — handles user-key-first routing with platform-key fallback.
+ * AI provider gateway — routes on where the key came from, and the two sources are
+ * deliberately different vendors.
  *
  * Flow:
- *   1. User has active key  → call Gemini with their key (free, no credit deduction)
+ *   1. User has active key  → call GEMINI with their own key (free, no deduction)
  *      on failure            → fall through to step 2
- *   2. Platform key          → atomically deduct credits, call Gemini
- *      on Gemini failure     → refund credits, rethrow
+ *   2. Platform             → atomically deduct credits, call DEEPSEEK
+ *      on DeepSeek failure   → refund credits, rethrow
  *
- * The platform key is read from GEMINI_PLATFORM_KEY env var only — never from DB or client.
+ * Gemini is BYOK-only: there is no Gemini platform key any more, so credits buy
+ * DeepSeek and nothing else. That also means step 2 has no fallback — a DeepSeek
+ * outage must refund rather than quietly bill for a second vendor.
+ *
+ * The platform key is read from DEEPSEEK_API_KEY env var only — never from DB or client.
+ * Which DeepSeek model a feature gets is decided by model-router.ts.
  */
 
 import { eq, sql } from 'drizzle-orm';
 import { db } from '../db/client.js';
 import { credits, userApiKey, aiUsageLog } from '../db/schema.js';
-import { callGemini, GeminiError } from './gemini.js';
+import { callGemini } from './gemini.js';
+import { callDeepSeek, DeepSeekError } from './deepseek.js';
+import { resolveModel } from './model-router.js';
+import { AIProviderError } from './ai-errors.js';
 import { decrypt } from './crypto.js';
 import { logger } from './logger.js';
 import { logSecurityEvent } from './security-events.js';
@@ -23,7 +32,11 @@ export const FREE_STARTER = 50;
 export const CREDIT_COSTS: Record<string, number> = {
   storyGeneration:      15,
   grammarExplanation:    5,
-  writingFeedback:       8,
+  grammarQuiz:           5,  // split from grammarExplanation for routing; same price
+  // 5, not 8: generateText() shipped without a feature tag, so writing feedback has
+  // always billed `default`. Correcting the tag without correcting this number would
+  // be a silent price rise for a feature users already use.
+  writingFeedback:       5,
   pronunciationFeedback: 5,
   flashcardGeneration:  10,
   dictionaryLookup:      3,
@@ -91,10 +104,10 @@ export async function deductCreditsOnly(opts: {
     return { creditsDeducted: 0, provider: 'user_key' };
   }
 
-  // Platform key path — deduct credits atomically, no Gemini call
-  const platformKey = process.env.GEMINI_PLATFORM_KEY;
+  // Platform path — deduct credits atomically, no AI call
+  const platformKey = process.env.DEEPSEEK_API_KEY;
   if (!platformKey) {
-    throw new GeminiError('No AI provider available. Add your own Gemini API key to continue.', 503);
+    throw new DeepSeekError('No AI provider available. Add your own Gemini API key to continue.', 503);
   }
 
   if (cost === 0) return { creditsDeducted: 0, provider: 'platform_key' };
@@ -179,7 +192,7 @@ export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayRes
         // Key failed (invalid, quota exceeded, 4xx) — fall through to platform key
         logger.warn('ai-gateway:user-key-failed', {
           userId, feature, cid,
-          status: err instanceof GeminiError ? err.status : 'unknown',
+          status: err instanceof AIProviderError ? err.status : 'unknown',
         });
         db.insert(aiUsageLog).values({
           userId,
@@ -188,20 +201,20 @@ export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayRes
           model:           opts.model ?? 'default',
           creditsDeducted: 0,
           success:         false,
-          errorCode:       err instanceof GeminiError ? String(err.status) : 'error',
+          errorCode:       err instanceof AIProviderError ? String(err.status) : 'error',
           durationMs:      Date.now() - keyStartMs,
         }).catch(() => {});
       }
     }
   }
 
-  // ── 2. Platform key — requires credits ──────────────────────────────────────
-  const platformKey = process.env.GEMINI_PLATFORM_KEY;
+  // ── 2. Platform key (DeepSeek) — requires credits ───────────────────────────
+  const platformKey = process.env.DEEPSEEK_API_KEY;
   if (!platformKey) {
-    throw new GeminiError('No AI provider available. Add your own Gemini API key to continue.', 503);
+    throw new DeepSeekError('No AI provider available. Add your own Gemini API key to continue.', 503);
   }
 
-  // Atomically verify + deduct credits before calling Gemini (prevents TOCTOU)
+  // Atomically verify + deduct credits before the provider call (prevents TOCTOU)
   let creditRowId: number | null = null;
   const now = new Date();
 
@@ -246,22 +259,32 @@ export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayRes
     throw err;
   }
 
-  // ── 3. Call Gemini with platform key (credits already deducted) ──────────────
+  // ── 3. Call DeepSeek with the platform key (credits already deducted) ────────
+  // opts.model is ignored here on purpose: the client sends a Gemini id, which means
+  // nothing to DeepSeek. The router picks the model this feature was benchmarked on.
+  const choice          = resolveModel(feature);
   const platformStartMs = Date.now();
   try {
-    const text = await callGemini({ ...opts, apiKey: platformKey });
+    const text = await callDeepSeek({
+      prompt:            opts.prompt,
+      systemInstruction: opts.systemInstruction,
+      json:              opts.json,
+      responseSchema:    opts.responseSchema,
+      apiKey:            platformKey,
+      ...choice,
+    });
 
     db.insert(aiUsageLog).values({
       userId,
       provider:        'platform_key',
       feature,
-      model:           opts.model ?? 'default',
+      model:           choice.model,
       creditsDeducted: cost,
       success:         true,
       durationMs:      Date.now() - platformStartMs,
     }).catch(() => {});
 
-    logger.info('ai-gateway:platform-key-success', { userId, feature, cost, cid });
+    logger.info('ai-gateway:platform-key-success', { userId, feature, cost, model: choice.model, cid });
     return { text, provider: 'platform_key', creditsDeducted: cost };
   } catch (err) {
     // Refund credits — user should not be charged for our infrastructure errors
@@ -278,10 +301,10 @@ export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayRes
       userId,
       provider:        'platform_key',
       feature,
-      model:           opts.model ?? 'default',
+      model:           choice.model,
       creditsDeducted: 0,
       success:         false,
-      errorCode:       err instanceof GeminiError ? String(err.status) : 'error',
+      errorCode:       err instanceof AIProviderError ? String(err.status) : 'error',
       durationMs:      Date.now() - platformStartMs,
     }).catch(() => {});
 

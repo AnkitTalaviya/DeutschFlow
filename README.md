@@ -99,8 +99,7 @@ npm run dev                  # → http://localhost:4000
 | `BETTER_AUTH_SECRET` | Session signing secret (32+ chars) |
 | `BASE_URL` | Backend URL (`http://localhost:4000` locally, `https://sprako.app` in prod) |
 | `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | Google OAuth credentials |
-| `GEMINI_API_KEY` | Gemini fallback key |
-| `GEMINI_PLATFORM_KEY` | Platform key for credit-metered AI proxy |
+| `DEEPSEEK_API_KEY` | Platform key for credit-metered AI. Gemini is BYOK-only, so the server holds no Gemini key |
 | `ENCRYPTION_SECRET` | AES-256-GCM key for encrypting user API keys |
 | `STRIPE_SECRET_KEY` | Stripe secret key |
 | `STRIPE_WEBHOOK_SECRET` | Stripe webhook signing secret |

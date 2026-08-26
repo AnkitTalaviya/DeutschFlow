@@ -391,7 +391,7 @@ export const dailyTip = pgTable('daily_tip', {
 
 // ── User API keys (encrypted storage for BYOK) ───────────────────────────────
 // Stores the user's own Gemini API key, AES-256-GCM encrypted at rest.
-// The platform key never appears here — it lives in GEMINI_PLATFORM_KEY env var only.
+// The platform key never appears here — it lives in DEEPSEEK_API_KEY env var only.
 
 export const userApiKey = pgTable('user_api_key', {
   id:           serial('id').primaryKey(),

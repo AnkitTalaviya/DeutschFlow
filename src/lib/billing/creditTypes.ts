@@ -28,15 +28,23 @@ export interface CreditTransaction {
   createdAt: string;
 }
 
-/** Credits deducted per AI feature call (enforced server-side in aiProxyGenerate). */
+/**
+ * Credits deducted per AI feature call. The server is authoritative — this copy
+ * exists so the UI can show a price before the call. Keep it in step with
+ * CREDIT_COSTS in backend/src/lib/ai-gateway.ts.
+ */
 export const CREDIT_COSTS = {
   storyGeneration: 15,
   grammarExplanation: 5,
-  writingFeedback: 8,
+  grammarQuiz: 5,
+  writingFeedback: 5,
   pronunciationFeedback: 5,
   flashcardGeneration: 10,
   dictionaryLookup: 3,
   vocabularyGeneration: 10,
+  conversationStart: 15,
+  conversation_turn: 0,   // turns are pre-paid at session start
+  scenarioGeneration: 0,  // folded into the /start fee
   default: 5,
 } as const;
 

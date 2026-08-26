@@ -16,12 +16,16 @@ const PROXY_CAPABILITIES: AIProviderCapabilities = {
   supportsModelSelection: false,
 };
 
-// AIClient implementation that routes all requests through the Appwrite
-// aiProxyGenerate function instead of calling Gemini directly.
+// AIClient implementation that routes all requests through the backend AI proxy
+// (POST /api/ai/generate) instead of calling a provider directly.
+//
+// The model is 'auto' because this client no longer knows it: credit-metered calls
+// are served by DeepSeek, and the server picks a model per feature. Nothing renders
+// a picker for it — supportsModelSelection is false.
 export class ProxyAIClient implements AIClient {
   readonly providerId = 'gemini' as const;
-  readonly defaultModel = 'gemini-2.5-flash';
-  readonly selectedModel = 'gemini-2.5-flash';
+  readonly defaultModel = 'auto';
+  readonly selectedModel = 'auto';
   readonly capabilities = PROXY_CAPABILITIES;
 
   async generateText(input: AIGenerateTextInput): Promise<string> {

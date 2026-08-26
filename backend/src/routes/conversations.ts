@@ -17,7 +17,7 @@ import { enqueueConversationReview }                     from '../lib/queue.js';
 import type { ConversationReviewJobData }                from '../lib/queue.js';
 import { processConversationReview }                     from '../jobs/processors.js';
 import { logger }                                        from '../lib/logger.js';
-import { GeminiError }                                   from '../lib/gemini.js';
+import { AIProviderError }                               from '../lib/ai-errors.js';
 import type { Job }                                      from 'bullmq';
 
 const router = Router();
@@ -125,7 +125,7 @@ router.post('/generate-scenario', requireAuth, async (req, res) => {
     logger.info('conversations:generate-scenario:ok', { userId: req.userId, characterId, id, cid: req.correlationId });
     res.json({ generatedScenarioId: id, title, description });
   } catch (err) {
-    if (err instanceof GeminiError) {
+    if (err instanceof AIProviderError) {
       res.status(err.status).json({ error: err.message });
       return;
     }
@@ -306,7 +306,7 @@ router.post('/turn', requireAuth, async (req, res) => {
 
     const prompt = `${historyText}Neue Nachricht:\nDu: "${userText}"`;
 
-    // Call Gemini — session already paid for, cost = 0
+    // Call the AI provider — session already paid for, cost = 0
     // Wrapped in its own try/catch so session is in scope for the first-turn refund path.
     let aiResult: Awaited<ReturnType<typeof executeAIRequest>>;
     try {
@@ -320,10 +320,10 @@ router.post('/turn', requireAuth, async (req, res) => {
         cid:               req.correlationId,
       });
     } catch (err) {
-      // Refund the session fee if Gemini hard-fails before the user receives any reply.
+      // Refund the session fee if the provider hard-fails before the user receives any reply.
       // Only on 5xx (infrastructure down), not 4xx (bad input we control).
       // Mark the session completed so the refunded slot can't be retried for free.
-      if (err instanceof GeminiError && err.status >= 500 && session.turnCount === 0 && session.creditsDeducted > 0) {
+      if (err instanceof AIProviderError && err.status >= 500 && session.turnCount === 0 && session.creditsDeducted > 0) {
         await db.update(credits)
           .set({ balance: sql`${credits.balance} + ${session.creditsDeducted}`, updatedAt: new Date() })
           .where(eq(credits.userId, req.userId))
@@ -334,14 +334,14 @@ router.post('/turn', requireAuth, async (req, res) => {
           .catch(() => {});
         logger.info('conversations:first-turn-refund-issued', { userId: req.userId, sessionId, amount: session.creditsDeducted });
       }
-      if (err instanceof GeminiError) {
+      if (err instanceof AIProviderError) {
         res.status(err.status).json({ error: err.message });
         return;
       }
       throw err;
     }
 
-    // Parse and validate Gemini JSON response — hardened against any schema deviation
+    // Parse and validate the JSON response — hardened against any schema deviation
     let reply = '';
     let correction: CorrectionNote = null;
 
@@ -402,7 +402,7 @@ router.post('/turn', requireAuth, async (req, res) => {
     const newTurnCount = session.turnCount + 1;
     res.json({ reply, correction, turnCount: newTurnCount, maxTurns: MAX_TURNS });
   } catch (err) {
-    if (err instanceof GeminiError) {
+    if (err instanceof AIProviderError) {
       res.status(err.status).json({ error: err.message });
       return;
     }
