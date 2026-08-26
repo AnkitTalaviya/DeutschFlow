@@ -42,7 +42,7 @@ export const AI_PROVIDERS: Record<AIProviderId, AIProviderDefinition> = {
     loginAvailabilityMessage:
       'Direct Google account sign-in for Gemini requests is not available in this client-only app. Add a Gemini API key instead.',
     clientUsageNote:
-      'Gemini API keys are stored locally on this device and are never written to Firestore.',
+      'Gemini API keys are stored in this browser and are never sent to our servers.',
     capabilities: GEMINI_CAPABILITIES,
   },
 };

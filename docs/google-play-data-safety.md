@@ -104,7 +104,8 @@ from our database within 30 days.
 |---|---|---|
 | **DeepSeek** (China) | AI prompts submitted by user, on the credit path | Generate AI learning content |
 | **Google (Gemini API)** | AI prompts, only for users who add their own key | Generate AI learning content |
-| **Appwrite** (EU-hosted) | Account data, learning progress | Backend storage and authentication |
+| **Heroku / Salesforce** (US-East) | Account data, learning progress | Backend hosting and the PostgreSQL database |
+| **Appwrite** (EU-hosted) | No account data — read-only content requests | Serves static lesson content and the version-gate document |
 | **Google (OAuth)** | Login flow only | Authentication via Google Sign-In |
 | **Stripe** | Subscription metadata (user ID, plan) | Payment processing |
 
