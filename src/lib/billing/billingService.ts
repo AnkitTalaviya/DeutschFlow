@@ -82,6 +82,8 @@ export interface RecordSessionPayload {
   totalWords?: number;
   forgotCount?: number;
   masteredCount?: number;
+  /** The learner's calendar day (yyyy-mm-dd); the server falls back to UTC. */
+  localDate?: string;
   sessionWords?: Array<{ word: string; translation: string }>;
 }
 

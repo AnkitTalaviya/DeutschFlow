@@ -150,6 +150,8 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         activityType: 'vocab',
         theme: 'vocab:daily',
         xpEarned: ACTIVITY_XP.vocab_reviewed,
+        itemsSeen: vocabBrowseCount,
+        itemsCorrect: vocabBrowseCount,
       });
     }
   }, [vocabBrowseCount, dailyWords.length, user]);

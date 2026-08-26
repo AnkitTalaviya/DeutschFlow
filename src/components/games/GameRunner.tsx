@@ -41,7 +41,7 @@ export interface GameRunnerProps {
    * whole point of the link is that it does not require one.
    */
   liveChallengeId?: number | null;
-  onComplete: (score: number) => void;
+  onComplete: (score: number, correctAnswers?: number) => void;
   onBack: () => void;
 }
 

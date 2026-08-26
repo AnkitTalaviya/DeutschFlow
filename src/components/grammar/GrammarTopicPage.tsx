@@ -314,6 +314,9 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
           activityType: 'grammar_read',
           theme: `grammar:${topic.id}`,
           xpEarned: award?.finalXp ?? 8,
+          // One topic, read to the end.
+          itemsSeen: 1,
+          itemsCorrect: 1,
         });
       }
 

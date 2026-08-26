@@ -24,7 +24,7 @@ interface WortsucheProps {
   difficulty: GameDifficulty;
   opponentName?: string;
   opponentScore?: number;
-  onComplete: (score: number) => void;
+  onComplete: (score: number, correctAnswers?: number) => void;
   /** Score so far, so a live opponent can watch it climb. */
   onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
@@ -75,7 +75,7 @@ export function Wortsuche({
   useEffect(() => {
     if (done || timeLeft > 0) return;
     setDone(true);
-    onComplete(found.size);
+    onComplete(found.size, found.size);
   }, [timeLeft, done, found.size, onComplete]);
 
   useEffect(() => { onProgress?.(found.size); }, [found.size, onProgress]);
@@ -114,7 +114,7 @@ export function Wortsuche({
     setFound(next);
     if (next.size === round.placements.length) {
       setDone(true);
-      onComplete(next.size);
+      onComplete(next.size, next.size);
     }
   }, [anchor, done, found, onComplete, round.placements]);
 

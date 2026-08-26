@@ -15,7 +15,7 @@ interface WordDuelProps {
   difficulty: GameDifficulty;
   opponentName?: string;
   opponentScore?: number;
-  onComplete: (score: number) => void;
+  onComplete: (score: number, correctAnswers?: number) => void;
   /** Score so far, so a live opponent can watch it climb. */
   onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
@@ -60,6 +60,9 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName
   const questions = words.slice(0, QUESTION_COUNT);
   const [qIndex, setQIndex] = useState(0);
   const [playerScore, setPlayerScore] = useState(0);
+  // Points cannot be divided back into a number of right answers, and the
+  // weekly chart needs the count, not the score.
+  const [correctCount, setCorrectCount] = useState(0);
   const [cpuScore, setCpuScore] = useState(0);
   const [timeLeft, setTimeLeft] = useState(TIME_PER_QUESTION);
   const [selected, setSelected] = useState<string | null>(null);
@@ -102,7 +105,7 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName
     if (finished) {
       onComplete(playerScore);
     }
-  }, [finished, onComplete, playerScore]);
+  }, [finished, onComplete, playerScore, correctCount]);
 
   useEffect(() => { onProgress?.(playerScore); }, [playerScore, onProgress]);
 
@@ -149,6 +152,7 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName
     if (word.de === currentQuestion?.de) {
       const bonus = Math.round((timeLeft / TIME_PER_QUESTION) * 50);
       setPlayerScore((s) => s + 100 + bonus);
+      setCorrectCount((c) => c + 1);
     }
     setTimeout(advance, 1000);
   };

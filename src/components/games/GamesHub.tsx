@@ -129,7 +129,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     setScreen('playing');
   }, [selectedDifficulty]);
 
-  const handleComplete = useCallback(async (score: number) => {
+  const handleComplete = useCallback(async (score: number, correctAnswers = 0) => {
     if (!session || completedRef.current) return;
     completedRef.current = true;
     setLastScore(score);
@@ -146,6 +146,10 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         activityType: 'game',
         theme: `game:${session.gameType}`,
         xpEarned: award.finalXp,
+        // A round's questions, and how many were answered right. Without these
+        // the weekly chart drew nothing for any game ever played.
+        itemsSeen: GAME_ROUND_SIZE[session.gameType],
+        itemsCorrect: correctAnswers,
       });
     }
 

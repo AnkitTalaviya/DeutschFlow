@@ -225,9 +225,13 @@ export const sessionsApi = {
     totalWords?: number;
     forgotCount?: number;
     masteredCount?: number;
+    /** The learner's calendar day (yyyy-mm-dd), so days mean their calendar. */
+    localDate?: string;
     sessionWords?: Array<{ word: string; translation: string }>;
   }) => api.post<RecordSessionResult>('/api/sessions/record', payload),
-  list:  (limit?: number) => api.get<StudySession[]>(`/api/sessions?limit=${limit ?? 30}`),
+  list:  (limit?: number, since?: string) => api.get<StudySession[]>(
+    `/api/sessions?limit=${limit ?? 30}${since ? `&since=${since}` : ''}`,
+  ),
   today: () => api.get<{ sessions: StudySession[]; totalXp: number; date: string }>('/api/sessions/today'),
 };
 

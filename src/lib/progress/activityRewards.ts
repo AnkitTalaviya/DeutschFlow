@@ -50,11 +50,25 @@ export async function recordActivity({
   activityType,
   theme,
   xpEarned,
+  itemsSeen = 0,
+  itemsCorrect = 0,
 }: {
   uid: string;
   activityType: ActivityType;
   theme: string;
   xpEarned: number;
+  /**
+   * How many things this activity put in front of the learner — questions in a
+   * round, words in a drill, one grammar topic.
+   *
+   * The weekly activity chart plots exactly these two numbers. Until they were
+   * passed, this function sent only XP, the backend defaulted both to 0, and
+   * every activity except a completed flashcard session drew a flat line. The
+   * chart looked broken because it was being fed nothing to draw.
+   */
+  itemsSeen?: number;
+  /** How many of those went well — correct answers, mastered cards. */
+  itemsCorrect?: number;
 }): Promise<{ xpAwarded: number; newStreak: number }> {
   if (xpEarned <= 0) return { xpAwarded: 0, newStreak: 0 };
 
@@ -72,6 +86,12 @@ export async function recordActivity({
     sessionType: sessionTypeMap[activityType] ?? 'vocab',
     theme,
     xpEarned,
+    totalWords:    itemsSeen,
+    masteredCount: itemsCorrect,
+    forgotCount:   Math.max(0, itemsSeen - itemsCorrect),
+    // The day this belongs to is the learner's, not the server's. See the
+    // localDate note in backend/src/routes/sessions.ts.
+    localDate: getLocalISODate(),
   });
 
   return { xpAwarded: result.xpAwarded, newStreak: result.newStreak };

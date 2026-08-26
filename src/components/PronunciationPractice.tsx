@@ -150,6 +150,9 @@ export function PronunciationPractice() {
             activityType: 'pronunciation',
             theme: `pronunciation:session:${batchesDue}`,
             xpEarned: batchXp > 0 ? batchXp : 15,
+            // A batch fires once per PRONUNCIATION_BATCH successful words.
+            itemsSeen: PRONUNCIATION_BATCH,
+            itemsCorrect: PRONUNCIATION_BATCH,
           });
         }
       }

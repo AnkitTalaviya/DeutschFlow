@@ -374,6 +374,8 @@ export function AIStoryGenerator() {
         activityType: 'story',
         theme: `story:${story.title.slice(0, 50)}`,
         xpEarned: award?.finalXp ?? 20,
+        itemsSeen: 1,
+        itemsCorrect: 1,
       });
     }, 60_000); // 60 s on the story page = meaningful read
     return () => clearTimeout(timer);

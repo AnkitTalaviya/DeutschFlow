@@ -30,7 +30,7 @@ interface SatzbauProps {
   difficulty: GameDifficulty;
   opponentName?: string;
   opponentScore?: number;
-  onComplete: (score: number) => void;
+  onComplete: (score: number, correctAnswers?: number) => void;
   /** Score so far, so a live opponent can watch it climb. */
   onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
@@ -121,7 +121,7 @@ export function Satzbau({
   }, [timeLeft, verdict, finished, question, advance]);
 
   useEffect(() => {
-    if (finished) onComplete(score);
+    if (finished) onComplete(score, score);
   }, [finished, onComplete, score]);
 
   useEffect(() => { onProgress?.(score); }, [score, onProgress]);

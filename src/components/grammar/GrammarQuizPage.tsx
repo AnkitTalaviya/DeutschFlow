@@ -248,6 +248,9 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
             activityType: 'grammar_quiz',
             theme: `quiz:${topic.id}:${result.score}`,
             xpEarned: quizXp(result.score),
+            // score is a percentage; the chart wants the counts behind it.
+            itemsSeen: totalQuestions,
+            itemsCorrect: Math.round((result.score / 100) * totalQuestions),
           });
         }
       } catch (error) {
