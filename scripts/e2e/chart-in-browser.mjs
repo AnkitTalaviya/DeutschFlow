@@ -9,7 +9,8 @@ import puppeteer from 'puppeteer';
 import { makeAccount, api } from './seed-accounts.mjs';
 import { execSync } from 'node:child_process';
 
-const APP = 'http://localhost:3000';
+// Overridable: another dev server may already hold :3000.
+const APP = process.env.E2E_APP ?? 'http://localhost:3000';
 const pass = [];
 const fail = [];
 const check = (ok, label, detail = '') => {
@@ -101,6 +102,39 @@ check(areas > 0, 'the chart renders its series', `${areas} area paths`);
 
 const reviewedLabel = (after.match(/(\d+)\s*(reviewed|wiederholt)/i) ?? [])[1];
 check(Number(reviewedLabel) > 0, 'the week total is non-zero', `reviewed=${reviewedLabel}`);
+
+// ── The reported state: a streak with nothing countable behind it ────────────
+// Two days of what the focus timer writes — XP, no counts. Before the fallback
+// this rendered as "Nothing tracked yet this week" beside a live 2-day streak.
+const P = await makeAccount('Passive Browser', `e2e-passive-${stamp}@example.test`);
+const day = (o) => { const d = new Date(); d.setDate(d.getDate() + o);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+for (const off of [-1, 0]) {
+  sql(`insert into study_session (user_id, session_type, theme, xp_earned, total_words, forgot_count, mastered_count, date, created_at) values ('${P.userId}', 'vocab', 'focus:time:1', 12, 0, 0, 0, '${day(off)}', now())`);
+}
+sql(`update profile set streak = 2, last_study_date = '${day(0)}' where id = '${P.userId}'`);
+
+const pctx = await browser.createBrowserContext();
+const ppage = await pctx.newPage();
+await ppage.setViewport({ width: 430, height: 1200 });
+await ppage.evaluateOnNewDocument(() => {
+  if (navigator.serviceWorker) navigator.serviceWorker.register = () => Promise.reject(new Error('off'));
+});
+await pctx.setCookie(...P.cookie.split('; ').map((kv) => {
+  const i = kv.indexOf('=');
+  return { name: kv.slice(0, i), value: kv.slice(i + 1), domain: 'localhost', path: '/' };
+}));
+await ppage.goto(APP, { waitUntil: 'networkidle2' });
+await new Promise((r) => setTimeout(r, 5000));
+const ptext = await ppage.evaluate(() => document.body.innerText.replace(/\n+/g, ' | '));
+check(/\|\s*2\s*\|/.test(ptext) || /🔥/.test(ptext), 'the streak shows', '');
+check(!/Nothing tracked yet this week/i.test(ptext),
+  'a 2-day streak no longer sits beside an empty week',
+  (ptext.match(/WEEKLY ACTIVITY[^|]*(\|[^|]*){0,6}/) ?? [''])[0].slice(0, 110));
+const pAreas = await ppage.evaluate(() =>
+  document.querySelectorAll('.recharts-area-area, .recharts-area-curve').length);
+check(pAreas > 0, 'and the chart draws those days', `${pAreas} area paths`);
+await ppage.screenshot({ path: 'chart-passive.png' });
 
 await page.screenshot({ path: 'chart-after.png' });
 console.log(`\n${pass.length} passed, ${fail.length} failed`);

@@ -167,3 +167,38 @@ check(drawable > 0, 'the week has something to draw', `sum(totalWords) = ${drawa
 
 console.log(`\n${pass.length} passed, ${fail.length} failed`);
 if (fail.length) console.log('FAILED:\n  - ' + fail.join('\n  - '));
+
+// ── 6. The reported case: a live streak beside an empty week ─────────────────
+console.log('\nREPORTED CASE — 2-day streak, "This week" empty');
+const P = await makeAccount('Passive Browser', `e2e-passive-${stamp}@example.test`);
+
+// Exactly what the background focus timer writes: XP, no counts. Two days of it.
+for (const off of [-1, 0]) {
+  sql(`insert into study_session (user_id, session_type, theme, xp_earned, total_words, forgot_count, mastered_count, date, created_at) values ('${P.userId}', 'vocab', 'focus:time:1', 12, 0, 0, 0, '${localDay(off)}', now() - interval '${-off} days')`);
+}
+sql(`update profile set streak = 2, last_study_date = '${localDay(0)}' where id = '${P.userId}'`);
+sql(`insert into user_streak (user_id, current_streak, longest_streak, last_study_date, streak_start_date, updated_at) values ('${P.userId}', 2, 2, '${localDay(0)}', '${localDay(-1)}', now()) on conflict (user_id) do update set current_streak = 2, last_study_date = '${localDay(0)}'`);
+
+const pm = await api(P, '/api/user/me');
+check(pm.body?.streak === 2, 'the streak reads 2', `streak=${pm.body?.streak}`);
+
+const pSessions = await api(P, '/api/sessions?limit=100');
+const rowsBack = pSessions.body ?? [];
+check(rowsBack.length === 2, 'both days are returned by the API', `${rowsBack.length} rows`);
+check(rowsBack.every((r) => (r.totalWords ?? 0) === 0),
+  'and both carry zero counts — nothing the chart could plot before',
+  `totalWords: ${rowsBack.map((r) => r.totalWords).join(', ')}`);
+check(rowsBack.every((r) => (r.xpEarned ?? 0) > 0),
+  'but every row does carry XP, which is what the fallback uses',
+  `xpEarned: ${rowsBack.map((r) => r.xpEarned).join(', ')}`);
+
+// The chart logic itself is covered by weeklyChart.test.ts (it is TypeScript and
+// cannot be imported here). What this proves is the input that logic receives:
+// two days that the old rule — sum(totalWords) > 0 — called empty, and that the
+// new rule sees as active because they carry XP. The browser check confirms the
+// rendering.
+const oldRuleSaysEmpty = rowsBack.every((r) => (r.totalWords ?? 0) === 0);
+const newRuleSeesDays  = new Set(rowsBack.filter((r) => (r.xpEarned ?? 0) > 0).map((r) => r.date));
+check(oldRuleSaysEmpty && newRuleSeesDays.size === 2,
+  'the old rule saw an empty week; the new one sees 2 active days',
+  `days=${[...newRuleSeesDays].join(', ')}`);

@@ -7,7 +7,8 @@
 import puppeteer from 'puppeteer';
 import { makeAccount, api } from './seed-accounts.mjs';
 
-const APP = 'http://localhost:3000';
+// Overridable: another dev server may already hold :3000.
+const APP = process.env.E2E_APP ?? 'http://localhost:3000';
 const pass = [];
 const fail = [];
 const check = (ok, label, detail = '') => {
