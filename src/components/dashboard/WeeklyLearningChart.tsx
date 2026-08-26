@@ -103,7 +103,17 @@ export function WeeklyLearningChart({
         )}
       </div>
 
-      {/* Chart */}
+      {/* An all-zero week rendered as two flat lines pinned to the bottom, with
+          no Y axis and no message — indistinguishable from a broken feed. That
+          is exactly how this looked while nothing was reporting its counts. */}
+      {totalReviewed === 0 && totalRetained === 0 ? (
+        <div className="flex h-48 flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-df-line px-6 text-center">
+          <p className="text-sm font-bold text-df-tx3">
+            {isCurrentWeek ? t('weeklyChart.emptyThisWeek') : t('weeklyChart.emptyPastWeek')}
+          </p>
+          <p className="text-xs text-df-tx4">{t('weeklyChart.emptyHint')}</p>
+        </div>
+      ) : (
       <div className="h-48">
         <ResponsiveContainer width="100%" height="100%">
           <AreaChart data={data}>
@@ -155,6 +165,7 @@ export function WeeklyLearningChart({
           </AreaChart>
         </ResponsiveContainer>
       </div>
+      )}
     </section>
   );
 }

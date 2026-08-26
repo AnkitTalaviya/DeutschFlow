@@ -949,7 +949,10 @@
     "reviewed": "Reviewed",
     "retained": "Retained",
     "reviewedCount": "{{count}} reviewed",
-    "retainedCount": "{{count}} retained"
+    "retainedCount": "{{count}} retained",
+    "emptyThisWeek": "Nothing tracked yet this week",
+    "emptyPastWeek": "Nothing tracked that week",
+    "emptyHint": "Review cards, play a game or take a quiz — it shows up here."
   },
   "weakAreas": {
     "weakWords": "Weak Words",

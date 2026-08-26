@@ -949,7 +949,10 @@
     "reviewed": "Wiederholt",
     "retained": "Behalten",
     "reviewedCount": "{{count}} wiederholt",
-    "retainedCount": "{{count}} behalten"
+    "retainedCount": "{{count}} behalten",
+    "emptyThisWeek": "Diese Woche noch nichts",
+    "emptyPastWeek": "In dieser Woche nichts",
+    "emptyHint": "Karten wiederholen, ein Spiel spielen oder ein Quiz machen — es erscheint hier."
   },
   "weakAreas": {
     "weakWords": "Schwache Wörter",

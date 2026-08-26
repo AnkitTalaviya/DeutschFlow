@@ -1,11 +1,23 @@
 import { getLocalISODate, getShiftedLocalISODate } from '../date';
 import type { SRSItem } from '../../types';
 
-// Sessions store `date` as a UTC ISO timestamp. This converts it to the
-// user's local calendar date so comparisons match getLocalISODate().
+/**
+ * The calendar day a session belongs to.
+ *
+ * `study_session.date` is a plain `YYYY-MM-DD` string, not a timestamp — the
+ * comment here used to claim otherwise, and the code believed it. Round-tripping
+ * it through `new Date()` parses a date-only ISO string as UTC **midnight**,
+ * which `getLocalISODate` then read back with local getters: for every user west
+ * of UTC that returned the *previous* day, so the whole week shifted one bar
+ * left and today was permanently empty.
+ *
+ * The stored string is already the day. Use it.
+ */
 function sessionLocalDate(session: StudySessionSummary): string | undefined {
   if (!session.date) return undefined;
-  return getLocalISODate(new Date(session.date));
+  // Tolerate a full ISO timestamp too: older rows and any caller that still
+  // passes one should not silently drop out of the chart.
+  return session.date.length > 10 ? getLocalISODate(new Date(session.date)) : session.date;
 }
 
 export interface StudySessionSummary {
