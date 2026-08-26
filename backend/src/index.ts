@@ -38,9 +38,7 @@ const PORT = Number(process.env.PORT ?? 4000);
 // '1' means trust exactly one hop (the Heroku router). Adjust for your infra.
 app.set('trust proxy', 1);
 
-// ── Serve React frontend FIRST — before middleware so assets skip API overhead
 const FRONTEND = path.join(process.cwd(), 'dist');
-app.use(express.static(FRONTEND));
 
 // ── Correlation ID — attaches X-Request-ID to every request ──────────────────
 app.use(correlationId);
@@ -49,16 +47,63 @@ app.use(correlationId);
 app.use(requestLogger);
 
 // ── Security headers (Helmet) ─────────────────────────────────────────────────
+// Helmet runs BEFORE express.static. It used to run after, which meant index.html
+// and every asset were served without a CSP, HSTS or nosniff — the headers only
+// reached API responses, where a CSP does almost nothing. A JSON body cannot be
+// XSS'd; the HTML page is the thing that needed protecting.
+//
+// Because these directives now actually apply to the page, every origin the SPA
+// genuinely loads has to be listed. A missing one does not throw — the browser
+// blocks the resource and logs a console warning — so an omission here surfaces
+// as a blank page or a silently dead feature. Each entry below was traced to the
+// code that loads it; `img-src https:` is the one deliberate wildcard, for
+// DiceBear avatars and remote lesson imagery.
+const APPWRITE_ORIGIN = new URL(
+  process.env.VITE_APPWRITE_ENDPOINT?.trim() || 'https://fra.cloud.appwrite.io/v1',
+).origin;
+
 app.use(helmet({
   contentSecurityPolicy: {
     directives: {
-      defaultSrc:              ["'self'"],
-      scriptSrc:               ["'self'", "'unsafe-inline'"],
-      styleSrc:                ["'self'", "'unsafe-inline'"],
-      imgSrc:                  ["'self'", 'data:', 'https:'],
-      connectSrc:              ["'self'", 'https://generativelanguage.googleapis.com'],
-      fontSrc:                 ["'self'"],
+      defaultSrc: ["'self'"],
+      scriptSrc: [
+        "'self'",
+        "'unsafe-inline'",
+        'https://js.stripe.com',            // pricing-table.js, loaded from index.html
+        'https://checkout.razorpay.com',    // injected as a <script> by useCredits.ts
+      ],
+      styleSrc: [
+        "'self'",
+        "'unsafe-inline'",
+        'https://fonts.googleapis.com',     // @import in the built CSS: Cormorant Garamond + Inter
+      ],
+      fontSrc: [
+        "'self'",
+        'https://fonts.gstatic.com',        // the font files that @import then pulls
+        'data:',
+      ],
+      imgSrc: ["'self'", 'data:', 'https:'],
+      connectSrc: [
+        "'self'",
+        'https://generativelanguage.googleapis.com',  // BYOK Gemini, called from the browser.
+                                                      // Credit-path AI is NOT here: the browser
+                                                      // calls our own origin and the server talks
+                                                      // to DeepSeek, which CSP never sees.
+        APPWRITE_ORIGIN,                              // version-gate config document
+        'https://api.stripe.com',
+        'https://api.dictionaryapi.dev',              // DictionarySearch.tsx free-dictionary lookup
+        'https://api.mymemory.translated.world',      // DictionarySearch.tsx translation fallback
+      ],
+      frameSrc: [
+        "'self'",
+        'https://js.stripe.com',            // the pricing table renders in its own iframe
+        'https://hooks.stripe.com',
+        'https://api.razorpay.com',         // Razorpay checkout modal
+        'https://checkout.razorpay.com',
+      ],
       objectSrc:               ["'none'"],
+      baseUri:                 ["'self'"],
+      formAction:              ["'self'"],
       upgradeInsecureRequests: [],
     },
   },
@@ -86,6 +131,12 @@ app.use(cors({
   },
   credentials: true,
 }));
+
+// ── Serve React frontend ──────────────────────────────────────────────────────
+// Mounted here rather than at the top of the file so the security headers above
+// actually reach index.html and the assets. Static files still short-circuit
+// before any API router, body parser or rate limiter below.
+app.use(express.static(FRONTEND));
 
 // ── Stripe webhook must use raw body BEFORE express.json() ───────────────────
 app.use(
