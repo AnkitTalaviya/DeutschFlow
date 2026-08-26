@@ -86,6 +86,23 @@ export function buildWeeklyReviewData(
       measured,
       /** What the chart draws: real counts where they exist, else the day's XP. */
       value: measured ? reviewed : xp,
+      /**
+       * XP shown only for the days that have nothing else to show.
+       *
+       * It is a separate series so it can carry its own colour: one series
+       * holding both words and XP had to be drawn in a single colour, which is
+       * how the legend came to show XP in amber while the line drawing that XP
+       * used the words colour.
+       *
+       * Zero rather than null on the other days. Nulls looked right in
+       * principle — a gap rather than a dip — but with a day missing between
+       * two values the line has nothing to connect to and collapses into
+       * disconnected stubs. Every series runs the width of the week.
+       *
+       * This counts only unmeasured days, so the legend total matches what the
+       * amber line actually draws rather than the week's whole XP.
+       */
+      xpSeries: measured ? 0 : xp,
       /** True when the day had any activity at all, counted or not. */
       active: measured || xp > 0 || matchingSessions.length > 0,
     };

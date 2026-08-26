@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis } from 'recharts';
 import { buildWeeklyReviewData, type StudySessionSummary } from '../../lib/progress/metrics';
 import { getShiftedLocalISODate } from '../../lib/date';
+import { useChartPalette } from '../../lib/theme/chartColors';
 
 const MAX_WEEKS_BACK = 12;
 
@@ -27,6 +28,10 @@ export function WeeklyLearningChart({
   const { t } = useTranslation();
   const [weekOffset, setWeekOffset] = useState(0);
 
+  // These end up as SVG attributes, which do not follow a CSS variable once
+  // set, so the palette is read from the document and re-read when it changes.
+  const palette = useChartPalette();
+
   const data = useMemo(
     () => buildWeeklyReviewData(studySessions, weekOffset),
     [studySessions, weekOffset],
@@ -34,7 +39,8 @@ export function WeeklyLearningChart({
 
   const totalReviewed = data.reduce((s, d) => s + d.reviewed, 0);
   const totalRetained = data.reduce((s, d) => s + d.retained, 0);
-  const totalXp       = data.reduce((s, d) => s + d.xp, 0);
+  // Only the days the amber series actually draws, so the legend matches it.
+  const totalXp       = data.reduce((s, d) => s + d.xpSeries, 0);
   const dateRange     = formatDateRange(weekOffset);
   const isCurrentWeek = weekOffset === 0;
 
@@ -95,13 +101,13 @@ export function WeeklyLearningChart({
       {/* Mini stats */}
       <div className="flex items-center gap-4 text-xs font-bold">
         <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#0E2547]" />
+          <span className="h-2.5 w-2.5 rounded-full" style={{ background: palette.reviewed }} />
           <span className="text-df-tx3">
             {t('weeklyChart.reviewedCount', { count: totalReviewed })}
           </span>
         </span>
         <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-df-mint" />
+          <span className="h-2.5 w-2.5 rounded-full" style={{ background: palette.retained }} />
           <span className="text-df-tx3">
             {t('weeklyChart.retainedCount', { count: totalRetained })}
           </span>
@@ -111,7 +117,7 @@ export function WeeklyLearningChart({
             is what stops the chart looking wrong. */}
         {daysOnlyXp > 0 && (
           <span className="flex items-center gap-1.5">
-            <span className="h-2.5 w-2.5 rounded-full bg-df-amber" />
+            <span className="h-2.5 w-2.5 rounded-full" style={{ background: palette.xp }} />
             <span className="text-df-tx3">{t('weeklyChart.xpCount', { count: totalXp })}</span>
           </span>
         )}
@@ -142,18 +148,22 @@ export function WeeklyLearningChart({
           <AreaChart data={data}>
             <defs>
               <linearGradient id="reviewedGradient" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stopColor="#0E2547" stopOpacity={0.35} />
-                <stop offset="100%" stopColor="#0E2547" stopOpacity={0} />
+                <stop offset="0%" stopColor={palette.reviewed} stopOpacity={0.35} />
+                <stop offset="100%" stopColor={palette.reviewed} stopOpacity={0} />
               </linearGradient>
               <linearGradient id="retainedGradient" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stopColor="#10b981" stopOpacity={0.28} />
-                <stop offset="100%" stopColor="#10b981" stopOpacity={0} />
+                <stop offset="0%" stopColor={palette.retained} stopOpacity={0.28} />
+                <stop offset="100%" stopColor={palette.retained} stopOpacity={0} />
+              </linearGradient>
+              <linearGradient id="xpGradient" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0%" stopColor={palette.xp} stopOpacity={0.3} />
+                <stop offset="100%" stopColor={palette.xp} stopOpacity={0} />
               </linearGradient>
             </defs>
-            <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.18)" vertical={false} />
+            <CartesianGrid strokeDasharray="3 3" stroke={palette.axis} strokeOpacity={0.25} vertical={false} />
             <XAxis
               dataKey="label"
-              tick={{ fontSize: 11, fill: '#94a3b8' }}
+              tick={{ fontSize: 11, fill: palette.axis }}
               axisLine={false}
               tickLine={false}
             />
@@ -165,28 +175,41 @@ export function WeeklyLearningChart({
                 color: '#fff',
                 fontSize: 12,
               }}
-              formatter={(shown: number, name: string, entry: { payload?: { measured?: boolean } }) => {
+              formatter={(shown: number, name: string) => {
                 if (name === 'retained') return [shown, t('weeklyChart.retained')];
-                // `value` is real counts on a measured day and the day's XP
-                // otherwise; saying "reviewed" for XP would be a lie.
-                const measured = entry?.payload?.measured !== false;
-                return [shown, measured ? t('weeklyChart.reviewed') : t('weeklyChart.xpOnly')];
+                if (name === 'xp')       return [shown, t('weeklyChart.xpOnly')];
+                return [shown, t('weeklyChart.reviewed')];
               }}
               labelFormatter={(label) => `Date: ${label}`}
             />
+            {/* Three series, three colours, each matching the legend entry that
+                names it. All run the width of the week: a series that skipped
+                days collapsed into disconnected stubs wherever a day between
+                two values was missing. */}
             <Area
               type="monotone"
-              dataKey="value"
-              stroke="#0E2547"
+              dataKey="reviewed"
+              name="reviewed"
+              stroke={palette.reviewed}
               fill="url(#reviewedGradient)"
               strokeWidth={2.5}
             />
             <Area
               type="monotone"
               dataKey="retained"
-              stroke="#10b981"
+              name="retained"
+              stroke={palette.retained}
               fill="url(#retainedGradient)"
               strokeWidth={2.5}
+            />
+            <Area
+              type="monotone"
+              dataKey="xpSeries"
+              name="xp"
+              stroke={palette.xp}
+              fill="url(#xpGradient)"
+              strokeWidth={2.5}
+              strokeDasharray="4 3"
             />
           </AreaChart>
         </ResponsiveContainer>

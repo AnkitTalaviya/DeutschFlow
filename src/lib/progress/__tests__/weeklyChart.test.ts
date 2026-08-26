@@ -179,3 +179,52 @@ describe('a day with activity but nothing countable', () => {
     expect(byDay['2026-04-22'].value).toBe(18);
   });
 });
+
+/**
+ * The legend and the lines have to agree. One series carrying both words and
+ * XP could only be drawn in one colour, so the legend showed XP in amber while
+ * the line drawing it used the words colour. Splitting them means each day
+ * feeds exactly one series.
+ */
+describe('the two measures never share a series', () => {
+  const REF3 = new Date(2026, 3, 24, 12, 0, 0);
+
+  it('a measured day feeds the reviewed series only', () => {
+    const day = buildWeeklyReviewData(
+      [{ date: '2026-04-24', totalWords: 15, masteredCount: 9, xpEarned: 200 }],
+      0, REF3,
+    ).at(-1)!;
+    expect(day.reviewed).toBe(15);
+    expect(day.xpSeries).toBe(0);
+  });
+
+  it('an XP-only day feeds the xp series only', () => {
+    const day = buildWeeklyReviewData(
+      [{ date: '2026-04-24', totalWords: 0, masteredCount: 0, xpEarned: 12 }],
+      0, REF3,
+    ).at(-1)!;
+    expect(day.xpSeries).toBe(12);
+    expect(day.reviewed).toBe(0);
+  });
+
+  it('a day with nothing sits at zero in both', () => {
+    const day = buildWeeklyReviewData([], 0, REF3).at(-1)!;
+    expect(day.reviewed).toBe(0);
+    expect(day.xpSeries).toBe(0);
+  });
+
+  it('never puts a value in both series on the same day', () => {
+    const week = buildWeeklyReviewData(
+      [
+        { date: '2026-04-24', totalWords: 0, masteredCount: 0, xpEarned: 12 },
+        { date: '2026-04-23', totalWords: 20, masteredCount: 15, xpEarned: 300 },
+        { date: '2026-04-22', totalWords: 0, masteredCount: 0, xpEarned: 8 },
+      ],
+      0, REF3,
+    );
+    // A day is either measured or it is not; it never contributes to both.
+    for (const day of week) {
+      expect(day.reviewed > 0 && day.xpSeries > 0).toBe(false);
+    }
+  });
+});
