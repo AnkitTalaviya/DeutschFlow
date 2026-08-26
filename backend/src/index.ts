@@ -63,19 +63,36 @@ app.use(helmet({
     directives: {
       defaultSrc:              ["'self'"],
       // js.stripe.com: the pricing-table web component, loaded from index.html.
-      scriptSrc:               ["'self'", "'unsafe-inline'", 'https://js.stripe.com'],
+      // checkout.razorpay.com: useCredits.ts injects it as a <script> at runtime.
+      scriptSrc: [
+        "'self'",
+        "'unsafe-inline'",
+        'https://js.stripe.com',
+        'https://checkout.razorpay.com',
+      ],
       // fonts.googleapis.com serves the stylesheet; the files come from gstatic.
       styleSrc:                ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
       fontSrc:                 ["'self'", 'https://fonts.gstatic.com', 'data:'],
       imgSrc:                  ["'self'", 'data:', 'https:'],
       connectSrc: [
         "'self'",
-        'https://generativelanguage.googleapis.com',  // BYOK Gemini, called from the browser
+        'https://generativelanguage.googleapis.com',  // BYOK Gemini, called from the browser.
+                                                      // Credit-path AI is deliberately absent: the
+                                                      // browser calls this origin and the server
+                                                      // talks to DeepSeek, a hop CSP never sees.
         APPWRITE_ORIGIN,                              // version-gate config document
         'https://api.stripe.com',
+        'https://api.dictionaryapi.dev',              // DictionarySearch.tsx free-dictionary lookup
+        'https://api.mymemory.translated.world',      // DictionarySearch.tsx translation fallback
       ],
-      // The Stripe pricing table renders in its own iframe.
-      frameSrc:                ["'self'", 'https://js.stripe.com', 'https://hooks.stripe.com'],
+      // Stripe's pricing table and Razorpay's checkout each render in their own iframe.
+      frameSrc: [
+        "'self'",
+        'https://js.stripe.com',
+        'https://hooks.stripe.com',
+        'https://api.razorpay.com',
+        'https://checkout.razorpay.com',
+      ],
       objectSrc:               ["'none'"],
       baseUri:                 ["'self'"],
       formAction:              ["'self'"],
