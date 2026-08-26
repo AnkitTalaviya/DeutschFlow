@@ -952,7 +952,10 @@
     "retainedCount": "{{count}} behalten",
     "emptyThisWeek": "Diese Woche noch nichts",
     "emptyPastWeek": "In dieser Woche nichts",
-    "emptyHint": "Karten wiederholen, ein Spiel spielen oder ein Quiz machen — es erscheint hier."
+    "emptyHint": "Karten wiederholen, ein Spiel spielen oder ein Quiz machen — es erscheint hier.",
+    "xpOnly": "XP verdient",
+    "xpCount_other": "{{count}} XP",
+    "xpCount_one": "1 XP"
   },
   "weakAreas": {
     "weakWords": "Schwache Wörter",

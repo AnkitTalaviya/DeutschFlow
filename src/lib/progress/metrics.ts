@@ -60,12 +60,34 @@ export function buildWeeklyReviewData(
     const matchingSessions = sessions.filter((session) => sessionLocalDate(session) === dateKey);
     const reviewed = matchingSessions.reduce((sum, session) => sum + (session.totalWords ?? 0), 0);
     const retained = matchingSessions.reduce((sum, session) => sum + (session.masteredCount ?? 0), 0);
+    const xp       = matchingSessions.reduce((sum, session) => sum + (session.xpEarned ?? 0), 0);
+
+    /**
+     * Whether this day has counts of its own, or only XP.
+     *
+     * Two kinds of day have activity but nothing to count. The background focus
+     * timer credits a streak day for five minutes of browsing and reviews
+     * nothing, so it stores zeros. And every session recorded before activities
+     * began reporting their counts is stored with zeros that cannot be
+     * reconstructed. Both used to render as a flat, empty week sitting next to a
+     * live streak — the app crediting a day and denying it in the same screen.
+     *
+     * XP is the one number every session has ever recorded, so it stands in.
+     * The chart labels such a day as XP rather than passing it off as words.
+     */
+    const measured = reviewed > 0 || retained > 0;
 
     return {
       date: dateKey,
       label: dateKey.slice(5), // MM-DD
       reviewed,
       retained,
+      xp,
+      measured,
+      /** What the chart draws: real counts where they exist, else the day's XP. */
+      value: measured ? reviewed : xp,
+      /** True when the day had any activity at all, counted or not. */
+      active: measured || xp > 0 || matchingSessions.length > 0,
     };
   });
 }

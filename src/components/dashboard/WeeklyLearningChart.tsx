@@ -34,8 +34,22 @@ export function WeeklyLearningChart({
 
   const totalReviewed = data.reduce((s, d) => s + d.reviewed, 0);
   const totalRetained = data.reduce((s, d) => s + d.retained, 0);
+  const totalXp       = data.reduce((s, d) => s + d.xp, 0);
   const dateRange     = formatDateRange(weekOffset);
   const isCurrentWeek = weekOffset === 0;
+
+  /**
+   * A week is empty only when nothing happened — not merely when nothing was
+   * countable.
+   *
+   * Checking the counts alone said "Nothing tracked yet this week" to someone
+   * the app was simultaneously crediting with a streak, because a day earned by
+   * the focus timer, and every session recorded before activities reported
+   * their counts, stores zeros. Those days carry XP, and `value` falls back to
+   * it, so the chart has something true to draw.
+   */
+  const hasActivity = data.some((d) => d.active);
+  const daysOnlyXp  = data.filter((d) => !d.measured && d.xp > 0).length;
 
   return (
     <section className="space-y-4 rounded-[2rem] border border-df-line p-5 shadow-sm bg-df-s1">
@@ -92,6 +106,15 @@ export function WeeklyLearningChart({
             {t('weeklyChart.retainedCount', { count: totalRetained })}
           </span>
         </span>
+        {/* Days the app credited but could not measure — a focus-timer day, or
+            anything recorded before activities reported their counts. Naming it
+            is what stops the chart looking wrong. */}
+        {daysOnlyXp > 0 && (
+          <span className="flex items-center gap-1.5">
+            <span className="h-2.5 w-2.5 rounded-full bg-df-amber" />
+            <span className="text-df-tx3">{t('weeklyChart.xpCount', { count: totalXp })}</span>
+          </span>
+        )}
         {!isCurrentWeek && (
           <button
             type="button"
@@ -106,7 +129,7 @@ export function WeeklyLearningChart({
       {/* An all-zero week rendered as two flat lines pinned to the bottom, with
           no Y axis and no message — indistinguishable from a broken feed. That
           is exactly how this looked while nothing was reporting its counts. */}
-      {totalReviewed === 0 && totalRetained === 0 ? (
+      {!hasActivity ? (
         <div className="flex h-48 flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-df-line px-6 text-center">
           <p className="text-sm font-bold text-df-tx3">
             {isCurrentWeek ? t('weeklyChart.emptyThisWeek') : t('weeklyChart.emptyPastWeek')}
@@ -142,15 +165,18 @@ export function WeeklyLearningChart({
                 color: '#fff',
                 fontSize: 12,
               }}
-              formatter={(value: number, name: string) => [
-                value,
-                name === 'reviewed' ? t('weeklyChart.reviewed') : t('weeklyChart.retained'),
-              ]}
+              formatter={(shown: number, name: string, entry: { payload?: { measured?: boolean } }) => {
+                if (name === 'retained') return [shown, t('weeklyChart.retained')];
+                // `value` is real counts on a measured day and the day's XP
+                // otherwise; saying "reviewed" for XP would be a lie.
+                const measured = entry?.payload?.measured !== false;
+                return [shown, measured ? t('weeklyChart.reviewed') : t('weeklyChart.xpOnly')];
+              }}
               labelFormatter={(label) => `Date: ${label}`}
             />
             <Area
               type="monotone"
-              dataKey="reviewed"
+              dataKey="value"
               stroke="#0E2547"
               fill="url(#reviewedGradient)"
               strokeWidth={2.5}

@@ -106,3 +106,76 @@ describe('day bucketing, with the stored YYYY-MM-DD shape', () => {
     expect(data.reduce((s, d) => s + d.reviewed, 0)).toBe(0);
   });
 });
+
+/**
+ * The case the user actually hit: a live streak beside an empty week.
+ *
+ * The background focus timer credits a streak day for five minutes of browsing
+ * and reviews nothing, so it stores total_words = 0. Every session recorded
+ * before activities began reporting counts is stored the same way, and those
+ * zeros cannot be reconstructed. Both used to render as "nothing this week"
+ * next to a streak the app was crediting in the same screen.
+ */
+describe('a day with activity but nothing countable', () => {
+  const REF2 = new Date(2026, 3, 24, 12, 0, 0);
+
+  it('falls back to the day\'s XP so the day is visible', () => {
+    const data = buildWeeklyReviewData(
+      [{ date: '2026-04-24', totalWords: 0, masteredCount: 0, xpEarned: 12 }],
+      0,
+      REF2,
+    );
+    const today = data.at(-1)!;
+    expect(today.value).toBe(12);
+    expect(today.measured).toBe(false);
+    expect(today.active).toBe(true);
+  });
+
+  it('real counts win over XP on a day that has both', () => {
+    const data = buildWeeklyReviewData(
+      [{ date: '2026-04-24', totalWords: 20, masteredCount: 15, xpEarned: 300 }],
+      0,
+      REF2,
+    );
+    const today = data.at(-1)!;
+    expect(today.value).toBe(20);
+    expect(today.measured).toBe(true);
+  });
+
+  it('a day with genuinely nothing stays empty', () => {
+    const data = buildWeeklyReviewData([], 0, REF2);
+    expect(data.every((d) => d.active)).toBe(false);
+    expect(data.every((d) => d.value === 0)).toBe(true);
+  });
+
+  it('two focus-only days read as an active week, not an empty one', () => {
+    // Exactly the reported state: streak 2, no countable review.
+    const data = buildWeeklyReviewData(
+      [
+        { date: '2026-04-24', totalWords: 0, masteredCount: 0, xpEarned: 12 },
+        { date: '2026-04-23', totalWords: 0, masteredCount: 0, xpEarned: 24 },
+      ],
+      0,
+      REF2,
+    );
+    expect(data.some((d) => d.active)).toBe(true);
+    expect(data.filter((d) => d.active)).toHaveLength(2);
+    expect(data.reduce((s, d) => s + d.value, 0)).toBe(36);
+  });
+
+  it('mixes a measured day and an unmeasured one without confusing them', () => {
+    const data = buildWeeklyReviewData(
+      [
+        { date: '2026-04-24', totalWords: 0, masteredCount: 0, xpEarned: 12 },
+        { date: '2026-04-22', totalWords: 18, masteredCount: 14, xpEarned: 200 },
+      ],
+      0,
+      REF2,
+    );
+    const byDay = Object.fromEntries(data.map((d) => [d.date, d]));
+    expect(byDay['2026-04-24'].measured).toBe(false);
+    expect(byDay['2026-04-24'].value).toBe(12);
+    expect(byDay['2026-04-22'].measured).toBe(true);
+    expect(byDay['2026-04-22'].value).toBe(18);
+  });
+});

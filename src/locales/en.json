@@ -952,7 +952,10 @@
     "retainedCount": "{{count}} retained",
     "emptyThisWeek": "Nothing tracked yet this week",
     "emptyPastWeek": "Nothing tracked that week",
-    "emptyHint": "Review cards, play a game or take a quiz — it shows up here."
+    "emptyHint": "Review cards, play a game or take a quiz — it shows up here.",
+    "xpOnly": "XP earned",
+    "xpCount_other": "{{count}} XP",
+    "xpCount_one": "1 XP"
   },
   "weakAreas": {
     "weakWords": "Weak Words",
