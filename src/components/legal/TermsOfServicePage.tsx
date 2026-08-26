@@ -91,7 +91,9 @@ export function TermsOfServicePage({ onBack }: TermsOfServicePageProps) {
       <LegalSection title="5. AI Features & Limitations">
         <LegalSubSection title="AI-Generated Content">
           <p>
-            The App uses Google's Gemini AI to generate educational content. AI-generated content:
+            The App uses third-party AI models to generate educational content — DeepSeek for
+            credit-based requests, and Google Gemini if you supply your own API key.
+            AI-generated content:
           </p>
           <LegalBullets items={[
             'May contain errors, inaccuracies, or hallucinations',
@@ -119,7 +121,7 @@ export function TermsOfServicePage({ onBack }: TermsOfServicePageProps) {
           <LegalBullets items={[
             'Credits are deducted per request at the rates shown in the App',
             'Unused credits do not expire but are non-refundable once consumed',
-            'We use Google Gemini models; the specific model may change with notice',
+            'Credit-based requests are served by DeepSeek models; the specific model may change with notice',
             'We do not guarantee 100% uptime of AI proxy services',
           ]} />
         </LegalSubSection>

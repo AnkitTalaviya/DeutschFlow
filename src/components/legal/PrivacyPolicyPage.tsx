@@ -15,7 +15,7 @@ export function PrivacyPolicyPage({ onBack }: PrivacyPolicyPageProps) {
   return (
     <LegalDocPage
       title="Privacy Policy"
-      lastUpdated="June 3, 2026"
+      lastUpdated="August 26, 2026"
       onBack={onBack}
     >
       <LegalSection title="1. Who We Are">
@@ -156,13 +156,28 @@ export function PrivacyPolicyPage({ onBack }: PrivacyPolicyPageProps) {
         </LegalSubSection>
         <LegalSubSection title="Server-side AI Proxy (Credits)">
           <p>
-            When you use AI credits, prompts are routed through our backend to Google's Gemini API.
-            We count requests to enforce credit limits but do not log or store prompt content.
+            When you use AI credits, prompts are routed through our backend to the{' '}
+            <strong className="text-df-tx">DeepSeek API</strong>, operated by Hangzhou DeepSeek
+            Artificial Intelligence Co., Ltd. We count requests to enforce credit limits but do
+            not log or store prompt content.
+          </p>
+          <p>
+            DeepSeek processes these prompts on servers in{' '}
+            <strong className="text-df-tx">China</strong>, outside the European Economic Area.
+            Submitting a prompt on the credit path therefore involves an international transfer
+            of the text you send. We do not send your name, email, or account identifiers with
+            the prompt — only the text needed to generate the response.
+          </p>
+          <p>
+            If you would rather not have prompts processed outside the EEA, add your own Google
+            Gemini API key: prompts then go from your device straight to Google and never reach
+            our backend or DeepSeek. AI features are free with your own key.
           </p>
         </LegalSubSection>
         <LegalHighlight>
           Google's use of data submitted to the Gemini API is governed by Google's AI usage
-          policies at ai.google.dev/gemini-api/terms.
+          policies at ai.google.dev/gemini-api/terms. DeepSeek's use of data submitted to its
+          API is governed by DeepSeek's privacy policy at deepseek.com.
         </LegalHighlight>
       </LegalSection>
 
@@ -186,7 +201,8 @@ export function PrivacyPolicyPage({ onBack }: PrivacyPolicyPageProps) {
         <LegalTable rows={[
           ['Heroku (Salesforce)', 'Backend hosting & PostgreSQL database — US-East region'],
           ['Google OAuth 2.0', 'Authentication — email, name, Google ID'],
-          ['Google Gemini API', 'AI features — prompts you submit'],
+          ['DeepSeek (Hangzhou DeepSeek AI Co., Ltd.)', 'AI features on the credit path — prompts you submit — China'],
+          ['Google Gemini API', 'AI features only if you add your own key — prompts go from your device to Google'],
           ['Stripe', 'Payment processing — credit purchases'],
         ]} />
         <p>
@@ -317,6 +333,14 @@ export function PrivacyPolicyPage({ onBack }: PrivacyPolicyPageProps) {
           country is protected by appropriate safeguards. For EU users, transfers to the US
           are covered by standard contractual clauses (SCCs). Google and Stripe provide
           their own transfer mechanisms under GDPR.
+        </p>
+        <p>
+          AI prompts you submit using credits are additionally transferred to{' '}
+          <strong className="text-df-tx">DeepSeek in China</strong>. China has not received an
+          adequacy decision from the European Commission. This transfer covers only the prompt
+          text itself — never your name, email, or account identifiers. You can avoid it entirely
+          by adding your own Google Gemini API key, which keeps prompts on a path from your
+          device to Google and away from both our backend and DeepSeek.
         </p>
       </LegalSection>
 

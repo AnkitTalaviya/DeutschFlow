@@ -74,7 +74,9 @@ Violations may result in immediate account suspension or termination.
 ## 5. AI Features and Limitations
 
 ### 5.1 AI-Generated Content
-The App uses Google's Gemini AI to generate educational content. AI-generated content:
+The App uses third-party AI models to generate educational content — DeepSeek for
+credit-based requests, and Google Gemini if you supply your own API key.
+AI-generated content:
 - May contain errors, inaccuracies, or hallucinations
 - Is not reviewed or verified by a human teacher before delivery
 - Is provided for educational purposes only
@@ -94,7 +96,7 @@ If you provide your own Google AI Studio API key:
 When using purchased AI credits:
 - Credits are deducted per request at the rates shown in the App
 - Unused credits do not expire but are non-refundable once consumed
-- We use Google Gemini models; specific models may change with notice
+- Credit-based requests are served by DeepSeek models; specific models may change with notice
 - We do not guarantee 100% uptime of AI proxy services
 
 ---
