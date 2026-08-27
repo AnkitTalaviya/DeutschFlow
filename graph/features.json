@@ -7,10 +7,10 @@
   "features": [
     {
       "name": "auth",
-      "summary": "Google OAuth2 via better-auth; HTTP-only session cookies, Capacitor native sign-in bridge.",
+      "summary": "Google OAuth2 via better-auth; HTTP-only session cookies, same-origin redirect flow.",
       "status": "shipping",
       "preserve": true,
-      "globs": ["src/hooks/useAuth.tsx", "src/lib/api/auth.ts", "src/lib/account/**", "backend/src/auth.ts", "backend/src/routes/mobileAuth.ts", "backend/src/middleware/auth.ts", "backend/src/routes/deleteAccount.ts"]
+      "globs": ["src/hooks/useAuth.tsx", "src/lib/api/auth.ts", "src/lib/account/**", "backend/src/auth.ts", "backend/src/middleware/auth.ts", "backend/src/routes/deleteAccount.ts"]
     },
     {
       "name": "srs",
@@ -66,10 +66,10 @@
     },
     {
       "name": "pronunciation",
-      "summary": "Capacitor speech recognition plus TTS. Word-level today; phoneme-level is a planned extension.",
+      "summary": "Web Speech API recognition plus speechSynthesis. Word-level today; phoneme-level is a planned extension.",
       "status": "extend",
       "preserve": true,
-      "globs": ["src/components/PronunciationPractice.tsx", "src/data/pronunciationWords.ts", "src/hooks/usePronunciationPack.ts", "src/hooks/useSpeechSynthesis.ts", "src/plugins/**"]
+      "globs": ["src/components/PronunciationPractice.tsx", "src/data/pronunciationWords.ts", "src/hooks/usePronunciationPack.ts", "src/hooks/useSpeechSynthesis.ts", "src/lib/speech/**"]
     },
     {
       "name": "sprechen",
@@ -146,11 +146,18 @@
     },
     {
       "name": "platform",
-      "summary": "Navigation stack, i18n, theming, version gate, offline, onboarding, consent, design primitives.",
+      "summary": "App shell: sidebar + tab bar navigation, i18n, theming, version gate, offline, onboarding, consent, design primitives.",
       "status": "shipping",
       "preserve": true,
       "phase": "1",
-      "globs": ["src/App.tsx", "src/main.tsx", "src/components/Navigation.tsx", "src/lib/navigation/**", "src/lib/i18n.ts", "src/lib/i18n/**", "src/lib/theme/**", "src/lib/preferences.ts", "src/lib/version/**", "src/components/update/**", "src/context/**", "src/components/ui/**", "src/components/onboarding/**", "src/components/ConsentGate.tsx", "src/components/legal/**", "src/components/settings/**", "src/hooks/useOfflineStatus.ts", "src/hooks/usePWAInstall.ts", "src/lib/tos.ts", "backend/src/index.ts", "backend/src/worker.ts"]
+      "globs": ["src/App.tsx", "src/main.tsx", "src/components/Navigation.tsx", "src/components/layout/**", "src/components/ScreenErrorBoundary.tsx", "src/lib/navigation/**", "src/lib/i18n.ts", "src/lib/i18n/**", "src/lib/theme/**", "src/lib/preferences.ts", "src/lib/version/**", "src/components/update/**", "src/context/**", "src/components/ui/**", "src/components/onboarding/**", "src/components/ConsentGate.tsx", "src/components/legal/**", "src/components/settings/**", "src/hooks/useOfflineStatus.ts", "src/hooks/usePWAInstall.ts", "src/lib/tos.ts", "backend/src/index.ts", "backend/src/worker.ts"]
+    },
+    {
+      "name": "marketing",
+      "summary": "The public, signed-out website: landing page, pricing, FAQ, and the header/footer chrome around them. Copy here mirrors real product facts — credit prices come from backend/src/routes/billing.ts.",
+      "status": "shipping",
+      "preserve": false,
+      "globs": ["src/components/marketing/**", "src/lib/navigation/publicRoutes.ts"]
     },
     {
       "name": "infra",

@@ -2,15 +2,11 @@ import { useEffect, useMemo, useState } from 'react';
 import type { CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
-  ArrowRight, BookOpen, Brain, ChevronRight,
-  Gamepad2, GraduationCap, Mic2, Sparkles, Star, MessageSquare, X,
+  ArrowRight, BookOpen, Brain, ChevronRight, Gamepad2, X,
 } from 'lucide-react';
 import { motion } from 'motion/react';
 
-import { Capacitor } from '@capacitor/core';
 import { getDailyVocabularyCacheKey, getLegacyDailyVocabularyCacheKey } from '../lib/date';
-import { useAIProvider } from '../hooks/useAIProvider';
-import { VocabWidget } from '../plugins/VocabWidget';
 import { useAuth } from '../hooks/useAuth';
 import { listResumePoints, type ResumePoint } from '../lib/progress/resumeStore';
 import { clearResumePoint } from '../lib/progress/resumeStore';
@@ -18,34 +14,24 @@ import { FLASHCARD_THEME_KEY, TRAINING_TASK_ID_KEY } from '../lib/search/keys';
 import { GRAMMAR_TOPIC_ID_KEY } from './grammar/GrammarTopicPage';
 import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
 import { useDailyPlan } from '../hooks/useDailyPlan';
-import { useGrammarTopics } from '../hooks/useGrammarTopics';
 import { useProgress } from '../hooks/useProgress';
 import { useSRSDeck } from '../hooks/useSRSDeck';
 import type { AppView } from '../types';
 import { StreakCalendarModal } from './dashboard/StreakCalendarModal';
 import { WeeklyLearningChart } from './dashboard/WeeklyLearningChart';
 import { WeakAreasCard } from './dashboard/WeakAreasCard';
+import { DailyFocusCard } from './dashboard/DailyFocusCard';
 import { colors, fonts, radius } from '../lib/theme/tokens';
+import { cn } from '../lib/utils';
 import { CEFRBadge, StreakPill } from './ui/Badge';
 import logo from '../assets/icon-mark.svg?url';
 
-function queueCreateFlashcardIntent() {
-  if (typeof window !== 'undefined') {
-    window.sessionStorage.setItem('sprako:srs:intent', 'create');
-  }
-}
-
-// df-token icon palette for the feature grid / today cards
+// df-token icon palette for the today cards
 const ic = {
-  learn:         { bg: `${colors.semantic.success}22`,   fg: colors.semantic.success },
-  dictionary:    { bg: `${colors.semantic.attention}22`, fg: colors.semantic.attention },
-  phrasebook:    { bg: `${colors.semantic.ai}22`,        fg: colors.semantic.ai },
-  storyOn:       { bg: `${colors.brand.coral}22`,        fg: colors.brand.coral },
-  storyOff:      { bg: colors.surface.s3,                fg: colors.text.tertiary },
-  pronunciation: { bg: `${colors.semantic.error}22`,     fg: colors.semantic.error },
-  starred:       { bg: `${colors.semantic.attention}22`, fg: colors.semantic.attention },
-  brain:         { bg: `${colors.semantic.ai}22`,        fg: colors.semantic.ai },
-  brainDue:      { bg: `${colors.semantic.error}22`,     fg: colors.semantic.error },
+  learn:      { bg: `${colors.semantic.success}22`,   fg: colors.semantic.success },
+  dictionary: { bg: `${colors.semantic.attention}22`, fg: colors.semantic.attention },
+  brain:      { bg: `${colors.semantic.ai}22`,        fg: colors.semantic.ai },
+  brainDue:   { bg: `${colors.semantic.error}22`,     fg: colors.semantic.error },
 };
 
 // Shared reusable CSSProperties objects — typed to avoid literal-widening issues
@@ -89,9 +75,6 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const { t } = useTranslation();
   const { profile, user } = useAuth();
   const { items } = useSRSDeck();
-  const { getFeatureAvailability } = useAIProvider();
-  const storyFeature = getFeatureAvailability('story_generation');
-  const { topics: dailyGrammarTopics } = useGrammarTopics(profile?.level ?? 'A1');
   const [dailyWords, setDailyWords] = useState<Array<{ word: string; translation: string }>>([]);
   const [dailyWordIndex, setDailyWordIndex] = useState(0);
   const [streakCalendarOpen, setStreakCalendarOpen] = useState(false);
@@ -145,12 +128,6 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     todayReviewCount: progress.todayReviewCount,
     grammarCompletedToday: progress.grammarCompletionsToday,
   });
-  const grammarBite = useMemo(() => {
-    if (!dailyGrammarTopics.length) return null;
-    const dayIndex = Math.floor(Date.now() / (1000 * 60 * 60 * 24));
-    return dailyGrammarTopics[dayIndex % dailyGrammarTopics.length];
-  }, [dailyGrammarTopics]);
-
   useEffect(() => {
     if (!profile?.level) { setDailyWords([]); setDailyWordIndex(0); return; }
     const saved =
@@ -162,9 +139,6 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
       const words = Array.isArray(parsed) ? parsed : [];
       setDailyWords(words);
       setDailyWordIndex(0);
-      if (Capacitor.isNativePlatform() && words.length > 0) {
-        VocabWidget.setWords({ wordsJson: JSON.stringify(words) }).catch(() => undefined);
-      }
     } catch { setDailyWords([]); setDailyWordIndex(0); }
   }, [profile?.level]);
 
@@ -176,31 +150,16 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         activityType: 'vocab',
         theme: 'vocab:daily',
         xpEarned: ACTIVITY_XP.vocab_reviewed,
+        itemsSeen: vocabBrowseCount,
+        itemsCorrect: vocabBrowseCount,
       });
     }
   }, [vocabBrowseCount, dailyWords.length, user]);
 
-  useEffect(() => {
-    if (!Capacitor.isNativePlatform()) return;
-    VocabWidget.getStarredWords()
-      .then(({ starredJson }) => {
-        const words: Array<{ word: string; translation: string }> = JSON.parse(starredJson);
-        if (!words.length) return;
-        const existing = new Set<string>(
-          JSON.parse(window.localStorage.getItem('sprako:starred') ?? '[]'),
-        );
-        let changed = false;
-        words.forEach(({ word }) => { if (!existing.has(word)) { existing.add(word); changed = true; } });
-        if (changed) window.localStorage.setItem('sprako:starred', JSON.stringify([...existing]));
-      })
-      .catch(() => undefined);
-  // Run once on mount
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
 
   if (!profile) {
     return (
-      <div className="mx-auto max-w-lg px-1 pt-2 pb-28 flex flex-col gap-3">
+      <div className="mx-auto max-w-lg px-1 pt-2 pb-28 flex flex-col gap-3 lg:max-w-none">
         <div className="h-44 animate-pulse rounded-[1.75rem] bg-df-s2" />
         <div className="h-20 animate-pulse rounded-[1.75rem] bg-df-s2" />
         <div className="grid grid-cols-3 gap-3">
@@ -217,66 +176,25 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const firstName = profile.displayName.split(' ')[0] || 'Learner';
   const goalProgress = Math.min(100, Math.round((progress.estimatedMinutesToday / Math.max(dailyPlan.goalMinutes, 1)) * 100));
 
-  const featureGrid = [
-    {
-      label: t('dashboard.learnPath'),
-      sub: t('dashboard.grammarLessons'),
-      Icon: GraduationCap,
-      palette: ic.learn,
-      view: 'learn' as AppView,
-      badge: undefined as string | undefined,
-    },
-    {
-      label: t('dashboard.dictionary'),
-      sub: t('dashboard.searchSave'),
-      Icon: BookOpen,
-      palette: ic.dictionary,
-      view: 'dictionary' as AppView,
-      badge: undefined as string | undefined,
-    },
-    {
-      label: t('dashboard.phrasebook'),
-      sub: t('dashboard.realScenarios'),
-      Icon: MessageSquare,
-      palette: ic.phrasebook,
-      view: 'phrasebook' as AppView,
-      badge: undefined as string | undefined,
-    },
-    {
-      label: t('dashboard.aiStories'),
-      sub: storyFeature.enabled ? t('dashboard.generateNow') : t('common.needsAIKey'),
-      Icon: Sparkles,
-      palette: storyFeature.enabled ? ic.storyOn : ic.storyOff,
-      view: (storyFeature.enabled ? 'story' : 'profile') as AppView,
-      badge: storyFeature.enabled ? t('common.ai') : undefined,
-    },
-    {
-      label: t('dashboard.pronunciation'),
-      sub: t('dashboard.speakCompare'),
-      Icon: Mic2,
-      palette: ic.pronunciation,
-      view: 'quiz' as AppView,
-      badge: undefined as string | undefined,
-    },
-    {
-      label: t('dashboard.starred'),
-      sub: t('dashboard.savedWords'),
-      Icon: Star,
-      palette: ic.starred,
-      view: 'starred' as AppView,
-      badge: undefined as string | undefined,
-    },
-  ];
 
+  // One reading column on a phone; two on a wide screen, where a single 512px
+  // ribbon down the middle of a 1440px window wastes the space the desktop has.
+  // The greeting and the primary "review now" action stay full-width — they are
+  // the two things that must not be missed, and a half-width CTA reads as
+  // secondary. Everything below them is a card that stands alone, so letting
+  // the grid pack them two-up costs nothing.
   return (
     <div
-      className="mx-auto max-w-lg px-1 pt-2 pb-28"
-      style={{ display: 'flex', flexDirection: 'column', gap: 12 }}
+      className={cn(
+        'mx-auto flex max-w-lg flex-col gap-3 px-1 pt-2 pb-28',
+        'lg:grid lg:max-w-none lg:grid-cols-2 lg:items-start lg:gap-3',
+      )}
     >
 
       {/* ── Continue where you left off ──────────────────────────────── */}
       {resumePoints.length > 0 && (
         <motion.section
+          className="lg:col-span-2"
           initial={{ opacity: 0, y: -6 }}
           animate={{ opacity: 1, y: 0 }}
           style={{
@@ -344,6 +262,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
 
       {/* ── Hero ─────────────────────────────────────────────────────── */}
       <motion.section
+        className="lg:col-span-2"
         initial={{ opacity: 0, y: -8 }}
         animate={{ opacity: 1, y: 0 }}
         style={{
@@ -413,22 +332,19 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
             🏆 {(profile.xp ?? 0).toLocaleString()} XP
           </span>
 
+          {/* A stat, not a link. The primary CTA 40px below goes to the same
+              place, and two competing routes to one screen is what made this
+              header read as a menu. */}
           {dueCount > 0 && (
             <>
               <span style={{ color: colors.text.quaternary }}>·</span>
-              <button
-                type="button"
-                onClick={() => setView('srs')}
-                style={{
-                  background: 'none', border: 'none', padding: 0, cursor: 'pointer',
-                  fontFamily: fonts.body, fontSize: 13, fontWeight: 600,
-                  color: colors.semantic.error, ...row, gap: 4,
-                  textDecoration: 'underline', textUnderlineOffset: 2,
-                }}
-              >
+              <span style={{
+                fontFamily: fonts.body, fontSize: 13, fontWeight: 600,
+                color: colors.semantic.error, ...row, gap: 4,
+              }}>
                 <Brain size={12} />
                 {t('dashboard.dueNow', { count: dueCount })}
-              </button>
+              </span>
             </>
           )}
         </div>
@@ -456,6 +372,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
 
       {/* ── Primary CTA — due-cards / all-clear ──────────────────────── */}
       <motion.button
+        className="lg:col-span-2"
         initial={{ opacity: 0, y: 6 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.05 }}
@@ -494,65 +411,14 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         <ArrowRight size={18} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
       </motion.button>
 
-      {/* ── Feature Grid — 3×2 ───────────────────────────────────────── */}
-      <motion.section
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.1 }}
-      >
-        <p style={{
-          fontFamily: fonts.body, fontSize: 10, fontWeight: 700,
-          letterSpacing: '0.22em', textTransform: 'uppercase',
-          color: colors.text.tertiary, paddingLeft: 4, marginBottom: 10,
-        }}>
-          {t('dashboard.allFeatures')}
-        </p>
+      {/* ── Tagesthema — the one thing to learn today ───────────────── */}
+      <DailyFocusCard setView={setView} />
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 10 }}>
-          {featureGrid.map(({ label, sub, Icon, palette, view, badge }) => (
-            <button
-              key={label}
-              onClick={() => setView(view)}
-              style={{
-                background: colors.surface.s1,
-                border: `1px solid ${colors.line.soft}`,
-                borderRadius: radius.xl,
-                padding: '14px 8px',
-                display: 'flex', flexDirection: 'column', alignItems: 'center',
-                gap: 8, textAlign: 'center', cursor: 'pointer',
-                width: '100%', position: 'relative',
-              }}
-            >
-              <div style={{
-                width: 44, height: 44, borderRadius: radius.lg, flexShrink: 0,
-                display: 'flex', alignItems: 'center', justifyContent: 'center',
-                background: palette.bg, color: palette.fg,
-              }}>
-                <Icon size={18} />
-              </div>
-              <div>
-                <p style={{ fontFamily: fonts.body, fontSize: 12, fontWeight: 700, color: colors.text.primary, lineHeight: 1.3 }}>
-                  {label}
-                </p>
-                <p style={{ fontFamily: fonts.body, fontSize: 10, fontWeight: 500, color: colors.text.tertiary, marginTop: 2, lineHeight: 1.3 }}>
-                  {sub}
-                </p>
-              </div>
-              {badge && (
-                <span style={{
-                  position: 'absolute', right: 7, top: 7,
-                  background: colors.brand.coral, color: 'white',
-                  borderRadius: radius.full, padding: '2px 7px',
-                  fontFamily: fonts.body, fontSize: 8, fontWeight: 700,
-                  letterSpacing: '0.1em', textTransform: 'uppercase',
-                }}>
-                  {badge}
-                </span>
-              )}
-            </button>
-          ))}
-        </div>
-      </motion.section>
+      {/* The 3×2 "All features" grid used to sit here: six tiles for Learn
+          Path, Dictionary, Phrasebook, AI Stories, Pronunciation and Starred
+          — every one of them already a sidebar entry, each under a different
+          name. It made Heute a second navigation menu and was the single
+          largest source of one-thing-two-names in the app. */}
 
       {/* ── Today Snapshot ───────────────────────────────────────────── */}
       <motion.section
@@ -611,40 +477,15 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           </div>
         </button>
 
-        {/* Grammar bite → learn */}
-        <button onClick={() => setView('learn')} style={cardBase}>
-          <div style={{ ...row, gap: 12, minWidth: 0 }}>
-            <div style={{ width: 40, height: 40, borderRadius: radius.lg, background: ic.learn.bg, color: ic.learn.fg, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-              <GraduationCap size={16} />
-            </div>
-            <div style={{ minWidth: 0 }}>
-              <p style={eyebrow}>{t('dashboard.grammarBite')}</p>
-              <p style={{ ...bodyLg, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                {grammarBite?.title ?? t('dashboard.openLearningPath')}
-              </p>
-              {grammarBite?.summary && (
-                <p style={{ fontFamily: fonts.body, fontSize: 12, color: colors.text.secondary, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                  {grammarBite.summary}
-                </p>
-              )}
-            </div>
-          </div>
-          <ChevronRight size={16} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
-        </button>
+        {/* The "Grammar bite" tile used to sit here. It also picked one topic
+            a day — but you could not tell it you already knew the topic, could
+            not defer it, and it kept offering topics you had completed. The
+            Tagesthema card above does that job properly, and two disagreeing
+            answers to "today's grammar topic" on one screen was the confusion
+            rather than a feature. Its i18n keys are left in place. */}
 
-        {/* Create flashcard quick action → srs */}
-        <button onClick={() => { queueCreateFlashcardIntent(); setView('srs'); }} style={cardBase}>
-          <div style={{ ...row, gap: 12 }}>
-            <div style={{ width: 40, height: 40, borderRadius: radius.lg, background: ic.brain.bg, color: ic.brain.fg, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-              <Brain size={16} />
-            </div>
-            <div>
-              <p style={eyebrow}>{t('dashboard.quickAdd')}</p>
-              <p style={bodyLg}>{t('dashboard.createFlashcard')}</p>
-            </div>
-          </div>
-          <ChevronRight size={16} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
-        </button>
+        {/* "Create a flashcard" used to be a fourth route into Wiederholen from
+            this one screen. Wiederholen's own header already has a + button. */}
       </motion.section>
 
       {/* ── Games Banner ─────────────────────────────────────────────── */}
@@ -690,50 +531,15 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         </div>
       </motion.button>
 
-      {/* ── Zertifikatstraining ──────────────────────────────────────────
-          Deliberately quieter than the Games banner above: outlined rather than
-          filled, so the two do not compete for the same attention. It is here
-          at all because the feature was otherwise reachable only by scrolling
-          inside Lernen, which is a lot of exam practice to hide behind a tab. */}
-      <motion.button
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.19 }}
-        onClick={() => setView('training')}
-        style={{
-          width: '100%',
-          display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14,
-          background: colors.surface.s1,
-          borderRadius: radius.sheet, padding: '16px 20px',
-          border: `1px solid ${colors.semantic.ai}44`,
-          cursor: 'pointer', textAlign: 'left',
-        }}
-      >
-        <div style={{ ...row, gap: 14 }}>
-          <div style={{
-            width: 48, height: 48, borderRadius: radius.lg, flexShrink: 0,
-            background: `${colors.semantic.ai}1A`, color: colors.semantic.ai,
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-          }}>
-            <GraduationCap size={22} />
-          </div>
-          <div>
-            <p style={{ fontFamily: fonts.body, fontSize: 10, fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', color: colors.semantic.ai, marginBottom: 2 }}>
-              {t('training.dashboardEyebrow')}
-            </p>
-            <p style={{ fontFamily: fonts.body, fontSize: 15, fontWeight: 700, color: colors.text.primary }}>
-              Zertifikatstraining
-            </p>
-            <p style={{ fontFamily: fonts.body, fontSize: 12, color: colors.text.tertiary, marginTop: 2 }}>
-              {t('training.dashboardDesc')}
-            </p>
-          </div>
-        </div>
-        <ArrowRight size={18} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
-      </motion.button>
+      {/* The Zertifikatstraining banner used to sit here. Its own comment said
+          it existed only because the feature was buried inside Lernen; it is a
+          rail entry now, so the banner was a duplicate. */}
 
       {/* ── Weekly Activity ──────────────────────────────────────────── */}
       <motion.div
+        // A week of bars wants the width, and with the duplicate tiles gone
+        // there is nothing left to sit beside it.
+        className="lg:col-span-2"
         initial={{ opacity: 0, y: 6 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.2 }}
@@ -744,11 +550,14 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
       {/* ── Weak Areas ──────────────────────────────────────────────── */}
       {(progress.weakWords.length > 0 || progress.weakGrammar.length > 0) && (
         <motion.div
+          // Already a two-up grid of its own, so it needs the full width —
+          // inside one dashboard column the words truncated to "Schlü…".
+          className="lg:col-span-2"
           initial={{ opacity: 0, y: 6 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.25 }}
         >
-          <WeakAreasCard weakWords={progress.weakWords} weakGrammar={progress.weakGrammar} />
+          <WeakAreasCard weakWords={progress.weakWords} weakGrammar={progress.weakGrammar} setView={setView} />
         </motion.div>
       )}
 

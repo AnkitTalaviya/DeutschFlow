@@ -123,7 +123,7 @@ function meta(key: string): string {
 function cmdOverview(): void {
   say(`Deutschflow · ${meta('files')} files · ${Number(meta('loc')).toLocaleString('en-US')} LOC · graph built ${meta('generatedAt').slice(0, 16).replace('T', ' ')}${meta('commit') ? ` at ${meta('commit')}` : ''}`);
   say('');
-  say('React 19 + Vite + Tailwind 4 + Capacitor 8 · Express 4 + Drizzle/Postgres on Heroku · Gemini · better-auth');
+  say('React 19 + Vite + Tailwind 4 (responsive website, no native shell) · Express 4 + Drizzle/Postgres on Heroku · Gemini · better-auth');
   say('Navigation is a custom view stack in src/App.tsx (setView/goBack) — there is no router library.');
   say('');
   say('WHERE CODE LIVES');
@@ -155,7 +155,7 @@ function cmdOverview(): void {
  *  session (see the SessionStart hook in .claude/settings.json). */
 function cmdBrief(): void {
   say(`Deutschflow code graph: ${meta('files')} files · ${Math.round(Number(meta('loc')) / 1000)}k LOC · ${meta('routes')} API routes · ${meta('views')} screens · ${meta('tables')} tables.`);
-  say('React 19 + Vite + Tailwind 4 + Capacitor 8 · Express 4 + Drizzle/Postgres · Gemini · better-auth · custom view stack in src/App.tsx (no router lib).');
+  say('React 19 + Vite + Tailwind 4, website only · Express 4 + Drizzle/Postgres · Gemini · better-auth · custom view stack in src/App.tsx (no router lib).');
   say('Query the graph instead of reading files: npm run graph -- <file|find|impact|routes|schema|feature|views|hot|sql>');
   say('Written map: graph/MAP.md · docs: docs/graphify.md · run `npm run graph` for the full overview.');
 }
@@ -416,14 +416,38 @@ function cmdFeature(name?: string): void {
 }
 
 function cmdViews(): void {
-  say('AppView                URL              Component / file        (restorable? cold fallback)');
-  for (const v of all<{ name: string; url: string; component: string; file: string; restorable: number; fallback: string }>(
-    'SELECT * FROM view ORDER BY name')) {
-    say(`  ${v.name.padEnd(20)} ${(v.url ?? '—').padEnd(15)} ${v.file ?? '—'}`);
-    if (!v.restorable) say(`  ${' '.repeat(20)} cold load falls back to ${v.fallback ?? 'dashboard'}`);
+  type V = {
+    name: string; url: string; component: string; file: string;
+    restorable: number; fallback: string; section: string; parent: string; rail: number;
+  };
+  const rows = all<V>('SELECT * FROM view ORDER BY section, rail DESC, name');
+  const sections = ['heute', 'lernen', 'sprechen', 'du'];
+
+  for (const section of sections) {
+    const inSection = rows.filter((v) => v.section === section);
+    if (inSection.length === 0) continue;
+    say('');
+    say(section.toUpperCase());
+    for (const v of inSection) {
+      const mark = v.rail ? '▸' : ' ';
+      say(`  ${mark} ${v.name.padEnd(18)} ${(v.url ?? '—').padEnd(15)} ${v.file ?? '—'}`);
+      const notes: string[] = [];
+      if (v.parent) notes.push(`back → ${v.parent}`);
+      if (!v.restorable) notes.push(`cold load → ${v.fallback ?? 'dashboard'}`);
+      if (notes.length) say(`  ${' '.repeat(20)} ${notes.join(' · ')}`);
+    }
   }
+
+  const orphans = rows.filter((v) => !v.section);
+  if (orphans.length) {
+    say('');
+    say('NO SECTION — not declared in viewRegistry.ts');
+    for (const v of orphans) say(`    ${v.name.padEnd(18)} ${v.file ?? '—'}`);
+  }
+
   say('');
-  say('Navigation is src/App.tsx setView()/goBack(); URL mirroring is src/lib/navigation/routes.ts (web only).');
+  say('▸ = listed in the desktop sidebar. Section and parent come from');
+  say('src/lib/navigation/viewRegistry.ts, which is the only place a view is declared.');
 }
 
 function cmdHot(): void {

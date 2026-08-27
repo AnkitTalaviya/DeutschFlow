@@ -7,8 +7,6 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { Capacitor } from '@capacitor/core';
-import { App as CapacitorApp } from '@capacitor/app';
 import {
   checkVersion,
   type VersionCheckResult,
@@ -58,7 +56,7 @@ export function VersionProvider({ children }: { children: ReactNode }) {
     setResult(res);
   }, []);
 
-  // Keep ref current so the Capacitor listener always calls the latest function
+  // Keep ref current so the visibility listener always calls the latest function
   useEffect(() => {
     runCheckRef.current = runCheck;
   }, [runCheck]);
@@ -74,21 +72,16 @@ export function VersionProvider({ children }: { children: ReactNode }) {
     return () => clearInterval(id);
   }, [runCheck]);
 
-  // Re-check when the app returns from background (Android / iOS)
+  // Re-check when the tab is brought back to the foreground. A long-lived tab
+  // is the web equivalent of an app left in the background: the interval above
+  // is throttled while hidden, so a user returning after a deploy would keep
+  // running the old bundle until the next tick without this.
   useEffect(() => {
-    if (!Capacitor.isNativePlatform()) return;
-
-    let handle: { remove: () => void } | null = null;
-
-    CapacitorApp.addListener('resume', () => {
-      void runCheckRef.current?.(true);
-    }).then(h => {
-      handle = h;
-    });
-
-    return () => {
-      handle?.remove();
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') void runCheckRef.current?.(true);
     };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
   }, []);
 
   const value: VersionContextValue = {

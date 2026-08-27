@@ -19,8 +19,7 @@ import {
   Square,
   Volume2,
 } from 'lucide-react';
-import { Capacitor } from '@capacitor/core';
-import { SpeechRecognition } from '@capacitor-community/speech-recognition';
+import { createRecognizer } from '../../lib/speech/recognition';
 
 import type { GrammarTopicDefinition } from '../../data/grammarTopics';
 import type { LearningChapter, LearningChapterProgress } from '../../data/learn';
@@ -44,16 +43,6 @@ import { colors, fonts, radius } from '../../lib/theme/tokens';
 import { ProgressBar } from '../ui/ProgressBar';
 
 type ActivePanel = 'grammar' | 'quiz' | 'story' | 'listening' | 'writing' | 'speaking' | null;
-
-interface SpeechRecognitionLike {
-  lang: string;
-  continuous: boolean;
-  interimResults: boolean;
-  onresult: ((event: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
-  onerror: (() => void) | null;
-  onend: (() => void) | null;
-  start: () => void;
-}
 
 const ACTIVITY_ANCHOR = {
   grammar: 'grammar',
@@ -410,73 +399,37 @@ export function ChapterDetailPage({
     }
   };
 
-  const startSpeakingRecording = async () => {
+  const startSpeakingRecording = () => {
     setSpeakingError(null);
     setSpeakingFeedback(null);
     setSpeakingTranscript('');
 
-    if (Capacitor.isNativePlatform()) {
-      try {
-        const { available } = await SpeechRecognition.available();
-        if (!available) {
-          setSpeakingError('Speech recognition is not available on this device.');
-          return;
-        }
-
-        const currentPermission = await SpeechRecognition.checkPermissions();
-        let permission = currentPermission.speechRecognition;
-        if (permission !== 'granted') {
-          permission = (await SpeechRecognition.requestPermissions()).speechRecognition;
-        }
-
-        if (permission !== 'granted') {
-          setSpeakingError('Microphone permission is blocked. Allow microphone access and try again.');
-          return;
-        }
-
-        setSpeakingListening(true);
-        const response = await SpeechRecognition.start({
-          language: 'de-DE',
-          maxResults: 3,
-          prompt: 'Sprechen Sie jetzt',
-          partialResults: false,
-          popup: false,
-        });
-        setSpeakingTranscript(response.matches?.[0] ?? '');
-      } catch (error) {
-        setSpeakingError(error instanceof Error ? error.message : 'Speech recognition could not start.');
-      } finally {
-        setSpeakingListening(false);
-      }
+    const recognizer = createRecognizer({ lang: 'de-DE', maxAlternatives: 3 });
+    if (!recognizer) {
+      setSpeakingError(
+        'Speech recognition is not available in this browser. Chrome, Edge or Safari support this exercise.',
+      );
       return;
     }
 
-    const WebSpeechRecognition = (window as unknown as {
-      webkitSpeechRecognition?: new () => SpeechRecognitionLike;
-      SpeechRecognition?: new () => SpeechRecognitionLike;
-    }).webkitSpeechRecognition || (window as unknown as { SpeechRecognition?: new () => SpeechRecognitionLike }).SpeechRecognition;
-
-    if (!WebSpeechRecognition) {
-      setSpeakingError('Speech recognition is not available in this browser.');
-      return;
-    }
-
-    const recognition = new WebSpeechRecognition();
-    recognition.lang = 'de-DE';
-    recognition.continuous = false;
-    recognition.interimResults = false;
-    recognition.onresult = (event) => {
-      setSpeakingTranscript(event.results[0]?.[0]?.transcript ?? '');
+    recognizer.onResult = (alternatives) => {
+      setSpeakingTranscript(alternatives[0]?.transcript ?? '');
       setSpeakingListening(false);
     };
-    recognition.onerror = () => {
-      setSpeakingError('Speech recognition could not start. Check microphone permission and try again.');
+    recognizer.onError = (kind) => {
+      setSpeakingError(
+        kind === 'blocked'
+          ? 'Microphone access is blocked. Allow it in your browser’s site settings and try again.'
+          : kind === 'no-mic'
+            ? 'No microphone was found. Connect one and try again.'
+            : 'Speech recognition could not start. Check your microphone and try again.',
+      );
       setSpeakingListening(false);
     };
-    recognition.onend = () => setSpeakingListening(false);
+    recognizer.onEnd = () => setSpeakingListening(false);
 
     setSpeakingListening(true);
-    recognition.start();
+    recognizer.start();
   };
 
   const checkSpeakingWithAI = async () => {

@@ -1,8 +1,12 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'motion/react';
-import { Gamepad2, Pencil, Shuffle, Swords, Trophy, X } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
+import { Gamepad2, Pencil, Plus, Puzzle, Search, Shuffle, Swords, Target, Trophy, X } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { sendGameReaction } from '../../lib/games/challengeService';
+import { modalRegistry } from '../../lib/navigation/modalRegistry';
+import { GAME_LABEL_KEY } from '../../lib/games/gameCatalog';
+import type { GameType } from '../../lib/games/gameTypes';
 
 export interface ChallengeResultData {
   gameType: string;
@@ -14,16 +18,19 @@ export interface ChallengeResultData {
   tied: boolean;
 }
 
-const GAME_ICONS: Record<string, React.ComponentType<{ size: number; className?: string }>> = {
-  'word-duel': Swords,
-  'spelling-bee': Pencil,
-  'word-scramble': Shuffle,
+const GAME_ICONS: Record<GameType, React.ComponentType<{ size: number; className?: string }>> = {
+  'word-duel':      Swords,
+  'spelling-bee':   Pencil,
+  'word-scramble':  Shuffle,
+  'artikel-duell':  Target,
+  'plural-meister': Plus,
+  'wortsuche':      Search,
+  'satzbau':        Puzzle,
 };
-const GAME_LABELS: Record<string, string> = {
-  'word-duel': 'Word Duel',
-  'spelling-bee': 'Spelling Bee',
-  'word-scramble': 'Word Scramble',
-};
+// Labels come from the catalogue, which is the one place a game is described.
+// This used to be a local map of the original three games, so the four added
+// later showed their raw slug — 'artikel-duell' — to the person being
+// challenged.
 
 export function ChallengeResultModal({
   result,
@@ -34,11 +41,16 @@ export function ChallengeResultModal({
   onClose: () => void;
   currentUser?: { uid: string; displayName: string; photoURL: string };
 }) {
+  const { t } = useTranslation();
   const [reactionSent, setReactionSent] = useState(false);
   const [sending, setSending] = useState(false);
 
-  const Icon = GAME_ICONS[result.gameType] ?? Gamepad2;
-  const gameLabel = GAME_LABELS[result.gameType] ?? result.gameType;
+  // Escape dismisses it, as it does every other overlay.
+  useEffect(() => modalRegistry.push(() => { onClose(); return true; }), [onClose]);
+
+  const Icon = GAME_ICONS[result.gameType as GameType] ?? Gamepad2;
+  const labelKey = GAME_LABEL_KEY[result.gameType as GameType];
+  const gameLabel = labelKey ? t(labelKey) : result.gameType;
 
   const emoji = result.tied ? '🤝' : result.challengerWon ? '🏆' : '😬';
   const headline = result.tied ? "It's a draw!" : result.challengerWon ? 'You won!' : 'You lost!';

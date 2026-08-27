@@ -5,7 +5,69 @@
     "study": "Study",
     "dict": "Dict",
     "games": "Games",
-    "profile": "Profile"
+    "profile": "Profile",
+    "section": {
+      "heute": "Heute",
+      "lernen": "Lernen",
+      "sprechen": "Sprechen",
+      "du": "Du"
+    },
+    "view": {
+      "billing": "Credits",
+      "credits": "Credits",
+      "daily-tips": "Tipps",
+      "dashboard": "Übersicht",
+      "dictionary": "Wörterbuch",
+      "exam-plan": "Prüfungsplan",
+      "games": "Spiele",
+      "grammar-browser": "Grammatik",
+      "grammar-quiz": "Quiz",
+      "grammar-topic": "Grammatik",
+      "learn": "Lernen",
+      "learn-path": "Lernpfad",
+      "payment-result": "Zahlung",
+      "phrasebook": "Redemittel",
+      "privacy-policy": "Datenschutz",
+      "profile": "Profil",
+      "qr-scanner": "QR-Code",
+      "quiz": "Aussprache",
+      "quizzes": "Quiz",
+      "search": "Suchen",
+      "sprechen": "Gespräche",
+      "srs": "Wiederholen",
+      "starred": "Wortschatz",
+      "story": "Geschichten",
+      "terms-of-service": "Nutzungsbedingungen",
+      "training": "Zertifikatstraining"
+    },
+    "sub": {
+      "billing": "Balance, packs and AI settings",
+      "credits": "Balance, packs and AI settings",
+      "daily-tips": "One German tip a day",
+      "dashboard": "Where you are, and what to do today",
+      "dictionary": "Look a word up, save it to your deck",
+      "exam-plan": "A schedule counting back from your exam date",
+      "games": "Practice that does not feel like it",
+      "grammar-browser": "Every rule, A1 to C2",
+      "grammar-quiz": "Practice questions on this topic",
+      "grammar-topic": "One rule, explained",
+      "learn": "Your course and every practice tool",
+      "learn-path": "The course, chapter by chapter",
+      "payment-result": "Your purchase",
+      "phrasebook": "Ready-made phrases for real situations",
+      "privacy-policy": "How we handle your data",
+      "profile": "Your progress and settings",
+      "qr-scanner": "Scan a friend’s invite code",
+      "quiz": "Say it, hear it back, correct it",
+      "quizzes": "Practice questions by level and topic",
+      "search": "Find anything: grammar, decks, quizzes, screens",
+      "sprechen": "Talk it through with an AI partner",
+      "srs": "Flashcards that come back just before you forget them",
+      "starred": "Every word you have saved",
+      "story": "AI stories at your level",
+      "terms-of-service": "The rules for using Sprako",
+      "training": "Real exam formats, A1 to C2"
+    }
   },
   "common": {
     "save": "Save",
@@ -101,8 +163,8 @@
     "oneFocusedDrill": "One focused drill"
   },
   "games": {
-    "title": "Language Games",
-    "subtitle": "Play & compete with words from your deck",
+    "title": "Spiele",
+    "subtitle": "Practice that does not feel like it",
     "playNow": "Play Now",
     "dashboardDesc": "Word Duel · Spelling Bee · Scramble",
     "new": "New",
@@ -167,11 +229,43 @@
     "howStep1": "Play any game and finish to see your score.",
     "howStep2": "Pick friends from your following list to challenge them.",
     "howStep3": "They play later — whoever scores higher wins. You both get a notification!",
-    "challengeSendFailed": "Could not send challenge. Please try again."
+    "challengeSendFailed": "Could not send challenge. Please try again.",
+    "viewResult": "View",
+    "artikelDuell": "Artikel-Duell",
+    "artikelDuellDesc": "der, die or das — against the clock",
+    "pluralMeister": "Plural-Meister",
+    "pluralMeisterDesc": "Pick the right plural form",
+    "wortsuche": "Wortsuche",
+    "wortsucheDesc": "Find the German words hidden in the grid",
+    "wortsucheHint": "Tap the first letter, then the last.",
+    "correctWas": "It was {{answer}}",
+    "satzbau": "Satzbau",
+    "satzbauDesc": "Put the German sentence in the right order",
+    "satzbauPrompt": "Tap the words to build the sentence",
+    "satzbauUndo": "Undo",
+    "satzbauRuleV2": "In a main clause the verb comes second — whatever starts the sentence.",
+    "satzbauRuleFinal": "After weil, dass, wenn and their kind, the verb goes right to the end.",
+    "satzbauRuleBracket": "haben or sein second, the participle last, everything else in between.",
+    "shareTitle": "Send this round to a friend",
+    "shareDesc": "They play the identical round and find out whether they beat your {{score}}.",
+    "shareAction": "Share the challenge",
+    "shareCopied": "Link copied",
+    "shareText": "I scored {{score}} on Sprako. Beat that?",
+    "challengeFrom": "{{name}} challenged you",
+    "scoreToBeat": "Score to beat",
+    "sameRoundPromise": "You get exactly the same questions they did.",
+    "acceptChallenge": "Play the round",
+    "noAccountNeeded": "No account needed.",
+    "finalScore": "You {{you}} · {{name}} {{them}}",
+    "linkSignupPitch": "That was Sprako — spaced-repetition vocabulary, A1–C2 grammar and speaking practice. The whole course is free.",
+    "linkSignupAction": "Start learning German",
+    "linkBrokenTitle": "That link is not readable",
+    "linkBrokenDesc": "It may have been cut short when it was sent. Ask your friend to share it again.",
+    "linkBrokenAction": "Go to Sprako"
   },
   "srs": {
-    "title": "Flashcards",
-    "subtitle": "Spaced repetition study",
+    "title": "Wiederholen",
+    "subtitle": "Flashcards that come back just before you forget them",
     "startStudying": "Start Studying",
     "dueToday": "Due today",
     "newCards": "New cards",
@@ -196,7 +290,7 @@
     "filterByLevel": "Filter by level",
     "allLevels": "All levels",
     "exitSession": "Exit session",
-    "noCardsFilter": "No cards match this filter.",
+    "noCardsFilter": "No cards match this filter. Clear it to see the rest of your deck.",
     "masteredBadge": "Mastered",
     "newBadge": "New",
     "reviewBadge": "Review",
@@ -205,7 +299,7 @@
     "deckLabel": "SRS Deck",
     "cardsCount": "{{count}} cards",
     "dueCount": "{{count}} due",
-    "noCardsDue": "No cards due",
+    "noCardsDue": "Nothing due right now — you are ahead. New cards unlock as the schedule comes round.",
     "masteryStats": "{{mastery}}% mastered · {{new}} new · {{revisit}} to revisit",
     "reviewDue": "Review {{count}} due",
     "studyAll": "Study All ({{count}})",
@@ -274,8 +368,8 @@
     "generatingChapterCards": "Generating flashcards with AI…",
     "generatingChapterCardsDesc": "No static cards found for this chapter — creating them now.",
     "deckUnavailable": "Deck unavailable",
-    "deckEmpty": "Your flashcard deck is empty",
-    "deckEmptyDesc": "Create your first card manually, or generate a themed pack below.",
+    "deckEmpty": "Nothing to review yet",
+    "deckEmptyDesc": "This is your spaced-repetition deck: cards come back just before you would forget them. Save a word from the dictionary or a lesson, or make one here.",
     "createFirstCard": "Create first card",
     "aiReview": "AI Review",
     "generateReviewStory": "Generate a review story",
@@ -481,7 +575,7 @@
     "leaderboardRejoin": "Show me"
   },
   "dictionary": {
-    "title": "Lexikon",
+    "title": "Wörterbuch",
     "starred": "Starred",
     "dictionary": "Dictionary",
     "realLifeScenarios": "Real Life Scenarios",
@@ -500,7 +594,8 @@
     "suggestion": "Suggestion",
     "noGeminiResult": "No fresh vocabulary came back from the AI.",
     "starredBadge": "{{count}} Starred",
-    "speechTip": "Pronunciation audio is not available on this browser or device."
+    "speechTip": "Pronunciation audio is not available on this browser or device.",
+    "subtitle": "Look a word up, save it to your deck"
   },
   "wordDetail": {
     "meaning": "Meaning",
@@ -522,10 +617,10 @@
     "cacheHit": "Cache hit: {{hit}} · Fetched: {{time}}"
   },
   "learningPath": {
-    "title": "Grammar library",
-    "subtitle": "Every topic, your pace",
+    "title": "Every rule, A1 to C2",
+    "subtitle": "Grammatik",
     "backToCourse": "Back to course",
-    "searchPlaceholder": "Search grammar topics…",
+    "searchPlaceholder": "Filter these topics…",
     "searching": "Searching…",
     "searchingContent": "Searching content…",
     "noResults": "No results",
@@ -732,8 +827,8 @@
     "type_sentence_order": "Sentence Builder"
   },
   "phrasebook": {
-    "title": "Phrasebook",
-    "searchPlaceholder": "Search within this scenario…",
+    "title": "Redemittel",
+    "searchPlaceholder": "Filter these phrases…",
     "loading": "Loading phrases…",
     "comingSoon": "This activity is coming soon.",
     "noResults": "No phrases match your search.",
@@ -748,20 +843,33 @@
       "public-transport": "Transport",
       "work": "Work",
       "emergencies": "Emergencies"
-    }
+    },
+    "subtitle": "Ready-made phrases for real situations"
   },
   "starred": {
-    "title": "Starred Vocab",
-    "subtitle": "Your Personal Library",
-    "searchPlaceholder": "Search your favorites…",
+    "title": "Wortschatz",
+    "subtitle": "Every word you have saved",
+    "searchPlaceholder": "Filter this list…",
     "loading": "Loading favorites…",
-    "noStars": "No stars yet",
-    "noStarsDesc": "Flashcards you star during study sessions will appear here for quick reference.",
+    "noStars": "No saved words yet",
+    "noStarsDesc": "Words you save from the dictionary, stories or a lesson land here.",
     "startStudying": "Start Studying",
     "entries": "{{count}} ENTRIES",
     "masteryTip": "Mastery Tip",
     "masteryTipDesc": "These words are your personal priorities. Focus on them during your next review session.",
-    "launchReview": "Launch Focused Review"
+    "launchReview": "Launch Focused Review",
+    "filterStarred": "Markiert · {{count}}",
+    "filterAll": "Alle gespeicherten · {{count}}",
+    "practiseThese": "Practise these",
+    "star": "Mark this word",
+    "unstar": "Remove the mark",
+    "filterDifficult": "Schwierig · {{count}}",
+    "emptyStarred": "Nothing marked yet",
+    "emptyStarredDesc": "Tap the star on any word to keep it here — the ones you want back in front of you.",
+    "emptyDifficult": "Nothing giving you trouble",
+    "emptyDifficultDesc": "Words you get wrong in a review land here, so you can find them again without hunting.",
+    "noMatch": "No word matches that",
+    "noMatchDesc": "Try a shorter search, or clear it to see the whole list again."
   },
   "tips": {
     "dailyTip": "Today's Tip",
@@ -793,7 +901,12 @@
     "viewTipHistory": "View tip history",
     "shareHeader": "🇩🇪 Daily German Tip ({{level}} level)",
     "shareExamples": "Examples:",
-    "shareAppName": "Learn German with Sprako AI"
+    "shareAppName": "Learn German with Sprako AI",
+    "offerTitle": "Today’s tip is ready to write",
+    "offerDesc": "One short German tip, picked for your level. It is written by AI, so it costs a few credits.",
+    "offerAction": "Get today’s tip · {{cost}} credits",
+    "errorTitle": "That did not work",
+    "errorDesc": "The tip could not be written just now. Nothing was charged — try again in a moment."
   },
   "streak": {
     "achieved": "Streak Achieved",
@@ -836,7 +949,13 @@
     "reviewed": "Reviewed",
     "retained": "Retained",
     "reviewedCount": "{{count}} reviewed",
-    "retainedCount": "{{count}} retained"
+    "retainedCount": "{{count}} retained",
+    "emptyThisWeek": "Nothing tracked yet this week",
+    "emptyPastWeek": "Nothing tracked that week",
+    "emptyHint": "Review cards, play a game or take a quiz — it shows up here.",
+    "xpOnly": "XP earned",
+    "xpCount_other": "{{count}} XP",
+    "xpCount_one": "1 XP"
   },
   "weakAreas": {
     "weakWords": "Weak Words",
@@ -848,6 +967,22 @@
     "topicsToRevisit": "Topics to revisit",
     "openLibrary": "Open the grammar library to reload this backend topic.",
     "markDifficult": "Mark tricky grammar topics as difficult and they will appear here."
+  },
+  "dailyFocus": {
+    "eyebrow": "TODAY'S FOCUS",
+    "kindGrammar": "Grammar topic",
+    "kindDeck": "Vocabulary set",
+    "cardCount": "{{count}} cards",
+    "start": "Start",
+    "finished": "Got it",
+    "later": "Not now",
+    "tomorrow": "Again tomorrow",
+    "settled": "Done for today",
+    "undo": "Undo",
+    "remaining_other": "{{count}} more before anything repeats",
+    "remaining_one": "1 more before anything repeats",
+    "allDone": "You've been through it all",
+    "allDoneHint": "Nothing left at this level. Raise your level in Du to keep going."
   },
   "leaderboard": {
     "title": "Friends League",
@@ -889,10 +1024,21 @@
     "startLearning": "Start learning",
     "usernameSaveFailed": "Could not save username. Please try again.",
     "avatarSaveFailed": "Could not save avatar. Please try again.",
-    "selectedAvatar": "Selected avatar"
+    "selectedAvatar": "Selected avatar",
+    "aiTitle": "How AI works here",
+    "aiDesc": "Sprako teaches you German without any AI at all — the whole grammar library, your review schedule, the dictionary and the games are free. AI only writes the extras: stories, explanations, feedback. Choose how you want to pay for those.",
+    "aiChangeLater": "You can change this any time in Du → Credits.",
+    "tourTitle": "How the app is laid out",
+    "tourDesc": "Four sections, named in German — you will meet these words constantly, so you may as well start here.",
+    "tour": {
+      "heute": "Where you stand today: your streak, what is due, and one thing to get on with.",
+      "lernen": "The course itself, plus grammar, your vocabulary, quizzes and exam practice.",
+      "sprechen": "Saying it out loud — pronunciation drills and conversations with an AI partner.",
+      "du": "Your profile, progress, settings and credits."
+    }
   },
   "aiStory": {
-    "title": "AI Story",
+    "title": "Geschichten",
     "subtitle": "Read a story tailored to your level.",
     "generate": "Generate Story",
     "generating": "Generating…",
@@ -929,7 +1075,7 @@
     "composeNew": "Compose New Story"
   },
   "pronunciation": {
-    "title": "Speak Native",
+    "title": "Aussprache",
     "subtitle": "Perfect your German accent with AI analysis.",
     "startRecording": "Start Recording",
     "stopRecording": "Stop Recording",
@@ -995,6 +1141,15 @@
     "aiProviderDesc": "AI features run on your credits. Add your own Gemini key to use them for free.",
     "configure": "Configure",
     "deleteAccountLabel": "Delete account",
+    "activeSessions": "Angemeldete Geräte",
+    "activeSessionsDesc": "Where you're signed in right now",
+    "thisDevice": "This device",
+    "unknownDevice": "Unknown device",
+    "signedInOn": "Signed in {{date}}",
+    "signOutOtherDevices_one": "Sign out 1 other device",
+    "signOutOtherDevices_other": "Sign out {{count}} other devices",
+    "sessionsLoadFailed": "Couldn't load your devices. Try again in a moment.",
+    "sessionsRevokeFailed": "Couldn't sign those devices out. Try again in a moment.",
     "deleteAccountHint": "Permanently remove all data",
     "deletePermanent": "This action is permanent and cannot be undone.",
     "deleteDataFlashcards": "All flashcards and study progress",
@@ -1243,11 +1398,11 @@
     "pricingFooter": "All payments via Stripe. Cancel anytime from Billing settings. AI requests are counted per calendar month and reset on the 1st. BYO Gemini API key always works for free.",
     "aiRequestsThisMonth": "AI requests this month",
     "nearLimit": "Approaching your monthly limit — top up credits to keep AI features running.",
-    "byoKey": "BYO Gemini Key",
+    "byoKey": "Bring your own Gemini key",
     "byoKeyActive": "✓ Active",
-    "byoKeyDesc": "Unlimited AI, free. Requires your own Google AI Studio API key.",
-    "sprakoPro": "Sprako Pro",
-    "proDesc": "500 AI requests/month. No key required. $7.99/mo.",
+    "byoKeyDesc": "Unlimited AI, no credits spent. Free from Google AI Studio; stays in this browser.",
+    "sprakoPro": "Use Sprako credits",
+    "proDesc": "Start with 50 free. Top up with a one-time pack when you run out — no subscription.",
     "perMonth": "/mo",
     "aiCreditsTitle": "AI Credits",
     "creditPacksSubtitle": "Buy once, use anytime. No subscriptions, no expiry. Prices in EUR.",
@@ -1281,7 +1436,12 @@
     "confirming": "Confirming…",
     "viewMyCredits": "View My Credits",
     "tryAgain": "Try Again",
-    "backToCredits": "Back to Credits"
+    "backToCredits": "Back to Credits",
+    "outOfCreditsTitle": "You are out of AI credits",
+    "buyCredits": "Get credits",
+    "useOwnKeyInstead": "Use my own Gemini key instead",
+    "creditsLabel": "{{count}} credits",
+    "getCredits": "Get credits"
   },
   "grammarLesson": {
     "recall": "Do you remember?",
@@ -1402,7 +1562,8 @@
         "indirekterede": "Reported speech",
         "rektion": "Verb with a fixed preposition"
       }
-    }
+    },
+    "groupAreas": "Areas"
   },
   "training": {
     "dashboardEyebrow": "Exam practice",
@@ -1519,63 +1680,85 @@
     "dismiss": "Dismiss"
   },
   "a11y": {
-    "skipToContent": "Skip to main content"
+    "skipToContent": "Skip to main content",
+    "mainNav": "Main navigation"
   },
   "lernen": {
     "searchPlaceholder": "Decks, grammar, quizzes, training …",
     "searchAria": "Search decks, grammar, quizzes and training",
     "srs": {
-      "title": "Practise vocabulary",
+      "title": "Wiederholen",
       "hint": "Cards come back just before you forget them",
       "aria": "Start vocabulary review"
     },
     "quiz": {
-      "title": "Grammar quiz",
+      "title": "Quiz",
       "hint": "Test yourself — modal verbs, cases and more",
       "aria": "Open grammar quizzes"
     },
     "examPlan": {
-      "title": "Exam plan",
+      "title": "Prüfungsplan",
       "hint": "Countdown to your exam, with today's share of the work",
       "aria": "Open exam study plan"
     },
     "training": {
-      "title": "Exam training",
+      "title": "Zertifikatstraining",
       "hint": "Real exam formats, A1–C2: reading, listening, writing, speaking",
       "aria": "Open exam training"
     },
     "tools": {
       "heading": "Tools",
       "phrasebook": {
-        "title": "Phrases",
+        "title": "Redemittel",
         "hint": "Set expressions for daily life and exams",
         "aria": "Open phrasebook"
       },
       "starred": {
-        "title": "Starred",
+        "title": "Wortschatz",
         "hint": "The words you saved",
         "aria": "Open starred vocabulary"
       },
       "tips": {
-        "title": "Tips",
+        "title": "Tipps",
         "hint": "A short learning tip, new every day",
         "aria": "Open daily tips"
       },
       "story": {
-        "title": "Stories",
+        "title": "Geschichten",
         "hint": "AI stories at your level",
         "aria": "Open AI story generator"
       },
       "dictionary": {
-        "title": "Dictionary",
+        "title": "Wörterbuch",
         "hint": "Look a word up and save it",
         "aria": "Open dictionary"
       },
       "games": {
-        "title": "Games",
+        "title": "Spiele",
         "hint": "Practice that does not feel like practice",
         "aria": "Open games"
       }
     }
+  },
+  "quizzes": {
+    "title": "Quiz",
+    "subtitleSet": "Practise grammar across question types. Pick a level.",
+    "subtitleByTopic": "Every quiz from the grammar topics — by level and area.",
+    "tabSet": "Question sets",
+    "tabByTopic": "By grammar topic",
+    "filterPlaceholder": "Filter this list…",
+    "loadingLevel": "Loading {{level}}…",
+    "noTopicFound": "No topic matches that.",
+    "noneAtLevel": "There are no quiz questions at {{level}} yet.",
+    "countSummary": "{{quizzes}} quizzes · {{questions}} questions at {{level}}",
+    "otherTopics": "More topics",
+    "mixed": "Mixed"
+  },
+  "theme": {
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode"
+  },
+  "story": {
+    "saveFailed": "Your browser storage is full, so this story could not be saved. Remove a few saved stories and try again."
   }
 }

@@ -14,6 +14,7 @@ import { SentenceAnalysisCard } from './SentenceAnalysisCard';
 import { colors, fonts } from '../../lib/theme/tokens';
 import { FLASHCARD_THEME_KEY, TRAINING_TASK_ID_KEY } from '../../lib/search/keys';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
+import { SEARCH_SEED_KEY } from '../layout/TopBar';
 
 /**
  * One search box over everything: decks, grammar, quizzes, exam training and
@@ -34,12 +35,15 @@ interface SearchPageProps {
   onBack: () => void;
 }
 
-const GROUP: Record<ResultKind, { label: string; icon: typeof Layers; accent: string }> = {
-  deck:     { label: 'Flashcard-Decks',    icon: Layers,        accent: colors.semantic.success },
-  grammar:  { label: 'Grammatik',          icon: BookOpen,      accent: colors.semantic.ai },
-  quiz:     { label: 'Quiz',               icon: GraduationCap, accent: colors.semantic.attention },
-  training: { label: 'Zertifikatstraining', icon: SpellCheck,   accent: colors.brand.coral },
-  tool:     { label: 'Bereiche',           icon: Settings2,     accent: colors.text.tertiary },
+// Labels come from the nav registry, so a search result group is named exactly
+// what the destination is named. They used to be hardcoded German inside an
+// otherwise translated screen, and 'Flashcard-Decks' was half of each.
+const GROUP: Record<ResultKind, { labelKey: string; icon: typeof Layers; accent: string }> = {
+  deck:     { labelKey: 'nav.view.srs',        icon: Layers,        accent: colors.semantic.success },
+  grammar:  { labelKey: 'nav.view.grammar-browser', icon: BookOpen, accent: colors.semantic.ai },
+  quiz:     { labelKey: 'nav.view.quizzes',    icon: GraduationCap, accent: colors.semantic.attention },
+  training: { labelKey: 'nav.view.training',   icon: SpellCheck,    accent: colors.brand.coral },
+  tool:     { labelKey: 'search.groupAreas',   icon: Settings2,     accent: colors.text.tertiary },
 };
 
 /** How many rows a group shows before "show all". */
@@ -47,7 +51,17 @@ const PREVIEW = 5;
 
 export function SearchPage({ setView, onBack }: SearchPageProps) {
   const { t } = useTranslation();
-  const [query, setQuery] = useState('');
+  // Opening this screen from the top-bar field should not make the user retype
+  // what they already typed, so the bar stashes it and this consumes it once.
+  const [query, setQuery] = useState(() => {
+    try {
+      const seed = window.sessionStorage.getItem(SEARCH_SEED_KEY);
+      if (seed) window.sessionStorage.removeItem(SEARCH_SEED_KEY);
+      return seed ?? '';
+    } catch {
+      return '';
+    }
+  });
   const [expanded, setExpanded] = useState<Set<ResultKind>>(new Set());
   // Whether the sentence breakdown found anything. A full sentence scores zero
   // against the title index, so without this the screen would show a "nothing
@@ -244,7 +258,7 @@ export function SearchPage({ setView, onBack }: SearchPageProps) {
                 fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.1em',
                 textTransform: 'uppercase', color: meta.accent,
               }}>
-                {meta.label}
+                {t(meta.labelKey)}
               </span>
               <span style={{ fontFamily: fonts.mono, fontSize: 10, color: colors.text.quaternary }}>
                 {group.hits.length}

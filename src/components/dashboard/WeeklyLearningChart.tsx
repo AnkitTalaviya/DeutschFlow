@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis } from 'recharts';
 import { buildWeeklyReviewData, type StudySessionSummary } from '../../lib/progress/metrics';
 import { getShiftedLocalISODate } from '../../lib/date';
+import { useChartPalette } from '../../lib/theme/chartColors';
 
 const MAX_WEEKS_BACK = 12;
 
@@ -27,6 +28,10 @@ export function WeeklyLearningChart({
   const { t } = useTranslation();
   const [weekOffset, setWeekOffset] = useState(0);
 
+  // These end up as SVG attributes, which do not follow a CSS variable once
+  // set, so the palette is read from the document and re-read when it changes.
+  const palette = useChartPalette();
+
   const data = useMemo(
     () => buildWeeklyReviewData(studySessions, weekOffset),
     [studySessions, weekOffset],
@@ -34,8 +39,23 @@ export function WeeklyLearningChart({
 
   const totalReviewed = data.reduce((s, d) => s + d.reviewed, 0);
   const totalRetained = data.reduce((s, d) => s + d.retained, 0);
+  // Only the days the amber series actually draws, so the legend matches it.
+  const totalXp       = data.reduce((s, d) => s + d.xpSeries, 0);
   const dateRange     = formatDateRange(weekOffset);
   const isCurrentWeek = weekOffset === 0;
+
+  /**
+   * A week is empty only when nothing happened — not merely when nothing was
+   * countable.
+   *
+   * Checking the counts alone said "Nothing tracked yet this week" to someone
+   * the app was simultaneously crediting with a streak, because a day earned by
+   * the focus timer, and every session recorded before activities reported
+   * their counts, stores zeros. Those days carry XP, and `value` falls back to
+   * it, so the chart has something true to draw.
+   */
+  const hasActivity = data.some((d) => d.active);
+  const daysOnlyXp  = data.filter((d) => !d.measured && d.xp > 0).length;
 
   return (
     <section className="space-y-4 rounded-[2rem] border border-df-line p-5 shadow-sm bg-df-s1">
@@ -81,17 +101,26 @@ export function WeeklyLearningChart({
       {/* Mini stats */}
       <div className="flex items-center gap-4 text-xs font-bold">
         <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#0E2547]" />
+          <span className="h-2.5 w-2.5 rounded-full" style={{ background: palette.reviewed }} />
           <span className="text-df-tx3">
             {t('weeklyChart.reviewedCount', { count: totalReviewed })}
           </span>
         </span>
         <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-df-mint" />
+          <span className="h-2.5 w-2.5 rounded-full" style={{ background: palette.retained }} />
           <span className="text-df-tx3">
             {t('weeklyChart.retainedCount', { count: totalRetained })}
           </span>
         </span>
+        {/* Days the app credited but could not measure — a focus-timer day, or
+            anything recorded before activities reported their counts. Naming it
+            is what stops the chart looking wrong. */}
+        {daysOnlyXp > 0 && (
+          <span className="flex items-center gap-1.5">
+            <span className="h-2.5 w-2.5 rounded-full" style={{ background: palette.xp }} />
+            <span className="text-df-tx3">{t('weeklyChart.xpCount', { count: totalXp })}</span>
+          </span>
+        )}
         {!isCurrentWeek && (
           <button
             type="button"
@@ -103,24 +132,38 @@ export function WeeklyLearningChart({
         )}
       </div>
 
-      {/* Chart */}
+      {/* An all-zero week rendered as two flat lines pinned to the bottom, with
+          no Y axis and no message — indistinguishable from a broken feed. That
+          is exactly how this looked while nothing was reporting its counts. */}
+      {!hasActivity ? (
+        <div className="flex h-48 flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-df-line px-6 text-center">
+          <p className="text-sm font-bold text-df-tx3">
+            {isCurrentWeek ? t('weeklyChart.emptyThisWeek') : t('weeklyChart.emptyPastWeek')}
+          </p>
+          <p className="text-xs text-df-tx4">{t('weeklyChart.emptyHint')}</p>
+        </div>
+      ) : (
       <div className="h-48">
         <ResponsiveContainer width="100%" height="100%">
           <AreaChart data={data}>
             <defs>
               <linearGradient id="reviewedGradient" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stopColor="#0E2547" stopOpacity={0.35} />
-                <stop offset="100%" stopColor="#0E2547" stopOpacity={0} />
+                <stop offset="0%" stopColor={palette.reviewed} stopOpacity={0.35} />
+                <stop offset="100%" stopColor={palette.reviewed} stopOpacity={0} />
               </linearGradient>
               <linearGradient id="retainedGradient" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stopColor="#10b981" stopOpacity={0.28} />
-                <stop offset="100%" stopColor="#10b981" stopOpacity={0} />
+                <stop offset="0%" stopColor={palette.retained} stopOpacity={0.28} />
+                <stop offset="100%" stopColor={palette.retained} stopOpacity={0} />
+              </linearGradient>
+              <linearGradient id="xpGradient" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0%" stopColor={palette.xp} stopOpacity={0.3} />
+                <stop offset="100%" stopColor={palette.xp} stopOpacity={0} />
               </linearGradient>
             </defs>
-            <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.18)" vertical={false} />
+            <CartesianGrid strokeDasharray="3 3" stroke={palette.axis} strokeOpacity={0.25} vertical={false} />
             <XAxis
               dataKey="label"
-              tick={{ fontSize: 11, fill: '#94a3b8' }}
+              tick={{ fontSize: 11, fill: palette.axis }}
               axisLine={false}
               tickLine={false}
             />
@@ -132,29 +175,46 @@ export function WeeklyLearningChart({
                 color: '#fff',
                 fontSize: 12,
               }}
-              formatter={(value: number, name: string) => [
-                value,
-                name === 'reviewed' ? t('weeklyChart.reviewed') : t('weeklyChart.retained'),
-              ]}
+              formatter={(shown: number, name: string) => {
+                if (name === 'retained') return [shown, t('weeklyChart.retained')];
+                if (name === 'xp')       return [shown, t('weeklyChart.xpOnly')];
+                return [shown, t('weeklyChart.reviewed')];
+              }}
               labelFormatter={(label) => `Date: ${label}`}
             />
+            {/* Three series, three colours, each matching the legend entry that
+                names it. All run the width of the week: a series that skipped
+                days collapsed into disconnected stubs wherever a day between
+                two values was missing. */}
             <Area
               type="monotone"
               dataKey="reviewed"
-              stroke="#0E2547"
+              name="reviewed"
+              stroke={palette.reviewed}
               fill="url(#reviewedGradient)"
               strokeWidth={2.5}
             />
             <Area
               type="monotone"
               dataKey="retained"
-              stroke="#10b981"
+              name="retained"
+              stroke={palette.retained}
               fill="url(#retainedGradient)"
               strokeWidth={2.5}
+            />
+            <Area
+              type="monotone"
+              dataKey="xpSeries"
+              name="xp"
+              stroke={palette.xp}
+              fill="url(#xpGradient)"
+              strokeWidth={2.5}
+              strokeDasharray="4 3"
             />
           </AreaChart>
         </ResponsiveContainer>
       </div>
+      )}
     </section>
   );
 }

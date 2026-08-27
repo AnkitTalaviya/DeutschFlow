@@ -4,7 +4,6 @@ import { motion } from 'motion/react';
 import { ArrowLeft, Loader2, Users } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { useAuth } from '../../hooks/useAuth';
-import { useSRSDeck } from '../../hooks/useSRSDeck';
 import { useLearningSession } from '../../hooks/useLearningSession';
 import { recordActivity } from '../../lib/progress/activityRewards';
 import {
@@ -14,12 +13,12 @@ import {
   type AcceptedChallengeIntent,
   GAME_CHALLENGE_ACCEPT_KEY,
 } from '../../lib/games/gameTypes';
-import { buildGamePool, GAME_WORD_POOL } from '../../lib/games/wordPool';
+import { buildChallengePool } from '../../lib/games/wordPool';
+import { GameRunner } from './GameRunner';
+import { GAME_CATALOG, GAME_ROUND_SIZE, GAME_TYPES } from '../../lib/games/gameCatalog';
+import { ShareChallenge } from './ShareChallenge';
 import { completeChallenge, sendGameReaction } from '../../lib/games/challengeService';
 import type { GameWord } from '../../lib/games/gameTypes';
-import { WordDuel } from './WordDuel';
-import { SpellingBee } from './SpellingBee';
-import { WordScramble } from './WordScramble';
 import { ChallengeFriendPicker } from './ChallengeFriendPicker';
 import type { AppView } from '../../types';
 
@@ -46,39 +45,13 @@ const DIFFICULTY_EMOJI: Record<GameDifficulty, string> = {
   hard: '🔴',
 };
 
-const GAME_META: Record<GameType, {
-  labelKey: string;
-  emoji: string;
-  bgClass: string;
-  wordCount: number;
-}> = {
-  'word-duel': {
-    labelKey: 'games.wordDuel',
-    emoji: '⚔️',
-    bgClass: 'from-indigo-500 to-indigo-800',
-    wordCount: 10,
-  },
-  'spelling-bee': {
-    labelKey: 'games.spellingBee',
-    emoji: '🐝',
-    bgClass: 'from-amber-400 to-amber-700',
-    wordCount: 8,
-  },
-  'word-scramble': {
-    labelKey: 'games.wordScramble',
-    emoji: '🔀',
-    bgClass: 'from-emerald-500 to-emerald-800',
-    wordCount: 8,
-  },
-};
+const GAME_META = GAME_CATALOG;
 
-const GAME_TYPES: GameType[] = ['word-duel', 'spelling-bee', 'word-scramble'];
 const DIFFICULTIES: GameDifficulty[] = ['easy', 'medium', 'hard'];
 
 export function GamesHub({ setView, onBack }: GamesHubProps) {
   const { t } = useTranslation();
   const { profile, user } = useAuth();
-  const { items } = useSRSDeck();
   const ls = useLearningSession();
 
   const [screen, setScreen] = useState<Screen>('hub');
@@ -87,11 +60,25 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
   const [savingChallenge, setSavingChallenge] = useState(false);
   const [reactionSent, setReactionSent] = useState(false);
   const [sendingReaction, setSendingReaction] = useState(false);
-  const challengeCompletedRef = useRef(false);
+  /**
+   * A round can only be finished once.
+   *
+   * Every game calls onComplete from an effect that lists onComplete in its
+   * deps, and this component used to hand it a fresh arrow on every render. Any
+   * re-render while the game was still mounted therefore ran handleComplete
+   * again — and during a live challenge useLiveRace re-renders every 1.5s. The
+   * old guard covered only completeChallenge, so the XP award fired repeatedly
+   * and paid out a single round several times over.
+   */
+  const completedRef = useRef(false);
   const [selectedDifficulty, setSelectedDifficulty] = useState<Record<GameType, GameDifficulty>>({
     'word-duel': 'medium',
     'spelling-bee': 'medium',
     'word-scramble': 'medium',
+    'artikel-duell': 'medium',
+    'plural-meister': 'medium',
+    'wortsuche': 'medium',
+    'satzbau': 'medium',
   });
 
   // On mount: check if we're arriving from a PendingChallengeModal "Accept & Play"
@@ -105,8 +92,9 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     catch { return; }
 
     const meta = GAME_META[intent.gameType];
-    const words = buildGamePool(items, meta.wordCount, intent.seed);
-    challengeCompletedRef.current = false;
+    // Shared pool, not the player's own deck — both sides must get the same round.
+    const words = buildChallengePool(meta.roundSize, intent.seed);
+    completedRef.current = false;
     setReactionSent(false);
     setSession({
       gameType: intent.gameType,
@@ -117,21 +105,33 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
       acceptedChallenge: intent,
     });
     setScreen('playing');
-  }, [items]);
+  }, []);
 
   const startGame = useCallback((gameType: GameType, mode: GameMode) => {
     const seed = Math.floor(Math.random() * 999999);
     const meta = GAME_META[gameType];
-    const words = buildGamePool(items, meta.wordCount, seed);
+    // Every round here is shareable — the result screen offers both "challenge a
+    // friend" and a link — so every round has to be reproducible on someone
+    // else's device. It builds from the shared pool alone.
+    //
+    // This used to be a ternary that picked buildGamePool for solo play, mixing
+    // in the learner's own saved words. The branch that picked the shared pool
+    // was never reached, because startGame is only ever called with 'computer'.
+    // So the round a challenge was issued from came from GAME_WORD_POOL (100
+    // hand-written words) while the recipient played GENERAL_POOL (900
+    // generated ones) — different lists, zero overlap, same seed. Every
+    // challenge ever sent compared two people on different questions.
+    const words = buildChallengePool(meta.roundSize, seed);
     const difficulty = selectedDifficulty[gameType];
-    challengeCompletedRef.current = false;
+    completedRef.current = false;
     setReactionSent(false);
     setSession({ gameType, mode, difficulty, words, seed });
     setScreen('playing');
-  }, [items, selectedDifficulty]);
+  }, [selectedDifficulty]);
 
-  const handleComplete = useCallback(async (score: number) => {
-    if (!session) return;
+  const handleComplete = useCallback(async (score: number, correctAnswers = 0) => {
+    if (!session || completedRef.current) return;
+    completedRef.current = true;
     setLastScore(score);
 
     // Award XP — kept low since games are supplementary
@@ -146,13 +146,15 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         activityType: 'game',
         theme: `game:${session.gameType}`,
         xpEarned: award.finalXp,
+        // A round's questions, and how many were answered right. Without these
+        // the weekly chart drew nothing for any game ever played.
+        itemsSeen: GAME_ROUND_SIZE[session.gameType],
+        itemsCorrect: correctAnswers,
       });
     }
 
-    // If this was an accepted challenge, persist the result (guard against double-call)
-    if (session.acceptedChallenge && user && profile && !challengeCompletedRef.current) {
-      challengeCompletedRef.current = true;
-      console.log('[GamesHub] completing challenge, intent:', session.acceptedChallenge);
+    // If this was an accepted challenge, persist the result.
+    if (session.acceptedChallenge && user && profile) {
       setSavingChallenge(true);
       try {
         await completeChallenge({
@@ -201,6 +203,20 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
           <ArrowLeft size={16} />
           {t('games.backToGames')}
         </button>
+
+        {/* Any finished round can be sent to anyone — the link carries the seed
+            and the score, so the recipient plays the identical round without
+            needing an account. Not shown when you were the one answering a
+            challenge; that result goes back to the challenger already. */}
+        {!accepted && (
+          <ShareChallenge
+            gameType={session.gameType}
+            seed={session.seed}
+            score={lastScore}
+            playerName={profile?.displayName ?? 'Someone'}
+            difficulty={session.difficulty}
+          />
+        )}
 
         {/* Score card */}
         <motion.div
@@ -303,47 +319,26 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
 
   // ── Playing screen ─────────────────────────────────────────────────────────
   if (screen === 'playing' && session) {
-    const allWords = [...session.words, ...GAME_WORD_POOL].filter(
-      (w, i, arr) => arr.findIndex((x) => x.de === w.de) === i,
-    );
     const accepted = session.acceptedChallenge;
+    // A numeric id means the backend is tracking this challenge, so both sides
+    // can watch each other's score move. Link challenges carry no id here.
+    const liveId = accepted ? Number(accepted.challengeId) : NaN;
 
     return (
       <div className="pt-2 pb-6">
-        {session.gameType === 'word-duel' && (
-          <WordDuel
-            words={session.words}
-            allWords={allWords}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
-        {session.gameType === 'spelling-bee' && (
-          <SpellingBee
-            words={session.words}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
-        {session.gameType === 'word-scramble' && (
-          <WordScramble
-            words={session.words}
-            mode={session.mode}
-            difficulty={session.difficulty}
-            opponentName={accepted?.challengerName}
-            opponentScore={accepted?.challengerScore}
-            onComplete={(score) => void handleComplete(score)}
-            onBack={() => setScreen('hub')}
-          />
-        )}
+        <GameRunner
+          gameType={session.gameType}
+          seed={session.seed}
+          count={GAME_ROUND_SIZE[session.gameType]}
+          mode={session.mode}
+          difficulty={session.difficulty}
+          words={session.words}
+          opponentName={accepted?.challengerName}
+          opponentScore={accepted?.challengerScore}
+          liveChallengeId={Number.isFinite(liveId) ? liveId : null}
+          onComplete={handleComplete}
+          onBack={() => setScreen('hub')}
+        />
       </div>
     );
   }

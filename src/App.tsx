@@ -1,17 +1,15 @@
 import { useState, useEffect, useCallback, useRef, lazy, Suspense } from 'react';
 import './lib/i18n'; // initialise i18next before anything renders
 import { useTranslation } from 'react-i18next';
-import { Capacitor } from '@capacitor/core';
-import { App as CapacitorApp } from '@capacitor/app';
-import { Browser } from '@capacitor/browser';
-import { PROD_BACKEND } from './lib/api/auth';
 import { AuthProvider, useAuth } from './hooks/useAuth';
 import { VersionProvider } from './context/VersionContext';
 import { VersionGate } from './components/update/VersionGate';
 import { isForceUpdateBlocking } from './lib/version/forceUpdateState';
 import { Navigation } from './components/Navigation';
 import { NotificationBell } from './components/social/NotificationBell';
-import { AIProviderProvider } from './hooks/useAIProvider';
+import { AIProviderProvider, useAIProvider } from './hooks/useAIProvider';
+import { CreditBalance } from './components/billing/CreditBalance';
+import { OutOfCreditsSheet } from './components/billing/OutOfCreditsSheet';
 import { PendingChallengeModal } from './components/games/PendingChallengeModal';
 import { GameToast } from './components/games/GameToast';
 import { ChallengeResultModal, parseChallengeResultFromMeta } from './components/games/ChallengeResultModal';
@@ -23,12 +21,19 @@ import { DailyTipBubble } from './components/tips/DailyTipBubble';
 import { CreditsProvider } from './hooks/useCredits';
 import { AIProviderSetup } from './components/AIProviderSetup';
 import { ConsentGate } from './components/ConsentGate';
+import { ProfileLoadError } from './components/ProfileLoadError';
 import { CURRENT_TOS_VERSION } from './lib/tos';
 import { XpToast } from './components/xp/XpToast';
 import { StreakBadge } from './components/xp/StreakBadge';
 import { useLearningSession } from './hooks/useLearningSession';
 import { modalRegistry } from './lib/navigation/modalRegistry';
 import { BACK_PARENT, pathForView, resolveViewFromPath } from './lib/navigation/routes';
+import { challengeCodeFromPath, resolvePublicRoute } from './lib/navigation/publicRoutes';
+import { VIEWS } from './lib/navigation/viewRegistry';
+import { LandingPage } from './components/marketing/LandingPage';
+import { Sidebar } from './components/layout/Sidebar';
+import { TopBar } from './components/layout/TopBar';
+import { ScreenErrorBoundary } from './components/ScreenErrorBoundary';
 import { AppView } from './types';
 import { cn } from './lib/utils';
 import { applyThemePreference, getStoredThemePreference } from './lib/preferences';
@@ -36,11 +41,9 @@ import { parseInviteTarget } from './lib/social/inviteService';
 import { findUserByInviteTarget } from './lib/social/userSearchService';
 import { OnboardingFlow } from './components/onboarding/OnboardingFlow';
 import { userApi } from './lib/api/index';
-import { LogIn, ArrowLeft, WifiOff } from 'lucide-react';
+import { ArrowLeft, WifiOff } from 'lucide-react';
 import { useOfflineStatus } from './hooks/useOfflineStatus';
-import logo from './assets/icon-mark.svg?url';
 import { motion, AnimatePresence } from 'motion/react';
-import { InstallAppButton } from './components/InstallAppButton';
 import { OpenInPWABanner } from './components/OpenInPWABanner';
 
 // ─── Route-level code splitting ──────────────────────────────────────────────
@@ -58,6 +61,7 @@ const Profile = lazy(() => import('./components/Profile').then((m) => ({ default
 const QRScannerPage = lazy(() => import('./components/social/QRScannerPage').then((m) => ({ default: m.QRScannerPage })));
 const LearningPath = lazy(() => import('./components/LearningPath').then((m) => ({ default: m.LearningPath })));
 const LernenTab = lazy(() => import('./components/learn/LernenTab').then((m) => ({ default: m.LernenTab })));
+const LearnPathPage = lazy(() => import('./components/learn/LearnPathPage').then((m) => ({ default: m.LearnPathPage })));
 const SprechenPage = lazy(() => import('./components/sprechen/SprechenPage').then((m) => ({ default: m.SprechenPage })));
 const GrammarTopicPage = lazy(() => import('./components/grammar/GrammarTopicPage').then((m) => ({ default: m.GrammarTopicPage })));
 const GrammarQuizPage = lazy(() => import('./components/grammar/GrammarQuizPage').then((m) => ({ default: m.GrammarQuizPage })));
@@ -71,6 +75,7 @@ const CreditsPage = lazy(() => import('./components/billing/CreditsPage').then((
 const PaymentResultPage = lazy(() => import('./components/billing/PaymentResultPage').then((m) => ({ default: m.PaymentResultPage })));
 const PrivacyPolicyPage = lazy(() => import('./components/legal/PrivacyPolicyPage').then((m) => ({ default: m.PrivacyPolicyPage })));
 const TermsOfServicePage = lazy(() => import('./components/legal/TermsOfServicePage').then((m) => ({ default: m.TermsOfServicePage })));
+const ChallengeLandingPage = lazy(() => import('./components/games/ChallengeLandingPage').then((m) => ({ default: m.ChallengeLandingPage })));
 
 /** Shown while a screen's chunk is being fetched. Deliberately minimal — the
  *  chunks are local assets on native, so this is usually a single frame. */
@@ -82,82 +87,52 @@ function ViewFallback() {
   );
 }
 
-function SystemStatusBarBackdrop() {
-  return (
-    <div
-      aria-hidden="true"
-      className="pointer-events-none fixed inset-x-0 top-0 z-[60] bg-[#0E2547]"
-      style={{ height: 'env(safe-area-inset-top)' }}
-    />
-  );
-}
+/**
+ * Everything a signed-out visitor can see: the marketing site, plus the legal
+ * pages, which must stay reachable without an account.
+ */
+function PublicSite() {
+  const route = resolvePublicRoute(window.location.pathname);
+  const backToHome = () => { window.location.href = '/'; };
 
-function Landing() {
-  const { t } = useTranslation();
-  const { signInWithGoogle, authError, clearAuthError } = useAuth();
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-
-  const handleSignIn = async () => {
-    setLoading(true);
-    setError(null);
-    clearAuthError();
-    try {
-      await signInWithGoogle();
-    } catch (e: any) {
-      setLoading(false);
-      setError(e.message || t('landing.signInFailed'));
+  // A shared challenge link. Playable with no account: the round comes from the
+  // code, so nothing here needs a session.
+  if (route === 'challenge') {
+    const code = challengeCodeFromPath(window.location.pathname);
+    if (code) {
+      return (
+        <Suspense fallback={<ViewFallback />}>
+          <ChallengeLandingPage code={code} onSignIn={() => { window.location.href = '/'; }} />
+        </Suspense>
+      );
     }
-  };
+  }
 
-  return (
-    <div className="min-h-dvh bg-df-bg flex flex-col items-center justify-center p-6 sm:p-8 space-y-12 text-center w-full max-w-lg mx-auto overflow-hidden transition-colors duration-300">
-      <div className="space-y-6">
-        <motion.div
-          initial={{ scale: 0.5, opacity: 0 }}
-          animate={{ scale: 1, opacity: 1 }}
-          className="w-20 h-20 sm:w-24 sm:h-24 mx-auto"
-        >
-          <img src={logo} alt="Sprako AI" className="w-full h-full object-contain dark:brightness-0 dark:invert" />
-        </motion.div>
-        <div className="space-y-2">
-          <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-df-tx leading-tight">
-            Sprako <span className="text-df-coral">AI</span>
-          </h1>
-          <p className="text-lg sm:text-xl font-medium text-df-tx3">
-            {t('landing.tagline')}
-          </p>
+  if (route === 'privacy-policy') {
+    return (
+      <div className="min-h-dvh bg-df-bg px-4 py-8 sm:px-6">
+        <div className="mx-auto max-w-3xl">
+          <Suspense fallback={<ViewFallback />}>
+            <PrivacyPolicyPage onBack={backToHome} />
+          </Suspense>
         </div>
       </div>
+    );
+  }
 
-      <motion.div
-        initial={{ scale: 0.9, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ delay: 0.2 }}
-        className="w-full space-y-4"
-      >
-        <button
-          onClick={handleSignIn}
-          disabled={loading}
-          className="w-full bg-df-tx text-df-bg hover:opacity-90 disabled:bg-df-s3 disabled:text-df-tx4 p-5 rounded-3xl font-black text-lg flex items-center justify-center space-x-3 transition-all active:scale-95 shadow-xl"
-        >
-          <LogIn size={24} />
-          <span>{loading ? t('landing.entering') : t('landing.getStarted')}</span>
-        </button>
-        {(error || authError) && <p className="text-df-rose text-sm font-medium text-center">{error || authError}</p>}
-        <InstallAppButton variant="landing" />
-        <p className="text-xs font-bold text-df-tx4 uppercase tracking-[0.2em]">
-          {t('landing.signInHint')}
-        </p>
-      </motion.div>
-
-      <div className="absolute bottom-12 left-0 right-0 flex justify-center space-x-12 opacity-30 grayscale pointer-events-none">
-        <span className="text-2xl font-black italic text-df-tx">A1</span>
-        <span className="text-2xl font-black italic text-df-tx">B2</span>
-        <span className="text-2xl font-black italic text-df-tx">C1</span>
+  if (route === 'terms-of-service') {
+    return (
+      <div className="min-h-dvh bg-df-bg px-4 py-8 sm:px-6">
+        <div className="mx-auto max-w-3xl">
+          <Suspense fallback={<ViewFallback />}>
+            <TermsOfServicePage onBack={backToHome} />
+          </Suspense>
+        </div>
       </div>
-    </div>
-  );
+    );
+  }
+
+  return <LandingPage />;
 }
 
 // ── AuthenticatedApp ──────────────────────────────────────────────────────────
@@ -167,24 +142,22 @@ function Landing() {
 function AuthenticatedApp() {
   const { t } = useTranslation();
   const { user, profile } = useAuth();
+  const { openSetup } = useAIProvider();
   const [view, setViewRaw] = useState<AppView>('dashboard');
   const historyRef = useRef<AppView[]>([]);
   const viewRef = useRef<AppView>('dashboard');
 
-  // URL ↔ view sync runs on the web build only. Native (Capacitor) keeps its
-  // existing in-app stack + hardware back button untouched.
-  const urlSync = !Capacitor.isNativePlatform();
+  // The address bar mirrors the current view, so deep links, refresh, and the
+  // browser back/forward buttons all work against the in-app view stack.
   const pushUrl = useCallback((next: AppView) => {
-    if (!urlSync) return;
     const path = pathForView(next);
     if (window.location.pathname !== path) {
       window.history.pushState({ view: next }, '', path);
     }
-  }, [urlSync]);
+  }, []);
   const replaceUrl = useCallback((next: AppView) => {
-    if (!urlSync) return;
     window.history.replaceState({ view: next }, '', pathForView(next));
-  }, [urlSync]);
+  }, []);
 
   // ── Auth-requiring hooks — safe here since ToS is already accepted ──────────
   const ls = useLearningSession();
@@ -207,10 +180,9 @@ function AuthenticatedApp() {
     }
   }, []);
 
-  // Web: restore the view from the URL on a cold load (deep link / refresh) and
+  // Restore the view from the URL on a cold load (deep link / refresh) and
   // normalise the address bar to the canonical path for whatever we render.
   useEffect(() => {
-    if (!urlSync) return;
     if (new URLSearchParams(window.location.search).get('payment')) return; // payment effect owns this load
     const initial = resolveViewFromPath(window.location.pathname);
     window.history.replaceState({ view: initial }, '', pathForView(initial));
@@ -218,11 +190,10 @@ function AuthenticatedApp() {
       viewRef.current = initial;
       setViewRaw(initial);
     }
-  }, [urlSync]);
+  }, []);
 
-  // Web: keep the browser back/forward buttons in sync with the view.
+  // Keep the browser back/forward buttons in sync with the view.
   useEffect(() => {
-    if (!urlSync) return;
     const onPopState = () => {
       const next = resolveViewFromPath(window.location.pathname);
       if (window.location.pathname !== pathForView(next)) {
@@ -233,20 +204,16 @@ function AuthenticatedApp() {
     };
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
-  }, [urlSync]);
+  }, []);
 
   const handleGameToastTap = useCallback((t: GameToastData) => {
     const data = parseChallengeResultFromMeta(t.meta, t.actorDisplayName ?? '', t.actorUid ?? '');
     if (data) setResultModal(data);
   }, []);
 
-  // Auto-open result modal the moment a game_challenge_result notification arrives
-  useEffect(() => {
-    if (gameToast?.type === 'game_challenge_result' && !resultModal) {
-      handleGameToastTap(gameToast);
-    }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [gameToast?.id]);
+  // A challenge result used to throw a full-screen modal over whatever the
+  // learner was doing, unprompted — the classic "the app did something and I
+  // don't know why". The toast announces it; tapping the toast opens it.
 
   const handleGameResult = useCallback((meta: string | undefined, actorDisplayName: string, actorUid: string) => {
     const data = parseChallengeResultFromMeta(meta, actorDisplayName, actorUid);
@@ -315,42 +282,19 @@ function AuthenticatedApp() {
     return () => { cancelled = true; };
   }, [openSocialProfile]);
 
-  // Android back button: close modal → navigate back → go to dashboard → exit app
+  // Escape closes the topmost modal. Suppressed while a force update is
+  // blocking, so the user cannot dismiss their way past that screen.
   useEffect(() => {
-    if (!Capacitor.isNativePlatform()) return;
-    let handle: { remove: () => void } | null = null;
-    CapacitorApp.addListener('backButton', () => {
-      if (isForceUpdateBlocking) return;
-      if (modalRegistry.tryCloseTop()) return;
-      if (goBack()) return;
-      if (viewRef.current !== 'dashboard') { replaceView('dashboard'); return; }
-      CapacitorApp.exitApp();
-    }).then(h => { handle = h; });
-    return () => { handle?.remove(); };
-  }, [goBack, replaceView]);
-
-  // OAuth deep-link: sprako://auth?t=BRIDGE_TOKEN
-  // After Google OAuth in Chrome Custom Tab, the backend redirects to this scheme.
-  // We redeem the bridge token to get the session cookie into the WebView.
-  useEffect(() => {
-    if (!Capacitor.isNativePlatform()) return;
-    let handle: { remove: () => void } | null = null;
-    CapacitorApp.addListener('appUrlOpen', async ({ url }) => {
-      if (!url.startsWith('sprako://auth')) return;
-      try {
-        const params = new URL(url).searchParams;
-        const bridgeToken = params.get('t');
-        if (bridgeToken) {
-          await fetch(`${PROD_BACKEND}/api/auth/mobile/redeem?t=${encodeURIComponent(bridgeToken)}`, {
-            credentials: 'include',
-          });
-        }
-      } catch { /* silent — reload will show login if it failed */ }
-      await Browser.close().catch(() => undefined);
-      window.location.reload();
-    }).then(h => { handle = h; });
-    return () => { handle?.remove(); };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape' || isForceUpdateBlocking) return;
+      modalRegistry.tryCloseTop();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
+
+  // The parent to offer as "back", for the handful of screens that draw none.
+  const chromeBackParent = VIEWS[view].chromeBack ? VIEWS[view].parent ?? null : null;
 
   const renderView = () => {
     switch (view) {
@@ -365,7 +309,8 @@ function AuthenticatedApp() {
       case 'starred':     return <StarredVocab setView={setView} onBack={() => goBack()} />;
       case 'story':       return <AIStoryGenerator />;
       case 'sprechen':    return <SprechenPage />;
-      case 'learn':       return <LernenTab setView={setView} onShowGrammarBrowser={() => setView('grammar-browser')} />;
+      case 'learn':       return <LernenTab setView={setView} />;
+      case 'learn-path':  return <LearnPathPage setView={setView} onShowGrammarBrowser={() => setView('grammar-browser')} />;
       case 'grammar-browser': return <LearningPath setView={setView} onBack={() => goBack()} />;
       case 'grammar-topic':   return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
       case 'grammar-quiz':    return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
@@ -392,13 +337,13 @@ function AuthenticatedApp() {
         return (
           <div className="max-w-lg mx-auto space-y-4 pt-2 px-1">
             <header className="text-center space-y-1.5">
-              <h1 className="text-3xl font-black text-df-tx tracking-tighter italic">Speak Native</h1>
-              <p className="text-df-tx4 font-medium text-sm">Perfect your German accent with AI analysis.</p>
+              <h1 className="text-3xl font-black text-df-tx tracking-tight">{t('pronunciation.title')}</h1>
+              <p className="text-df-tx4 font-medium text-sm">{t('nav.sub.quiz')}</p>
             </header>
             <PronunciationPractice />
             <div className="flex justify-center pb-2">
               <button onClick={() => goBack()} className="flex items-center space-x-2 text-df-tx4 font-black uppercase tracking-widest text-[10px] hover:text-df-coral dark:hover:text-df-coral transition-colors">
-                <ArrowLeft size={14} /><span>EXIT SESSION</span>
+                <ArrowLeft size={14} /><span>{t('common.back')}</span>
               </button>
             </div>
           </div>
@@ -431,31 +376,82 @@ function AuthenticatedApp() {
       <a href="#main-content" className="skip-link">
         {t('a11y.skipToContent')}
       </a>
-      <main
-        id="main-content"
-        tabIndex={-1}
-        className={cn(
-        'max-w-4xl mx-auto px-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:px-6',
-        'pb-[calc(3.5rem+env(safe-area-inset-bottom)+1.5rem)]',
-      )}>
-        <AnimatePresence mode="wait">
-          <motion.div key={view} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.2 }}>
-            <Suspense fallback={<ViewFallback />}>
-              {renderView()}
-            </Suspense>
-          </motion.div>
-        </AnimatePresence>
-      </main>
 
-      <NotificationBell onOpenProfile={openSocialProfile} onOpenGames={() => setView('games')} onGameResult={handleGameResult} />
+      {/* ≥lg: a persistent rail. Below that it renders nothing and the bottom
+          tab bar takes over — the two are never both on screen. */}
+      <Sidebar currentView={view} setView={setView} />
+
+      <div className="lg:pl-60 xl:pl-64">
+        <TopBar
+          setView={setView}
+          actions={
+            <>
+              {/* New accounts start with 50 free credits and the product never
+                  said so — the first mention was an error message. */}
+              <CreditBalance onClick={() => setView('credits')} />
+              <NotificationBell
+                onOpenProfile={openSocialProfile}
+                onOpenGames={() => setView('games')}
+                onGameResult={handleGameResult}
+              />
+            </>
+          }
+        />
+
+        <main
+          id="main-content"
+          tabIndex={-1}
+          className={cn(
+            'mx-auto w-full max-w-4xl px-4 pt-6 sm:px-6 xl:max-w-5xl',
+            // Clears the fixed tab bar on mobile; on lg there is no tab bar,
+            // so the padding drops back to ordinary page bottom spacing.
+            'pb-[calc(4.5rem+env(safe-area-inset-bottom)+1.5rem)] lg:pb-16',
+          )}
+        >
+          <AnimatePresence mode="wait">
+            <motion.div key={view} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.2 }}>
+              {/* Four screens render no back control of their own — a learner
+                  who opened Wiederholen or the Dictionary had no route out
+                  except the tab bar. The registry marks exactly those, so the
+                  chrome can supply one without touching the components (and
+                  without giving the other twenty-two a second back button). */}
+              {chromeBackParent && (
+                <button
+                  onClick={() => goBack()}
+                  className="mb-4 -ml-1 inline-flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium text-df-tx4 transition-colors hover:text-df-tx"
+                >
+                  <ArrowLeft size={15} />
+                  {t(VIEWS[chromeBackParent].navLabelKey)}
+                </button>
+              )}
+              {/* Scoped to the screen, not the app: a crash here leaves the
+                  sidebar and tab bar alive so the user can navigate out. */}
+              <ScreenErrorBoundary resetKey={view} onGoHome={() => replaceView('dashboard')}>
+                <Suspense fallback={<ViewFallback />}>
+                  {renderView()}
+                </Suspense>
+              </ScreenErrorBoundary>
+            </motion.div>
+          </AnimatePresence>
+        </main>
+      </div>
+
       <Navigation currentView={view} setView={setView} />
       <DailyTipBubble setView={setView} />
       <AIProviderSetup />
+      {/* Every AI call funnels through billingService, so one listener here
+          covers all eight call sites that used to show a generic error. */}
+      <OutOfCreditsSheet
+        onBuyCredits={() => setView('credits')}
+        onAddKey={() => openSetup('manual')}
+      />
       <XpToast award={ls.latestAward} />
       <GameToast toast={gameToast} onDismiss={dismissGameToast} onTap={handleGameToastTap} />
       <StreakBadge streak={profile?.streak ?? 0} />
       <AnimatePresence>
-        {challenges.length > 0 && view !== 'games' && (
+        {/* Suppressed while a result is up: both are z-dialog, so without this
+            they stack and the learner answers a challenge they cannot read. */}
+        {challenges.length > 0 && view !== 'games' && !resultModal && (
           <PendingChallengeModal challenges={challenges} onAccept={() => setView('games')} onDismiss={dismissChallenge} />
         )}
       </AnimatePresence>
@@ -476,7 +472,7 @@ function AuthenticatedApp() {
 // Keeps NO hooks that call protected APIs. Renders the correct pre-auth screen
 // or delegates to AuthenticatedApp once every gate is passed.
 function MainLayout() {
-  const { user, loading, profile, acceptTos } = useAuth();
+  const { user, loading, profile, profileError, acceptTos, refreshProfile, signOut } = useAuth();
   const [isOnboarding, setIsOnboarding] = useState(false);
 
   // Theme initialisation — safe here, no API calls
@@ -503,6 +499,19 @@ function MainLayout() {
     setIsOnboarding(false);
   }, [profile]);
 
+  // A shared challenge link is playable by anyone, signed in or not, so it is
+  // answered before the auth gates rather than after them. Without this a
+  // signed-in learner following a friend's link would land on their own
+  // dashboard instead of the challenge.
+  const challengeCode = challengeCodeFromPath(window.location.pathname);
+  if (challengeCode) {
+    return (
+      <Suspense fallback={<ViewFallback />}>
+        <ChallengeLandingPage code={challengeCode} onSignIn={() => { window.location.href = '/'; }} />
+      </Suspense>
+    );
+  }
+
   // ── Gate 1: session + profile loading ────────────────────────────────────
   if (loading) {
     return (
@@ -513,7 +522,16 @@ function MainLayout() {
   }
 
   // ── Gate 2: must be signed in ─────────────────────────────────────────────
-  if (!user) return <Landing />;
+  if (!user) return <PublicSite />;
+
+  // ── Gate 2b: the profile could not be loaded ──────────────────────────────
+  // Distinct from "no profile yet", which is normal for a new account. Without
+  // this branch a single failed /api/user/me left the user on the consent gate
+  // for good: no profile means no ToS version, and accepting needs the same API
+  // that just failed. Offer the two ways out instead.
+  if (profileError && !profile) {
+    return <ProfileLoadError message={profileError} onRetry={refreshProfile} onSignOut={signOut} />;
+  }
 
   // ── Gate 3: must accept current ToS ──────────────────────────────────────
   // profile is guaranteed non-null here because loading includes profileLoading
@@ -533,7 +551,6 @@ function MainLayout() {
 export default function App() {
   return (
     <VersionProvider>
-      <SystemStatusBarBackdrop />
       <AuthProvider>
         <CreditsProvider>
           <AIProviderProvider>

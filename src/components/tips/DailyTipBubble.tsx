@@ -8,6 +8,8 @@ import { TIP_CATEGORY_META } from '../../types';
 import type { AppView } from '../../types';
 import { cn } from '../../lib/utils';
 import { modalRegistry } from '../../lib/navigation/modalRegistry';
+import { CREDIT_COSTS } from '../../lib/billing/creditTypes';
+import { layer } from '../../lib/theme/layers';
 
 const APP_LINK = 'https://sprako-ai.vercel.app/';
 
@@ -57,7 +59,7 @@ function TipModal({
   setView: (v: AppView) => void;
 }) {
   const { t } = useTranslation();
-  const { tip, state, markHelpful, toggleSaved, regenerate } = useDailyTip();
+  const { tip, state, markHelpful, toggleSaved, regenerate, generate } = useDailyTip();
   const { speak } = useSpeechSynthesis();
 
   // Lock body scroll while modal is mounted
@@ -134,6 +136,40 @@ function TipModal({
             <p className="text-xs text-df-tx4 text-center pt-1">
               {state === 'generating' ? t('tips.generating') : t('tips.loading')}
             </p>
+          </div>
+        )}
+
+        {/* Asked, not charged. This used to generate silently on the first
+            dashboard load, so a user's introduction to credits was watching
+            the number drop with no idea why. */}
+        {state === 'offer' && (
+          <div className="p-6 text-center space-y-3">
+            <p className="text-3xl">💡</p>
+            <p className="font-black text-df-tx">{t('tips.offerTitle')}</p>
+            <p className="text-sm text-df-tx3">{t('tips.offerDesc')}</p>
+            <button
+              onClick={() => void generate()}
+              className="mt-2 inline-flex items-center gap-2 rounded-2xl bg-df-coral px-5 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-df-coral-dim"
+            >
+              {t('tips.offerAction', { cost: CREDIT_COSTS.default })}
+            </button>
+          </div>
+        )}
+
+        {/* There was no branch for 'error' at all, so a failed generation left
+            the sheet blank apart from its close button. */}
+        {state === 'error' && (
+          <div className="p-6 text-center space-y-3">
+            <p className="text-3xl">😕</p>
+            <p className="font-black text-df-tx">{t('tips.errorTitle')}</p>
+            <p className="text-sm text-df-tx3">{t('tips.errorDesc')}</p>
+            <button
+              onClick={() => void generate()}
+              className="mt-2 inline-flex items-center gap-2 rounded-2xl bg-df-s2 px-5 py-2.5 text-xs font-black uppercase tracking-widest text-df-tx2 transition-colors hover:text-df-tx"
+            >
+              <RefreshCw size={13} />
+              {t('common.retry')}
+            </button>
           </div>
         )}
 
@@ -319,7 +355,9 @@ export function DailyTipBubble({ setView }: { setView: (v: AppView) => void }) {
   const { tip, state } = useDailyTip();
   const [open, setOpen] = useState(false);
 
-  const isReady = state === 'ready' && tip != null;
+  // 'offer' pulses too: there is something to collect, it just has not been
+  // written yet, and the pulse is what makes the user tap and find that out.
+  const isReady = (state === 'ready' && tip != null) || state === 'offer';
   const isLoading = state === 'loading' || state === 'generating';
 
   // Don't render bubble when tips are disabled or there's an error with no content
@@ -342,10 +380,15 @@ export function DailyTipBubble({ setView }: { setView: (v: AppView) => void }) {
         type="button"
         onClick={handleOpen}
         aria-label="Today's German tip"
+        // Page furniture, so it belongs under every overlay. It used to sit at
+        // 75 — above the AI setup sheet at 70 — which put a modal underneath a
+        // floating button.
+        style={{ zIndex: layer.fab }}
         className={cn(
-          'fixed z-[75] flex h-12 w-12 items-center justify-center rounded-2xl shadow-lg transition-all active:scale-95',
-          // Position: bottom-right, above the nav bar
-          'bottom-[calc(4rem+env(safe-area-inset-bottom)+1rem)] right-4',
+          'fixed flex h-12 w-12 items-center justify-center rounded-2xl shadow-lg transition-all active:scale-95',
+          // Bottom-right, clear of the tab bar. From lg there is no tab bar,
+          // so it drops to the corner it would otherwise float above.
+          'bottom-[calc(4rem+env(safe-area-inset-bottom)+1rem)] right-4 lg:bottom-6 lg:right-6',
           // Colours
           'bg-df-coral text-white bg-df-coral/10',
           // Lift on hover

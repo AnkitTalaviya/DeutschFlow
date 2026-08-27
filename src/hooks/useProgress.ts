@@ -15,6 +15,19 @@ import {
   type StudySessionSummary,
 } from '../lib/progress/metrics';
 import type { SRSItem } from '../types';
+import { getShiftedLocalISODate } from '../lib/date';
+
+/**
+ * The weekly chart can page back 12 weeks, so fetch that whole window rather
+ * than the N most recent rows. Paging back used to show an empty chart because
+ * the older weeks were never fetched — the row budget was spent on recent days.
+ */
+const CHART_WEEKS_BACK    = 13;
+const SESSION_FETCH_LIMIT = 400;
+
+function chartWindowStart(): string {
+  return getShiftedLocalISODate(-7 * CHART_WEEKS_BACK);
+}
 
 export function useProgress(srsItems: SRSItem[]) {
   const { user, profile } = useAuth();
@@ -35,7 +48,7 @@ export function useProgress(srsItems: SRSItem[]) {
     setSessionsLoading(true);
     let cancelled = false;
 
-    void sessionsApi.list(100).then((rows) => {
+    void sessionsApi.list(SESSION_FETCH_LIMIT, chartWindowStart()).then((rows) => {
       if (cancelled) return;
       setStudySessions(rows as unknown as StudySessionSummary[]);
       setSessionsLoading(false);
@@ -44,7 +57,7 @@ export function useProgress(srsItems: SRSItem[]) {
     });
 
     pollRef.current = setInterval(() => {
-      void sessionsApi.list(100).then((rows) => {
+      void sessionsApi.list(SESSION_FETCH_LIMIT, chartWindowStart()).then((rows) => {
         setStudySessions(rows as unknown as StudySessionSummary[]);
       }).catch(() => {});
     }, 60_000);

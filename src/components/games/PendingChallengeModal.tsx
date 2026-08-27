@@ -1,23 +1,29 @@
+import { useEffect } from 'react';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
-import { Gamepad2, Pencil, Shuffle, Swords, X } from 'lucide-react';
+import { Gamepad2, Pencil, Plus, Puzzle, Search, Shuffle, Swords, Target, X } from 'lucide-react';
 
 import type { GameChallengeDoc } from '../../lib/social/socialTypes';
 import type { GameDifficulty, GameType } from '../../lib/games/gameTypes';
 import { GAME_CHALLENGE_ACCEPT_KEY, type AcceptedChallengeIntent } from '../../lib/games/gameTypes';
 import { UserAvatar } from '../social/UserListItem';
+import { modalRegistry } from '../../lib/navigation/modalRegistry';
+import { GAME_LABEL_KEY } from '../../lib/games/gameCatalog';
 
-const GAME_ICONS: Record<string, React.ComponentType<{ size: number; className?: string }>> = {
-  'word-duel': Swords,
-  'spelling-bee': Pencil,
-  'word-scramble': Shuffle,
+const GAME_ICONS: Record<GameType, React.ComponentType<{ size: number; className?: string }>> = {
+  'word-duel':      Swords,
+  'spelling-bee':   Pencil,
+  'word-scramble':  Shuffle,
+  'artikel-duell':  Target,
+  'plural-meister': Plus,
+  'wortsuche':      Search,
+  'satzbau':        Puzzle,
 };
 
-const GAME_LABELS: Record<string, string> = {
-  'word-duel': 'Word Duel',
-  'spelling-bee': 'Spelling Bee',
-  'word-scramble': 'Word Scramble',
-};
+// Labels come from the catalogue, which is the one place a game is described.
+// This used to be a local map of the original three games, so the four added
+// later showed their raw slug — 'artikel-duell' — to the person being
+// challenged.
 
 interface PendingChallengeModalProps {
   challenges: GameChallengeDoc[];
@@ -28,10 +34,19 @@ interface PendingChallengeModalProps {
 export function PendingChallengeModal({ challenges, onAccept, onDismiss }: PendingChallengeModalProps) {
   const { t } = useTranslation();
   const challenge = challenges[0];
+
+  // Escape dismisses the challenge on top, as it does every other overlay.
+  // Declared before the early return so the hook order stays stable.
+  useEffect(() => {
+    if (!challenge) return;
+    return modalRegistry.push(() => { onDismiss(challenge.id); return true; });
+  }, [challenge, onDismiss]);
+
   if (!challenge) return null;
 
-  const Icon = GAME_ICONS[challenge.gameType] ?? Gamepad2;
-  const gameLabel = GAME_LABELS[challenge.gameType] ?? challenge.gameType;
+  const Icon = GAME_ICONS[challenge.gameType as GameType] ?? Gamepad2;
+  const labelKey = GAME_LABEL_KEY[challenge.gameType as GameType];
+  const gameLabel = labelKey ? t(labelKey) : challenge.gameType;
   const remaining = challenges.length - 1;
 
   const handleAccept = () => {

@@ -73,7 +73,10 @@ CREATE TABLE view (
   component  TEXT,               -- component rendered by renderView()
   file       TEXT,               -- file that component lives in
   restorable INTEGER NOT NULL DEFAULT 0,
-  fallback   TEXT                -- cold-load fallback view, if any
+  fallback   TEXT,               -- cold-load fallback view, if any
+  section    TEXT,               -- owning tab: heute | lernen | sprechen | du
+  parent     TEXT,               -- back target when the history stack is empty
+  rail       INTEGER NOT NULL DEFAULT 0  -- listed in the desktop sidebar
 );
 
 -- ── Postgres schema (Drizzle) ────────────────────────────────────────────────

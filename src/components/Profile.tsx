@@ -32,19 +32,17 @@ import type { SocialListType, SocialUserSummary } from '../lib/social/socialType
 import type { AppView, UserProfile } from '../types';
 import {
   applyThemeAccent,
-  applyThemePreference,
   getStoredAudioRate,
   getStoredLanguage,
   getStoredThemeAccent,
-  getStoredThemePreference,
   setStoredAudioRate,
   setStoredLanguage,
   setStoredThemeAccent,
-  setStoredThemePreference,
   type AppLanguage,
   type ThemeAccent,
-  type ThemePreference,
+  type ThemeMode,
 } from '../lib/preferences';
+import { useTheme } from '../hooks/useTheme';
 import { cn } from '../lib/utils';
 import { AIProviderStatusCard } from './AIProviderStatusCard';
 import { CreditStatusCard } from './billing/CreditStatusCard';
@@ -59,6 +57,7 @@ import { UserSearchBar } from './social/UserSearchBar';
 import { UserSearchResults } from './social/UserSearchResults';
 import { SuggestedFriends } from './social/SuggestedFriends';
 import { DeleteAccountSection } from './settings/DeleteAccountSection';
+import { ActiveSessionsSection } from './settings/ActiveSessionsSection';
 import { AvatarPicker } from './settings/AvatarPicker';
 import { InstallAppButton } from './InstallAppButton';
 import { useRelationshipCounts } from '../hooks/useRelationshipCounts';
@@ -168,7 +167,9 @@ function LeagueList({
 export function Profile({ setView }: { setView?: (view: AppView) => void } = {}) {
   const { t } = useTranslation();
   const { user, profile, signOut, refreshProfile } = useAuth();
-  const [themePreference, setThemePreference] = useState<ThemePreference>(getStoredThemePreference());
+  // Shared with the toggles in the app chrome and on the public site, so the
+  // picker below reflects a change made from either without a remount.
+  const { mode: themePreference, setMode: setThemePreference } = useTheme();
   const [themeAccent, setThemeAccent] = useState<ThemeAccent>(getStoredThemeAccent());
   const [audioRate, setAudioRate] = useState(getStoredAudioRate());
   const [appLanguage, setAppLanguage] = useState<AppLanguage>(getStoredLanguage());
@@ -188,20 +189,9 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
   const { query, setQuery, results, loading: searchLoading, error: searchError, recentSearches } = useUserSearch(user?.uid);
   const { balance: creditBalance, loading: creditsLoading } = useCredits();
 
-  useEffect(() => {
-    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-    applyThemePreference(themePreference, mediaQuery);
-    setStoredThemePreference(themePreference);
-
-    const listener = () => {
-      if (themePreference === 'system') {
-        applyThemePreference(themePreference, mediaQuery);
-      }
-    };
-
-    mediaQuery.addEventListener('change', listener);
-    return () => mediaQuery.removeEventListener('change', listener);
-  }, [themePreference]);
+  // Applying the mode and following the OS is useTheme's job now — this screen
+  // only picks. Keeping a second copy of that effect here meant the picker and
+  // the chrome toggle could disagree about what was stored.
 
   useEffect(() => {
     applyThemeAccent(themeAccent);
@@ -238,15 +228,21 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
     return () => window.removeEventListener('sprako:open-social-profile', openFromEvent);
   }, []);
 
+  // The league is friends-only, so its contents differ per viewer — it has to be
+  // keyed on who is asking rather than fetched once for the tab's lifetime.
   useEffect(() => {
+    if (!user?.uid) { setLeagueUsers([]); return; }
+    let cancelled = false;
     setLoadingLeague(true);
     userApi.leaderboard()
       .then((results) => {
+        if (cancelled) return;
         setLeagueUsers(results.slice(0, 10).map((u) => mapProfileDoc(u.id, u as unknown as Partial<UserProfile>)));
       })
-      .catch((err) => console.error('League load failed:', err))
-      .finally(() => setLoadingLeague(false));
-  }, []);
+      .catch((err) => { if (!cancelled) console.error('League load failed:', err); })
+      .finally(() => { if (!cancelled) setLoadingLeague(false); });
+    return () => { cancelled = true; };
+  }, [user?.uid]);
 
   const updateProfile = async (fields: Record<string, unknown>) => {
     if (!profile) return;
@@ -645,7 +641,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                   { id: 'dark',     label: t('profile.themes.dark'),    preview: 'bg-df-s1 border-df-line' },
                   { id: 'obsidian', label: t('profile.themes.void'),    preview: 'bg-[#06080F] border-df-line' },
                   { id: 'system',   label: t('profile.themes.auto'),    preview: 'bg-gradient-to-br from-white to-df-s2 border-df-line' },
-                ] as { id: ThemePreference; label: string; preview: string }[]).map(({ id, label, preview }) => (
+                ] as { id: ThemeMode; label: string; preview: string }[]).map(({ id, label, preview }) => (
                   <button
                     key={id}
                     onClick={() => setThemePreference(id)}
@@ -766,6 +762,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
           <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('profile.account')}</p>
           <div className="flex flex-col gap-3">
             <InstallAppButton variant="settings" />
+            <ActiveSessionsSection />
             <button
               onClick={() => signOut()}
               className="flex w-full items-center justify-between rounded-3xl border border-df-line p-4 text-df-rose shadow-sm transition-colors hover:bg-df-rose/10 bg-df-s1 dark:hover:bg-df-rose/10"

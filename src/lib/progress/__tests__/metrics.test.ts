@@ -7,13 +7,17 @@ describe('progress metrics', () => {
   it('builds a seven day chart with matching review totals', () => {
     // Pin the reference date so 2026-04-24 sits inside the 7-day window
     // regardless of when the test runs (was previously time-brittle).
+    // `study_session.date` is a plain YYYY-MM-DD text column. This used to feed
+    // full ISO timestamps, a shape the app never produces, so it passed while
+    // the real input was mishandled. See weeklyChart.test.ts for the day
+    // bucketing itself.
     const data = buildWeeklyReviewData(
       [
-        { date: '2026-04-24T10:00:00.000Z', totalWords: 12, masteredCount: 8 },
-        { date: '2026-04-24T18:00:00.000Z', totalWords: 6, masteredCount: 3 },
+        { date: '2026-04-24', totalWords: 12, masteredCount: 8 },
+        { date: '2026-04-24', totalWords: 6, masteredCount: 3 },
       ],
       0,
-      new Date('2026-04-24T12:00:00.000Z'),
+      new Date(2026, 3, 24, 12, 0, 0),
     );
 
     const targetDay = data.find((entry) => entry.date === '2026-04-24');

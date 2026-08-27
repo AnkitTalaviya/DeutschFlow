@@ -11,6 +11,7 @@ import {
 import { useAuth } from './useAuth';
 import { fetchCreditBalance } from '../lib/billing/creditService';
 import { createCreditCheckout } from '../lib/billing/billingService';
+import { onCreditsSpent } from '../lib/billing/creditEvents';
 import type { CreditBalance } from '../lib/billing/creditTypes';
 
 interface CreditsContextValue {
@@ -75,6 +76,11 @@ export function CreditsProvider({ children }: { children: ReactNode }) {
   }, [userId]);
 
   useEffect(() => { void load(); }, [load]);
+
+  // Refetch after any billed AI call, so the balance shown in the top bar
+  // actually moves when credits are spent. Without this it is a number that
+  // only changes on reload, which is worse than not showing it.
+  useEffect(() => onCreditsSpent(() => { void load(); }), [load]);
 
   const openRazorpay = useCallback(
     (

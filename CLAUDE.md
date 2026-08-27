@@ -56,14 +56,14 @@ use the content database (`npm run content:query`, `docs/content-database.md`).
 | Layer | Tech |
 |---|---|
 | Framework | **React 19** + Vite 6 (NOT React Native) |
-| Mobile | **Capacitor 8** → Android/iOS |
+| Target | **Responsive website only.** No Capacitor, no Android/iOS, no native shell. Browser APIs only — Web Speech, speechSynthesis, getUserMedia, localStorage. Installable as a PWA, which is still a website. |
 | Language | TypeScript 5.8, strict |
 | Styling | **Tailwind CSS 4** + `cn()` helper, `dark:` variants |
 | Animation | framer-motion / motion |
 | Icons | lucide-react |
 | i18n | i18next (en.json + de.json) |
 | State | **React Context + custom hooks** (no Redux/Zustand): AuthProvider, CreditsProvider, AIProviderProvider, VersionProvider |
-| Navigation | **Custom stack in App.tsx** — `setView()` / `goBack()` / history (no React Router) |
+| Navigation | **Custom stack in App.tsx** — `setView()` / `goBack()` / history (no React Router). Chrome is a left sidebar ≥1024px and a bottom tab bar below; exactly one is on screen at any width. **`src/lib/navigation/viewRegistry.ts` is the single source** for every view's section, path, parent, label and rail position — `routes.ts`, `Navigation.tsx` and `Sidebar.tsx` all derive from it, and adding an `AppView` is a compile error until it is declared there. |
 | Backend | Express 4 + TS on Heroku (web + worker dynos) |
 | DB | PostgreSQL + **Drizzle ORM** |
 | Auth | **better-auth** — Google OAuth2, HTTP-only session cookies |
@@ -79,7 +79,7 @@ use the content database (`npm run content:query`, `docs/content-database.md`).
 
 **Data/schema (additive migrations only):** `user`, `profile` (XP/streak/dailyGoal/level/theme/uiLang/badges), `srsItem` (word/translation/article/gender/SM2+v2 fields/reviewHistory/tags/source/status), `studySession`, `credits`, `userStreak` (authoritative streak source), `grammarProgress`, `session` (better-auth), `userFollowing`, `notifications`.
 
-**Features that must keep working:** Google OAuth2 auth flow · SRS review loop (`src/lib/srs/scheduler.ts` — upgrade only, never rewrite) · Dashboard stats (streak/XP/weekly chart/weak areas/daily plan) · Grammar browser + quiz (111KB static A1–C2 content — reuse entirely) · Learn Path (chapter unlock logic + content) · AI Story Generator (Gemini, credit-metered) · Dictionary (51KB component, PONS integration) · Phrasebook · Pronunciation Practice (Capacitor speech + TTS) · Games (SpellingBee, WordDuel, WordScramble, multiplayer) · Social (follow, notifications, QR invite) · Billing (Stripe packs, credit ledger, usage meter) · Daily Tips (BullMQ async) · Starred Vocab · Credits/key-management/quota · Version gate · **All security middleware** (Helmet, rate limiters, XP anomaly detection, idempotency cache) · Analytics hooks (`useLearningSession`, backend session logging) · existing i18n keys.
+**Features that must keep working:** Google OAuth2 auth flow · SRS review loop (`src/lib/srs/scheduler.ts` — upgrade only, never rewrite) · Dashboard stats (streak/XP/weekly chart/weak areas/daily plan) · Grammar browser + quiz (111KB static A1–C2 content — reuse entirely) · Learn Path (chapter unlock logic + content) · AI Story Generator (Gemini, credit-metered) · Dictionary (51KB component, PONS integration) · Phrasebook · Pronunciation Practice (Web Speech API + speechSynthesis) · Games (SpellingBee, WordDuel, WordScramble, multiplayer) · Social (follow, notifications, QR invite) · Billing (Stripe packs, credit ledger, usage meter) · Daily Tips (BullMQ async) · Starred Vocab · Credits/key-management/quota · Version gate · **All security middleware** (Helmet, rate limiters, XP anomaly detection, idempotency cache) · Analytics hooks (`useLearningSession`, backend session logging) · existing i18n keys.
 
 ---
 
@@ -87,7 +87,7 @@ use the content database (`npm run content:query`, `docs/content-database.md`).
 
 **Navigation — 4 German tabs:** Heute · Lernen · Sprechen · Du.
 - **Study/SRS** folds into **Lernen**.
-- **Dictionary** = persistent **search bar at top of Lernen** (not a tab).
+- **Dictionary** = its own destination (**Wörterbuch**) plus the persistent search bar at the top of Lernen. The search bar finds *things in the app* (grammar, decks, quizzes); the Dictionary is the *word tool*.
 - **Games** = **card on the Heute dashboard** (keep one tap from home — do NOT bury in overflow).
 - **Sprechen** = new voice-conversation tab (Phase 4).
 - **Profile → Du**.
@@ -95,6 +95,11 @@ use the content database (`npm run content:query`, `docs/content-database.md`).
 **Leaderboard:** Keep it, but **friends-only and opt-in.** Remove only the global/public ranking. Do not delete.
 
 **SpellingBee hearts/lives:** Remove (no lives system per design).
+
+**Naming — one name per concept.** A screen's `<h1>` is the *same German word* as its
+sidebar/tab label; an explanation in the reader's UI language sits underneath as a
+subtitle. Nav chrome is always German (it is part of the lesson). Never introduce a
+second name for a destination — check `nav.view.*` in the locale files first.
 
 **FSRS upgrade (Phase 5):** SM2 → FSRS v4.5 math must be **backward-compatible** — migrate existing stability/difficulty/reviewHistory, never reset schedules.
 
@@ -122,7 +127,7 @@ Migration: Navy `#0E2547` / Gold `#C9A24E` → coral token system. **Exception: 
 
 | Feature | Status | Note |
 |---|---|---|
-| Voice conversations (Lena/Max/Sophie) | ❌ build | Phase 4; reuse Capacitor speech/TTS |
+| Voice conversations (Lena/Max/Sophie) | ❌ build | Phase 4; reuse `src/lib/speech/recognition.ts` + speechSynthesis |
 | AI memory engine (cross-session mistakes) | 🟡 extend | reviewHistory/mistakeCount exist; add pattern analysis + resurfacing |
 | Capability framing ("you can now…") | ❌ build | replaces raw XP-only progress |
 | German-first grammar (gender colors, case tables, separable verbs, Sie/du) | 🟡 extend | data exists; render gender colors + word-detail declension tables |
@@ -154,7 +159,7 @@ Migration: Navy `#0E2547` / Gold `#C9A24E` → coral token system. **Exception: 
 ## Reference files (in repo, e.g. `df_design/`)
 
 - `deutschflow-tokens.json` — canonical design tokens (load to generate theme)
-- `deutschflow-design.jsx` / `-v2.jsx` / `-v3.jsx` — 78-screen visual gallery (visual target only; NOT architecture — this repo is React+Tailwind+Capacitor, not React Native)
+- `deutschflow-design.jsx` / `-v2.jsx` / `-v3.jsx` — 78-screen visual gallery (visual target only; NOT architecture — this repo is a React+Tailwind website, not React Native)
 
 ---
 

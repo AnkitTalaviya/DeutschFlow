@@ -1,48 +1,15 @@
-import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Capacitor } from '@capacitor/core';
-import { App as CapacitorApp } from '@capacitor/app';
-import { Browser } from '@capacitor/browser';
 import { motion } from 'motion/react';
-import { ArrowUpCircle, Smartphone } from 'lucide-react';
+import { ArrowUpCircle, RefreshCw } from 'lucide-react';
 import logo from '../../assets/icon-mark.svg?url';
 import { useVersion } from '../../context/VersionContext';
+import { applyUpdate } from '../../lib/version/applyUpdate';
 
 export function ForceUpdateScreen() {
   const { t } = useTranslation();
   const { config, currentVersion, latestVersion } = useVersion();
 
-  // Swallow the Android hardware back button — user MUST update.
-  // This listener is registered while this component is mounted and
-  // takes priority because it fires first (registered later in the queue).
-  useEffect(() => {
-    if (!Capacitor.isNativePlatform()) return;
-
-    let handle: { remove: () => void } | null = null;
-
-    CapacitorApp.addListener('backButton', () => {
-      // intentionally empty — block all back navigation
-    }).then(h => {
-      handle = h;
-    });
-
-    return () => {
-      handle?.remove();
-    };
-  }, []);
-
-  const handleUpdate = async () => {
-    const url =
-      config?.playStoreUrl ??
-      'https://play.google.com/store/apps/details?id=com.sprako.ai';
-
-    if (Capacitor.isNativePlatform()) {
-      await Browser.open({ url });
-    } else {
-      // Web/PWA: hard-reload clears stale assets
-      window.location.reload();
-    }
-  };
+  const handleUpdate = () => void applyUpdate();
 
   const title = config?.updateTitle ?? t('update.defaultTitle');
   const message = config?.updateMessage ?? t('update.defaultMessage');
@@ -52,14 +19,14 @@ export function ForceUpdateScreen() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.35 }}
-      className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-gradient-to-br from-[#0E2547] via-[#0b1d39] to-[#05101c] px-6 text-center"
-      // Prevent any touch events reaching the app behind this screen
+      className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#0B0B0F] px-6 text-center"
+      // Prevent any interaction reaching the app behind this screen
       style={{ touchAction: 'none' }}
     >
       {/* Ambient blobs */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -left-40 h-80 w-80 rounded-full bg-[#C9A24E]/15 blur-3xl animate-pulse" />
-        <div className="absolute -bottom-40 -right-40 h-80 w-80 rounded-full bg-[#C9A24E]/10 blur-3xl animate-pulse [animation-delay:1.2s]" />
+        <div className="absolute -top-40 -left-40 h-80 w-80 rounded-full bg-[#FF6B47]/15 blur-3xl animate-pulse" />
+        <div className="absolute -bottom-40 -right-40 h-80 w-80 rounded-full bg-[#FF6B47]/10 blur-3xl animate-pulse [animation-delay:1.2s]" />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-64 w-64 rounded-full bg-white/5 blur-3xl animate-pulse [animation-delay:0.6s]" />
       </div>
 
@@ -83,9 +50,9 @@ export function ForceUpdateScreen() {
           initial={{ scale: 0.6, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ type: 'spring', stiffness: 280, damping: 22, delay: 0.15 }}
-          className="flex items-center justify-center w-16 h-16 rounded-2xl bg-[#C9A24E]/20 ring-1 ring-[#C9A24E]/30 shadow-lg shadow-black/50"
+          className="flex items-center justify-center w-16 h-16 rounded-2xl bg-[#FF6B47]/20 ring-1 ring-[#FF6B47]/30 shadow-lg shadow-black/50"
         >
-          <ArrowUpCircle className="text-[#C9A24E]" size={32} />
+          <ArrowUpCircle className="text-[#FF6B47]" size={32} />
         </motion.div>
 
         {/* Heading + message */}
@@ -135,9 +102,9 @@ export function ForceUpdateScreen() {
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.45 }}
           onClick={handleUpdate}
-          className="w-full flex items-center justify-center gap-3 rounded-2xl bg-[#C9A24E] hover:bg-[#d4af5f] active:scale-[0.97] px-6 py-4 font-black text-[#0E2547] text-base shadow-2xl shadow-black/40 transition-all duration-150"
+          className="w-full flex items-center justify-center gap-3 rounded-2xl bg-[#FF6B47] hover:bg-[#ff7f5f] active:scale-[0.97] px-6 py-4 font-black text-white text-base shadow-2xl shadow-black/40 transition-all duration-150"
         >
-          <Smartphone size={20} />
+          <RefreshCw size={20} />
           {t('update.updateNow')}
         </motion.button>
 

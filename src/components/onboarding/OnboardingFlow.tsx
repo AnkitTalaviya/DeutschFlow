@@ -23,6 +23,7 @@ import { useSuggestedUsers } from '../../hooks/useSuggestedUsers';
 import { validateUsername, normalizeUsername, changeUsernameOnce, suggestUsernameFromIdentity } from '../../lib/social/usernameService';
 import { validateGeminiApiKeyFormat } from '../../lib/ai/validation';
 import { resolveProviderModel } from '../../lib/ai/providers';
+import { SECTION_LABEL_KEY, type DFSection } from '../../lib/navigation/viewRegistry';
 import { CEFR_LEVELS, CEFR_LEVEL_DETAILS } from '../../data/cefrLevels';
 import { userApi } from '../../lib/api/index';
 import { FollowButton } from '../social/FollowButton';
@@ -88,7 +89,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-8">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-          {t('onboarding.step', { current: 1, total: 5 })}
+          {t('onboarding.step', { current: 1, total: 6 })}
         </p>
         <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.chooseUsername')}
@@ -190,7 +191,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
       <div className="space-y-8">
         <div className="space-y-2">
           <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-            {t('onboarding.step', { current: 2, total: 5 })}
+            {t('onboarding.step', { current: 2, total: 6 })}
           </p>
           <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
             {t('onboarding.setAvatar')}
@@ -282,7 +283,7 @@ function LevelStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-8">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-          {t('onboarding.step', { current: 3, total: 5 })}
+          {t('onboarding.step', { current: 3, total: 6 })}
         </p>
         <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.whatsYourLevel')}
@@ -336,13 +337,85 @@ function LevelStep({ onNext }: { onNext: () => void }) {
   );
 }
 
-// ── Step 4: API Keys ──────────────────────────────────────────────────────────
+// ── Step 4: what the four tabs are for ────────────────────────────────────────
+//
+// Onboarding collected five settings and explained nothing. A learner arrived
+// at a four-tab app in German having never been told what any of the tabs
+// contained, which is a large part of why the app felt confusing before they
+// had done anything wrong.
+
+const SECTIONS: { section: DFSection; emoji: string }[] = [
+  { section: 'heute',    emoji: '📅' },
+  { section: 'lernen',   emoji: '📚' },
+  { section: 'sprechen', emoji: '🎙️' },
+  { section: 'du',       emoji: '👤' },
+];
+
+function TourStep({ onNext }: { onNext: () => void }) {
+  const { t } = useTranslation();
+
+  return (
+    <div className="space-y-6">
+      <div className="space-y-2">
+        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
+          {t('onboarding.step', { current: 4, total: 6 })}
+        </p>
+        <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
+          {t('onboarding.tourTitle')}
+        </h2>
+        <p className="text-sm font-medium leading-relaxed text-df-tx3">
+          {t('onboarding.tourDesc')}
+        </p>
+      </div>
+
+      <div className="space-y-2.5">
+        {SECTIONS.map(({ section, emoji }) => (
+          <div
+            key={section}
+            className="flex items-start gap-3 rounded-2xl border border-df-line bg-df-s1 p-4"
+          >
+            <span className="text-xl leading-none" aria-hidden="true">{emoji}</span>
+            <div className="min-w-0">
+              <p className="text-sm font-black text-df-tx">{t(SECTION_LABEL_KEY[section])}</p>
+              <p className="mt-0.5 text-[12px] font-medium leading-relaxed text-df-tx4">
+                {t(`onboarding.tour.${section}`)}
+              </p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <button
+        onClick={onNext}
+        className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-df-coral-dim"
+      >
+        <ArrowRight size={16} />
+        {t('common.continue')}
+      </button>
+    </div>
+  );
+}
+
+// ── Step 4: how AI is paid for ────────────────────────────────────────────────
+//
+// This step used to demand a Google Gemini API key before it would let anyone
+// past — Continue was literally `disabled` until one was pasted, with a
+// low-contrast "skip" link as the only way out. It asked a language learner to
+// reason about API key rotation and rate limits at step 4 of signing up, for
+// features that already worked for them without a key: every account gets 50
+// free credits and the proxy client is created for every signed-in user.
+//
+// So it leads with the choice instead, defaulted to the path that needs no
+// setup. The key form is still here, one tap away, for people who want it.
+
+type AiMode = 'credits' | 'key';
 
 function KeysStep({ onNext }: { onNext: () => void }) {
   const { t } = useTranslation();
   const { addGeminiKey, geminiKeys, storedConfig, removeGeminiKey, skipAISetup } = useAIProvider();
   const selectedModel = resolveProviderModel('gemini', storedConfig?.selectedModel ?? null);
 
+  const [mode, setMode] = useState<AiMode>(geminiKeys.length > 0 ? 'key' : 'credits');
   const [apiKey, setApiKey] = useState('');
   const [keyLabel, setKeyLabel] = useState('');
   const [showKey, setShowKey] = useState(false);
@@ -367,8 +440,9 @@ function KeysStep({ onNext }: { onNext: () => void }) {
     }
   };
 
-  const handleSkip = async () => {
-    await skipAISetup();
+  /** Continuing on credits is the default path, not an escape hatch. */
+  const handleContinue = async () => {
+    if (mode === 'credits' && geminiKeys.length === 0) await skipAISetup();
     onNext();
   };
 
@@ -376,14 +450,49 @@ function KeysStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-6">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-          {t('onboarding.step', { current: 4, total: 5 })}
+          {t('onboarding.step', { current: 5, total: 6 })}
         </p>
         <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
-          {t('onboarding.addGeminiKeys')}
+          {t('onboarding.aiTitle')}
         </h2>
         <p className="text-sm font-medium leading-relaxed text-df-tx3">
-          {t('onboarding.geminiDesc')}
+          {t('onboarding.aiDesc')}
         </p>
+      </div>
+
+      <div className="grid gap-3 sm:grid-cols-2">
+        {([
+          { id: 'credits' as const, icon: Sparkles, title: t('billing.sprakoPro'), desc: t('billing.proDesc') },
+          { id: 'key' as const, icon: KeyRound, title: t('billing.byoKey'), desc: t('billing.byoKeyDesc') },
+        ]).map((option) => {
+          const selected = mode === option.id;
+          return (
+            <button
+              key={option.id}
+              type="button"
+              onClick={() => setMode(option.id)}
+              aria-pressed={selected}
+              className={cn(
+                'flex items-start gap-3 rounded-2xl border p-4 text-left transition-colors',
+                selected
+                  ? 'border-df-coral bg-df-coral/10'
+                  : 'border-df-line bg-df-s1 hover:border-df-s4',
+              )}
+            >
+              <span className={cn('rounded-xl p-2', selected ? 'bg-df-coral text-white' : 'bg-df-s2 text-df-tx3')}>
+                <option.icon size={15} />
+              </span>
+              <span className="flex-1">
+                <span className={cn('block text-xs font-black', selected ? 'text-df-coral' : 'text-df-tx')}>
+                  {option.title}
+                </span>
+                <span className="mt-1 block text-[11px] font-medium leading-relaxed text-df-tx4">
+                  {option.desc}
+                </span>
+              </span>
+            </button>
+          );
+        })}
       </div>
 
       {geminiKeys.length > 0 && (
@@ -406,6 +515,9 @@ function KeysStep({ onNext }: { onNext: () => void }) {
         </div>
       )}
 
+      {/* Only for people who chose to bring a key. It is the same form as
+          before, no longer standing between the learner and the app. */}
+      {mode === 'key' && (
       <div className="space-y-3 rounded-2xl border border-df-line-soft bg-df-s1 p-4">
         <p className="text-[10px] font-black uppercase tracking-widest text-df-tx4">
           {geminiKeys.length === 0 ? t('onboarding.addFirstKey') : t('onboarding.addAnotherKey')}
@@ -453,22 +565,19 @@ function KeysStep({ onNext }: { onNext: () => void }) {
           {saving ? t('onboarding.validating') : t('onboarding.saveKey')}
         </button>
       </div>
+      )}
 
       <div className="flex flex-col gap-3">
         <button
-          onClick={onNext}
-          disabled={geminiKeys.length === 0}
-          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-df-coral-dim disabled:cursor-not-allowed disabled:bg-df-s3 disabled:text-df-tx4"
+          onClick={() => void handleContinue()}
+          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-df-coral-dim"
         >
           <ArrowRight size={16} />
           {geminiKeys.length > 0 ? t('onboarding.continueWithKeys', { count: geminiKeys.length }) : t('common.continue')}
         </button>
-        <button
-          onClick={() => void handleSkip()}
-          className="text-sm font-bold text-df-tx4 transition-colors hover:text-df-tx2"
-        >
-          {t('onboarding.skipKeys')}
-        </button>
+        {/* The "skip" link is gone: with the credits card selected by default,
+            continuing IS the skip, and it no longer needs an escape hatch. */}
+        <p className="text-center text-xs font-medium text-df-tx4">{t('onboarding.aiChangeLater')}</p>
       </div>
     </div>
   );
@@ -485,7 +594,7 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
     <div className="space-y-6">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
-          {t('onboarding.step', { current: 5, total: 5 })}
+          {t('onboarding.step', { current: 6, total: 6 })}
         </p>
         <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.findYourPeople')}
@@ -564,7 +673,8 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
     { label: 'Username' },
     { label: 'Avatar' },
     { label: 'Level' },
-    { label: 'API Keys' },
+    { label: 'Tour' },
+    { label: 'AI' },
     { label: 'Friends' },
   ];
 
@@ -615,8 +725,9 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
               {step === 1 && <UsernameStep onNext={() => setStep(2)} />}
               {step === 2 && <AvatarStep onNext={() => setStep(3)} />}
               {step === 3 && <LevelStep onNext={() => setStep(4)} />}
-              {step === 4 && <KeysStep onNext={() => setStep(5)} />}
-              {step === 5 && <FriendsStep onComplete={onComplete} />}
+              {step === 4 && <TourStep onNext={() => setStep(5)} />}
+              {step === 5 && <KeysStep onNext={() => setStep(6)} />}
+              {step === 6 && <FriendsStep onComplete={onComplete} />}
             </motion.div>
           </AnimatePresence>
         </div>

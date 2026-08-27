@@ -1,18 +1,19 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 
-// ── Mock CapacitorHttp before any provider import ──────────────────────────────
-vi.mock('@capacitor/core', () => ({
-  CapacitorHttp: {
-    get: vi.fn(),
-  },
+// ── Mock the HTTP layer before any provider import ────────────────────────────
+// The providers talk to the network only through httpGet, so stubbing it keeps
+// these tests about parsing rather than about fetch or the proxy paths.
+vi.mock('../http', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('../http')>()),
+  httpGet: vi.fn(),
 }));
 
-import { CapacitorHttp } from '@capacitor/core';
+import { httpGet } from '../http';
 import { fetchSynonyms } from '../providers/openThesaurusProvider';
 import { fetchExamples } from '../providers/tatoebaProvider';
 import { normalizeConjugation } from '../normalizers/conjugationNormalizer';
 
-const mockGet = CapacitorHttp.get as ReturnType<typeof vi.fn>;
+const mockGet = httpGet as ReturnType<typeof vi.fn>;
 
 beforeEach(() => {
   vi.clearAllMocks();

@@ -1,5 +1,6 @@
 import type { SRSItem } from '../../types';
 import { seededShuffle, type GameWord } from './gameTypes';
+import { GENERAL_POOL } from '../../data/games/wordPool.generated';
 
 export const GAME_WORD_POOL: GameWord[] = [
   // A1 nouns
@@ -113,6 +114,13 @@ export function pickWords(pool: GameWord[], count: number, seed?: number): GameW
   return shuffled.slice(0, Math.min(count, shuffled.length));
 }
 
+/**
+ * Words for a solo round: the learner's own deck first, then the shared pool.
+ *
+ * Personalising the list is the right call when you are playing alone — the
+ * words you are actually learning are the ones worth drilling. It is the wrong
+ * call for a challenge; see buildChallengePool.
+ */
 export function buildGamePool(deckItems: SRSItem[], count: number, seed?: number): GameWord[] {
   // Convert SRS items that have word and translation
   const deckWords: GameWord[] = deckItems
@@ -125,4 +133,19 @@ export function buildGamePool(deckItems: SRSItem[], count: number, seed?: number
 
   const combined = [...uniqueDeckWords, ...GAME_WORD_POOL];
   return pickWords(combined, count, seed);
+}
+
+/**
+ * Words for a round two people are compared on.
+ *
+ * This has to ignore the player's own deck entirely. Challenges used to call
+ * buildGamePool, which prepends whatever the player happens to have saved — so
+ * a challenger with 500 saved words and a friend with 20 were seeded from
+ * different lists, answered different questions, and had their scores put side
+ * by side as though they had played the same game. The shared generated pool
+ * is identical in both bundles, so the same seed genuinely means the same round.
+ */
+export function buildChallengePool(count: number, seed: number): GameWord[] {
+  const shared: GameWord[] = GENERAL_POOL.map((w) => ({ de: w.de, en: w.en }));
+  return pickWords(shared, count, seed);
 }

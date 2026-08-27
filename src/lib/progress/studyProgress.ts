@@ -1,5 +1,6 @@
 import { sessionsApi } from '../api/index.js';
 import { userApi } from '../api/index.js';
+import { getLocalISODate } from '../date';
 import {
   getActiveStreakFromSessions,
   getLatestStudyDateFromSessions,
@@ -40,6 +41,13 @@ export async function recordFlashcardStudyCompletion({
     forgotCount,
     masteredCount,
     sessionWords,
+    // Must match recordActivity. When this path alone fell back to the server's
+    // UTC day, a deck finished in the evening west of UTC was filed under
+    // tomorrow — outside the seven local days the chart asks for, so the one
+    // activity that reports real counts became invisible. Worse, a focus-timer
+    // post on the local day and this one on the UTC day looked like two
+    // different days to the streak, which then incremented twice in one.
+    localDate: getLocalISODate(),
   });
 
   return { xpAwarded: result.xpAwarded, newStreak: result.newStreak };

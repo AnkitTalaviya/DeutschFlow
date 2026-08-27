@@ -29,14 +29,11 @@ export function VersionControlPanel() {
   const { user } = useAuth();
 
   const [config, setConfig] = useState<VersionConfig>({
-    androidLatestVersion: '1.0.0',
-    androidMinimumVersion: '1.0.0',
     webLatestVersion: '1.0.0',
     webMinimumVersion: '1.0.0',
     forceUpdateEnabled: false,
     updateTitle: 'Update Required',
-    updateMessage: 'Please update Sprako AI to continue.',
-    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.sprako.ai',
+    updateMessage: 'Reload Sprako to continue.',
     webUpdateMessage: 'A new version of Sprako AI is available.',
     updatedAt: new Date().toISOString(),
   });
@@ -156,24 +153,8 @@ export function VersionControlPanel() {
         </div>
       )}
 
-      {/* Android versions */}
-      <Section title="Android" icon="🤖">
-        <Field
-          label="Latest version"
-          hint="Triggers soft-update prompt"
-          value={config.androidLatestVersion}
-          onChange={v => set('androidLatestVersion', v)}
-        />
-        <Field
-          label="Minimum version"
-          hint="Below this = force update"
-          value={config.androidMinimumVersion}
-          onChange={v => set('androidMinimumVersion', v)}
-        />
-      </Section>
-
-      {/* Web/PWA versions */}
-      <Section title="Web / PWA" icon="🌐">
+      {/* Web versions */}
+      <Section title="Web" icon="🌐">
         <Field
           label="Latest version"
           hint="Triggers soft-update prompt"
@@ -232,15 +213,6 @@ export function VersionControlPanel() {
           label="Web update message (soft modal)"
           value={config.webUpdateMessage}
           onChange={v => set('webUpdateMessage', v)}
-        />
-      </Section>
-
-      {/* URLs */}
-      <Section title="Store URLs" icon="🔗">
-        <Field
-          label="Play Store URL"
-          value={config.playStoreUrl}
-          onChange={v => set('playStoreUrl', v)}
         />
       </Section>
 

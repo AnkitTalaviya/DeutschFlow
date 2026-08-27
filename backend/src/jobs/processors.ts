@@ -6,7 +6,7 @@
  */
 
 import type { Job } from 'bullmq';
-import { and, eq, lte } from 'drizzle-orm';
+import { and, eq, lt } from 'drizzle-orm';
 import { db }           from '../db/client.js';
 import { notification, userStreak, conversationTurn, srsItem, grammarProgress } from '../db/schema.js';
 import { logger }       from '../lib/logger.js';
@@ -118,17 +118,21 @@ export async function processStreakCleanup(job: Job<StreakCleanupJobData>): Prom
     return d.toISOString().slice(0, 10);
   })();
 
-  // Zero out any streak where lastStudyDate is before yesterday
+  // Zero out any streak whose last study day is BEFORE yesterday.
+  //
+  // This was `lte`, which includes yesterday — that is, everyone with a healthy
+  // active streak. The comment that used to sit below acknowledged the wrong
+  // operator and described a re-query to correct it; no such re-query was ever
+  // written. Had this job been running, it would have zeroed every live streak
+  // once a day, and the number would have flickered 11 -> 0 -> 12 as the next
+  // session resurrected it from profile.streak.
+  //
+  // It has never run: no Procfile declares a `worker:` process type. Fixed here
+  // so that enabling the worker is safe.
   const { rowCount } = await db
     .update(userStreak)
     .set({ currentStreak: 0, updatedAt: new Date() })
-    .where(
-      lte(userStreak.lastStudyDate, yesterday), // strictly less than yesterday
-    );
-
-  // Re-query to actually exclude yesterday (lte includes yesterday; we only want < yesterday)
-  // The `effectiveStreak()` read-path already handles this correctly, so this job is
-  // a best-effort background correction, not the source of truth.
+    .where(lt(userStreak.lastStudyDate, yesterday));
 
   logger.info('job:streak-cleanup:complete', {
     zeroed: rowCount ?? 0,

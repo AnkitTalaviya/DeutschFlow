@@ -1,8 +1,9 @@
-import { Capacitor, CapacitorHttp } from '@capacitor/core';
 import type { AIDictionaryEntry } from './ai/types';
 import { buildGermanDictionaryQueryCandidates, normalizeLookupQuery } from './dictionaryQueries';
 
-const PONS_API_BASE = 'https://api.pons.com/v1/dictionary';
+// PONS requires a secret header, so the key never reaches the browser: the Vite
+// dev server injects it in development and VITE_PONS_PROXY_URL points at a
+// server-side proxy in production.
 const DEV_PONS_PROXY_PATH = '/api/pons';
 const PONS_PROXY_URL = import.meta.env.VITE_PONS_PROXY_URL as string | undefined;
 
@@ -187,17 +188,12 @@ export interface PonsDictionaryEntry extends AIDictionaryEntry {
   allTranslations: string[];
 }
 
-export function isPonsSearchConfigured(apiKey?: string) {
-  if (Capacitor.isNativePlatform()) {
-    return Boolean(apiKey);
-  }
-
+export function isPonsSearchConfigured() {
   return import.meta.env.DEV || Boolean(PONS_PROXY_URL);
 }
 
 async function performPonsRequest(
   query: string,
-  apiKey: string | undefined,
   lang: string,
 ): Promise<{ status: number; data: unknown } | null> {
   const params = new URLSearchParams({
@@ -207,22 +203,6 @@ async function performPonsRequest(
     fm: '1',
     ref: 'true',
   });
-
-  if (Capacitor.isNativePlatform()) {
-    if (!apiKey) {
-      return null;
-    }
-
-    const response = await CapacitorHttp.get({
-      url: `${PONS_API_BASE}?${params.toString()}`,
-      headers: { 'X-Secret': apiKey },
-    });
-
-    return {
-      status: response.status,
-      data: response.data,
-    };
-  }
 
   const proxyBaseUrl = import.meta.env.DEV ? DEV_PONS_PROXY_PATH : PONS_PROXY_URL;
   if (!proxyBaseUrl) {
@@ -257,7 +237,6 @@ async function performPonsRequest(
 
 async function searchPonsSingleQuery(
   query: string,
-  apiKey: string | undefined,
   lang: string,
 ): Promise<PonsDictionaryEntry | null> {
   const allowedTranslationSources = new Set(
@@ -266,7 +245,7 @@ async function searchPonsSingleQuery(
   let status: number;
   let data: PonsResult[];
   try {
-    const response = await performPonsRequest(query, apiKey, lang);
+    const response = await performPonsRequest(query, lang);
     if (!response) {
       return null;
     }
@@ -346,13 +325,12 @@ async function searchPonsSingleQuery(
 
 export async function searchPons(
   word: string,
-  apiKey?: string,
   lang = 'deen',
 ): Promise<PonsDictionaryEntry | null> {
   const queryCandidates = buildGermanDictionaryQueryCandidates(word);
 
   for (const queryCandidate of queryCandidates) {
-    const result = await searchPonsSingleQuery(queryCandidate, apiKey, lang);
+    const result = await searchPonsSingleQuery(queryCandidate, lang);
 
     if (result) {
       return result;

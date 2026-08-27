@@ -34,11 +34,13 @@ export function StreakBadge({ streak }: StreakBadgeProps) {
     prevStreakRef.current = streak;
   }, [streak]);
 
+  // Sits below the top bar, and clear of the desktop sidebar, so the
+  // celebration never lands on top of the chrome it is celebrating.
   return (
     <div
       aria-live="polite"
       aria-atomic="true"
-      className="pointer-events-none fixed left-4 top-[calc(env(safe-area-inset-top)+0.75rem)] z-[70]"
+      className="pointer-events-none fixed left-4 top-20 z-[70] lg:left-[calc(15rem+1rem)] xl:left-[calc(16rem+1rem)]"
     >
       <AnimatePresence>
         {celebrated !== null && (

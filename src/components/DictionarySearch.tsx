@@ -22,8 +22,6 @@ import { useFeatureToggle } from '../hooks/useAIFeatureToggles';
 import { FeatureOffBanner } from './billing/FeatureOffBanner';
 import { readContentCache, writeContentCache } from '../lib/content/contentCache';
 
-const PONS_API_KEY = import.meta.env.VITE_PONS_API_KEY as string | undefined;
-
 type SearchResult = AIDictionaryEntry & { allTranslations?: string[] };
 
 const INITIAL_DAILY_BATCH_SIZE = 20;
@@ -693,10 +691,10 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     try {
       let publicResult: SearchResult | null = null;
 
-      // 1. PONS lookup (runs always when key is present)
-      if (isPonsSearchConfigured(PONS_API_KEY)) {
+      // 1. PONS lookup (runs whenever the server-side proxy is configured)
+      if (isPonsSearchConfigured()) {
         try {
-          publicResult = await searchPons(searchTerm, PONS_API_KEY);
+          publicResult = await searchPons(searchTerm);
         } catch (e) {
           console.warn('PONS error:', e);
         }
@@ -913,8 +911,11 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   return (
     <div className="mx-auto max-w-lg space-y-8 p-4 pb-24 transition-colors duration-300 sm:p-6">
       <header className="space-y-3">
-        <div className="flex items-center justify-between">
-          <h1 className="text-3xl font-black leading-none tracking-tight text-df-tx">{t('dictionary.title')}</h1>
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            <h1 className="text-3xl font-black leading-none tracking-tight text-df-tx">{t('dictionary.title')}</h1>
+            <p className="mt-1.5 text-sm font-medium text-df-tx4">{t('dictionary.subtitle')}</p>
+          </div>
           {setView && (
             <button
               onClick={() => setView('starred')}
@@ -925,21 +926,20 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           )}
         </div>
 
-        <div className="flex gap-2">
-          <div className="flex items-center gap-1.5 rounded-full bg-df-coral px-4 py-2 text-[10px] font-black uppercase tracking-widest text-white">
-            <SearchIcon size={11} />
-            {t('dictionary.dictionary')}
-          </div>
-          {setView && (
+        {/* The "Dictionary" pill that used to sit here just repeated the
+            heading. Its neighbour linked to the Phrasebook under a third name
+            ("Real Life Scenarios"); it now carries that screen's own name. */}
+        {setView && (
+          <div className="flex gap-2">
             <button
               onClick={() => setView('phrasebook')}
-              className="flex items-center gap-1.5 rounded-full border border-df-line px-4 py-2 text-[10px] font-black uppercase tracking-widest text-df-tx3 transition-colors hover:border-df-coral hover:text-df-coral bg-df-s1 dark:hover:border-df-coral dark:hover:text-df-coral"
+              className="flex items-center gap-1.5 rounded-full border border-df-line bg-df-s1 px-4 py-2 text-[10px] font-black uppercase tracking-widest text-df-tx3 transition-colors hover:border-df-coral hover:text-df-coral"
             >
               <MessageSquareText size={11} />
-              {t('dictionary.realLifeScenarios')}
+              {t('phrasebook.title')}
             </button>
-          )}
-        </div>
+          </div>
+        )}
       </header>
 
       <form

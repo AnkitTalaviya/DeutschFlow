@@ -1,5 +1,3 @@
-import { Capacitor } from '@capacitor/core';
-
 export type ContactImportResult =
   | { ok: true; emails: string[] }
   | {
@@ -9,9 +7,8 @@ export type ContactImportResult =
     };
 
 export function isContactImportSupported(): boolean {
-  // The web Contact Picker API (navigator.contacts.select) does not work inside
-  // a Capacitor WebView — it is a browser-only API.
-  if (Capacitor.isNativePlatform()) return false;
+  // The Contact Picker API ships on Chrome/Android and nowhere else yet, so
+  // this is false for most visitors — the UI falls back to name search.
   return (
     typeof window !== 'undefined' &&
     window.isSecureContext &&
@@ -21,9 +18,6 @@ export function isContactImportSupported(): boolean {
 }
 
 export function getContactImportUnavailableReason(): string {
-  if (Capacitor.isNativePlatform()) {
-    return 'Search by name above to find friends.';
-  }
   if (typeof window === 'undefined') {
     return 'Not available in this environment.';
   }

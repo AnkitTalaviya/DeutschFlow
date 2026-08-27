@@ -367,6 +367,7 @@ extractRoutes();
 type ViewRec = {
   name: string; url: string | null; component: string | null;
   file: string | null; restorable: number; fallback: string | null;
+  section: string | null; parent: string | null; rail: number;
 };
 const views: ViewRec[] = [];
 
@@ -399,29 +400,54 @@ function unwrap(node: ts.Node | undefined): ts.Node | undefined {
   return n;
 }
 
+/** Read one `key: <literal>` off an object literal, if it is there. */
+function propValue(obj: ts.ObjectLiteralExpression, key: string): ts.Expression | null {
+  for (const p of obj.properties) {
+    if (!ts.isPropertyAssignment(p)) continue;
+    const name = ts.isStringLiteral(p.name) || ts.isIdentifier(p.name) ? p.name.text : null;
+    if (name === key) return p.initializer;
+  }
+  return null;
+}
+
 function extractViews(): void {
-  const nav = parsed.get('src/lib/navigation/routes.ts');
+  // Source of truth is viewRegistry.ts. routes.ts used to hold the literals,
+  // but it derives them now, so parsing it would silently yield zero views —
+  // and CLAUDE.md tells every agent to trust this graph.
+  const reg = parsed.get('src/lib/navigation/viewRegistry.ts');
   const app = parsed.get('src/App.tsx');
   const urls = new Map<string, string>();
   const restorable = new Set<string>();
   const fallbacks = new Map<string, string>();
+  const sections = new Map<string, string>();
+  const parents = new Map<string, string>();
+  const rails = new Set<string>();
 
-  if (nav) {
-    const vtp = unwrap(findDecl(nav.sf, 'VIEW_TO_PATH')?.initializer);
-    if (vtp && ts.isObjectLiteralExpression(vtp)) {
-      for (const [k, v] of objectEntries(vtp)) urls.set(k, v);
-    }
-    const cf = unwrap(findDecl(nav.sf, 'COLD_FALLBACK')?.initializer);
-    if (cf && ts.isObjectLiteralExpression(cf)) {
-      for (const [k, v] of objectEntries(cf)) fallbacks.set(k, v);
-    }
-    const rs = findDecl(nav.sf, 'RESTORABLE')?.initializer;
-    if (rs) {
-      const visit = (n: ts.Node): void => {
-        if (ts.isStringLiteral(n)) restorable.add(n.text);
-        ts.forEachChild(n, visit);
-      };
-      visit(rs);
+  if (reg) {
+    const viewsDecl = unwrap(findDecl(reg.sf, 'VIEWS')?.initializer);
+    if (viewsDecl && ts.isObjectLiteralExpression(viewsDecl)) {
+      for (const prop of viewsDecl.properties) {
+        if (!ts.isPropertyAssignment(prop)) continue;
+        const name = ts.isStringLiteral(prop.name) || ts.isIdentifier(prop.name) ? prop.name.text : null;
+        const meta = unwrap(prop.initializer);
+        if (!name || !meta || !ts.isObjectLiteralExpression(meta)) continue;
+
+        const str = (key: string) => {
+          const v = propValue(meta, key);
+          return v && ts.isStringLiteral(v) ? v.text : null;
+        };
+
+        const path = str('path');
+        if (path) urls.set(name, path);
+        const section = str('section');
+        if (section) sections.set(name, section);
+        const parent = str('parent');
+        if (parent) parents.set(name, parent);
+        const fallback = str('coldFallback');
+        if (fallback) fallbacks.set(name, fallback);
+        if (propValue(meta, 'restorable')?.kind === ts.SyntaxKind.TrueKeyword) restorable.add(name);
+        if (propValue(meta, 'rail')?.kind === ts.SyntaxKind.TrueKeyword) rails.add(name);
+      }
     }
   }
 
@@ -490,6 +516,9 @@ function extractViews(): void {
       file: comp ? compFile.get(comp) ?? null : null,
       restorable: restorable.has(name) ? 1 : 0,
       fallback: fallbacks.get(name) ?? null,
+      section: sections.get(name) ?? null,
+      parent: parents.get(name) ?? null,
+      rail: rails.has(name) ? 1 : 0,
     });
   }
 }
@@ -637,9 +666,11 @@ const insRoute = db.prepare(
 for (const r of routes) insRoute.run(r.method, r.path, r.prefix, r.file, r.line, r.auth, r.middleware);
 
 const insView = db.prepare(
-  'INSERT OR REPLACE INTO view (name, url, component, file, restorable, fallback) VALUES (?,?,?,?,?,?)',
+  'INSERT OR REPLACE INTO view (name, url, component, file, restorable, fallback, section, parent, rail) VALUES (?,?,?,?,?,?,?,?,?)',
 );
-for (const v of views) insView.run(v.name, v.url, v.component, v.file, v.restorable, v.fallback);
+for (const v of views) {
+  insView.run(v.name, v.url, v.component, v.file, v.restorable, v.fallback, v.section, v.parent, v.rail);
+}
 
 const insTbl = db.prepare('INSERT OR REPLACE INTO tbl (name, sym, file, line, n_cols, preserve) VALUES (?,?,?,?,?,?)');
 for (const t of tables) insTbl.run(t.name, t.sym, t.file, t.line, t.nCols, t.preserve);

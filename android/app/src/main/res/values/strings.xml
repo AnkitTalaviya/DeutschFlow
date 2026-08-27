@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Sprako</string>
-    <string name="title_activity_main">Sprako</string>
-    <string name="package_name">com.sprako.ai</string>
-    <string name="custom_url_scheme">com.sprako.ai</string>
-    <string name="widget_description">Shows your daily German vocabulary on the home screen</string>
-</resources>

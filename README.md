@@ -1,8 +1,8 @@
 # Sprako AI
 
-AI-powered German learning app. Spaced repetition, grammar (A1–C2), voice conversations, stories, dictionary, social learning, and Gemini AI — all in one mobile-first app.
+AI-powered German learning website. Spaced repetition, grammar (A1–C2), voice conversations, stories, dictionary, social learning, and Gemini AI — responsive from phone to desktop, nothing to install.
 
-**Live:** [sprako.app](https://sprako.app) · **Android:** Capacitor · **iOS:** Capacitor
+**Live:** [sprako.app](https://sprako.app)
 
 ---
 
@@ -30,14 +30,14 @@ AI-powered German learning app. Spaced repetition, grammar (A1–C2), voice conv
 | Layer | Technology |
 |---|---|
 | Framework | React 19 + Vite 6 |
-| Mobile | Capacitor 8 (Android / iOS) |
+| Target | Responsive website. No native shell — browser APIs only (Web Speech, speechSynthesis, getUserMedia). Installable as a PWA. |
 | Language | TypeScript 5.8 strict |
 | Styling | Tailwind CSS 4 + `cn()` |
 | Animation | Framer Motion / motion |
 | Icons | lucide-react |
 | i18n | i18next (English + German) |
 | State | React Context — `AuthProvider`, `CreditsProvider`, `AIProviderProvider` |
-| Navigation | Custom stack in `App.tsx` — `setView()` / `goBack()` |
+| Navigation | Custom stack in `App.tsx` — `setView()` / `goBack()`, mirrored to the URL. Sidebar ≥1024px, bottom tab bar below. |
 
 ### Backend
 | Layer | Technology |
@@ -118,36 +118,6 @@ npm run db:studio      # open Drizzle Studio (browser DB browser)
 
 ---
 
-## Android Build
-
-```bash
-npm run android:sync      # build frontend + sync to Android (production)
-npm run android:open      # sync + open in Android Studio
-npm run android:apk       # build debug APK
-npm run android:run       # build, install, and launch on connected device
-```
-
-Debug APK output: `android/app/build/outputs/apk/debug/app-debug.apk`
-
-For a signed release AAB (Google Play):
-
-```bash
-npm run android:aab:prod
-```
-
-## iOS Build (macOS only)
-
-```bash
-npm run ios:sync      # build frontend + sync to iOS
-npm run ios:open      # sync + open in Xcode
-npm run ios:run       # build and launch on connected iPhone/iPad
-npm run ios:list      # list available run targets
-```
-
-First time: open in Xcode, select your Apple Team under Signing & Capabilities, then run.
-
----
-
 ## Project Structure
 
 ```
@@ -202,8 +172,6 @@ sprako-ai/
 │   ├── drizzle/                # Generated migration SQL files
 │   └── migrations/             # Manual migration helpers
 │
-├── android/                    # Capacitor Android project
-├── capacitor.config.ts
 ├── vite.config.ts
 └── package.json
 ```
@@ -224,7 +192,7 @@ The Heroku release command (`node backend/dist/db/migrate.js`) runs Drizzle migr
 
 ```
 BASE_URL=https://sprako.app
-CORS_ORIGINS=https://sprako.app,https://www.sprako.app,capacitor://localhost,...
+CORS_ORIGINS=https://sprako.app,https://www.sprako.app
 DATABASE_URL=<auto-set by Heroku Postgres addon>
 REDIS_URL=<auto-set by Heroku Redis addon>
 ```
@@ -240,14 +208,8 @@ REDIS_URL=<auto-set by Heroku Redis addon>
 | `npm run dev` | Dev server on port 3000 |
 | `npm run build` | Production build → `dist/` |
 | `npm run lint` | TypeScript check (`tsc --noEmit`) |
-| `npm run android:sync` | Build + sync Capacitor Android |
-| `npm run android:open` | Sync + open Android Studio |
-| `npm run android:run` | Build, install, run on device |
-| `npm run android:apk` | Debug APK |
-| `npm run android:aab:prod` | Signed release AAB for Play Store |
-| `npm run ios:sync` | Build + sync Capacitor iOS |
-| `npm run ios:open` | Sync + open Xcode |
-| `npm run ios:run` | Build and run on iPhone/iPad |
+| `npm run test:run` | Run the test suite once |
+| `npm run graph` | Query the generated code graph |
 
 ### Backend
 

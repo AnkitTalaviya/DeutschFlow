@@ -5,7 +5,7 @@ import helmet from 'helmet';
 import path from 'path';
 import rateLimit from 'express-rate-limit';
 import { toNodeHandler } from 'better-auth/node';
-import { auth } from './auth.js';
+import { auth, cookiePolicy, validateAuthConfig } from './auth.js';
 import { logger } from './lib/logger.js';
 import { correlationId } from './middleware/correlation.js';
 import { requestLogger } from './middleware/request-logger.js';
@@ -26,7 +26,7 @@ import tipsRouter          from './routes/tips.js';
 import deleteAccountRouter from './routes/deleteAccount.js';
 import apiKeysRouter          from './routes/api-keys.js';
 import conversationsRouter     from './routes/conversations.js';
-import mobileAuthRouter        from './routes/mobileAuth.js';
+import { tatoebaRouter, openThesaurusRouter } from './routes/dictionaryProxy.js';
 import { validateEncryptionSecret } from './lib/crypto.js';
 import { requireTosAccepted } from './middleware/requireTosAccepted.js';
 
@@ -47,17 +47,13 @@ app.use(correlationId);
 app.use(requestLogger);
 
 // ── Security headers (Helmet) ─────────────────────────────────────────────────
-// Helmet runs BEFORE express.static. It used to run after, which meant index.html
-// and every asset were served without a CSP, HSTS or nosniff — the headers only
-// reached API responses, where a CSP does almost nothing. A JSON body cannot be
-// XSS'd; the HTML page is the thing that needed protecting.
-//
-// Because these directives now actually apply to the page, every origin the SPA
-// genuinely loads has to be listed. A missing one does not throw — the browser
-// blocks the resource and logs a console warning — so an omission here surfaces
-// as a blank page or a silently dead feature. Each entry below was traced to the
-// code that loads it; `img-src https:` is the one deliberate wildcard, for
-// DiceBear avatars and remote lesson imagery.
+// These directives now actually apply to index.html, which they did not while
+// express.static was mounted above Helmet. That means every origin the SPA
+// genuinely loads has to be listed — the app renders a blank page otherwise, and
+// silently, because a CSP violation is a console message rather than an error
+// the app can catch. Anything added here should be an origin we deliberately
+// depend on; `img-src https:` is the one deliberate wildcard, for user avatars
+// and remote lesson imagery.
 const APPWRITE_ORIGIN = new URL(
   process.env.VITE_APPWRITE_ENDPOINT?.trim() || 'https://fra.cloud.appwrite.io/v1',
 ).origin;
@@ -65,40 +61,36 @@ const APPWRITE_ORIGIN = new URL(
 app.use(helmet({
   contentSecurityPolicy: {
     directives: {
-      defaultSrc: ["'self'"],
+      defaultSrc:              ["'self'"],
+      // js.stripe.com: the pricing-table web component, loaded from index.html.
+      // checkout.razorpay.com: useCredits.ts injects it as a <script> at runtime.
       scriptSrc: [
         "'self'",
         "'unsafe-inline'",
-        'https://js.stripe.com',            // pricing-table.js, loaded from index.html
-        'https://checkout.razorpay.com',    // injected as a <script> by useCredits.ts
+        'https://js.stripe.com',
+        'https://checkout.razorpay.com',
       ],
-      styleSrc: [
-        "'self'",
-        "'unsafe-inline'",
-        'https://fonts.googleapis.com',     // @import in the built CSS: Cormorant Garamond + Inter
-      ],
-      fontSrc: [
-        "'self'",
-        'https://fonts.gstatic.com',        // the font files that @import then pulls
-        'data:',
-      ],
-      imgSrc: ["'self'", 'data:', 'https:'],
+      // fonts.googleapis.com serves the stylesheet; the files come from gstatic.
+      styleSrc:                ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
+      fontSrc:                 ["'self'", 'https://fonts.gstatic.com', 'data:'],
+      imgSrc:                  ["'self'", 'data:', 'https:'],
       connectSrc: [
         "'self'",
         'https://generativelanguage.googleapis.com',  // BYOK Gemini, called from the browser.
-                                                      // Credit-path AI is NOT here: the browser
-                                                      // calls our own origin and the server talks
-                                                      // to DeepSeek, which CSP never sees.
+                                                      // Credit-path AI is deliberately absent: the
+                                                      // browser calls this origin and the server
+                                                      // talks to DeepSeek, a hop CSP never sees.
         APPWRITE_ORIGIN,                              // version-gate config document
         'https://api.stripe.com',
         'https://api.dictionaryapi.dev',              // DictionarySearch.tsx free-dictionary lookup
         'https://api.mymemory.translated.world',      // DictionarySearch.tsx translation fallback
       ],
+      // Stripe's pricing table and Razorpay's checkout each render in their own iframe.
       frameSrc: [
         "'self'",
-        'https://js.stripe.com',            // the pricing table renders in its own iframe
+        'https://js.stripe.com',
         'https://hooks.stripe.com',
-        'https://api.razorpay.com',         // Razorpay checkout modal
+        'https://api.razorpay.com',
         'https://checkout.razorpay.com',
       ],
       objectSrc:               ["'none'"],
@@ -124,6 +116,12 @@ const allowedOrigins = [
   .map((s) => s?.trim())
   .filter(Boolean) as string[];
 
+// The throwing callback is load-bearing: `cors` turns a callback error into
+// next(err), which short-circuits the request before any route runs. With
+// SameSite=None on the session cookie that rejection is what stops a cross-site
+// form POST to /api/srs/reset or /api/social/follow/:targetId — there is no CSRF
+// token anywhere else. Do NOT "simplify" this to `origin: allowedOrigins` or
+// `origin: true`; both allow the request through and open CSRF app-wide.
 app.use(cors({
   origin:      (origin, cb) => {
     if (!origin || allowedOrigins.includes(origin)) return cb(null, true);
@@ -132,10 +130,11 @@ app.use(cors({
   credentials: true,
 }));
 
-// ── Serve React frontend ──────────────────────────────────────────────────────
-// Mounted here rather than at the top of the file so the security headers above
-// actually reach index.html and the assets. Static files still short-circuit
-// before any API router, body parser or rate limiter below.
+// ── Serve the built React frontend ────────────────────────────────────────────
+// After Helmet, so index.html and the hashed assets carry CSP and HSTS — served
+// before it, serve-static answered `GET /` itself and the app's own HTML shipped
+// with no security headers at all. Still ahead of the body parsers and routers,
+// so static files skip the API middleware chain.
 app.use(express.static(FRONTEND));
 
 // ── Stripe webhook must use raw body BEFORE express.json() ───────────────────
@@ -147,6 +146,25 @@ app.use(
     next();
   },
 );
+
+// ── Never let an API response be cached or shared ─────────────────────────────
+// Responses here are per-user, and almost none of them say so. No CDN sits in
+// front of the origin today, so this is precaution rather than a live fix — but
+// one edge cache in front of GET /api/user/me without it is a cross-user leak.
+// Vary: Cookie also keeps the browser's own back/forward cache honest after a
+// user switch on a shared device.
+// The dictionary proxies are public, identical for everyone and set their own
+// Cache-Control — they are the one part of /api that should stay cacheable.
+const PUBLIC_API_PREFIXES = ['/tatoeba', '/openthesaurus'];
+
+app.use('/api', (req, res, next) => {
+  if (PUBLIC_API_PREFIXES.some((p) => req.path === p || req.path.startsWith(`${p}/`))) {
+    return next();
+  }
+  res.setHeader('Cache-Control', 'no-store, private');
+  res.setHeader('Vary', 'Cookie');
+  next();
+});
 
 // ── Body parsing ───────────────────────────────────────────────────────────────
 app.use(express.json({ limit: '256kb' }));  // reduced from 512kb — APIs don't need large payloads
@@ -212,6 +230,13 @@ const challengeLimiter = rateLimit({
   legacyHeaders:   false,
   store:           new RedisRateLimitStore('rl:games:'),
   message:         { error: 'Too many game requests. Please slow down.' },
+  // A live race polls /:id/live about once a second and reports progress every
+  // time the score moves — an order of magnitude more requests than creating or
+  // completing a challenge, and far cheaper ones. Twenty a minute is right for
+  // the latter and cuts a race off after thirty seconds; the polling routes
+  // carry their own budget in routes/games.ts instead. `req.path` here is
+  // relative to the mount point, so these are /:id/live and /:id/progress.
+  skip:            (req) => /^\/[^/]+\/(live|progress)$/.test(req.path),
 });
 app.use('/api/games/challenge', challengeLimiter);
 app.use('/api/games/score',     challengeLimiter);
@@ -250,10 +275,18 @@ const quizAttemptLimiter = rateLimit({
 app.use('/api/grammar/quiz/attempt', quizAttemptLimiter);
 
 // ── better-auth handler ────────────────────────────────────────────────────────
-app.all('/api/auth/*', toNodeHandler(auth));
-
-// ── Mobile OAuth bridge (must be after better-auth so its session cookie exists)
-app.use('/api/auth', mobileAuthRouter);
+// better-auth stamps session.ip_address from x-forwarded-for, and it always
+// takes the FIRST entry. Heroku appends the real client IP to whatever the
+// client sent, so that first entry is attacker-controlled — a user could write
+// any IP they liked into their own session row, which the "your devices" screen
+// then shows as fact. Express already resolves the trusted hop via
+// `trust proxy`, so collapse the header to that value before better-auth reads
+// it. Scoped to the auth handler: the rate limiters and access log keep using
+// the untouched request.
+app.all('/api/auth/*', (req, _res, next) => {
+  if (req.ip) req.headers['x-forwarded-for'] = req.ip;
+  next();
+}, toNodeHandler(auth));
 
 // ── ToS enforcement — blocks users who haven't accepted the current policy ─────
 // Applied only to routes that process personal data or consume credits.
@@ -267,8 +300,12 @@ app.use(
 );
 
 // ── App routes ─────────────────────────────────────────────────────────────────
-app.use('/api/user',           userRouter);
+// api-keys MUST be mounted before userRouter. userRouter has a GET /:id, and
+// Express matches in registration order — with userRouter first,
+// GET /api/user/api-keys matched /:id with id='api-keys' and answered
+// 404 "User not found." instead of reaching this router at all.
 app.use('/api/user/api-keys',  apiKeysRouter);
+app.use('/api/user',           userRouter);
 app.use('/api/srs',        srsRouter);
 app.use('/api/sessions',   sessionsRouter);
 app.use('/api/ai',         aiRouter);
@@ -280,6 +317,21 @@ app.use('/api/content',       contentRouter);
 app.use('/api/tips',          tipsRouter);
 app.use('/api/conversations', conversationsRouter);
 app.use('/delete-account',    deleteAccountRouter);
+
+// ── Dictionary upstreams (public, read-only, CORS-less) ───────────────────────
+// Mirrors the Vite dev-server proxy so the browser uses one URL shape in both
+// environments. Rate-limited on its own budget so a stuck lookup loop cannot
+// eat the global allowance.
+const dictionaryLimiter = rateLimit({
+  windowMs:        60 * 1000,
+  max:             60,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:dict:'),
+  message:         { error: 'Dictionary lookup rate limit reached. Please slow down.' },
+});
+app.use('/api/tatoeba',       dictionaryLimiter, tatoebaRouter);
+app.use('/api/openthesaurus', dictionaryLimiter, openThesaurusRouter);
 
 // ── Health check ───────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => res.json({ ok: true }));
@@ -315,6 +367,16 @@ app.use((err: Error, req: Request, res: Response, _next: NextFunction) => {
 // ── Startup ────────────────────────────────────────────────────────────────────
 // Fail fast if required secrets are missing — catch config errors before first request.
 validateEncryptionSecret();
+validateAuthConfig();
+
+// The cookie policy is derived from the deploy topology rather than hardcoded,
+// so log what it resolved to — otherwise "is this deploy same-origin?" is a
+// question nobody can answer from the outside.
+logger.info('auth:cookie-policy', {
+  sameSite: cookiePolicy.sameSite,
+  secure:   cookiePolicy.secure,
+  baseUrl:  process.env.BASE_URL,
+});
 
 // Eagerly initialise Redis connection so the first request isn't slow.
 const _redis = getRedis();

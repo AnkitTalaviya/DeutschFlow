@@ -34,7 +34,12 @@ export const session = pgTable('session', {
   ipAddress:      text('ip_address'),
   userAgent:      text('user_agent'),
   userId:         text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
-});
+}, (t) => [
+  // The device list and "sign out everywhere else" both filter on user_id, and
+  // the FK alone does not index it — without this they sequential-scan every
+  // session on the platform.
+  index('session_user_idx').on(t.userId),
+]);
 
 export const account = pgTable('account', {
   id:                   text('id').primaryKey(),
@@ -307,18 +312,31 @@ export const challengeStatusEnum = pgEnum('challenge_status', ['pending', 'compl
 export const gameChallenge = pgTable('game_challenge', {
   id:               serial('id').primaryKey(),
   challengerId:     text('challenger_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
-  challengeeId:     text('challengee_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  // Null until someone claims it. A challenge shared as a link has no
+  // addressee when it is created — that is the point of sharing a link — so
+  // this widened from NOT NULL. Direct friend challenges still set it up front.
+  challengeeId:     text('challengee_id').references(() => user.id, { onDelete: 'cascade' }),
   gameType:         text('game_type').notNull(),
   difficulty:       text('difficulty').notNull().default('medium'),
   seed:             integer('seed').notNull(),
   challengerScore:  integer('challenger_score').notNull(),
   challengeeScore:  integer('challengee_score'),
   status:           challengeStatusEnum('status').notNull().default('pending'),
+  // The public token in a shared link. Unguessable rather than sequential: an
+  // id would let anyone walk other people's challenges by counting.
+  shareCode:        text('share_code').unique(),
+  // Live racing. Both sides write their own question count as they go and read
+  // the other's, which is what makes an opponent's score move during a round
+  // without a socket.
+  challengerProgress: integer('challenger_progress').notNull().default(0),
+  challengeeProgress: integer('challengee_progress').notNull().default(0),
+  liveStartedAt:      timestamp('live_started_at'),
   createdAt:        timestamp('created_at').notNull().defaultNow(),
   completedAt:      timestamp('completed_at'),
 }, (t) => [
   index('challenge_challengee_idx').on(t.challengeeId, t.status),
   index('challenge_challenger_idx').on(t.challengerId),
+  index('challenge_share_code_idx').on(t.shareCode),
 ]);
 
 // ── Content (saved stories, phrasebook, etc.) ─────────────────────────────────
@@ -484,12 +502,14 @@ export const auditLog = pgTable('audit_log', {
   index('audit_log_action_idx').on(t.action),
 ]);
 
-// ── Mobile OAuth bridge tokens ────────────────────────────────────────────────
-// One-time, short-lived tokens that hand a better-auth session from the system
-// browser (where Google OAuth completes) to the Capacitor WebView. Previously
-// stored in Redis; moved to Postgres so native sign-in works without Redis.
-// Rows are single-use (deleted on redeem) and expire after ~2 minutes; expired
-// rows are cleaned opportunistically on read.
+// ── Mobile OAuth bridge tokens — DEPRECATED, no longer read or written ───────
+// These handed a better-auth session from the system browser (where Google
+// OAuth completed) into the native WebView. The app is a website now: sign-in
+// is an ordinary same-origin redirect, and the route that used this table is
+// gone. The table stays because dropping one is a destructive migration and
+// this project only does additive ones — retire it deliberately, not as a side
+// effect. Rows were single-use and expired after ~2 minutes, so whatever is
+// left in here is already dead.
 
 export const mobileBridgeToken = pgTable('mobile_bridge_token', {
   token:        text('token').primaryKey(),

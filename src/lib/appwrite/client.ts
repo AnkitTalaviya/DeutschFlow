@@ -17,52 +17,10 @@ export const realtime = new Realtime(client);
 
 export { ExecutionMethod, ID, OAuthProvider, Permission, Query, Role };
 
-// ── Session persistence helpers ───────────────────────────────────────────────
-// Approach: exchange the OAuth2 token via our /api/session Vercel function,
-// which uses an API key so Appwrite returns a real session.secret. We store
-// that secret in localStorage and restore it with client.setSession() on every
-// page load. This sets X-Appwrite-Session header — no cookie dependency at all,
-// which is why this works on iOS Safari (ITP blocks cross-origin cookies).
-//
-// cookieFallback backup is kept as a graceful fallback for existing sessions
-// that were created before this approach was deployed.
-const SESSION_KEY = `df_session_${APPWRITE_PROJECT_ID}`;
-const FALLBACK_BACKUP_KEY = `df_fb_${APPWRITE_PROJECT_ID}`;
-
-export function persistSession(secret: string) {
-  try {
-    if (secret) {
-      localStorage.setItem(SESSION_KEY, secret);
-      client.setSession(secret);
-    }
-    // Also back up cookieFallback for sessions created by older code paths
-    const fallback = localStorage.getItem('cookieFallback');
-    if (fallback) localStorage.setItem(FALLBACK_BACKUP_KEY, fallback);
-  } catch {}
-}
-
-export function restoreSession() {
-  try {
-    const secret = localStorage.getItem(SESSION_KEY);
-    if (secret) {
-      client.setSession(secret);
-      return;
-    }
-    // Fallback: restore cookieFallback for pre-existing sessions
-    const backup = localStorage.getItem(FALLBACK_BACKUP_KEY);
-    if (backup && !localStorage.getItem('cookieFallback')) {
-      localStorage.setItem('cookieFallback', backup);
-    }
-  } catch {}
-}
-
-export function clearSession() {
-  try {
-    localStorage.removeItem(SESSION_KEY);
-    localStorage.removeItem(FALLBACK_BACKUP_KEY);
-    localStorage.removeItem('cookieFallback');
-    client.setSession('');
-  } catch {}
-  // Clear all per-user sessionStorage (game intents, dismissed challenges, etc.)
-  try { sessionStorage.clear(); } catch {}
-}
+// Auth moved to better-auth; this client is now only the read path for the
+// version-config document (see lib/version/versionService.ts). The
+// persistSession/restoreSession/clearSession helpers that used to live here
+// stashed an Appwrite session secret in localStorage under df_session_* /
+// df_fb_* / cookieFallback. They had no callers left, so they are gone — and
+// lib/storage/userScopedStorage.ts now clears those stale keys out of the
+// browsers that still carry them from the pre-migration builds.

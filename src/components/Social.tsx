@@ -78,17 +78,23 @@ export function Social({
     return () => window.removeEventListener('sprako:open-social-profile', openFromEvent);
   }, []);
 
+  // Friends-only league: the result depends on who is asking, so it must refetch
+  // when the signed-in user changes rather than once per mount.
   useEffect(() => {
+    if (!user?.uid) { setTopUsers([]); return; }
+    let cancelled = false;
     setLoadingLeague(true);
     userApi.leaderboard()
       .then((results) => {
+        if (cancelled) return;
         setTopUsers(results.slice(0, 10).map((u) => mapProfileDoc(u.id, u as unknown as Partial<UserProfile>)));
       })
       .catch((leagueError) => {
-        console.error('Loading league failed:', leagueError);
+        if (!cancelled) console.error('Loading league failed:', leagueError);
       })
-      .finally(() => setLoadingLeague(false));
-  }, []);
+      .finally(() => { if (!cancelled) setLoadingLeague(false); });
+    return () => { cancelled = true; };
+  }, [user?.uid]);
 
   if (!user || !profile || !currentSummary) {
     return null;

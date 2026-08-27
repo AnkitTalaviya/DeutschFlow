@@ -1,11 +1,16 @@
 import { useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'motion/react';
-import { Gamepad2, Swords, Trophy } from 'lucide-react';
+import { ChevronRight, Gamepad2, Swords, Trophy } from 'lucide-react';
 
 import type { GameToastData } from '../../hooks/useGameToast';
+import { layer } from '../../lib/theme/layers';
 import { cn } from '../../lib/utils';
 
-const AUTO_DISMISS_MS = 5_000;
+// The result modal no longer opens itself, so this toast is the only way to
+// reach a challenge result. Five seconds was fine for a notice; it is not
+// enough for the sole entry point to something the learner wants to see.
+const AUTO_DISMISS_MS = 9_000;
 
 interface GameToastProps {
   toast: GameToastData | null;
@@ -14,6 +19,7 @@ interface GameToastProps {
 }
 
 export function GameToast({ toast, onDismiss, onTap }: GameToastProps) {
+  const { t } = useTranslation();
   useEffect(() => {
     if (!toast) return;
     const t = setTimeout(onDismiss, AUTO_DISMISS_MS);
@@ -38,7 +44,10 @@ export function GameToast({ toast, onDismiss, onTap }: GameToastProps) {
     <div
       aria-live="polite"
       aria-atomic="true"
-      className="pointer-events-none fixed inset-x-0 top-[calc(env(safe-area-inset-top)+4.5rem)] z-[80] flex justify-center px-4"
+      // A toast, so it belongs on the toast layer rather than at sheet height
+      // where it drew over open sheets.
+      style={{ zIndex: layer.toast }}
+      className="pointer-events-none fixed inset-x-0 top-20 flex justify-center px-4 lg:left-60 xl:left-64"
     >
       <AnimatePresence mode="wait">
         {toast && (
@@ -63,9 +72,17 @@ export function GameToast({ toast, onDismiss, onTap }: GameToastProps) {
             <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-xl bg-white/20">
               <Icon size={18} className="text-white" />
             </div>
-            <p className="text-left text-sm font-bold leading-snug text-white">
+            <p className="flex-1 text-left text-sm font-bold leading-snug text-white">
               {toast.message}
             </p>
+            {/* The result modal no longer opens itself, so this toast is the
+                only route to it — it has to look like a way in. */}
+            {isResult && (
+              <span className="flex flex-shrink-0 items-center gap-1 rounded-lg bg-white/20 px-2 py-1 text-[10px] font-black uppercase tracking-wider text-white">
+                {t('games.viewResult')}
+                <ChevronRight size={11} />
+              </span>
+            )}
           </motion.button>
         )}
       </AnimatePresence>

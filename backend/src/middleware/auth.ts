@@ -18,7 +18,17 @@ export const requireAuth: RequestHandler = async (req, res, next) => {
   try {
     const result = await auth.api.getSession({ headers: fromNodeHeaders(req.headers) });
     if (!result?.user || !result?.session) {
-      res.status(401).json({ error: 'Authentication required.' });
+      // The code lets the client tell "your session is gone, sign in again" from
+      // a transient failure. Without it a 401 was indistinguishable from noise,
+      // and the app kept rendering a signed-in shell whose writes all failed.
+      logSecurityEvent({
+        type:    'auth_failure',
+        userId:  null,
+        ip:      req.ip,
+        cid:     req.correlationId,
+        details: { path: req.path, reason: 'no_session' },
+      });
+      res.status(401).json({ error: 'Authentication required.', code: 'SESSION_EXPIRED' });
       return;
     }
     req.userId       = result.user.id;
@@ -26,7 +36,14 @@ export const requireAuth: RequestHandler = async (req, res, next) => {
     req.sessionToken = result.session.token;
     next();
   } catch {
-    res.status(401).json({ error: 'Invalid session.' });
+    logSecurityEvent({
+      type:    'auth_failure',
+      userId:  null,
+      ip:      req.ip,
+      cid:     req.correlationId,
+      details: { path: req.path, reason: 'invalid_session' },
+    });
+    res.status(401).json({ error: 'Invalid session.', code: 'SESSION_EXPIRED' });
   }
 };
 

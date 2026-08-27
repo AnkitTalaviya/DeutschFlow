@@ -5,7 +5,69 @@
     "study": "Üben",
     "dict": "Lexikon",
     "games": "Spiele",
-    "profile": "Profil"
+    "profile": "Profil",
+    "section": {
+      "heute": "Heute",
+      "lernen": "Lernen",
+      "sprechen": "Sprechen",
+      "du": "Du"
+    },
+    "view": {
+      "billing": "Credits",
+      "credits": "Credits",
+      "daily-tips": "Tipps",
+      "dashboard": "Übersicht",
+      "dictionary": "Wörterbuch",
+      "exam-plan": "Prüfungsplan",
+      "games": "Spiele",
+      "grammar-browser": "Grammatik",
+      "grammar-quiz": "Quiz",
+      "grammar-topic": "Grammatik",
+      "learn": "Lernen",
+      "learn-path": "Lernpfad",
+      "payment-result": "Zahlung",
+      "phrasebook": "Redemittel",
+      "privacy-policy": "Datenschutz",
+      "profile": "Profil",
+      "qr-scanner": "QR-Code",
+      "quiz": "Aussprache",
+      "quizzes": "Quiz",
+      "search": "Suchen",
+      "sprechen": "Gespräche",
+      "srs": "Wiederholen",
+      "starred": "Wortschatz",
+      "story": "Geschichten",
+      "terms-of-service": "Nutzungsbedingungen",
+      "training": "Zertifikatstraining"
+    },
+    "sub": {
+      "billing": "Guthaben, Pakete und KI-Einstellungen",
+      "credits": "Guthaben, Pakete und KI-Einstellungen",
+      "daily-tips": "Jeden Tag ein Tipp",
+      "dashboard": "Wo du stehst und was heute dran ist",
+      "dictionary": "Wort nachschlagen und speichern",
+      "exam-plan": "Ein Plan, rückwärts von deinem Prüfungstermin",
+      "games": "Üben, das sich nicht danach anfühlt",
+      "grammar-browser": "Jede Regel, A1 bis C2",
+      "grammar-quiz": "Übungsfragen zu diesem Thema",
+      "grammar-topic": "Eine Regel, erklärt",
+      "learn": "Dein Kurs und alle Übungswerkzeuge",
+      "learn-path": "Der Kurs, Kapitel für Kapitel",
+      "payment-result": "Dein Kauf",
+      "phrasebook": "Fertige Wendungen für echte Situationen",
+      "privacy-policy": "Wie wir mit deinen Daten umgehen",
+      "profile": "Dein Fortschritt und deine Einstellungen",
+      "qr-scanner": "Einladungscode scannen",
+      "quiz": "Sprich, hör zu, korrigiere",
+      "quizzes": "Übungsfragen nach Niveau und Thema",
+      "search": "Alles finden: Grammatik, Decks, Quiz, Bereiche",
+      "sprechen": "Sprich es durch mit einem KI-Partner",
+      "srs": "Karten kommen zurück, kurz bevor du sie vergisst",
+      "starred": "Alle Wörter, die du gespeichert hast",
+      "story": "KI-Geschichten auf deinem Niveau",
+      "terms-of-service": "Die Regeln für die Nutzung von Sprako",
+      "training": "Echte Prüfungsformate, A1 bis C2"
+    }
   },
   "common": {
     "save": "Speichern",
@@ -101,8 +163,8 @@
     "oneFocusedDrill": "Eine fokussierte Übung"
   },
   "games": {
-    "title": "Sprachspiele",
-    "subtitle": "Spiele & konkurriere mit Wörtern aus deinem Deck",
+    "title": "Spiele",
+    "subtitle": "Üben, das sich nicht danach anfühlt",
     "playNow": "Jetzt spielen",
     "dashboardDesc": "Wortduell · Buchstabierwettbewerb · Wortmischung",
     "new": "Neu",
@@ -167,11 +229,43 @@
     "howStep1": "Spiele ein Spiel und beende es, um dein Ergebnis zu sehen.",
     "howStep2": "Wähle Freunde aus deiner Folgeliste aus, um sie herauszufordern.",
     "howStep3": "Sie spielen später – wer mehr Punkte hat, gewinnt. Ihr beide bekommt eine Benachrichtigung!",
-    "challengeSendFailed": "Herausforderung konnte nicht gesendet werden. Bitte versuche es erneut."
+    "challengeSendFailed": "Herausforderung konnte nicht gesendet werden. Bitte versuche es erneut.",
+    "viewResult": "Ansehen",
+    "artikelDuell": "Artikel-Duell",
+    "artikelDuellDesc": "der, die oder das — gegen die Uhr",
+    "pluralMeister": "Plural-Meister",
+    "pluralMeisterDesc": "Wähle die richtige Pluralform",
+    "wortsuche": "Wortsuche",
+    "wortsucheDesc": "Finde die deutschen Wörter im Gitter",
+    "wortsucheHint": "Tippe auf den ersten Buchstaben, dann auf den letzten.",
+    "correctWas": "Richtig war {{answer}}",
+    "satzbau": "Satzbau",
+    "satzbauDesc": "Bring den deutschen Satz in die richtige Reihenfolge",
+    "satzbauPrompt": "Tippe die Wörter an, um den Satz zu bauen",
+    "satzbauUndo": "Zurück",
+    "satzbauRuleV2": "Im Hauptsatz steht das Verb an zweiter Stelle — egal, was vorne steht.",
+    "satzbauRuleFinal": "Nach weil, dass, wenn und Co. wandert das Verb ans Ende.",
+    "satzbauRuleBracket": "haben oder sein an zweiter Stelle, das Partizip ganz hinten, alles andere dazwischen.",
+    "shareTitle": "Schick diese Runde an eine Freundin oder einen Freund",
+    "shareDesc": "Sie spielen genau dieselbe Runde und sehen, ob sie deine {{score}} schlagen.",
+    "shareAction": "Herausforderung teilen",
+    "shareCopied": "Link kopiert",
+    "shareText": "Ich habe {{score}} bei Sprako geschafft. Schaffst du mehr?",
+    "challengeFrom": "{{name}} fordert dich heraus",
+    "scoreToBeat": "Zu schlagen",
+    "sameRoundPromise": "Du bekommst genau dieselben Fragen.",
+    "acceptChallenge": "Runde spielen",
+    "noAccountNeeded": "Kein Konto nötig.",
+    "finalScore": "Du {{you}} · {{name}} {{them}}",
+    "linkSignupPitch": "Das war Sprako — Vokabeln mit Abstandswiederholung, Grammatik von A1 bis C2 und Sprechübungen. Der ganze Kurs ist kostenlos.",
+    "linkSignupAction": "Deutsch lernen",
+    "linkBrokenTitle": "Dieser Link ist nicht lesbar",
+    "linkBrokenDesc": "Vielleicht wurde er beim Senden abgeschnitten. Bitte lass ihn dir noch einmal schicken.",
+    "linkBrokenAction": "Zu Sprako"
   },
   "srs": {
-    "title": "Lernkarten",
-    "subtitle": "Lernen mit Abstandswiederholung",
+    "title": "Wiederholen",
+    "subtitle": "Karten kommen zurück, kurz bevor du sie vergisst",
     "startStudying": "Lernen starten",
     "dueToday": "Heute fällig",
     "newCards": "Neue Karten",
@@ -196,7 +290,7 @@
     "filterByLevel": "Nach Niveau filtern",
     "allLevels": "Alle Niveaus",
     "exitSession": "Sitzung beenden",
-    "noCardsFilter": "Keine Karten für diesen Filter.",
+    "noCardsFilter": "Keine Karten passen zu diesem Filter. Setz ihn zurück, um den Rest zu sehen.",
     "masteredBadge": "Beherrscht",
     "newBadge": "Neu",
     "reviewBadge": "Wiederholung",
@@ -205,7 +299,7 @@
     "deckLabel": "Lernkarten-Stapel",
     "cardsCount": "{{count}} Karten",
     "dueCount": "{{count}} fällig",
-    "noCardsDue": "Keine fälligen Karten",
+    "noCardsDue": "Gerade nichts fällig — du bist voraus. Neue Karten kommen, wenn der Plan sie vorsieht.",
     "masteryStats": "{{mastery}}% beherrscht · {{new}} neu · {{revisit}} zum Wiederholen",
     "reviewDue": "{{count}} fällige wiederholen",
     "studyAll": "Alle lernen ({{count}})",
@@ -274,8 +368,8 @@
     "generatingChapterCards": "Lernkarten werden mit KI erstellt…",
     "generatingChapterCardsDesc": "Keine statischen Karten für dieses Kapitel gefunden – sie werden jetzt erstellt.",
     "deckUnavailable": "Stapel nicht verfügbar",
-    "deckEmpty": "Dein Lernkarten-Stapel ist leer",
-    "deckEmptyDesc": "Erstelle deine erste Karte manuell oder generiere ein thematisches Paket.",
+    "deckEmpty": "Noch nichts zu wiederholen",
+    "deckEmptyDesc": "Das ist dein Wiederholungsstapel: Karten kommen zurück, kurz bevor du sie vergessen würdest. Speichere ein Wort aus dem Wörterbuch oder einer Lektion — oder leg hier eins an.",
     "createFirstCard": "Erste Karte erstellen",
     "aiReview": "KI-Wiederholung",
     "generateReviewStory": "Wiederholungsgeschichte erstellen",
@@ -481,7 +575,7 @@
     "leaderboardRejoin": "Anzeigen"
   },
   "dictionary": {
-    "title": "Lexikon",
+    "title": "Wörterbuch",
     "starred": "Favoriten",
     "dictionary": "Wörterbuch",
     "realLifeScenarios": "Alltagssituationen",
@@ -500,7 +594,8 @@
     "suggestion": "Vorschlag",
     "noGeminiResult": "Kein Vokabular von der KI zurückgekommen.",
     "starredBadge": "{{count}} Markiert",
-    "speechTip": "Aussprache-Audio ist in diesem Browser oder Gerät nicht verfügbar."
+    "speechTip": "Aussprache-Audio ist in diesem Browser oder Gerät nicht verfügbar.",
+    "subtitle": "Wort nachschlagen und speichern"
   },
   "wordDetail": {
     "meaning": "Bedeutung",
@@ -522,10 +617,10 @@
     "cacheHit": "Cache-Treffer: {{hit}} · Abgerufen: {{time}}"
   },
   "learningPath": {
-    "title": "Grammatikbibliothek",
-    "subtitle": "Jedes Thema, dein Tempo",
+    "title": "Jede Regel, A1 bis C2",
+    "subtitle": "Grammatik",
     "backToCourse": "Zurück zum Kurs",
-    "searchPlaceholder": "Grammatikthemen suchen…",
+    "searchPlaceholder": "Diese Themen filtern…",
     "searching": "Suche läuft…",
     "searchingContent": "Inhalte werden durchsucht…",
     "noResults": "Keine Ergebnisse",
@@ -732,8 +827,8 @@
     "type_sentence_order": "Satzbausteine"
   },
   "phrasebook": {
-    "title": "Phrasenbuch",
-    "searchPlaceholder": "In diesem Szenario suchen…",
+    "title": "Redemittel",
+    "searchPlaceholder": "Diese Redemittel filtern…",
     "loading": "Phrasen werden geladen…",
     "comingSoon": "Diese Aktivität ist demnächst verfügbar.",
     "noResults": "Keine Phrasen entsprechen deiner Suche.",
@@ -748,20 +843,33 @@
       "public-transport": "Verkehr",
       "work": "Arbeit",
       "emergencies": "Notfälle"
-    }
+    },
+    "subtitle": "Fertige Wendungen für echte Situationen"
   },
   "starred": {
-    "title": "Favoritenvokabular",
-    "subtitle": "Deine persönliche Bibliothek",
-    "searchPlaceholder": "Favoriten durchsuchen…",
+    "title": "Wortschatz",
+    "subtitle": "Alle Wörter, die du gespeichert hast",
+    "searchPlaceholder": "Diese Liste filtern…",
     "loading": "Favoriten werden geladen…",
-    "noStars": "Noch keine Favoriten",
-    "noStarsDesc": "Lernkarten, die du beim Lernen markierst, erscheinen hier als schnelle Referenz.",
+    "noStars": "Noch keine Wörter gespeichert",
+    "noStarsDesc": "Wörter, die du im Wörterbuch, in Geschichten oder in einer Lektion speicherst, landen hier.",
     "startStudying": "Lernen starten",
     "entries": "{{count}} EINTRÄGE",
     "masteryTip": "Beherrschungstipp",
     "masteryTipDesc": "Diese Wörter sind deine persönlichen Prioritäten. Konzentriere dich in der nächsten Sitzung auf sie.",
-    "launchReview": "Fokussierte Wiederholung starten"
+    "launchReview": "Fokussierte Wiederholung starten",
+    "filterStarred": "Markiert · {{count}}",
+    "filterAll": "Alle gespeicherten · {{count}}",
+    "practiseThese": "Diese üben",
+    "star": "Wort markieren",
+    "unstar": "Markierung entfernen",
+    "filterDifficult": "Schwierig · {{count}}",
+    "emptyStarred": "Noch nichts markiert",
+    "emptyStarredDesc": "Tippe bei einem Wort auf den Stern, um es hier zu behalten — die, die du wiedersehen willst.",
+    "emptyDifficult": "Nichts bereitet dir Probleme",
+    "emptyDifficultDesc": "Wörter, die du beim Wiederholen falsch hast, landen hier — so findest du sie ohne Suchen wieder.",
+    "noMatch": "Kein Wort passt dazu",
+    "noMatchDesc": "Versuch es kürzer — oder lösch die Suche, um wieder alles zu sehen."
   },
   "tips": {
     "dailyTip": "Tipp des Tages",
@@ -793,7 +901,12 @@
     "viewTipHistory": "Tippverlauf anzeigen",
     "shareHeader": "🇩🇪 Täglicher Deutschtipp ({{level}}-Niveau)",
     "shareExamples": "Beispiele:",
-    "shareAppName": "Deutsch lernen mit Sprako AI"
+    "shareAppName": "Deutsch lernen mit Sprako AI",
+    "offerTitle": "Dein Tipp für heute wartet",
+    "offerDesc": "Ein kurzer Tipp auf Deutsch, passend zu deinem Niveau. Er wird von KI geschrieben und kostet ein paar Credits.",
+    "offerAction": "Tipp holen · {{cost}} Credits",
+    "errorTitle": "Das hat nicht geklappt",
+    "errorDesc": "Der Tipp konnte gerade nicht geschrieben werden. Es wurde nichts abgebucht — versuch es gleich noch einmal."
   },
   "streak": {
     "achieved": "Serie erreicht",
@@ -836,7 +949,13 @@
     "reviewed": "Wiederholt",
     "retained": "Behalten",
     "reviewedCount": "{{count}} wiederholt",
-    "retainedCount": "{{count}} behalten"
+    "retainedCount": "{{count}} behalten",
+    "emptyThisWeek": "Diese Woche noch nichts",
+    "emptyPastWeek": "In dieser Woche nichts",
+    "emptyHint": "Karten wiederholen, ein Spiel spielen oder ein Quiz machen — es erscheint hier.",
+    "xpOnly": "XP verdient",
+    "xpCount_other": "{{count}} XP",
+    "xpCount_one": "1 XP"
   },
   "weakAreas": {
     "weakWords": "Schwache Wörter",
@@ -848,6 +967,22 @@
     "topicsToRevisit": "Themen zum Wiederholen",
     "openLibrary": "Grammatikbibliothek öffnen, um dieses Thema neu zu laden.",
     "markDifficult": "Markiere schwierige Grammatikthemen und sie erscheinen hier."
+  },
+  "dailyFocus": {
+    "eyebrow": "TAGESTHEMA",
+    "kindGrammar": "Grammatikthema",
+    "kindDeck": "Kartenset",
+    "cardCount": "{{count}} Karten",
+    "start": "Loslegen",
+    "finished": "Kann ich",
+    "later": "Später",
+    "tomorrow": "Morgen nochmal",
+    "settled": "Für heute erledigt",
+    "undo": "Rückgängig",
+    "remaining_other": "Noch {{count}}, bevor sich etwas wiederholt",
+    "remaining_one": "Noch 1, bevor sich etwas wiederholt",
+    "allDone": "Du hast alles durch",
+    "allDoneHint": "Auf diesem Niveau ist nichts mehr offen. Unter Du kannst du dein Niveau anheben."
   },
   "leaderboard": {
     "title": "Freundesliga",
@@ -889,10 +1024,21 @@
     "startLearning": "Mit dem Lernen beginnen",
     "usernameSaveFailed": "Benutzername konnte nicht gespeichert werden. Bitte versuche es erneut.",
     "avatarSaveFailed": "Avatar konnte nicht gespeichert werden. Bitte versuche es erneut.",
-    "selectedAvatar": "Ausgewählter Avatar"
+    "selectedAvatar": "Ausgewählter Avatar",
+    "aiTitle": "So funktioniert KI hier",
+    "aiDesc": "Sprako bringt dir Deutsch auch ganz ohne KI bei — die komplette Grammatik, dein Wiederholungsplan, das Wörterbuch und die Spiele sind kostenlos. KI schreibt nur die Extras: Geschichten, Erklärungen, Feedback. Wähle, wie du dafür zahlen möchtest.",
+    "aiChangeLater": "Du kannst das jederzeit unter Du → Credits ändern.",
+    "tourTitle": "So ist die App aufgebaut",
+    "tourDesc": "Vier Bereiche, auf Deutsch benannt — diese Wörter begegnen dir ständig, also fangen wir gleich damit an.",
+    "tour": {
+      "heute": "Wo du heute stehst: deine Serie, was ansteht und eine Sache zum Loslegen.",
+      "lernen": "Der Kurs selbst, dazu Grammatik, dein Wortschatz, Quiz und Prüfungsvorbereitung.",
+      "sprechen": "Laut sprechen — Ausspracheübungen und Gespräche mit einem KI-Partner.",
+      "du": "Dein Profil, Fortschritt, Einstellungen und Credits."
+    }
   },
   "aiStory": {
-    "title": "KI-Geschichte",
+    "title": "Geschichten",
     "subtitle": "Lies eine Geschichte, die deinem Niveau angepasst ist.",
     "generate": "Geschichte erstellen",
     "generating": "Wird erstellt…",
@@ -929,7 +1075,7 @@
     "composeNew": "Neue Geschichte verfassen"
   },
   "pronunciation": {
-    "title": "Wie ein Muttersprachler",
+    "title": "Aussprache",
     "subtitle": "Perfektioniere deinen deutschen Akzent mit KI-Analyse.",
     "startRecording": "Aufnahme starten",
     "stopRecording": "Aufnahme stoppen",
@@ -995,6 +1141,15 @@
     "aiProviderDesc": "KI-Funktionen laufen über deine Credits. Füge deinen eigenen Gemini-Schlüssel hinzu, um sie kostenlos zu nutzen.",
     "configure": "Konfigurieren",
     "deleteAccountLabel": "Konto löschen",
+    "activeSessions": "Angemeldete Geräte",
+    "activeSessionsDesc": "Wo du gerade angemeldet bist",
+    "thisDevice": "Dieses Gerät",
+    "unknownDevice": "Unbekanntes Gerät",
+    "signedInOn": "Angemeldet am {{date}}",
+    "signOutOtherDevices_one": "1 anderes Gerät abmelden",
+    "signOutOtherDevices_other": "{{count}} andere Geräte abmelden",
+    "sessionsLoadFailed": "Deine Geräte konnten nicht geladen werden. Versuch es gleich noch einmal.",
+    "sessionsRevokeFailed": "Die Geräte konnten nicht abgemeldet werden. Versuch es gleich noch einmal.",
     "deleteAccountHint": "Alle Daten dauerhaft entfernen",
     "deletePermanent": "Diese Aktion ist dauerhaft und kann nicht rückgängig gemacht werden.",
     "deleteDataFlashcards": "Alle Lernkarten und Lernfortschritte",
@@ -1243,11 +1398,11 @@
     "pricingFooter": "Alle Zahlungen über Stripe. Jederzeit kündbar über Abrechnungseinstellungen. KI-Anfragen werden pro Kalendermonat gezählt und am 1. zurückgesetzt. Eigener Gemini-API-Schlüssel ist immer kostenlos.",
     "aiRequestsThisMonth": "KI-Anfragen diesen Monat",
     "nearLimit": "Fast am monatlichen Limit — lade Credits auf, damit KI-Funktionen weiter laufen.",
-    "byoKey": "Eigener Gemini-Schlüssel",
+    "byoKey": "Eigenen Gemini-Schlüssel nutzen",
     "byoKeyActive": "✓ Aktiv",
-    "byoKeyDesc": "Unbegrenzte KI, kostenlos. Erfordert deinen eigenen Google AI Studio API-Schlüssel.",
-    "sprakoPro": "Sprako Pro",
-    "proDesc": "500 KI-Anfragen/Monat. Kein Schlüssel erforderlich. 7,99 €/Mo.",
+    "byoKeyDesc": "Unbegrenzte KI, keine Credits. Kostenlos bei Google AI Studio; bleibt in diesem Browser.",
+    "sprakoPro": "Sprako-Credits nutzen",
+    "proDesc": "Starte mit 50 gratis. Bei Bedarf einmalig aufladen — kein Abo.",
     "perMonth": "/Mo.",
     "aiCreditsTitle": "KI-Credits",
     "creditPacksSubtitle": "Einmal kaufen, jederzeit nutzen. Keine Abos, kein Ablaufdatum. Preise in EUR.",
@@ -1281,7 +1436,12 @@
     "confirming": "Wird bestätigt…",
     "viewMyCredits": "Meine Credits ansehen",
     "tryAgain": "Erneut versuchen",
-    "backToCredits": "Zurück zu Credits"
+    "backToCredits": "Zurück zu Credits",
+    "outOfCreditsTitle": "Keine KI-Credits mehr",
+    "buyCredits": "Credits holen",
+    "useOwnKeyInstead": "Lieber eigenen Gemini-Schlüssel nutzen",
+    "creditsLabel": "{{count}} Credits",
+    "getCredits": "Credits holen"
   },
   "grammarLesson": {
     "recall": "Weißt du es noch?",
@@ -1402,7 +1562,8 @@
         "indirekterede": "Indirekte Rede",
         "rektion": "Verb mit fester Präposition"
       }
-    }
+    },
+    "groupAreas": "Bereiche"
   },
   "training": {
     "dashboardEyebrow": "Prüfungstraining",
@@ -1519,18 +1680,19 @@
     "dismiss": "Ausblenden"
   },
   "a11y": {
-    "skipToContent": "Zum Hauptinhalt springen"
+    "skipToContent": "Zum Hauptinhalt springen",
+    "mainNav": "Hauptnavigation"
   },
   "lernen": {
     "searchPlaceholder": "Decks, Grammatik, Quiz, Training …",
     "searchAria": "Decks, Grammatik, Quiz und Training durchsuchen",
     "srs": {
-      "title": "Vokabeln üben",
+      "title": "Wiederholen",
       "hint": "Karten kommen wieder, kurz bevor du sie vergisst",
       "aria": "Vokabeltraining starten"
     },
     "quiz": {
-      "title": "Grammatik-Quiz",
+      "title": "Quiz",
       "hint": "Teste dich — Modalverben, Fälle und mehr",
       "aria": "Grammatik-Quiz öffnen"
     },
@@ -1552,7 +1714,7 @@
         "aria": "Redemittel öffnen"
       },
       "starred": {
-        "title": "Markiert",
+        "title": "Wortschatz",
         "hint": "Deine gespeicherten Wörter",
         "aria": "Markierte Vokabeln öffnen"
       },
@@ -1577,5 +1739,26 @@
         "aria": "Spiele öffnen"
       }
     }
+  },
+  "quizzes": {
+    "title": "Quiz",
+    "subtitleSet": "Übe Grammatik in verschiedenen Aufgabentypen. Wähle eine Stufe.",
+    "subtitleByTopic": "Alle Quiz aus den Grammatikthemen — nach Niveau und Bereich.",
+    "tabSet": "Aufgabensammlung",
+    "tabByTopic": "Nach Grammatikthema",
+    "filterPlaceholder": "Diese Liste filtern…",
+    "loadingLevel": "{{level}} wird geladen…",
+    "noTopicFound": "Kein Thema gefunden.",
+    "noneAtLevel": "Auf {{level}} gibt es noch keine Quizfragen.",
+    "countSummary": "{{quizzes}} Quiz · {{questions}} Fragen auf {{level}}",
+    "otherTopics": "Weitere Themen",
+    "mixed": "Gemischt"
+  },
+  "theme": {
+    "switchToDark": "Zum dunklen Modus wechseln",
+    "switchToLight": "Zum hellen Modus wechseln"
+  },
+  "story": {
+    "saveFailed": "Der Speicher deines Browsers ist voll, deshalb konnte diese Geschichte nicht gespeichert werden. Lösche ein paar gespeicherte Geschichten und versuch es noch einmal."
   }
 }

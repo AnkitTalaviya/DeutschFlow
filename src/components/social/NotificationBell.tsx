@@ -21,15 +21,18 @@ export function NotificationBell({
 
   return (
     <>
+      {/* In-flow, not fixed: this now lives in the app's top bar, which owns
+          its placement. A fixed button would render zero-width in that flex
+          row and float over the bar instead of sitting in it. */}
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="fixed right-4 top-[calc(env(safe-area-inset-top)+0.75rem)] z-[75] flex h-11 w-11 items-center justify-center rounded-2xl border border-white/70 bg-white/95 text-df-tx2 shadow-lg shadow-slate-900/10 backdrop-blur border-df-line bg-df-s1/95"
+        className="relative flex h-10 w-10 items-center justify-center rounded-xl text-df-tx2 transition-colors hover:bg-df-s2 hover:text-df-tx"
         aria-label={t('social.notifications')}
       >
         <Bell size={19} />
         {unreadCount > 0 && (
-          <span className="absolute -right-1 -top-1 flex min-h-5 min-w-5 items-center justify-center rounded-full bg-df-rose/10 px-1 text-[10px] font-black text-white ring-2 ring-white ring-df-line">
+          <span className="absolute right-0.5 top-0.5 flex min-h-4 min-w-4 items-center justify-center rounded-full bg-df-rose px-1 text-[10px] font-bold leading-none text-white ring-2 ring-df-bg">
             {unreadCount > 9 ? '9+' : unreadCount}
           </span>
         )}

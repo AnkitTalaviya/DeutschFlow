@@ -37,6 +37,7 @@ import { convertContentFlashcardToSRSItem } from '../lib/flashcards/contentDeck'
 import { srsItemToExportCard } from '../lib/flashcards/pdfExport';
 import { FRIEND_WORDS_INTENT_KEY, LEARN_DECK_INTENT_KEY, type FriendWordsIntent, type LearnDeckIntent } from '../lib/learn/activityIntents';
 import { recordLearningActivityProgress } from '../lib/learn/progressService';
+import { SRS_PRESET_KEY, takeHandoff } from '../lib/search/keys';
 import type { AppView, FlashcardDraft, SRSItem, SRSRating } from '../types';
 import { FlashcardCreateModal } from './flashcards/FlashcardCreateModal';
 import { FlashcardEmptyState } from './flashcards/FlashcardEmptyState';
@@ -357,6 +358,19 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     setFilters({ ...DEFAULT_DECK_FILTERS });
   }, [user]);
 
+  // Arrived here from a screen that named a specific problem (the weak-areas
+  // card, the learn path's trouble spots). Drill that, rather than dropping the
+  // user on a generic deck and making them rebuild the filter themselves.
+  useEffect(() => {
+    if (typeof window === 'undefined' || loading || session.currentItem) return;
+    const preset = takeHandoff(SRS_PRESET_KEY);
+    if (preset === 'due' || preset === 'new' || preset === 'starred' || preset === 'learn_again') {
+      applyQuickPracticePreset(preset);
+    }
+  // Runs on arrival; applyQuickPracticePreset is recreated every render.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [loading, session.currentItem]);
+
   useEffect(() => {
     if (typeof window === 'undefined' || session.currentItem || createModalOpen || editingCard) {
       return;
@@ -588,6 +602,59 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [createModalOpen, editingCard, session, toggleStar]);
+
+  /**
+   * Cards reviewed but never finished still count.
+   *
+   * The completion write below is gated on `session.completed`, so a learner
+   * who reviewed forty cards and closed the tab had the entire session
+   * discarded — no row, no streak credit — while the background focus timer had
+   * already banked their streak day for five minutes of idling. The real work
+   * was the part being thrown away.
+   *
+   * This flushes whatever was reviewed when the screen goes away. It shares
+   * `completionKeyRef` with the completion effect, so a session that finishes
+   * normally and then unmounts is recorded exactly once.
+   */
+  const sessionRef = useRef(session);
+  sessionRef.current = session;
+
+  useEffect(() => {
+    if (!user) return;
+
+    const flushPartial = () => {
+      const live = sessionRef.current;
+      if (live.reviewLog.length === 0) return;
+
+      const key = `${live.sessionTitle}:${live.reviewLog
+        .map((entry) => `${entry.itemId}:${entry.rating}`)
+        .join('|')}`;
+      if (completionKeyRef.current === key) return;
+      completionKeyRef.current = key;
+
+      const xpEarned = sessionXpRef.current > 0 ? sessionXpRef.current : live.stats.xpEarned;
+      sessionXpRef.current = 0;
+      if (xpEarned <= 0) return;
+
+      void recordFlashcardStudyCompletion({
+        uid: user.uid,
+        sessionTitle: live.sessionTitle,
+        totalWords: live.reviewLog.length,
+        forgotCount: live.stats.learnAgainCount,
+        masteredCount: live.stats.knowCount,
+        xpEarned,
+        sessionWords: live.queue.map((item) => ({ word: item.word, translation: item.translation })),
+      }).catch((err) => console.error('Recording a partial flashcard session failed:', err));
+    };
+
+    // pagehide covers closing the tab and mobile backgrounding, where unmount
+    // never runs; the unmount cleanup covers navigating inside the app.
+    window.addEventListener('pagehide', flushPartial);
+    return () => {
+      window.removeEventListener('pagehide', flushPartial);
+      flushPartial();
+    };
+  }, [user]);
 
   useEffect(() => {
     if (!session.completed || session.reviewLog.length === 0 || !user) {
@@ -930,9 +997,12 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     <div className="mx-auto max-w-lg space-y-5 px-1 pt-2 pb-28">
 
       {/* ── Header ─────────────────────────────────────────────────── */}
-      <header className="flex items-center justify-between">
-        <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('srs.title')}</h1>
-        <div className="flex items-center gap-2">
+      <header className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('srs.title')}</h1>
+          <p className="mt-1 text-sm font-medium text-df-tx4">{t('srs.subtitle')}</p>
+        </div>
+        <div className="flex shrink-0 items-center gap-2">
           <button
             type="button"
             onClick={handleExportPdf}

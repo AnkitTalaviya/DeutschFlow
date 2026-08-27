@@ -3,7 +3,7 @@
  *
  * Phases:
  *   idle       → ready to listen
- *   listening  → Capacitor STT is active
+ *   listening  → browser speech recognition is active
  *   processing → POST /turn in flight
  *   speaking   → TTS is playing character reply
  *   result     → conversation ended, transcript available
@@ -11,8 +11,11 @@
  */
 
 import { useCallback, useRef, useState } from 'react';
-import { Capacitor } from '@capacitor/core';
-import { SpeechRecognition } from '@capacitor-community/speech-recognition';
+import {
+  createRecognizer,
+  isSpeechRecognitionSupported,
+  type Recognizer,
+} from '../lib/speech/recognition';
 import { useSpeechSynthesis } from './useSpeechSynthesis';
 import { conversationApi } from '../lib/api/index.js';
 import type { CorrectionNote, ConversationTurnRow, ConversationEndResult } from '../lib/api/index.js';
@@ -58,9 +61,10 @@ export function useConversation(sessionId: string | null): UseConversationReturn
   const [result,       setResult]       = useState<ConversationEndResult | null>(null);
 
   const { speak, stop: stopTTS } = useSpeechSynthesis();
-  const isNative = Capacitor.isNativePlatform();
   const isBusy   = useRef(false); // prevent double-tap
   const startMsRef = useRef<number>(0);
+  // Held so stopListening() can actually stop the session it started.
+  const recognizerRef = useRef<Recognizer | null>(null);
 
   const handleTranscript = useCallback(async (userText: string) => {
     if (!sessionId || !userText.trim()) {
@@ -117,94 +121,62 @@ export function useConversation(sessionId: string | null): UseConversationReturn
     setErrorMessage(null);
     startMsRef.current = Date.now();
 
-    try {
-      if (isNative) {
-        const { available } = await SpeechRecognition.available();
-        if (!available) {
-          setErrorMessage('Speech recognition is not available on this device.');
-          setPhase('idle');
-          isBusy.current = false;
-          return;
-        }
+    const recognizer = createRecognizer({ lang: 'de-DE', maxAlternatives: 1 });
+    if (!recognizer) {
+      setErrorMessage(
+        'Speech recognition is not available in this browser. Chrome, Edge or Safari support voice conversations.',
+      );
+      setPhase('idle');
+      isBusy.current = false;
+      return;
+    }
 
-        const perm = await SpeechRecognition.checkPermissions();
-        let speechPerm = perm.speechRecognition;
-        if (speechPerm !== 'granted') {
-          const req = await SpeechRecognition.requestPermissions();
-          speechPerm = req.speechRecognition;
-        }
-        if (speechPerm !== 'granted') {
-          setErrorMessage('Microphone permission is required for voice conversations.');
-          setPhase('idle');
-          isBusy.current = false;
-          return;
-        }
+    recognizer.onResult = (alternatives) => {
+      const text = alternatives[0]?.transcript.trim() ?? '';
+      isBusy.current = false;
+      if (text) void handleTranscript(text);
+    };
 
-        setPhase('listening');
-        await SpeechRecognition.start({
-          language:        'de-DE',
-          maxResults:      1,
-          prompt:          'Sprechen Sie auf Deutsch…',
-          partialResults:  false,
-          popup:           false,
-        });
+    recognizer.onError = (kind) => {
+      setErrorMessage(
+        kind === 'blocked'
+          ? 'Microphone access is blocked. Allow it in your browser’s site settings to speak.'
+          : kind === 'no-mic'
+            ? 'No microphone was found. Connect one and try again.'
+            : 'Could not understand that. Please try again.',
+      );
+      setPhase('idle');
+      isBusy.current = false;
+    };
 
-        await SpeechRecognition.addListener('partialResults', async (data: { matches?: string[] }) => {
-          const text = data.matches?.[0]?.trim() ?? '';
-          if (text) {
-            await SpeechRecognition.stop().catch(() => undefined);
-            isBusy.current = false;
-            void handleTranscript(text);
-          }
-        });
-      } else {
-        // Web Speech API fallback
-        const WebSpeech = (window as any).webkitSpeechRecognition || (window as any).SpeechRecognition;
-        if (!WebSpeech) {
-          setErrorMessage('Speech recognition is not available in this browser.');
-          setPhase('idle');
-          isBusy.current = false;
-          return;
-        }
-
-        setPhase('listening');
-        const recognition = new WebSpeech();
-        recognition.lang = 'de-DE';
-        recognition.continuous = false;
-        recognition.interimResults = false;
-
-        recognition.onresult = (event: any) => {
-          const text = (event.results[0][0].transcript as string).trim();
-          isBusy.current = false;
-          void handleTranscript(text);
-        };
-        recognition.onerror = () => {
-          setErrorMessage('Could not understand that. Please try again.');
-          setPhase('idle');
-          isBusy.current = false;
-        };
-        recognition.onend = () => {
-          if (isBusy.current) {
-            setPhase('idle');
-            isBusy.current = false;
-          }
-        };
-        recognition.start();
+    // Fires on every session end, including a clean stop after a result. The
+    // isBusy guard means only an end *without* a transcript resets the phase.
+    recognizer.onEnd = () => {
+      if (isBusy.current) {
+        setPhase('idle');
+        isBusy.current = false;
       }
+    };
+
+    recognizerRef.current = recognizer;
+
+    try {
+      setPhase('listening');
+      recognizer.start();
     } catch {
       setErrorMessage('Could not start microphone. Please try again.');
       setPhase('idle');
       isBusy.current = false;
     }
-  }, [phase, sessionId, isNative, handleTranscript]);
+  }, [phase, sessionId, handleTranscript]);
 
   const stopListening = useCallback(async () => {
-    if (isNative) {
-      await SpeechRecognition.stop().catch(() => undefined);
-    }
+    // stop() lets the engine deliver whatever it has already heard; abort()
+    // would throw the turn away mid-sentence.
+    recognizerRef.current?.stop();
     setPhase('idle');
     isBusy.current = false;
-  }, [isNative]);
+  }, []);
 
   const endConversation = useCallback(async () => {
     if (!sessionId) return;
@@ -241,7 +213,7 @@ export function useConversation(sessionId: string | null): UseConversationReturn
     stopListening,
     endConversation,
     resetError,
-    sttSupported: isNative || ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window),
+    sttSupported: isSpeechRecognitionSupported(),
   };
 }
 

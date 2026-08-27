@@ -11,7 +11,9 @@ interface WordScrambleProps {
   difficulty: GameDifficulty;
   opponentName?: string;
   opponentScore?: number;
-  onComplete: (score: number) => void;
+  onComplete: (score: number, correctAnswers?: number) => void;
+  /** Score so far, so a live opponent can watch it climb. */
+  onProgress?: (scoreSoFar: number) => void;
   onBack: () => void;
 }
 
@@ -51,7 +53,7 @@ interface LetterTile {
   id: number;
 }
 
-export function WordScramble({ words, mode, difficulty, opponentName, opponentScore, onComplete, onBack }: WordScrambleProps) {
+export function WordScramble({ words, mode, difficulty, opponentName, opponentScore, onComplete, onProgress, onBack }: WordScrambleProps) {
   const { t } = useTranslation();
 
   const questions = useMemo(
@@ -61,6 +63,9 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
 
   const [qIndex, setQIndex] = useState(0);
   const [playerScore, setPlayerScore] = useState(0);
+  // Points cannot be divided back into a number of right answers, and the
+  // weekly chart needs the count, not the score.
+  const [correctCount, setCorrectCount] = useState(0);
   const [cpuScore, setCpuScore] = useState(0);
   const [timeLeft, setTimeLeft] = useState(TIME_PER_WORD);
   const [pool, setPool] = useState<LetterTile[]>([]);
@@ -107,7 +112,9 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
     if (finished) {
       onComplete(playerScore);
     }
-  }, [finished, onComplete, playerScore]);
+  }, [finished, onComplete, playerScore, correctCount]);
+
+  useEffect(() => { onProgress?.(playerScore); }, [playerScore, onProgress]);
 
   // Timer
   useEffect(() => {
@@ -156,6 +163,7 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
     if (isCorrect) {
       const timeBonus = timeLeft < 5 ? 75 : Math.round((timeLeft / TIME_PER_WORD) * 75);
       setPlayerScore((s) => s + 100 + timeBonus);
+      setCorrectCount((c) => c + 1);
       setFeedback('correct');
       setTimeout(advance, 1000);
     } else {
@@ -177,9 +185,18 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
   };
 
   if (!currentWord) {
+    // Nothing survived the >=4-letter filter. This used to render the message
+    // alone: no back button, and onComplete never fires, so the hub stays on
+    // its 'playing' screen and the round is a dead end.
     return (
-      <div className="text-center text-slate-400 py-12">
-        {t('games.noWordsAvailable')}
+      <div className="flex flex-col items-center gap-4 py-12 text-center">
+        <p className="text-slate-400">{t('games.noWordsAvailable')}</p>
+        <button
+          onClick={onBack}
+          className="rounded-2xl bg-df-s2 px-5 py-2.5 text-sm font-bold text-df-tx transition-colors hover:bg-df-s3"
+        >
+          {t('common.back')}
+        </button>
       </div>
     );
   }

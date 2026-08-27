@@ -1,11 +1,23 @@
 import { getLocalISODate, getShiftedLocalISODate } from '../date';
 import type { SRSItem } from '../../types';
 
-// Sessions store `date` as a UTC ISO timestamp. This converts it to the
-// user's local calendar date so comparisons match getLocalISODate().
+/**
+ * The calendar day a session belongs to.
+ *
+ * `study_session.date` is a plain `YYYY-MM-DD` string, not a timestamp — the
+ * comment here used to claim otherwise, and the code believed it. Round-tripping
+ * it through `new Date()` parses a date-only ISO string as UTC **midnight**,
+ * which `getLocalISODate` then read back with local getters: for every user west
+ * of UTC that returned the *previous* day, so the whole week shifted one bar
+ * left and today was permanently empty.
+ *
+ * The stored string is already the day. Use it.
+ */
 function sessionLocalDate(session: StudySessionSummary): string | undefined {
   if (!session.date) return undefined;
-  return getLocalISODate(new Date(session.date));
+  // Tolerate a full ISO timestamp too: older rows and any caller that still
+  // passes one should not silently drop out of the chart.
+  return session.date.length > 10 ? getLocalISODate(new Date(session.date)) : session.date;
 }
 
 export interface StudySessionSummary {
@@ -48,19 +60,69 @@ export function buildWeeklyReviewData(
     const matchingSessions = sessions.filter((session) => sessionLocalDate(session) === dateKey);
     const reviewed = matchingSessions.reduce((sum, session) => sum + (session.totalWords ?? 0), 0);
     const retained = matchingSessions.reduce((sum, session) => sum + (session.masteredCount ?? 0), 0);
+    const xp       = matchingSessions.reduce((sum, session) => sum + (session.xpEarned ?? 0), 0);
+
+    /**
+     * Whether this day has counts of its own, or only XP.
+     *
+     * Two kinds of day have activity but nothing to count. The background focus
+     * timer credits a streak day for five minutes of browsing and reviews
+     * nothing, so it stores zeros. And every session recorded before activities
+     * began reporting their counts is stored with zeros that cannot be
+     * reconstructed. Both used to render as a flat, empty week sitting next to a
+     * live streak — the app crediting a day and denying it in the same screen.
+     *
+     * XP is the one number every session has ever recorded, so it stands in.
+     * The chart labels such a day as XP rather than passing it off as words.
+     */
+    const measured = reviewed > 0 || retained > 0;
 
     return {
       date: dateKey,
       label: dateKey.slice(5), // MM-DD
       reviewed,
       retained,
+      xp,
+      measured,
+      /** What the chart draws: real counts where they exist, else the day's XP. */
+      value: measured ? reviewed : xp,
+      /**
+       * XP shown only for the days that have nothing else to show.
+       *
+       * It is a separate series so it can carry its own colour: one series
+       * holding both words and XP had to be drawn in a single colour, which is
+       * how the legend came to show XP in amber while the line drawing that XP
+       * used the words colour.
+       *
+       * Zero rather than null on the other days. Nulls looked right in
+       * principle — a gap rather than a dip — but with a day missing between
+       * two values the line has nothing to connect to and collapses into
+       * disconnected stubs. Every series runs the width of the week.
+       *
+       * This counts only unmeasured days, so the legend total matches what the
+       * amber line actually draws rather than the week's whole XP.
+       */
+      xpSeries: measured ? 0 : xp,
+      /** True when the day had any activity at all, counted or not. */
+      active: measured || xp > 0 || matchingSessions.length > 0,
     };
   });
 }
 
+/**
+ * A card the learner keeps getting wrong.
+ *
+ * Exported so the dashboard's weak-areas card and the Wortschatz "difficult"
+ * filter mean the same thing by construction. Two hand-written definitions of
+ * one concept is how a screen ends up disagreeing with itself.
+ */
+export function isWeakCard(item: SRSItem): boolean {
+  return (item.mistakeCount ?? 0) > 0 || item.status === 'learn_again';
+}
+
 export function buildWeakWords(items: SRSItem[]) {
   return [...items]
-    .filter((item) => (item.mistakeCount ?? 0) > 0 || item.status === 'learn_again')
+    .filter(isWeakCard)
     .sort((left, right) => {
       const mistakeDelta = (right.mistakeCount ?? 0) - (left.mistakeCount ?? 0);
       if (mistakeDelta !== 0) {

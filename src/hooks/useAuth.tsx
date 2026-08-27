@@ -10,7 +10,9 @@ import {
 } from 'react';
 
 import { authClient, signInWithGoogle as apiSignInWithGoogle, signOut as apiSignOut } from '../lib/api/auth';
+import { clearUserScopedStorage, syncStorageOwner } from '../lib/storage/userScopedStorage';
 import { userApi } from '../lib/api/index';
+import { ApiError } from '../lib/api/client';
 import { DEFAULT_AI_PROFILE_METADATA } from '../lib/ai/types';
 import { CURRENT_TOS_VERSION } from '../lib/tos';
 import type { UserProfile } from '../types';
@@ -28,6 +30,13 @@ interface AuthContextType {
   profile: UserProfile | null;
   loading: boolean;
   authError: string | null;
+  /**
+   * Set when the profile fetch failed for a reason other than "not created yet".
+   * Distinct from `profile === null`, which is also the normal state for a
+   * brand-new account — conflating the two dropped a signed-in user onto the
+   * consent gate permanently after one transient 500.
+   */
+  profileError: string | null;
   clearAuthError: () => void;
   signInWithGoogle: () => Promise<void>;
   signOut: () => Promise<void>;
@@ -40,6 +49,7 @@ const AuthContext = createContext<AuthContextType>({
   profile:          null,
   loading:          true,
   authError:        null,
+  profileError:     null,
   clearAuthError:   () => {},
   signInWithGoogle: async () => {},
   signOut:          async () => {},
@@ -96,6 +106,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [profile, setProfile] = useState<UserProfile | null>(null);
   const [profileLoading, setProfileLoading] = useState(true);
   const [authError, setAuthError] = useState<string | null>(null);
+  const [profileError, setProfileError] = useState<string | null>(null);
   const profilePollRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   // Stable primitive — changes only when the signed-in user actually switches
@@ -153,8 +164,16 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         }
         return next;
       });
-    } catch {
-      // Profile may not exist yet for brand-new users; server auto-creates on GET /me
+      setProfileError(null);
+    } catch (err) {
+      // A 404 is normal: the profile may not exist yet for a brand-new user, and
+      // the server auto-creates it on GET /me. Anything else means we genuinely
+      // could not load it — record that, because leaving profile null silently
+      // drops the user onto the consent gate with no way past it.
+      const status = err instanceof ApiError ? err.status : 0;
+      if (status !== 404) {
+        setProfileError(err instanceof Error ? err.message : 'Could not load your profile.');
+      }
     }
   }, []); // No object deps — reads latest session via ref
 
@@ -168,6 +187,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       }
       return;
     }
+
+    // Catches the case sign-out cannot: a session that simply expired, where
+    // nobody ever signed out and the next learner just signs in on top of the
+    // leftovers. Runs before the gates open, so no screen has read storage yet.
+    syncStorageOwner(sessionUserId);
 
     let cancelled = false;
     setProfileLoading(true);
@@ -200,10 +224,22 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const signOut = useCallback(async () => {
+    // Clear local data FIRST, before anything that can hang or fail.
+    //
+    // The reload throws away React state, but browser storage outlives it —
+    // without this the next person on the device inherits the previous learner's
+    // drafts, exam plan, search history and daily XP budget. Doing it after the
+    // network call meant a slow or unreachable server left the data sitting
+    // there, and someone who gave up and closed the tab mid-request never got
+    // cleaned up at all. Wiping first is synchronous and cannot fail; ending the
+    // server session is the part allowed to be best-effort.
+    clearUserScopedStorage();
+    setProfile(null);
+
     try {
       await apiSignOut();
-    } catch { /* ignore */ }
-    setProfile(null);
+    } catch { /* the cookie still expires below, and the local data is already gone */ }
+
     window.location.reload();
   }, []);
 
@@ -217,8 +253,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const contextValue = useMemo(
-    () => ({ user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos, refreshProfile: loadProfile }),
-    [user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos, loadProfile],
+    () => ({ user, profile, loading, authError, profileError, clearAuthError, signInWithGoogle, signOut, acceptTos, refreshProfile: loadProfile }),
+    [user, profile, loading, authError, profileError, clearAuthError, signInWithGoogle, signOut, acceptTos, loadProfile],
   );
 
   return (

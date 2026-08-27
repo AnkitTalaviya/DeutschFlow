@@ -122,7 +122,15 @@ export function useLearningSession(): LearningSessionAPI {
 
   // Initialise / update global uid + premium flag; start the tick
   useEffect(() => {
-    _uid       = user?.uid ?? null;
+    const nextUid = user?.uid ?? null;
+    // This state is module-scoped, so it outlives every component that reads it.
+    // ensureSession already rebuilds on a uid change, but the pending XP toast
+    // did not — it would surface one learner's award to the next.
+    if (nextUid !== _uid) {
+      _latestAward = null;
+      if (!nextUid) _session = null;
+    }
+    _uid       = nextUid;
     _isPremium = false; // extend when billing is wired up
 
     if (_uid) {
