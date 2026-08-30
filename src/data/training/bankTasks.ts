@@ -1202,6 +1202,109 @@ im Rückblick ist sie aber schnell vergangen. Wissenschaftler sprechen deshalb v
         explanation: 'Ein Widerspruch ist eine Aussage, die sich selbst zu widersprechen scheint.' },
     ],
   },
+  {
+    id: 'bank-b2-02',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B2',
+    title: 'Ein Tag voller Begegnungen',
+    instruction: 'Welches Wort passt in welche Lücke? Es bleiben Wörter übrig.',
+    minutes: 10,
+    focus: 'Kapitel 1: der Wortschatz der alltäglichen Begegnung — plaudern, begegnen, vergehen, sich verstehen.',
+    text: `Ich muss morgens ganz früh raus und {{1}} um sieben das Haus.
+
+Im Treppenhaus treffe ich jeden Tag einen Nachbarn, den ich sehr mag. Wir {{2}} ein bisschen über dies und das, und dann muss ich schnell los.
+
+Die Zeit {{3}} so schnell — wie kommt das bloß?
+
+Im Bus sehe ich dieselben Leute, so wie immer ist es auch heute. Ich rede oft mit einer netten Frau über das {{4}}.
+
+So, und jetzt bin ich auch schon da, das Büro ist nun ganz {{5}}.
+
+Ich {{6}} auf dem Weg dahin ganz oft auch meinem Kollegen Tim. Wir reden über die Arbeit, das ist klar — und das macht uns sogar Spaß.
+
+In der {{7}} gehe ich essen und kann den Stress auch mal vergessen. Mit den Kollegen rede ich über viele {{8}}, über die wir oft auch lachen.
+
+Danach auf dem Weg nach Hause mache ich im Café oft eine {{9}}, denn dort sind meine Freunde.
+
+Wir {{10}} uns sehr gut, das ist mir wichtig. Ich treffe viele Leute jeden Tag — und das ist etwas, was ich wirklich mag.`,
+    bank: [
+      'begegne', 'Mittagspause', 'nah', 'plaudern', 'Sachen', 'vergeht', 'verlasse',
+      'verstehen', 'Wetter', 'Pause', 'begrüße', 'weit', 'Termine', 'schweigen',
+    ],
+    gaps: [
+      { number: 1, answer: 'verlasse', tests: 'verlassen + Akkusativ', topicId: 'b1-akkusativverben-sicher',
+        explanation: 'verlassen steht mit dem Akkusativ und ohne Präposition: Ich verlasse das Haus.' },
+      { number: 2, answer: 'plaudern', tests: 'plaudern — locker miteinander reden', topicId: 'b2-meaning-differences',
+        explanation: 'plaudern ist das lockere Reden über Nebensächliches, genau das, was im Treppenhaus passiert.' },
+      { number: 3, answer: 'vergeht', tests: 'die Zeit vergeht', topicId: 'b2-meaning-differences',
+        explanation: 'Zeit vergeht. verbringen bräuchte ein Objekt: Ich verbringe die Zeit mit …' },
+      { number: 4, answer: 'Wetter', tests: 'Smalltalk-Themen', topicId: 'b2-meaning-differences',
+        explanation: 'Über das Wetter reden ist der klassische Smalltalk mit Fremden.' },
+      { number: 5, answer: 'nah', tests: 'nah als Adjektiv der Entfernung', topicId: 'a1-adjective-predicate',
+        explanation: 'nah heißt: nicht mehr weit entfernt. Als Prädikativ steht es ohne Endung.' },
+      { number: 6, answer: 'begegne', tests: 'jdm. begegnen + Dativ', topicId: 'a1-dative-verbs',
+        explanation: 'begegnen steht mit dem Dativ: Ich begegne meinem Kollegen. Nicht: meinen Kollegen.' },
+      { number: 7, answer: 'Mittagspause', tests: 'Tagesablauf im Beruf', topicId: 'b2-meaning-differences',
+        explanation: 'Die Mittagspause ist die Pause zum Essen mitten am Arbeitstag.' },
+      { number: 8, answer: 'Sachen', tests: 'Sachen als umgangssprachliches Sammelwort', topicId: 'b2-meaning-differences',
+        explanation: 'Sachen ist hier ganz allgemein: Dinge, Themen. Termine wären etwas Konkretes und Geplantes.' },
+      { number: 9, answer: 'Pause', tests: 'eine Pause machen', topicId: 'a2-woerter-verbinden',
+        explanation: 'Eine Pause macht man. Es ist eine feste Verbindung aus Nomen und Verb.' },
+      { number: 10, answer: 'verstehen', tests: 'sich (gut) verstehen', topicId: 'a2-reflexive-verbs-core',
+        explanation: 'sich verstehen heißt gut miteinander auskommen — reflexiv und meist mit gut oder schlecht.' },
+    ],
+  },
+  {
+    id: 'bank-b2-03',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B2',
+    title: 'Zwei Projekte für die Gesellschaft',
+    instruction: 'Welches Wort passt in welche Lücke? Es bleiben Wörter übrig.',
+    minutes: 12,
+    focus: 'Kapitel 1, Modul 3: der Wortschatz des gesellschaftlichen Engagements.',
+    text: `einsmehr — Das Inklusionshotel
+
+Im Hotel einsmehr arbeiten Menschen mit und ohne {{1}} ganz selbstverständlich zusammen. Für den Verein einsmehr ist mit der Eröffnung ein {{2}} in Erfüllung gegangen.
+
+Ziel des Hotels ist es, Beschäftigungsmöglichkeiten für Menschen zu schaffen, die auf dem normalen Arbeitsmarkt meistens keine {{3}} haben. Menschen mit Behinderung werden oft in speziellen Einrichtungen betreut und arbeiten dort in {{4}}. Jetzt können sie im Hotel einsmehr ihre {{5}} einbringen.
+
+AELIUS — Das Förderwerk für benachteiligte Schüler*innen
+
+Faire {{6}} für alle — das ist das Ziel von Aelius. Der Verein unterstützt Kinder und Jugendliche aus benachteiligten Familien mit Workshops, Beratung und Mentoringprogrammen.
+
+Die Jugendlichen erhalten {{7}} beim Schulabschluss, bei der Finanzierung eines Studiums oder bei {{8}}.
+
+Der Verein bietet alles, um die {{9}} der Jugendlichen zu entfalten und ihnen {{10}} aufzuzeigen.`,
+    bank: [
+      'Behinderung', 'Traum', 'Chancen', 'Werkstätten', 'Talente', 'Bildungschancen',
+      'Hilfe', 'Bewerbungen', 'Potenziale', 'Perspektiven', 'Zusammenhalt',
+      'Leidenschaft', 'Engagement', 'Beiträge',
+    ],
+    gaps: [
+      { number: 1, answer: 'Behinderung', tests: 'Menschen mit und ohne Behinderung', topicId: 'b2-wortbildung',
+        explanation: 'Die feste Wendung heißt Menschen mit Behinderung — im Singular, ohne Artikel.' },
+      { number: 2, answer: 'Traum', tests: 'ein Traum geht in Erfüllung', topicId: 'a2-woerter-verbinden',
+        explanation: 'In Erfüllung gehen kann nur ein Traum oder ein Wunsch. Es ist eine feste Verbindung.' },
+      { number: 3, answer: 'Chancen', tests: 'eine Chance haben', topicId: 'a2-woerter-verbinden',
+        explanation: 'Auf dem Arbeitsmarkt hat man Chancen. Perspektiven zeigt man dagegen jemandem auf.' },
+      { number: 4, answer: 'Werkstätten', tests: 'die Werkstatt, die Werkstätten', topicId: 'b1-warum-diese-endungen',
+        explanation: 'Werkstätten sind geschützte Arbeitsplätze. Der Plural bekommt einen Umlaut: Werkstatt → Werkstätten.' },
+      { number: 5, answer: 'Talente', tests: 'Talente einbringen', topicId: 'a2-woerter-verbinden',
+        explanation: 'Einbringen kann man Talente oder Fähigkeiten — das, was man selbst mitbringt.' },
+      { number: 6, answer: 'Bildungschancen', tests: 'Komposita: Bildung + Chance', topicId: 'b2-wortbildung',
+        explanation: 'Faire Bildungschancen: das Genus kommt vom letzten Teil, also die Chance → die Bildungschancen.' },
+      { number: 7, answer: 'Hilfe', tests: 'Hilfe erhalten', topicId: 'a2-woerter-verbinden',
+        explanation: 'Hilfe erhält oder bekommt man. Beiträge würden hier nichts bedeuten.' },
+      { number: 8, answer: 'Bewerbungen', tests: 'bei etwas unterstützt werden', topicId: 'b2-wortbildung',
+        explanation: 'Bei Bewerbungen braucht man Unterstützung — das Nomen zu sich bewerben.' },
+      { number: 9, answer: 'Potenziale', tests: 'Potenziale entfalten', topicId: 'a2-woerter-verbinden',
+        explanation: 'Entfalten kann man Potenziale — das, was in jemandem schon angelegt ist.' },
+      { number: 10, answer: 'Perspektiven', tests: 'jdm. Perspektiven aufzeigen', topicId: 'a2-woerter-verbinden',
+        explanation: 'Aufzeigen kann man Perspektiven, also mögliche Wege in die Zukunft.' },
+    ],
+  },
 ];
 
 export const BANK_BY_LEVEL = BANK_TASKS.reduce<Record<string, BankTask[]>>((acc, task) => {

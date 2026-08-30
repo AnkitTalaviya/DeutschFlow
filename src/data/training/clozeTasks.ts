@@ -1889,6 +1889,217 @@ Ihre Vorsitzende`,
         explanation: 'sich verlassen auf + Akkusativ heißt: jemandem vertrauen.' },
     ],
   },
+  {
+    id: 'cloze-b2-07',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Neu in Berlin',
+    instruction: 'Welches Wort passt? Wählen Sie a, b oder c.',
+    minutes: 12,
+    focus: 'Kapitel 1: Reflexivpronomen im Dativ und Akkusativ, Relativpronomen, Konnektoren und Verben mit fester Präposition.',
+    text: `Liebe Nina,
+
+schön, dass du nach Berlin ziehen willst. Du wirst hier eine Menge interessanter Menschen kennenlernen. Mach {{1}} keine Gedanken, es gibt wirklich viele Möglichkeiten, nette Leute zu treffen.
+
+{{2}} kennst du ja schon mich, und das ist ein guter Anfang. Gib mir einfach Bescheid, wenn du da bist, dann mache ich dich gern mit meinen Freunden bekannt.
+
+Du könntest auch ein Online-Netzwerk für Neuankömmlinge nutzen und dort Leute kennenlernen, mit {{3}} du etwas unternehmen kannst. Oder du wirst Mitglied in einem Verein. {{4}} man ein gemeinsames Hobby hat, hat man gleich ein Gesprächsthema.
+
+Hast du eigentlich schon ein Zimmer gefunden? Ich frage nur, {{5}} in der anderen WG in unserem Haus nächsten Monat ein Zimmer frei wird. Eine Bewohnerin geht für zwei Semester in die USA, {{6}} ist das Zimmer nur für ein Jahr zu haben.
+
+Wenn du Interesse hast, {{7}} ich dir die Kontaktdaten schicken.
+
+Unsere Hausgemeinschaft ist übrigens super. Wir kümmern uns gemeinsam {{8}} eine ältere Nachbarin im Haus.
+
+Ich habe mich von Anfang an wohl gefühlt und kann {{9}} gar nicht mehr vorstellen, woanders zu wohnen.
+
+Aber vielleicht hast du ja schon etwas anderes gefunden, dann {{10}} ich gar nicht mehr so viel Werbung zu machen.
+
+Ich freue mich schon jetzt {{11}} deinen Umzug. Melde {{12}} einfach!
+
+Liebe Grüße
+Anna`,
+    gaps: [
+      {
+        number: 1, options: ['dich', 'dir', 'sich'], correctIndex: 1,
+        tests: 'Reflexivpronomen im Dativ',
+        topicId: 'a2-reflexive-pronouns-cases',
+        explanation: 'sich Gedanken machen hat schon ein Akkusativobjekt (Gedanken), also steht das Reflexivpronomen im Dativ: Mach dir keine Gedanken.',
+      },
+      {
+        number: 2, options: ['Außerdem', 'Zwar', 'Wirklich'], correctIndex: 0,
+        tests: 'Konnektor: eine weitere Information anfügen',
+        topicId: 'a2-adverbial-connectors',
+        explanation: 'Außerdem fügt ein weiteres Argument an. zwar müsste ein aber folgen, und wirklich verbindet gar nichts.',
+      },
+      {
+        number: 3, options: ['den', 'denen', 'die'], correctIndex: 1,
+        tests: 'Relativpronomen im Dativ Plural',
+        topicId: 'b1-relative-dative-plural',
+        explanation: 'mit verlangt den Dativ, und Leute ist Plural. Im Dativ Plural heißt das Relativpronomen denen.',
+      },
+      {
+        number: 4, options: ['Wenn', 'Darüber', 'Worüber'], correctIndex: 0,
+        tests: 'Nebensatz mit wenn',
+        topicId: 'b2-subordinate-clause-types',
+        explanation: 'Der Satz nennt eine Bedingung, und das Verb steht am Ende: Wenn man ein gemeinsames Hobby hat.',
+      },
+      {
+        number: 5, options: ['denn', 'weil', 'sodass'], correctIndex: 1,
+        tests: 'weil im Nebensatz, Verb am Ende',
+        topicId: 'b2-subordinate-clause-types',
+        explanation: 'Nach weil steht das Verb am Ende: … weil ein Zimmer frei wird. Nach denn folgt die normale Wortstellung.',
+      },
+      {
+        number: 6, options: ['obwohl', 'deshalb', 'trotzdem'], correctIndex: 1,
+        tests: 'Konnektor: Folge',
+        topicId: 'a2-adverbial-connectors',
+        explanation: 'Sie geht weg, also ist das Zimmer frei — das ist eine Folge. obwohl und trotzdem drücken das Gegenteil aus.',
+      },
+      {
+        number: 7, options: ['konnte', 'kann', 'könnte'], correctIndex: 2,
+        tests: 'Konjunktiv II als höfliches Angebot',
+        topicId: 'b1-konjunktiv-ii-polite',
+        explanation: 'Der Konjunktiv II macht das Angebot höflich und unverbindlich: … könnte ich dir die Kontaktdaten schicken.',
+      },
+      {
+        number: 8, options: ['für', 'mit', 'um'], correctIndex: 2,
+        tests: 'Verb mit fester Präposition: sich kümmern um',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'sich kümmern steht fest mit um + Akkusativ: Wir kümmern uns um eine ältere Nachbarin.',
+      },
+      {
+        number: 9, options: ['mir', 'mich', 'mein'], correctIndex: 0,
+        tests: 'sich etwas vorstellen — Reflexivpronomen im Dativ',
+        topicId: 'a2-reflexive-pronouns-cases',
+        explanation: 'sich etwas vorstellen steht im Dativ, weil etwas schon der Akkusativ ist: Ich kann mir nicht vorstellen, …',
+      },
+      {
+        number: 10, options: ['brauche', 'muss', 'will'], correctIndex: 0,
+        tests: 'brauchen + nicht … zu + Infinitiv',
+        topicId: 'a2-brauchen',
+        explanation: 'Verneint heißt müssen im Alltag brauchen … nicht zu: … dann brauche ich nicht mehr so viel Werbung zu machen.',
+      },
+      {
+        number: 11, options: ['auf', 'über', 'für'], correctIndex: 0,
+        tests: 'sich freuen auf (Zukunft) gegen sich freuen über (Vergangenheit)',
+        topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Der Umzug liegt in der Zukunft, deshalb sich freuen auf. Über etwas freut man sich, wenn es schon passiert ist.',
+      },
+      {
+        number: 12, options: ['dir', 'dich', 'sich'], correctIndex: 1,
+        tests: 'sich melden — Reflexivpronomen im Akkusativ',
+        topicId: 'a2-reflexive-verbs-core',
+        explanation: 'sich melden hat kein weiteres Objekt, also steht das Reflexivpronomen im Akkusativ: Melde dich!',
+      },
+    ],
+  },
+  {
+    id: 'cloze-b2-08',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Auf der Party — welches Verb?',
+    instruction: 'Welches Verb passt? Wählen Sie a, b oder c.',
+    minutes: 11,
+    focus: 'Kapitel 1: Verben rund um Begegnungen, die einander sehr ähnlich sehen — vorstellen und darstellen, grüßen und begrüßen, kennen und erkennen.',
+    text: `Gestern war ich auf der Geburtstagsfeier von Laura.
+
+Als ich ankam, hat mich Laura an der Tür {{1}} und mir gleich ein Getränk in die Hand gedrückt.
+
+Dann wollte sie mir unbedingt ihre Schwester {{2}}: „Das ist Valerie."
+
+Valerie und ich haben uns lange {{3}} — über Arbeit, über Berlin, über alles Mögliche.
+
+Irgendwann kam Matteo dazu. Ich soll dich ganz herzlich von ihm {{4}}, sagte er zu Valerie.
+
+Übrigens: Pina war auch da. Ich habe sie zuerst gar nicht {{5}} — sie hat jetzt eine ganz andere Frisur.
+
+Alicja hat sich schon ewig nicht mehr bei mir {{6}}. Sie war gestern auch nicht da.
+
+Später hat mich ein Typ von der anderen Seite des Raums {{7}}. Ich hatte keine Ahnung, wer das war.
+
+Am Ende haben wir uns für nächste Woche {{8}}. Ich hoffe, niemand muss wieder {{9}}.
+
+Das Beste an solchen Abenden ist, dass man ganz nebenbei neue Leute {{10}}.
+
+Und ich habe festgestellt: Wenn man einfach jemanden {{11}}, ist der erste Schritt schon getan.
+
+Ich muss zugeben, ich habe mich am Anfang etwas {{12}} — aber das hat sich schnell gelegt.`,
+    gaps: [
+      {
+        number: 1, options: ['begrüßt', 'gegrüßt', 'gegrüßt hat'], correctIndex: 0,
+        tests: 'begrüßen (jemanden empfangen) gegen grüßen (Hallo sagen)',
+        topicId: 'b2-meaning-differences',
+        explanation: 'begrüßen heißt jemanden empfangen, wenn er ankommt. grüßen ist nur der Gruß im Vorbeigehen.',
+      },
+      {
+        number: 2, options: ['darstellen', 'vorstellen', 'herstellen'], correctIndex: 1,
+        tests: 'jdn. vorstellen gegen etw. darstellen',
+        topicId: 'b2-meaning-differences',
+        explanation: 'Menschen stellt man einander vor. darstellen heißt zeigen oder verkörpern, etwa eine Rolle im Theater.',
+      },
+      {
+        number: 3, options: ['unterhalten', 'gehalten', 'behalten'], correctIndex: 0,
+        tests: 'sich unterhalten',
+        topicId: 'a2-reflexive-verbs-core',
+        explanation: 'sich unterhalten heißt miteinander reden. Es ist immer reflexiv.',
+      },
+      {
+        number: 4, options: ['begrüßen', 'grüßen', 'ansprechen'], correctIndex: 1,
+        tests: 'jdn. von jdm. grüßen',
+        topicId: 'b2-meaning-differences',
+        explanation: 'Einen Gruß richtet man aus: Ich soll dich von Matteo grüßen. begrüßen ginge hier nicht, denn Matteo ist nicht da.',
+      },
+      {
+        number: 5, options: ['gekannt', 'erkannt', 'bekannt'], correctIndex: 1,
+        tests: 'erkennen (wiedererkennen) gegen kennen',
+        topicId: 'b2-meaning-differences',
+        explanation: 'Er kennt Pina natürlich — er hat sie nur wegen der Frisur nicht wiedererkannt. Dafür steht erkennen.',
+      },
+      {
+        number: 6, options: ['gemeldet', 'mitgeteilt', 'gemerkt'], correctIndex: 0,
+        tests: 'sich melden (Kontakt aufnehmen)',
+        topicId: 'a2-reflexive-verbs-core',
+        explanation: 'sich melden heißt von sich hören lassen. mitteilen bräuchte ein Objekt: Sie hat mir etwas mitgeteilt.',
+      },
+      {
+        number: 7, options: ['gelächelt', 'angelächelt', 'ausgelacht'], correctIndex: 1,
+        tests: 'anlächeln (jemanden anlächeln) gegen lächeln',
+        topicId: 'b1-verb-prefixes-system',
+        explanation: 'anlächeln richtet sich an eine Person und hat ein Akkusativobjekt. lächeln hat keines, auslachen wäre unfreundlich.',
+      },
+      {
+        number: 8, options: ['verabredet', 'abgesagt', 'vereinbart'], correctIndex: 0,
+        tests: 'sich verabreden',
+        topicId: 'a2-reflexive-verbs-core',
+        explanation: 'Personen verabreden sich miteinander. Einen Termin dagegen vereinbart man.',
+      },
+      {
+        number: 9, options: ['zusagen', 'absagen', 'aussagen'], correctIndex: 1,
+        tests: 'absagen (einen Termin nicht wahrnehmen)',
+        topicId: 'b1-verb-prefixes-system',
+        explanation: 'absagen heißt, ein geplantes Treffen doch nicht stattfinden zu lassen.',
+      },
+      {
+        number: 10, options: ['kennenlernt', 'kennenlernen', 'kennlernt'], correctIndex: 0,
+        tests: 'kennenlernen im Nebensatz, Verb am Ende',
+        topicId: 'b2-subordinate-clause-types',
+        explanation: 'Nach dass steht das konjugierte Verb am Ende: … dass man neue Leute kennenlernt.',
+      },
+      {
+        number: 11, options: ['anspricht', 'ausspricht', 'bespricht'], correctIndex: 0,
+        tests: 'jdn. ansprechen',
+        topicId: 'b1-verb-prefixes-system',
+        explanation: 'jemanden ansprechen heißt, das Gespräch zu beginnen. besprechen bräuchte ein Thema als Objekt.',
+      },
+      {
+        number: 12, options: ['überwunden', 'überrumpelt', 'überredet'], correctIndex: 1,
+        tests: 'sich überrumpelt fühlen',
+        topicId: 'b2-meaning-differences',
+        explanation: 'überrumpelt heißt überfahren, ohne Zeit zum Nachdenken — genau das Gefühl am Anfang eines fremden Abends.',
+      },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {

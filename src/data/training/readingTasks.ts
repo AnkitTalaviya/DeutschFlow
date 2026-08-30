@@ -1554,6 +1554,138 @@ Wir bedanken uns für Ihr Verständnis und wünschen Ihnen einen angenehmen Aufe
       },
     ],
   },
+  {
+    id: 'lesen-b2-02',
+    skill: 'lesen',
+    level: 'B2',
+    title: 'Gutes Beispiel — ein Wettbewerb',
+    instruction: 'Lesen Sie die Ankündigung und beantworten Sie die Fragen.',
+    minutes: 12,
+    focus: 'Kapitel 1, Modul 3: eine Ausschreibung genau lesen — wer darf mitmachen, wie wird entschieden, was gibt es zu gewinnen.',
+    text: `GUTES BEISPIEL
+
+Welche Veränderungen braucht unsere Gesellschaft, um lebenswert zu bleiben? Wie wollen wir in Zukunft leben? Wie können wir den Zusammenhalt stärken? Diese Fragen beschäftigen viele Menschen.
+
+Mit der Aktion Gutes Beispiel zeichnet der Radiosender Bayern 2 jährlich Projekte aus, die sich vorbildlich für eine bessere Gesellschaft einsetzen. Durch den Wettbewerb bekommen diese guten Beispiele mehr Aufmerksamkeit. Und es wird gezeigt, wie man mit Mut, Engagement und Leidenschaft die Gesellschaft positiv beeinflussen kann. So sollen auch andere motiviert werden, ebenfalls mit gutem Beispiel voranzugehen.
+
+Mitmachen oder nominiert werden können alle Engagierten, die dazu beitragen, die Gesellschaft positiv zu verändern. Dabei kann es sich um Projekte handeln, die auf freiwilligem Engagement basieren, oder Geschäftsmodelle, die mit kreativen Ideen soziale, kulturelle oder ökologische Probleme angehen.
+
+Unter allen Einsendungen wählt die Jury fünf Projekte aus, die auf der Webseite, im Radio und auf den Social-Media-Kanälen vorgestellt werden. Alle Hörerinnen und Hörer können dann für ihren Favoriten stimmen.
+
+Für den 1. Platz gibt es 4000 Euro, für den 2. Platz 2500 Euro, für den 3. Platz 1500 Euro und für die letzten beiden Plätze jeweils 1000 Euro.`,
+    questions: [
+      {
+        number: 1,
+        question: 'Was ist das Ziel der Aktion Gutes Beispiel?',
+        options: [
+          'Gute Projekte bekannter machen und andere zum Mitmachen motivieren.',
+          'Geld für neue soziale Projekte in Bayern sammeln.',
+          'Untersuchen, welche Probleme die Gesellschaft am meisten belasten.',
+        ],
+        correctIndex: 0,
+        explanation: 'Der Wettbewerb verschafft guten Beispielen Aufmerksamkeit, damit andere ebenfalls mit gutem Beispiel vorangehen.',
+        evidence: 'bekommen diese guten Beispiele mehr Aufmerksamkeit',
+      },
+      {
+        number: 2,
+        question: 'Wer kann an dem Wettbewerb teilnehmen?',
+        options: [
+          'Nur eingetragene Vereine ohne wirtschaftliche Interessen.',
+          'Alle Engagierten, auch Geschäftsmodelle mit sozialen oder ökologischen Ideen.',
+          'Nur Projekte, die schon einmal im Radio vorgestellt wurden.',
+        ],
+        correctIndex: 1,
+        explanation: 'Der Text nennt ausdrücklich beides: freiwilliges Engagement und Geschäftsmodelle mit kreativen Ideen.',
+        evidence: 'oder Geschäftsmodelle, die mit kreativen Ideen soziale, kulturelle oder ökologische Probleme angehen',
+      },
+      {
+        number: 3,
+        question: 'Wie wird entschieden, wer gewinnt?',
+        options: [
+          'Die Jury bestimmt allein die Reihenfolge der fünf Plätze.',
+          'Die Jury wählt fünf Projekte aus, danach stimmen die Hörerinnen und Hörer ab.',
+          'Alle eingesendeten Projekte werden vom Publikum bewertet.',
+        ],
+        correctIndex: 1,
+        explanation: 'Es sind zwei Schritte: erst die Auswahl durch die Jury, dann die Abstimmung des Publikums.',
+        evidence: 'wählt die Jury fünf Projekte aus',
+      },
+      {
+        number: 4,
+        question: 'Wie viel bekommt ein Projekt, das auf dem letzten der fünf Plätze landet?',
+        options: ['1500 Euro', '1000 Euro', 'Es gibt nur für die ersten drei Plätze Geld.'],
+        correctIndex: 1,
+        explanation: 'Die beiden letzten Plätze bekommen jeweils 1000 Euro — also auch der fünfte.',
+        evidence: 'für die letzten beiden Plätze jeweils 1000 Euro',
+      },
+      {
+        number: 5,
+        question: 'Wie oft findet die Aktion statt?',
+        options: ['Einmal im Jahr', 'Alle zwei Jahre', 'Das steht nicht im Text'],
+        correctIndex: 0,
+        explanation: 'jährlich heißt einmal pro Jahr. Das Wort steht direkt neben zeichnet aus.',
+        evidence: 'zeichnet der Radiosender Bayern 2 jährlich Projekte aus',
+      },
+    ],
+  },
+  {
+    id: 'hoeren-b2-02',
+    skill: 'hoeren',
+    level: 'B2',
+    title: 'Was tun Sie für die Gesellschaft?',
+    instruction: 'Hören Sie die Umfrage und beantworten Sie die Fragen.',
+    minutes: 10,
+    focus: 'Kapitel 1, Modul 3: heraushören, wer sich wie engagiert — und wer es gerade nicht tut.',
+    text: `Person 1: Also, ich engagiere mich seit fünf Jahren in einem Verein für Nachbarschaftshilfe. Wir unterstützen vor allem ältere Menschen — Einkäufe, Behördengänge, so etwas. Eine ältere Nachbarin von mir besuche ich sogar zweimal pro Woche.
+
+Person 2: Ehrlich gesagt: im Moment gar nichts. Ich habe zwei kleine Kinder und einen Vollzeitjob, da bleibt einfach keine Zeit, sich regelmäßig für etwas zu engagieren. Aber ich würde mich gern in einem Projekt engagieren, sobald die Kinder größer sind.
+
+Person 3: Ich war früher bei der freiwilligen Feuerwehr, viele Jahre lang. Das mache ich heute nicht mehr. Dafür sammle ich jetzt regelmäßig Müll in der Natur — jeden Sonntag eine Stunde, meistens am Fluss.
+
+Person 4: Ich gebe Kindern aus dem Viertel Fußballtraining, jeden Samstagvormittag. Und während meines Studiums habe ich Kindern auch Nachhilfe gegeben, vor allem in Mathematik.`,
+    questions: [
+      {
+        number: 1,
+        question: 'Wer unterstützt eine ältere Nachbarin?',
+        options: ['Person 1', 'Person 2', 'Person 3'],
+        correctIndex: 0,
+        explanation: 'Person 1 besucht eine ältere Nachbarin zweimal pro Woche.',
+        evidence: 'Eine ältere Nachbarin von mir besuche ich sogar zweimal pro Woche',
+      },
+      {
+        number: 2,
+        question: 'Wer engagiert sich zurzeit gar nicht?',
+        options: ['Person 2', 'Person 3', 'Person 4'],
+        correctIndex: 0,
+        explanation: 'Person 2 sagt selbst, dass im Moment keine Zeit bleibt — der Wunsch besteht aber.',
+        evidence: 'da bleibt einfach keine Zeit, sich regelmäßig für etwas zu engagieren',
+      },
+      {
+        number: 3,
+        question: 'Wer war früher bei der freiwilligen Feuerwehr?',
+        options: ['Person 1', 'Person 3', 'Person 4'],
+        correctIndex: 1,
+        explanation: 'Person 3 nennt die Feuerwehr ausdrücklich als etwas Vergangenes: früher, viele Jahre lang.',
+        evidence: 'Ich war früher bei der freiwilligen Feuerwehr',
+      },
+      {
+        number: 4,
+        question: 'Wer sammelt regelmäßig Müll in der Natur?',
+        options: ['Person 2', 'Person 3', 'Person 4'],
+        correctIndex: 1,
+        explanation: 'Dieselbe Person, die früher bei der Feuerwehr war, sammelt heute jeden Sonntag Müll.',
+        evidence: 'sammle ich jetzt regelmäßig Müll in der Natur',
+      },
+      {
+        number: 5,
+        question: 'Wer hat während des Studiums Nachhilfe gegeben?',
+        options: ['Person 1', 'Person 3', 'Person 4'],
+        correctIndex: 2,
+        explanation: 'Person 4 gibt heute Fußballtraining und hat früher, im Studium, Nachhilfe gegeben.',
+        evidence: 'während meines Studiums habe ich Kindern auch Nachhilfe gegeben',
+      },
+    ],
+  },
 ];
 
 export const READING_BY_LEVEL = READING_TASKS.reduce<Record<string, ReadingTask[]>>((acc, task) => {
