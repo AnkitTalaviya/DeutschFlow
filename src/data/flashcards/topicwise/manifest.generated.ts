@@ -163,6 +163,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./academic_higherEdu.json'),
   },
   {
+    file: "b21_ch1_begegnungen.json",
+    theme: "B2.1 · Kapitel 1: Begegnungen",
+    levels: ["B1","B2","C1"],
+    count: 375,
+    load: () => import('./b21_ch1_begegnungen.json'),
+  },
+  {
     file: "chapter_1_time.json",
     theme: "Chapter 1 · Time & Everyday Life",
     levels: ["A1","A2","B1","B2","C1","C2"],

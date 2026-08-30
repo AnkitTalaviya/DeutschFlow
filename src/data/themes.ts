@@ -140,6 +140,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'chapter-6', label: 'Chapter 6 · Health & Fitness', description: 'Health & fitness — full A1→C2: the body, illness & the doctor, the pharmacy, food & nutrition, sport & relaxation, prevention. Grammar focus: final clauses (damit/um…zu) + verbs with prepositions.', category: 'chapters', curated: true },
   { id: 'chapter-7', label: 'Chapter 7 · Living Together', description: 'Living together — full A1→C2: friends & relationships, community & clubs, values, respect & tolerance, conflict, integration & diversity. Grammar focus: relative clauses + temporal subordinate clauses.', category: 'chapters', curated: true },
   { id: 'chapter-8', label: 'Chapter 8 · Nature & Environment', description: 'Nature & the environment — full A1→C2: the natural world, waste & recycling, climate change & energy, sustainable fashion, the climate debate. Grammar focus: Konjunktiv II + relative clauses with was/wo.', category: 'chapters', curated: true },
+  { id: 'b21-ch1', label: 'B2.1 · Kapitel 1: Begegnungen', description: 'Every word from Kapitel 1 of the B2.1 course — Kursbuch and Übungsbuch together, in the order the book teaches them: Ankommen, Typisch?, Für die Gesellschaft, Eine seltsame Begegnung, plus duzen/siezen and the negation vocabulary. The official Wortschatz list is tagged (B1–C1).', category: 'chapters', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);
