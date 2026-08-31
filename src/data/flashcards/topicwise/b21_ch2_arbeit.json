@@ -1,0 +1,6062 @@
+{
+  "topicId": "b21-ch2-arbeit",
+  "topicTitle": "An die Arbeit — Jobs, Applications & Interviews",
+  "theme": "An die Arbeit — Jobs, Applications & Interviews",
+  "level": "B2",
+  "category": "chapters",
+  "icon": "💼",
+  "description": "Kapitel 2 in full — Kursbuch and Übungsbuch together, in the order the book teaches it: Jobs für morgen, Sie suchen mich!, Arbeiten ohne Führungskraft, Ein Vorstellungsgespräch, plus telephoning at work, the trade-union portrait and the actor interview. The official Wortschatz list is tagged (B1–C1).",
+  "flashcards": [
+    {
+      "id": "b21c2-m1-001",
+      "german": "Wandel",
+      "english": "change, transformation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der digitale Wandel verändert viele Berufe.",
+          "english": "Digital change is transforming many jobs."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-002",
+      "german": "Einfühlungsvermögen",
+      "english": "empathy",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Mensch besitzt Einfühlungsvermögen, die Maschine nicht.",
+          "english": "Humans have empathy, machines do not."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-003",
+      "german": "Menschenkenntnis",
+      "english": "knowledge of human nature",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Maschinen haben keine Menschenkenntnis.",
+          "english": "Machines have no understanding of people."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-004",
+      "german": "unerwartet",
+      "english": "unexpected",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Mensch reagiert auch in unerwarteten Situationen.",
+          "english": "Humans react even in unexpected situations."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-005",
+      "german": "verfügen über",
+      "english": "to have at one’s disposal, to possess",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Mensch verfügt über sehr viel Wissen.",
+          "english": "Humans possess a great deal of knowledge."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "phrase",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-006",
+      "german": "komplex",
+      "english": "complex",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Mensch versteht komplexe Vorgänge.",
+          "english": "Humans understand complex processes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-007",
+      "german": "Justiz",
+      "english": "the judiciary, the justice system",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "In Recht und Justiz bleiben gute Berufsperspektiven.",
+          "english": "Law and the judiciary still offer good prospects."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-008",
+      "german": "Ingenieurwesen",
+      "english": "engineering",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Ingenieurwesen werden weiterhin Menschen gebraucht.",
+          "english": "People will still be needed in engineering."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-009",
+      "german": "Versand",
+      "english": "dispatch, shipping",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Versand übernehmen Maschinen viele Tätigkeiten.",
+          "english": "In dispatch, machines take over many tasks."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-010",
+      "german": "brennen für",
+      "english": "to be passionate about",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Beruf, für den man brennt, hat die besten Zukunftschancen.",
+          "english": "The job you burn for has the best future prospects."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "phrase",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-011",
+      "german": "Perspektive",
+      "english": "prospect, perspective",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wo haben Menschen auch weiterhin gute Perspektiven?",
+          "english": "Where will people continue to have good prospects?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Perspektiven",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-012",
+      "german": "Kriterium",
+      "english": "criterion",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Berufsanfänger brauchen Kriterien für die Berufswahl.",
+          "english": "People starting out need criteria for choosing a career."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kriterien",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m1-013",
+      "german": "Tätigkeit",
+      "english": "activity, occupation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Welche Tätigkeiten sind typisch für diesen Beruf?",
+          "english": "Which activities are typical of this job?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Tätigkeiten",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-014",
+      "german": "Fähigkeit",
+      "english": "ability, skill",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wer hat welche typischen Fähigkeiten?",
+          "english": "Who has which typical abilities?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Fähigkeiten",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-015",
+      "german": "besitzen",
+      "english": "to possess",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Menschen besitzen im Gegensatz zu Robotern Einfühlungsvermögen.",
+          "english": "Unlike robots, humans possess empathy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-016",
+      "german": "erledigen",
+      "english": "to carry out, to get done",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Maschine erledigt Arbeiten sehr genau.",
+          "english": "The machine carries out tasks very precisely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-017",
+      "german": "spezialisiert",
+      "english": "specialised",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Maschine ist stark spezialisiert.",
+          "english": "The machine is highly specialised."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-018",
+      "german": "improvisieren",
+      "english": "to improvise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Mensch ist fähig zu improvisieren.",
+          "english": "Humans are capable of improvising."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-019",
+      "german": "Muster",
+      "english": "pattern",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Maschine kann gut nach einem Muster analysieren.",
+          "english": "The machine can analyse well by following a pattern."
+        }
+      ],
+      "gender": "das",
+      "plural": "Muster",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-020",
+      "german": "dauernd",
+      "english": "constantly",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie kann eine Tätigkeit dauernd wiederholen.",
+          "english": "It can repeat an activity constantly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-021",
+      "german": "Zusammenhang",
+      "english": "connection, context",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Mensch sieht Zusammenhänge.",
+          "english": "Humans see connections."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zusammenhänge",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-022",
+      "german": "Vorgang",
+      "english": "process, procedure",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Mensch versteht komplexe Vorgänge.",
+          "english": "Humans understand complex processes."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vorgänge",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-023",
+      "german": "Pflege",
+      "english": "care, nursing",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "In der Pflege bleiben die Perspektiven gut.",
+          "english": "In care work the prospects remain good."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-024",
+      "german": "Landwirtschaft",
+      "english": "agriculture",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Auch die Landwirtschaft verändert sich stark.",
+          "english": "Agriculture is changing a great deal too."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-025",
+      "german": "Handwerk",
+      "english": "craft, trade",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das traditionelle Handwerk bleibt gefragt.",
+          "english": "Traditional crafts remain in demand."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-026",
+      "german": "ersetzen",
+      "english": "to replace",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Warum kann der Mensch nicht ersetzt werden?",
+          "english": "Why can humans not be replaced?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-027",
+      "german": "Zukunftschance",
+      "english": "future prospect",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Solche Jobs haben kaum Zukunftschancen.",
+          "english": "Such jobs have hardly any future prospects."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zukunftschancen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-028",
+      "german": "Berufsanfänger",
+      "english": "career starter",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Berufsanfänger brauchen klare Kriterien.",
+          "english": "People starting out need clear criteria."
+        }
+      ],
+      "gender": "der",
+      "plural": "Berufsanfänger",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-029",
+      "german": "Berufswahl",
+      "english": "choice of career",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Kriterien für die Berufswahl sind wichtig.",
+          "english": "Criteria for choosing a career are important."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-030",
+      "german": "Arbeitswelt",
+      "english": "world of work",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Unsere Arbeitswelt wird immer digitaler.",
+          "english": "Our world of work is becoming ever more digital."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-031",
+      "german": "Einsatz",
+      "english": "use, deployment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Roboter sind in vielen Arbeitsbereichen im Einsatz.",
+          "english": "Robots are in use in many areas of work."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einsätze",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-032",
+      "german": "autonom",
+      "english": "autonomous",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Digitale Geräte arbeiten autonom.",
+          "english": "Digital devices work autonomously."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-033",
+      "german": "zuverlässig",
+      "english": "reliable",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Digitale Geräte arbeiten zuverlässig.",
+          "english": "Digital devices work reliably."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-034",
+      "german": "wahrnehmen",
+      "english": "to perceive",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Menschen können komplexe Situationen wahrnehmen.",
+          "english": "Humans can perceive complex situations."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-035",
+      "german": "bewerten",
+      "english": "to assess, to evaluate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Menschen können Situationen bewerten.",
+          "english": "Humans can evaluate situations."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-036",
+      "german": "künstliche Intelligenz",
+      "english": "artificial intelligence",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Künstliche Intelligenz kann jederzeit weiterlernen.",
+          "english": "Artificial intelligence can keep learning at any time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m1-037",
+      "german": "laufend",
+      "english": "continuously, ongoing",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Man sollte das eigene Wissen laufend erweitern.",
+          "english": "You should continuously expand your own knowledge."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-038",
+      "german": "erweitern",
+      "english": "to expand, to broaden",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Man sollte sein Wissen laufend erweitern.",
+          "english": "You should keep broadening your knowledge."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-039",
+      "german": "aufhalten",
+      "english": "to stop, to hold back",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Den digitalen Wandel kann man nicht aufhalten.",
+          "english": "You cannot stop the digital transformation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-040",
+      "german": "gefragt sein",
+      "english": "to be in demand",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Einige Berufe sind sehr gefragt.",
+          "english": "Some professions are much in demand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m1-041",
+      "german": "unbegründet",
+      "english": "unfounded",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Angst vor der Entwicklung ist nicht immer unbegründet.",
+          "english": "The fear of this development is not always unfounded."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-042",
+      "german": "Konkurrenz",
+      "english": "competition",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Roboter können für den Menschen eine Konkurrenz darstellen.",
+          "english": "Robots can represent competition for humans."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-043",
+      "german": "darstellen",
+      "english": "to represent, to portray",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie stellen eine echte Konkurrenz dar.",
+          "english": "They represent real competition."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-044",
+      "german": "Technisierung",
+      "english": "technologisation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Mit zunehmender Technisierung ändert sich der Beruf.",
+          "english": "With increasing technologisation the job changes."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-045",
+      "german": "zunehmend",
+      "english": "increasing",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Mit zunehmender Technisierung wächst der Druck.",
+          "english": "With increasing technologisation the pressure grows."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-046",
+      "german": "in der Lage sein",
+      "english": "to be able, to be in a position to",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Mensch ist in der Lage, sich flexibel anzupassen.",
+          "english": "Humans are able to adapt flexibly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m1-047",
+      "german": "Herstellung",
+      "english": "production, manufacture",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Roboter sind bei der Herstellung im Einsatz.",
+          "english": "Robots are used in manufacturing."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-048",
+      "german": "Erwerbstätige",
+      "english": "working person, person in employment",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Immer mehr Erwerbstätige nehmen an Weiterbildungen teil.",
+          "english": "More and more working people take part in further training."
+        }
+      ],
+      "gender": "der/die",
+      "plural": "Erwerbstätigen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-049",
+      "german": "Weiterbildung",
+      "english": "further training",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Weitere Qualifikationen werden in den Berufen immer wichtiger.",
+          "english": "Additional qualifications are becoming ever more important."
+        }
+      ],
+      "gender": "die",
+      "plural": "Weiterbildungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-050",
+      "german": "Homeoffice",
+      "english": "working from home",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das Arbeiten im Homeoffice wird beliebter.",
+          "english": "Working from home is becoming more popular."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-051",
+      "german": "Dienstleistung",
+      "english": "service",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Neue Firmenideen findet man im Bereich der Dienstleistungen.",
+          "english": "New business ideas are found in the service sector."
+        }
+      ],
+      "gender": "die",
+      "plural": "Dienstleistungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-052",
+      "german": "Geschäftsmodell",
+      "english": "business model",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es entstehen neue Geschäftsmodelle.",
+          "english": "New business models are emerging."
+        }
+      ],
+      "gender": "das",
+      "plural": "Geschäftsmodelle",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-053",
+      "german": "Arbeitsmarkt",
+      "english": "labour market",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Arbeitsmarkt verändert sich, bringt aber auch neue Chancen.",
+          "english": "The labour market is changing, but it also brings new opportunities."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitsmärkte",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-054",
+      "german": "Digitalisierung",
+      "english": "digitalisation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Digitalisierung verändert die Arbeitswelt.",
+          "english": "Digitalisation is changing the world of work."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-055",
+      "german": "Begriff",
+      "english": "term, concept",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Aber was bedeutet dieser Begriff konkret?",
+          "english": "But what does this term actually mean?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Begriffe",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-056",
+      "german": "Voraussetzung",
+      "english": "prerequisite, condition",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Welche Voraussetzungen braucht man dafür?",
+          "english": "What conditions are needed for that?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Voraussetzungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-057",
+      "german": "Rechner",
+      "english": "computer",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Rechner war schneller als andere.",
+          "english": "The computer was faster than others."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rechner",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-058",
+      "german": "vernetzt",
+      "english": "networked, connected",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Arbeitsprozesse sind schnell und gut vernetzt.",
+          "english": "Work processes are fast and well connected."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-059",
+      "german": "Datenschutz",
+      "english": "data protection",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Datenschutz spielt für viele Betriebe eine große Rolle.",
+          "english": "Data protection plays a big role for many companies."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-060",
+      "german": "steuern",
+      "english": "to control, to steer",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Computer beginnen, die Produktion zu steuern.",
+          "english": "Computers begin to control production."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m1-061",
+      "german": "Abfolge",
+      "english": "sequence",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wörter wie zuerst und danach strukturieren eine Abfolge.",
+          "english": "Words like first and then structure a sequence."
+        }
+      ],
+      "gender": "die",
+      "plural": "Abfolgen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m1-062",
+      "german": "zunächst",
+      "english": "first of all, initially",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Zunächst fällt die zunehmende Technisierung auf.",
+          "english": "First of all, the increasing technologisation stands out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-063",
+      "german": "abschließend",
+      "english": "finally, in conclusion",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Abschließend kann man festhalten, dass sich vieles ändert.",
+          "english": "In conclusion one can note that much is changing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m1-064",
+      "german": "festhalten",
+      "english": "to note, to state",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Abschließend kann man festhalten, dass …",
+          "english": "In conclusion one can state that …"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m1",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m2-001",
+      "german": "beherrschen",
+      "english": "to master, to have a command of",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie beherrscht mehrere Sprachen auf hohem Niveau.",
+          "english": "She has a command of several languages at a high level."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "verb",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-002",
+      "german": "Kundschaft",
+      "english": "clientele, customers",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie weiß, was die ältere Kundschaft will.",
+          "english": "She knows what the older clientele wants."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-003",
+      "german": "Bereicherung",
+      "english": "enrichment, asset",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie wäre eine echte Bereicherung für das Team.",
+          "english": "She would be a real asset to the team."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-004",
+      "german": "Verstärkung",
+      "english": "reinforcement, extra help",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir suchen Sie zur Verstärkung unseres Teams.",
+          "english": "We are looking for you to strengthen our team."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-005",
+      "german": "Aufgabengebiet",
+      "english": "area of responsibility",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sind Sie Anfängerin in diesem Aufgabengebiet?",
+          "english": "Are you a beginner in this area of responsibility?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Aufgabengebiete",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-006",
+      "german": "Koordination",
+      "english": "coordination",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Planung und Koordination von Social-Media-Kampagnen.",
+          "english": "Planning and coordination of social media campaigns."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-007",
+      "german": "Teamfähigkeit",
+      "english": "ability to work in a team",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Teamfähigkeit und Engagement werden erwartet.",
+          "english": "The ability to work in a team and commitment are expected."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-008",
+      "german": "vielseitig",
+      "english": "varied, versatile",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir bieten eine vielseitige und herausfordernde Tätigkeit.",
+          "english": "We offer varied and challenging work."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-009",
+      "german": "kompetent",
+      "english": "competent",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein Arbeitsplatz in einem motivierten und kompetenten Team.",
+          "english": "A job in a motivated and competent team."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-010",
+      "german": "Vergütung",
+      "english": "remuneration, pay",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir bieten eine finanziell attraktive Vergütung.",
+          "english": "We offer financially attractive remuneration."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vergütungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-011",
+      "german": "unbefristet",
+      "english": "permanent, open-ended",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir bieten einen unbefristeten Vertrag.",
+          "english": "We offer a permanent contract."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-012",
+      "german": "tätig sein",
+      "english": "to work, to be employed",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Seit drei Jahren bin ich in einer Agentur tätig.",
+          "english": "I have been working at an agency for three years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "phrase",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-013",
+      "german": "eigenverantwortlich",
+      "english": "on one’s own responsibility",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich arbeite erfolgreich und eigenverantwortlich.",
+          "english": "I work successfully and on my own responsibility."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-014",
+      "german": "verhandlungssicher",
+      "english": "business-fluent (in a language)",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Englisch C1, verhandlungssicher.",
+          "english": "English C1, business-fluent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-015",
+      "german": "sich erhoffen von",
+      "english": "to hope for from",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Von der Tätigkeit erhoffe ich mir neue Impulse.",
+          "english": "From this work I hope for new impetus."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "phrase",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-016",
+      "german": "Stärke",
+      "english": "strength",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Was sind Ihre Stärken und Schwächen?",
+          "english": "What are your strengths and weaknesses?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Stärken",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-017",
+      "german": "reizen an",
+      "english": "to appeal to sb about sth",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "An dem Angebot reizen mich die neuen Aufgaben.",
+          "english": "What appeals to me about the offer are the new tasks."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "phrase",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-018",
+      "german": "sich versprechen von",
+      "english": "to expect from, to promise oneself",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Von dem Job verspreche ich mir weniger Stress.",
+          "english": "From the job I expect less stress."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "phrase",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m2-019",
+      "german": "Stellenanzeige",
+      "english": "job advertisement",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Suchen Sie drei interessante Stellenanzeigen auf Deutsch.",
+          "english": "Look for three interesting job ads in German."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stellenanzeigen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-020",
+      "german": "Stellenangebot",
+      "english": "job offer, vacancy",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich interessiere mich für Ihr Stellenangebot.",
+          "english": "I am interested in your vacancy."
+        }
+      ],
+      "gender": "das",
+      "plural": "Stellenangebote",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-021",
+      "german": "Anschreiben",
+      "english": "covering letter",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Lesen Sie das Anschreiben von Damian Tauber.",
+          "english": "Read Damian Tauber’s covering letter."
+        }
+      ],
+      "gender": "das",
+      "plural": "Anschreiben",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-022",
+      "german": "Bewerbung",
+      "english": "application",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir freuen uns auf Ihre aussagekräftige Bewerbung.",
+          "english": "We look forward to your convincing application."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bewerbungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-023",
+      "german": "Lebenslauf",
+      "english": "CV, résumé",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Schreiben Sie Ihren Lebenslauf.",
+          "english": "Write your CV."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lebensläufe",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-024",
+      "german": "Bewerbungsunterlagen",
+      "english": "application documents",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Er hat seine Bewerbungsunterlagen zusammengestellt.",
+          "english": "He put his application documents together."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-025",
+      "german": "Bewerber",
+      "english": "applicant",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Zu dieser Jobmesse kommen viele potenzielle Bewerber.",
+          "english": "Many potential applicants come to this job fair."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bewerber",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-026",
+      "german": "Personalabteilung",
+      "english": "HR department",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Mein Bruder arbeitet in einer Personalabteilung.",
+          "english": "My brother works in an HR department."
+        }
+      ],
+      "gender": "die",
+      "plural": "Personalabteilungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-027",
+      "german": "Arbeitsvertrag",
+      "english": "employment contract",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Er hat endlich einen Arbeitsvertrag bekommen.",
+          "english": "He has finally got an employment contract."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitsverträge",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-028",
+      "german": "recherchieren",
+      "english": "to research",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Recherchieren Sie einen Beruf und berichten Sie im Kurs.",
+          "english": "Research a job and report back in class."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m2-029",
+      "german": "Jobportal",
+      "english": "job portal",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Such doch lieber auf einem Jobportal im Internet.",
+          "english": "Why not look on an online job portal instead."
+        }
+      ],
+      "gender": "das",
+      "plural": "Jobportale",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-030",
+      "german": "Jobmesse",
+      "english": "job fair",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir nehmen an einer Jobmesse teil.",
+          "english": "We are taking part in a job fair."
+        }
+      ],
+      "gender": "die",
+      "plural": "Jobmessen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-031",
+      "german": "Erweiterung",
+      "english": "expansion",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Erweiterung unserer Social-Media-Kanäle.",
+          "english": "Expansion of our social media channels."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erweiterungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-032",
+      "german": "Gestaltung",
+      "english": "design, creation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Gestaltung von Inhalten für unsere Nutzerinnen und Nutzer.",
+          "english": "Creation of content for our users."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-033",
+      "german": "Erstellung",
+      "english": "production, drawing up",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Erstellung von Berichten auf Basis von Datenanalysen.",
+          "english": "Production of reports on the basis of data analyses."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-034",
+      "german": "Berufserfahrung",
+      "english": "professional experience",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Mindestens drei Jahre Berufserfahrung im Bereich Social Media.",
+          "english": "At least three years of professional experience in social media."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-035",
+      "german": "Ausdrucksweise",
+      "english": "way of expressing oneself",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sehr gute Ausdrucksweise in deutscher und englischer Sprache.",
+          "english": "Very good expression in German and English."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-036",
+      "german": "Kommunikationsstärke",
+      "english": "strong communication skills",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir erwarten Kommunikationsstärke und Engagement.",
+          "english": "We expect strong communication skills and commitment."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-037",
+      "german": "Arbeitsweise",
+      "english": "way of working",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Eine selbstständige und zuverlässige Arbeitsweise ist wichtig.",
+          "english": "An independent and reliable way of working is important."
+        }
+      ],
+      "gender": "die",
+      "plural": "Arbeitsweisen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-038",
+      "german": "selbstständig",
+      "english": "independent, self-employed",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir erwarten eine selbstständige Arbeitsweise.",
+          "english": "We expect an independent way of working."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m2-039",
+      "german": "herausfordernd",
+      "english": "challenging",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Eine vielseitige und herausfordernde Tätigkeit.",
+          "english": "A varied and challenging job."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m2-040",
+      "german": "Weiterentwicklung",
+      "english": "further development",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Angebote zur persönlichen Weiterentwicklung im Unternehmen.",
+          "english": "Opportunities for personal development within the company."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-041",
+      "german": "aussagekräftig",
+      "english": "convincing, meaningful",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir freuen uns auf Ihre aussagekräftige Bewerbung.",
+          "english": "We look forward to your convincing application."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m2-042",
+      "german": "Herausforderung",
+      "english": "challenge",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich bin auf der Suche nach einer neuen Herausforderung.",
+          "english": "I am looking for a new challenge."
+        }
+      ],
+      "gender": "die",
+      "plural": "Herausforderungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-043",
+      "german": "begeistern",
+      "english": "to inspire, to delight",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Weil mich Ihre stilvollen Einrichtungen sehr begeistern.",
+          "english": "Because your stylish furnishings really inspire me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m2-044",
+      "german": "Arbeitsfeld",
+      "english": "field of work",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Branche interessiert mich als neues Arbeitsfeld.",
+          "english": "The sector interests me as a new field of work."
+        }
+      ],
+      "gender": "das",
+      "plural": "Arbeitsfelder",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-045",
+      "german": "Projektleiter",
+      "english": "project manager",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Seit mehreren Jahren bin ich als Projektleiter tätig.",
+          "english": "For several years I have worked as a project manager."
+        }
+      ],
+      "gender": "der",
+      "plural": "Projektleiter",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-046",
+      "german": "mehrsprachig",
+      "english": "multilingual",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Englisch setze ich in unserem mehrsprachigen Team ein.",
+          "english": "I use English in our multilingual team."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m2-047",
+      "german": "Wechsel",
+      "english": "change, move",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Von einem Wechsel erhoffe ich mir neue Themenfelder.",
+          "english": "From a move I hope for new areas of work."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wechsel",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-048",
+      "german": "Mitarbeit",
+      "english": "collaboration, working with",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ab dem 1. Juli kann ich Ihnen meine Mitarbeit anbieten.",
+          "english": "From 1 July I can offer you my services."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-049",
+      "german": "Eintrittstermin",
+      "english": "starting date",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Als Eintrittstermin schlage ich den 1. Oktober vor.",
+          "english": "I suggest 1 October as a starting date."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eintrittstermine",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-050",
+      "german": "Abschluss",
+      "english": "qualification, completion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Nach erfolgreichem Abschluss meines Studiums …",
+          "english": "After successfully completing my degree …"
+        }
+      ],
+      "gender": "der",
+      "plural": "Abschlüsse",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-051",
+      "german": "Praktikum",
+      "english": "internship, work placement",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Praktikum Sekretariat, Mitarbeit an Projekttagen.",
+          "english": "Internship in the office, working on project days."
+        }
+      ],
+      "gender": "das",
+      "plural": "Praktika",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-052",
+      "german": "Muttersprache",
+      "english": "mother tongue",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Deutsch und Arabisch sind ihre Muttersprachen.",
+          "english": "German and Arabic are her mother tongues."
+        }
+      ],
+      "gender": "die",
+      "plural": "Muttersprachen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-053",
+      "german": "fortgeschritten",
+      "english": "advanced",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Spanisch B2, fortgeschrittene Kenntnisse.",
+          "english": "Spanish B2, advanced knowledge."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m2-054",
+      "german": "routiniert",
+      "english": "practised, proficient",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "MS Office beherrsche ich routiniert.",
+          "english": "I use MS Office proficiently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m2-055",
+      "german": "erwerben",
+      "english": "to acquire",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "So konnte ich Kenntnisse erwerben, die Ihr Projekt unterstützen.",
+          "english": "That way I could acquire knowledge that supports your project."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m2-056",
+      "german": "Hilfsorganisation",
+      "english": "aid organisation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir sind eine Hilfsorganisation, die Bildung in Krisengebiete bringt.",
+          "english": "We are an aid organisation bringing education to crisis regions."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hilfsorganisationen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-057",
+      "german": "fördern",
+      "english": "to support, to promote",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie möchten Kinder und Jugendliche fördern.",
+          "english": "You want to support children and young people."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m2-058",
+      "german": "Herkunft",
+      "english": "origin, background",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich arbeite gern mit Menschen unterschiedlicher Herkunft.",
+          "english": "I like working with people of different backgrounds."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m2-059",
+      "german": "vorbereitet sein auf",
+      "english": "to be prepared for",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich bin gut auf die Herausforderungen vorbereitet.",
+          "english": "I am well prepared for the challenges."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m2",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m3-001",
+      "german": "Führungskraft",
+      "english": "manager, executive",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wie sollte eine gute Führungskraft sein?",
+          "english": "What should a good manager be like?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Führungskräfte",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-002",
+      "german": "Hierarchie",
+      "english": "hierarchy",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Flache Hierarchien sind seit geraumer Zeit ein Trend.",
+          "english": "Flat hierarchies have been a trend for some time."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hierarchien",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-003",
+      "german": "ermöglichen",
+      "english": "to make possible, to enable",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "So unterstützen sie ihr Team und ermöglichen Erfolge.",
+          "english": "That way they support their team and enable success."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "verb",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-004",
+      "german": "Konzept",
+      "english": "concept",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Arbeiten ohne Führungskraft – ein Erfolgskonzept?",
+          "english": "Working without a manager – a recipe for success?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Konzepte",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-005",
+      "german": "seit geraumer Zeit",
+      "english": "for quite some time",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Flache Hierarchien sind seit geraumer Zeit populär.",
+          "english": "Flat hierarchies have been popular for quite some time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "phrase",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-006",
+      "german": "kontrovers",
+      "english": "controversial",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir stellen Ihnen zwei kontroverse Meinungen vor.",
+          "english": "We present two controversial opinions to you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-007",
+      "german": "Identifikation",
+      "english": "identification",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Identifikation mit der eigenen Firma ist dadurch groß.",
+          "english": "Identification with one’s own company is high as a result."
+        }
+      ],
+      "gender": "die",
+      "plural": "Identifikationen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-008",
+      "german": "reizvoll",
+      "english": "appealing, attractive",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Arbeiten ohne Chef klingt erstmal reizvoll.",
+          "english": "Working without a boss sounds appealing at first."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-009",
+      "german": "Ehrgeiz",
+      "english": "ambition",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Was ist mit Ehrgeiz und Karriere?",
+          "english": "What about ambition and career?"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-010",
+      "german": "Aspekt",
+      "english": "aspect",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein wichtiger Aspekt ist auch, um welche Branche es sich handelt.",
+          "english": "An important aspect is also which sector is involved."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aspekte",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-011",
+      "german": "Branche",
+      "english": "sector, industry",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es kommt darauf an, um welche Branche es sich handelt.",
+          "english": "It depends which sector is involved."
+        }
+      ],
+      "gender": "die",
+      "plural": "Branchen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-012",
+      "german": "Überblick",
+      "english": "overview",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es muss jemanden geben, der den Überblick hat.",
+          "english": "There has to be someone who has the overview."
+        }
+      ],
+      "gender": "der",
+      "plural": "Überblicke",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-013",
+      "german": "einbinden",
+      "english": "to involve, to include",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Führungskraft kann die Mitarbeitenden einbinden.",
+          "english": "The manager can involve the staff."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "verb",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-014",
+      "german": "zwingen",
+      "english": "to force",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Niemand sollte jemanden zu diesem Trend zwingen.",
+          "english": "Nobody should force anyone into this trend."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "verb",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-015",
+      "german": "beurteilen",
+      "english": "to judge, to assess",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Soweit ich das beurteilen kann, funktioniert es gut.",
+          "english": "As far as I can judge, it works well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "verb",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m3-016",
+      "german": "flache Hierarchien",
+      "english": "flat hierarchies",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Flache Hierarchien existieren schon in vielen Firmen.",
+          "english": "Flat hierarchies already exist in many companies."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m3-017",
+      "german": "Vorgesetzte",
+      "english": "superior, line manager",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Fordern und fördern sind wichtige Aufgaben von Vorgesetzten.",
+          "english": "Demanding and supporting are key tasks of superiors."
+        }
+      ],
+      "gender": "der/die",
+      "plural": "Vorgesetzten",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-018",
+      "german": "Entscheidungsfreiheit",
+      "english": "freedom to decide",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es ist wichtig, im Team viel Entscheidungsfreiheit zu geben.",
+          "english": "It is important to give the team a lot of freedom to decide."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-019",
+      "german": "umsetzen",
+      "english": "to implement, to put into practice",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn eine Firma kreative Ideen umsetzen möchte …",
+          "english": "If a company wants to implement creative ideas …"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m3-020",
+      "german": "zuständig sein für",
+      "english": "to be responsible for",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Für Entscheidungen war allein die Chefetage zuständig.",
+          "english": "The management floor alone was responsible for decisions."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m3-021",
+      "german": "Chefetage",
+      "english": "management, executive floor",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn etwas entschieden werden musste, war die Chefetage zuständig.",
+          "english": "When something had to be decided, management was responsible."
+        }
+      ],
+      "gender": "die",
+      "plural": "Chefetagen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-022",
+      "german": "Start-up-Unternehmen",
+      "english": "start-up company",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich arbeite in einem kleinen Start-up-Unternehmen.",
+          "english": "I work at a small start-up company."
+        }
+      ],
+      "gender": "das",
+      "plural": "Start-up-Unternehmen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-023",
+      "german": "verantwortlich",
+      "english": "responsible",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir fühlen uns alle verantwortlich für die Projekte.",
+          "english": "We all feel responsible for the projects."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m3-024",
+      "german": "Verantwortung übernehmen",
+      "english": "to take on responsibility",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Viele würden gern mehr Verantwortung übernehmen.",
+          "english": "Many would like to take on more responsibility."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m3-025",
+      "german": "Zuständigkeit",
+      "english": "area of responsibility",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wichtig ist, dass alle ihre Zuständigkeiten genau kennen.",
+          "english": "It is important that everyone knows their responsibilities exactly."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zuständigkeiten",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-026",
+      "german": "Ergebnis",
+      "english": "result",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es ist wünschenswert, dass man gemeinsam zu einem Ergebnis kommt.",
+          "english": "It is desirable to reach a result together."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ergebnisse",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-027",
+      "german": "Besprechung",
+      "english": "meeting, discussion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Für Besprechungen ist eine klare Struktur wichtig.",
+          "english": "A clear structure is important for meetings."
+        }
+      ],
+      "gender": "die",
+      "plural": "Besprechungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-028",
+      "german": "wünschenswert",
+      "english": "desirable",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es ist wünschenswert, gemeinsam zu entscheiden.",
+          "english": "It is desirable to decide together."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m3-029",
+      "german": "Fachbereich",
+      "english": "department, specialist area",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Einen Fachbereich nennt man auch Branche.",
+          "english": "A specialist area is also called a sector."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fachbereiche",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-030",
+      "german": "zustimmen",
+      "english": "to agree",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Da haben Sie zwar recht, aber ich kann nur teilweise zustimmen.",
+          "english": "You are right there, but I can only partly agree."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m3-031",
+      "german": "widersprechen",
+      "english": "to contradict, to disagree",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Da muss ich Ihnen widersprechen.",
+          "english": "I have to disagree with you there."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m3-032",
+      "german": "Einstellung",
+      "english": "attitude, view",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich kann Ihre Einstellung verstehen, nur …",
+          "english": "I can understand your attitude, only …"
+        }
+      ],
+      "gender": "die",
+      "plural": "Einstellungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-033",
+      "german": "ganz im Gegenteil",
+      "english": "quite the opposite",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ganz im Gegenteil, ich habe da andere Erfahrungen gemacht.",
+          "english": "Quite the opposite – my experience has been different."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m3-034",
+      "german": "Arbeitsteilung",
+      "english": "division of labour",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich arbeite gern im Team, sofern es eine klare Arbeitsteilung gibt.",
+          "english": "I like working in a team provided there is a clear division of labour."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-035",
+      "german": "Überstunden",
+      "english": "overtime",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich suche eine neue Stelle, falls ich noch mehr Überstunden machen muss.",
+          "english": "I will look for a new job if I have to do even more overtime."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-036",
+      "german": "Fortbildung",
+      "english": "professional development",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich bin zufriedener, wenn ich an einer Fortbildung teilnehmen kann.",
+          "english": "I am more satisfied if I can take part in professional development."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fortbildungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-037",
+      "german": "beauftragen",
+      "english": "to commission, to appoint",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sofern das Team keine Lösung findet, wird ein externer Coach beauftragt.",
+          "english": "Provided the team finds no solution, an external coach is appointed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m3-038",
+      "german": "Ausstattung",
+      "english": "equipment, facilities",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Bei der Buchung sollte man auf die technische Ausstattung achten.",
+          "english": "When booking you should check the technical equipment."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ausstattungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m3-039",
+      "german": "sofern",
+      "english": "provided that, as long as",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sofern diese das wollen und können.",
+          "english": "Provided that they want to and are able to."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m3-040",
+      "german": "falls",
+      "english": "if, in case",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Falls man zu keinem Ergebnis kommt, holt man mehr Leute ins Team.",
+          "english": "If no result is reached, more people are brought into the team."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m4-001",
+      "german": "Nebensache",
+      "english": "minor matter, side issue",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn man gut geeignet ist, ist das Gespräch Nebensache.",
+          "english": "If you are well suited, the interview is a side issue."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-002",
+      "german": "Körperhaltung",
+      "english": "posture",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Körperhaltung und Stimme – gibt es da Besonderheiten?",
+          "english": "Posture and voice – is there anything special to note?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Körperhaltungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-003",
+      "german": "unzulässig",
+      "english": "inadmissible, not permitted",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es gibt unzulässige Fragen, auf die Sie nicht antworten müssen.",
+          "english": "There are inadmissible questions you do not have to answer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-004",
+      "german": "Religionszugehörigkeit",
+      "english": "religious affiliation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Fragen nach der Religionszugehörigkeit sind unzulässig.",
+          "english": "Questions about religious affiliation are not permitted."
+        }
+      ],
+      "gender": "die",
+      "plural": "Religionszugehörigkeiten",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-005",
+      "german": "Schwangerschaft",
+      "english": "pregnancy",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Fragen nach einer Schwangerschaft sind nicht erlaubt.",
+          "english": "Questions about pregnancy are not allowed."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schwangerschaften",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-006",
+      "german": "wahrheitsgemäß",
+      "english": "truthfully",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie können die Frage wahrheitsgemäß beantworten – oder eben nicht.",
+          "english": "You may answer the question truthfully – or not."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-007",
+      "german": "Freizeitausgleich",
+      "english": "time off in lieu",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Eine Frage nach Freizeitausgleich macht sich nicht gut.",
+          "english": "A question about time off in lieu does not go down well."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-008",
+      "german": "Bedarf",
+      "english": "need, requirement",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Bei Bedarf können Sie weitere Informationen anfordern.",
+          "english": "If required you can request further information."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-009",
+      "german": "im Vorfeld",
+      "english": "beforehand, in advance",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Nehmen Sie sich im Vorfeld Zeit für die Vorbereitung.",
+          "english": "Take time to prepare beforehand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "phrase",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-010",
+      "german": "Händedruck",
+      "english": "handshake",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Grüßen Sie mit einem freundlichen, festen Händedruck.",
+          "english": "Greet with a friendly, firm handshake."
+        }
+      ],
+      "gender": "der",
+      "plural": "Händedrücke",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-011",
+      "german": "aufrecht",
+      "english": "upright",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sitzen Sie aufrecht und dem Gegenüber zugewandt.",
+          "english": "Sit upright and turned towards the other person."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-012",
+      "german": "Gegenüber",
+      "english": "the person opposite",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sitzen Sie dem Gegenüber zugewandt.",
+          "english": "Sit turned towards the person opposite."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-013",
+      "german": "verschränken",
+      "english": "to cross, to fold (arms)",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Verschränken Sie möglichst nicht die Arme.",
+          "english": "Try not to fold your arms."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "verb",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-014",
+      "german": "Hintergrund",
+      "english": "background",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Bei einem Online-Gespräch sollten Sie einen guten Hintergrund wählen.",
+          "english": "For an online interview you should choose a good background."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hintergründe",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-015",
+      "german": "Missverständnis",
+      "english": "misunderstanding",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das könnte missverstanden werden.",
+          "english": "That could be misunderstood."
+        }
+      ],
+      "gender": "das",
+      "plural": "Missverständnisse",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-016",
+      "german": "empfinden",
+      "english": "to feel, to perceive",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Bei uns empfindet man das als unhöflich.",
+          "english": "Where we live people find that impolite."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "verb",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-017",
+      "german": "vermeiden",
+      "english": "to avoid",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das sollte man vermeiden.",
+          "english": "That is something to avoid."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "verb",
+        "wortschatzliste"
+      ]
+    },
+    {
+      "id": "b21c2-m4-018",
+      "german": "Vorstellungsgespräch",
+      "english": "job interview",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein Vorstellungsgespräch ist wie ein erstes Date.",
+          "english": "A job interview is like a first date."
+        }
+      ],
+      "gender": "das",
+      "plural": "Vorstellungsgespräche",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-019",
+      "german": "aufgeregt",
+      "english": "nervous, excited",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Aufgeregt ist wohl jede und jeder vor einem wichtigen Gespräch.",
+          "english": "Everyone is nervous before an important interview."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m4-020",
+      "german": "Entspannungstechnik",
+      "english": "relaxation technique",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Probieren Sie es mit Entspannungstechniken.",
+          "english": "Try relaxation techniques."
+        }
+      ],
+      "gender": "die",
+      "plural": "Entspannungstechniken",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-021",
+      "german": "Unsicherheit",
+      "english": "insecurity, uncertainty",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "So können Sie Ihre Unsicherheit und Ängste überwinden.",
+          "english": "That way you can overcome your insecurity and fears."
+        }
+      ],
+      "gender": "die",
+      "plural": "Unsicherheiten",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-022",
+      "german": "überwinden",
+      "english": "to overcome",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie können Ihre Ängste überwinden.",
+          "english": "You can overcome your fears."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m4-023",
+      "german": "Einstieg",
+      "english": "start, entry",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ein kurzer Smalltalk kann den Einstieg erleichtern.",
+          "english": "A short bit of small talk can make the start easier."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einstiege",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-024",
+      "german": "Fettnäpfchen",
+      "english": "faux pas, gaffe",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es gibt einige Fettnäpfchen, bei denen Sie vorsichtig sein sollten.",
+          "english": "There are a few gaffes you should be careful about."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fettnäpfchen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-025",
+      "german": "Blickkontakt",
+      "english": "eye contact",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Blickkontakt ist für den ersten Eindruck wichtig.",
+          "english": "Eye contact is important for the first impression."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-026",
+      "german": "Gestik",
+      "english": "gestures",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Gestik und Mimik wirken auf Ihre Gesprächspartner.",
+          "english": "Gestures and facial expression affect the people you talk to."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-027",
+      "german": "Mimik",
+      "english": "facial expression",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ihre Mimik wirkt auf das Gegenüber.",
+          "english": "Your facial expression affects the person opposite."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-028",
+      "german": "Unterlagen",
+      "english": "documents, papers",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sehen Sie sich Ihre eigenen Unterlagen noch mal an.",
+          "english": "Look through your own documents again."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-029",
+      "german": "Arbeitgeber",
+      "english": "employer",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Finden Sie etwas über Ihren zukünftigen Arbeitgeber heraus.",
+          "english": "Find out something about your future employer."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitgeber",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-030",
+      "german": "Personalchef",
+      "english": "head of HR",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn Sie der Personalchef begrüßt, sollten Sie lächeln.",
+          "english": "When the head of HR greets you, you should smile."
+        }
+      ],
+      "gender": "der",
+      "plural": "Personalchefs",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-031",
+      "german": "souverän",
+      "english": "assured, composed",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie reagiert im Gespräch sehr souverän.",
+          "english": "She reacts very calmly in the interview."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m4-032",
+      "german": "knapp",
+      "english": "brief, terse",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Er antwortet sehr knapp auf jede Frage.",
+          "english": "He answers every question very briefly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m4-033",
+      "german": "ausführlich",
+      "english": "detailed, at length",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie erzählt ausführlich von ihren Projekten.",
+          "english": "She talks at length about her projects."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m4-034",
+      "german": "Schwäche",
+      "english": "weakness",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Was sind Ihre Stärken und Schwächen?",
+          "english": "What are your strengths and weaknesses?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Schwächen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-035",
+      "german": "sich bewerben um",
+      "english": "to apply for",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich bewerbe mich um die Stelle als Koordinatorin.",
+          "english": "I am applying for the post of coordinator."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m4-036",
+      "german": "sich weiterentwickeln",
+      "english": "to develop further, to grow",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich möchte mich in Ihrem Unternehmen weiterentwickeln.",
+          "english": "I would like to grow within your company."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m4-037",
+      "german": "umgehen mit",
+      "english": "to deal with, to handle",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie kann sehr gut mit Stress umgehen.",
+          "english": "She is very good at dealing with stress."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-m4-038",
+      "german": "sachlich",
+      "english": "objective, matter-of-fact",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Bleiben Sie ruhig und sachlich.",
+          "english": "Stay calm and matter-of-fact."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m4-039",
+      "german": "bestmöglich",
+      "english": "in the best possible way",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich möchte gern die Firma bestmöglich vertreten.",
+          "english": "I would like to represent the company in the best possible way."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m4-040",
+      "german": "leisten",
+      "english": "to achieve, to perform",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Team versuchen alle, so viel wie möglich zu leisten.",
+          "english": "In the team everyone tries to achieve as much as possible."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m4-041",
+      "german": "nachholen",
+      "english": "to catch up on, to make up",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich brauche länger, kann das aber später nachholen.",
+          "english": "I need longer, but I can make it up later."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-m4-042",
+      "german": "Kombination",
+      "english": "combination",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das wäre eine perfekte Kombination meiner Kenntnisse.",
+          "english": "That would be a perfect combination of my knowledge."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kombinationen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-m4-043",
+      "german": "frustriert",
+      "english": "frustrated",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Manchmal bin ich schnell frustriert.",
+          "english": "Sometimes I get frustrated quickly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-m4-044",
+      "german": "motivieren",
+      "english": "to motivate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich kenne Strategien, wie ich mich wieder motivieren kann.",
+          "english": "I know strategies for motivating myself again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "m4",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-k-001",
+      "german": "Kontakt aufnehmen",
+      "english": "to get in touch",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Telefonisch Kontakt aufnehmen und Informationen erfragen.",
+          "english": "Getting in touch by phone and asking for information."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-k-002",
+      "german": "erreichbar",
+      "english": "reachable, available",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Frau Lehmann ist gerade nicht erreichbar.",
+          "english": "Ms Lehmann is not available at the moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-k-003",
+      "german": "verbinden",
+      "english": "to put through (on the phone)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Könnten Sie mich bitte mit Frau Lehmann verbinden?",
+          "english": "Could you put me through to Ms Lehmann, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-k-004",
+      "german": "ausrichten",
+      "english": "to pass on (a message)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Könnten Sie Frau Lehmann etwas ausrichten?",
+          "english": "Could you pass a message on to Ms Lehmann?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-k-005",
+      "german": "eine Nachricht hinterlassen",
+      "english": "to leave a message",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie hinterlassen eine Nachricht für Frau Wolters.",
+          "english": "You leave a message for Ms Wolters."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-k-006",
+      "german": "weiterhelfen",
+      "english": "to help further",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Vielleicht kann ich Ihnen auch weiterhelfen?",
+          "english": "Perhaps I can help you as well?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-k-007",
+      "german": "verschieben",
+      "english": "to postpone, to move",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir möchten das Treffen auf 15 Uhr verschieben.",
+          "english": "We would like to move the meeting to three o’clock."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-k-008",
+      "german": "vertreten",
+      "english": "to stand in for, to represent",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie müssen einen kranken Kollegen bei einer Präsentation vertreten.",
+          "english": "You have to stand in for a sick colleague at a presentation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-k-009",
+      "german": "vereinbaren",
+      "english": "to arrange, to agree on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie haben ein Treffen um 14 Uhr vereinbart.",
+          "english": "You arranged a meeting for two o’clock."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-k-010",
+      "german": "Maklerbüro",
+      "english": "estate agency",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Herr Weber vom Maklerbüro hat interessante Angebote.",
+          "english": "Mr Weber from the estate agency has interesting offers."
+        }
+      ],
+      "gender": "das",
+      "plural": "Maklerbüros",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-k-011",
+      "german": "Büroraum",
+      "english": "office space",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie wollen zwei Büroräume mieten.",
+          "english": "You want to rent two office rooms."
+        }
+      ],
+      "gender": "der",
+      "plural": "Büroräume",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-k-012",
+      "german": "aufmerksam machen auf",
+      "english": "to draw attention to",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "So kann man auf sich aufmerksam machen.",
+          "english": "That way you can draw attention to yourself."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "k",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-p-001",
+      "german": "Gewerkschaft",
+      "english": "trade union",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Arbeitnehmerinnen organisieren sich in einer Gewerkschaft.",
+          "english": "Employees organise themselves in a trade union."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gewerkschaften",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-002",
+      "german": "Arbeitnehmer",
+      "english": "employee",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Gewerkschaften vertreten Arbeitnehmer in bestimmten Branchen.",
+          "english": "Unions represent employees in particular sectors."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitnehmer",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-003",
+      "german": "Arbeitsbedingungen",
+      "english": "working conditions",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ihr Ziel ist es, gute Arbeitsbedingungen zu erhalten.",
+          "english": "Their aim is to maintain good working conditions."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-004",
+      "german": "durchsetzen",
+      "english": "to assert, to push through",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "So können sie ihre Interessen besser durchsetzen.",
+          "english": "That way they can better assert their interests."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-p-005",
+      "german": "Interessen vertreten",
+      "english": "to represent (sb’s) interests",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Gewerkschaften vertreten die Interessen ihrer Mitglieder.",
+          "english": "Unions represent the interests of their members."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-p-006",
+      "german": "Vereinigung",
+      "english": "association, union",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Gewerkschaften sind freiwillige Vereinigungen von Arbeitnehmern.",
+          "english": "Unions are voluntary associations of employees."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vereinigungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-007",
+      "german": "unabhängig",
+      "english": "independent",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Gewerkschaften sollen von Dritten unabhängig sein.",
+          "english": "Unions should be independent of third parties."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "b21c2-p-008",
+      "german": "Tarifvertrag",
+      "english": "collective agreement",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Kampf um faire Tarifverträge ist bekannt.",
+          "english": "The fight for fair collective agreements is well known."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tarifverträge",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-009",
+      "german": "verhandeln",
+      "english": "to negotiate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Gewerkschaften verhandeln jedes Jahr mit den Arbeitgeberverbänden.",
+          "english": "The unions negotiate every year with the employers’ associations."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-p-010",
+      "german": "einhalten",
+      "english": "to comply with, to keep to",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Firmen müssen den Tarifvertrag einhalten.",
+          "english": "The companies have to comply with the collective agreement."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-p-011",
+      "german": "sich einigen",
+      "english": "to reach an agreement",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn sich beide Seiten einigen, profitieren alle.",
+          "english": "If both sides reach an agreement, everyone benefits."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-p-012",
+      "german": "profitieren",
+      "english": "to benefit",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Alle Mitarbeiter profitieren von den neuen Vereinbarungen.",
+          "english": "All staff benefit from the new agreements."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-p-013",
+      "german": "Vereinbarung",
+      "english": "agreement",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Von den neuen Vereinbarungen profitieren alle.",
+          "english": "Everyone benefits from the new agreements."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vereinbarungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-014",
+      "german": "streiken",
+      "english": "to strike",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wenn beide Seiten nicht verhandeln wollen, kommt es zum Streik.",
+          "english": "If neither side will negotiate, a strike follows."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-p-015",
+      "german": "Streik",
+      "english": "strike",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Streiks setzen die Unternehmen wirtschaftlich unter Druck.",
+          "english": "Strikes put companies under economic pressure."
+        }
+      ],
+      "gender": "der",
+      "plural": "Streiks",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-016",
+      "german": "unter Druck setzen",
+      "english": "to put under pressure",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Streiks setzen die Unternehmen unter Druck.",
+          "english": "Strikes put companies under pressure."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-p-017",
+      "german": "nachgeben",
+      "english": "to give in, to yield",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Am Ende musste die Firma nachgeben.",
+          "english": "In the end the company had to give in."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-p-018",
+      "german": "Arbeitsrecht",
+      "english": "employment law",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Engagiert im Arbeitsrecht – Mitglieder werden rechtlich beraten.",
+          "english": "Active in employment law – members receive legal advice."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-019",
+      "german": "Kündigung",
+      "english": "dismissal, notice",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie kann gegen die Kündigung vor Gericht klagen.",
+          "english": "She can take legal action against the dismissal."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kündigungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-020",
+      "german": "klagen",
+      "english": "to sue, to take legal action",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Mit Unterstützung der Gewerkschaft kann sie klagen.",
+          "english": "With union support she can take legal action."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-p-021",
+      "german": "Arbeitsgericht",
+      "english": "labour court",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Gewerkschaft darf Richter beim Arbeitsgericht ernennen.",
+          "english": "The union may appoint judges at the labour court."
+        }
+      ],
+      "gender": "das",
+      "plural": "Arbeitsgerichte",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-p-022",
+      "german": "ernennen",
+      "english": "to appoint",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie darf ehrenamtliche Richterinnen und Richter ernennen.",
+          "english": "It may appoint lay judges."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "verb"
+      ]
+    },
+    {
+      "id": "b21c2-p-023",
+      "german": "Beitrag",
+      "english": "contribution, membership fee",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Alle Mitglieder zahlen monatlich einen Beitrag.",
+          "english": "All members pay a monthly contribution."
+        }
+      ],
+      "gender": "der",
+      "plural": "Beiträge",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "p",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-001",
+      "german": "Schauspielberuf",
+      "english": "acting profession",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Welche Wörter verbinden Sie mit dem Schauspielberuf?",
+          "english": "Which words do you associate with the acting profession?"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-002",
+      "german": "Bühne",
+      "english": "stage",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Auf der Bühne muss man Texte auswendig lernen.",
+          "english": "On stage you have to learn lines by heart."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bühnen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-003",
+      "german": "auswendig lernen",
+      "english": "to learn by heart",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Schauspieler müssen viele Texte auswendig lernen.",
+          "english": "Actors have to learn a lot of text by heart."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-v-004",
+      "german": "Ensemble",
+      "english": "ensemble, company",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie hat in einem festen Theaterensemble gearbeitet.",
+          "english": "She worked in a permanent theatre company."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ensembles",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-005",
+      "german": "Selbstständigkeit",
+      "english": "self-employment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Selbstständigkeit bringt Freiheit und Unsicherheit.",
+          "english": "Self-employment brings freedom and insecurity."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-006",
+      "german": "Arbeitsrhythmus",
+      "english": "working rhythm",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Arbeitsrhythmus ist im Film ganz anders als im Theater.",
+          "english": "The working rhythm in film is quite different from theatre."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitsrhythmen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-007",
+      "german": "Routine",
+      "english": "routine",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Theater gibt es mehr Routine als beim Film.",
+          "english": "In theatre there is more routine than in film."
+        }
+      ],
+      "gender": "die",
+      "plural": "Routinen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-008",
+      "german": "Kostüm",
+      "english": "costume",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie trägt gern Kostüme, weil sie sich dann besser identifiziert.",
+          "english": "She likes wearing costumes because she identifies better then."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kostüme",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-009",
+      "german": "sich identifizieren mit",
+      "english": "to identify with",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Kostüm kann sie sich besser mit der Rolle identifizieren.",
+          "english": "In costume she can identify better with the role."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "phrase"
+      ]
+    },
+    {
+      "id": "b21c2-v-010",
+      "german": "Drehtag",
+      "english": "shooting day",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Beim Film ist der Drehtag besonders, weil alle fokussiert arbeiten.",
+          "english": "In film the shooting day is special because everyone works focused."
+        }
+      ],
+      "gender": "der",
+      "plural": "Drehtage",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-011",
+      "german": "Aufführung",
+      "english": "performance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Vor einer Aufführung haben Schauspieler eine besondere Gewohnheit.",
+          "english": "Before a performance actors have a particular habit."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufführungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-012",
+      "german": "Gewohnheit",
+      "english": "habit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das ist eine alte Gewohnheit im Theater.",
+          "english": "That is an old habit in the theatre."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gewohnheiten",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-v-013",
+      "german": "Begeisterung",
+      "english": "enthusiasm",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Zum Beruf gehören Ängste und Begeisterung gleichzeitig.",
+          "english": "The job involves fears and enthusiasm at the same time."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "v",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-001",
+      "german": "Führungsstil",
+      "english": "leadership style",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Führungsstil entscheidet über die Stimmung im Team.",
+          "english": "The leadership style decides the mood in the team."
+        }
+      ],
+      "gender": "der",
+      "plural": "Führungsstile",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-002",
+      "german": "Bewerbungsschreiben",
+      "english": "letter of application",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sätze aus einem Bewerbungsschreiben in die richtige Reihenfolge bringen.",
+          "english": "Putting sentences from a letter of application in the right order."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bewerbungsschreiben",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-003",
+      "german": "Unternehmenszentrale",
+      "english": "company headquarters",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Unternehmenszentrale liegt in Leipzig.",
+          "english": "The company headquarters is in Leipzig."
+        }
+      ],
+      "gender": "die",
+      "plural": "Unternehmenszentralen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-004",
+      "german": "Geschäftsstelle",
+      "english": "branch office",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Geschäftsstelle öffnet um acht Uhr.",
+          "english": "The branch office opens at eight."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geschäftsstellen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-005",
+      "german": "Zeiterfassungssystem",
+      "english": "time recording system",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Das neue Zeiterfassungssystem gilt ab Januar.",
+          "english": "The new time recording system applies from January."
+        }
+      ],
+      "gender": "das",
+      "plural": "Zeiterfassungssysteme",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-006",
+      "german": "Gesprächsstrategie",
+      "english": "conversation strategy",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Eine gute Gesprächsstrategie hilft im Vorstellungsgespräch.",
+          "english": "A good conversation strategy helps in a job interview."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gesprächsstrategien",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-007",
+      "german": "Gesprächsstil",
+      "english": "conversational style",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sein Gesprächsstil wirkt sehr souverän.",
+          "english": "His conversational style comes across as very assured."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gesprächsstile",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-008",
+      "german": "Verwaltungschefin",
+      "english": "head of administration",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Verwaltungschefin führt das Gespräch.",
+          "english": "The head of administration leads the interview."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verwaltungschefinnen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-009",
+      "german": "Verhandlungsziel",
+      "english": "negotiating aim",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Beide Seiten nennen ihr Verhandlungsziel.",
+          "english": "Both sides state their negotiating aim."
+        }
+      ],
+      "gender": "das",
+      "plural": "Verhandlungsziele",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-010",
+      "german": "Sprachkenntnisse",
+      "english": "language skills",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sprachkenntnisse und Auslandserfahrung zählen zu den Qualifikationen.",
+          "english": "Language skills and time abroad count as qualifications."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-011",
+      "german": "Auslandserfahrung",
+      "english": "experience abroad",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich konnte im Ausland viel Berufserfahrung sammeln.",
+          "english": "I was able to gain a lot of professional experience abroad."
+        }
+      ],
+      "gender": "die",
+      "plural": "Auslandserfahrungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-012",
+      "german": "Einführung",
+      "english": "introduction",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Bei der Einführung von neuen Ideen braucht man Geduld.",
+          "english": "Introducing new ideas takes patience."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einführungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-013",
+      "german": "Ausbildung",
+      "english": "training, apprenticeship",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Nach meiner Ausbildung war ich drei Jahre tätig.",
+          "english": "After my training I worked for three years."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ausbildungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-014",
+      "german": "Entwicklung",
+      "english": "development",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Von der Tätigkeit erhoffe ich mir Entwicklungsmöglichkeiten.",
+          "english": "From the job I hope for opportunities to develop."
+        }
+      ],
+      "gender": "die",
+      "plural": "Entwicklungen",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-015",
+      "german": "Nutzung",
+      "english": "use, usage",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Nutzung digitaler Werkzeuge gehört zum Alltag.",
+          "english": "The use of digital tools is part of everyday life."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-016",
+      "german": "Schichtarbeit",
+      "english": "shift work",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Schichtarbeit ist in der Produktion üblich.",
+          "english": "Shift work is common in production."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    },
+    {
+      "id": "b21c2-w-017",
+      "german": "Arbeitszeugnis",
+      "english": "employment reference",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Hast du deine Arbeitszeugnisse schon gescannt?",
+          "english": "Have you scanned your references yet?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Arbeitszeugnisse",
+      "tags": [
+        "b2.1",
+        "kapitel-2",
+        "w",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Ordered as the chapter is, module by module, so the deck reads the way the book reads.",
+    "Cards tagged wortschatzliste are the official Wortschatz list from Übungsbuch pages 34–35 — the words the chapter actually examines.",
+    "Every example sentence is taken from, or built directly on, the two books."
+  ]
+}

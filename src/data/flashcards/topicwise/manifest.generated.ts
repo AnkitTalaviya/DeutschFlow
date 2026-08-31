@@ -164,10 +164,17 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
   },
   {
     file: "b21_ch1_begegnungen.json",
-    theme: "B2.1 · Kapitel 1: Begegnungen",
+    theme: "Begegnungen — Arriving, Prejudice & Society",
     levels: ["B1","B2","C1"],
     count: 375,
     load: () => import('./b21_ch1_begegnungen.json'),
+  },
+  {
+    file: "b21_ch2_arbeit.json",
+    theme: "An die Arbeit — Jobs, Applications & Interviews",
+    levels: ["B1","B2","C1"],
+    count: 272,
+    load: () => import('./b21_ch2_arbeit.json'),
   },
   {
     file: "chapter_1_time.json",
