@@ -72,6 +72,7 @@ import topicWortfamilien from './topic_wortfamilien.json';
 import topicWortbausteine from './topic_wortbausteine.json';
 import b21Ch1Begegnungen from './b21_ch1_begegnungen.json';
 import b21Ch2Arbeit from './b21_ch2_arbeit.json';
+import b21Ch3Wandel from './b21_ch3_wandel.json';
 import chapter1Time from './chapter_1_time.json';
 import chapter2Learning from './chapter_2_learning.json';
 import chapter3Home from './chapter_3_home.json';
@@ -171,6 +172,7 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicWortbausteine as unknown as TopicwiseDeck,
   b21Ch1Begegnungen as unknown as TopicwiseDeck,
   b21Ch2Arbeit as unknown as TopicwiseDeck,
+  b21Ch3Wandel as unknown as TopicwiseDeck,
   chapter1Time as unknown as TopicwiseDeck,
   chapter2Learning as unknown as TopicwiseDeck,
   chapter3Home as unknown as TopicwiseDeck,

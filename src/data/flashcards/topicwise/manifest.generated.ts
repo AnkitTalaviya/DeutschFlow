@@ -177,6 +177,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./b21_ch2_arbeit.json'),
   },
   {
+    file: "b21_ch3_wandel.json",
+    theme: "Alles im Wandel — Transport, Politics & Change",
+    levels: ["B1","B2","C1"],
+    count: 212,
+    load: () => import('./b21_ch3_wandel.json'),
+  },
+  {
     file: "chapter_1_time.json",
     theme: "Chapter 1 · Time & Everyday Life",
     levels: ["A1","A2","B1","B2","C1","C2"],

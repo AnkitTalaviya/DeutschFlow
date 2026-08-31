@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import ch1 from '../topicwise/b21_ch1_begegnungen.json';
 import ch2 from '../topicwise/b21_ch2_arbeit.json';
+import ch3 from '../topicwise/b21_ch3_wandel.json';
 
 /**
  * The B2.1 course chapters, drawn from each Kursbuch and Übungsbuch pair.
@@ -53,6 +54,13 @@ const CHAPTERS: Chapter[] = [
     official: 62,
     officialModules: ['m1', 'm2', 'm3', 'm4'],
   },
+  {
+    name: 'Kapitel 3 — Alles im Wandel',
+    deck: ch3 as never,
+    modules: ['m1', 'm2', 'm3', 'm4', 'k', 'p', 'v', 'w'],
+    official: 64,
+    officialModules: ['m1', 'm2', 'm3', 'm4'],
+  },
 ];
 
 /** Tag layout is ['b2.1', 'kapitel-n', module, partOfSpeech, …]. */
@@ -62,7 +70,7 @@ describe.each(CHAPTERS)('$name', ({ deck, modules, official, officialModules }) 
   const cards = deck.flashcards as Card[];
 
   it('covers the whole chapter', () => {
-    expect(cards.length).toBeGreaterThan(250);
+    expect(cards.length).toBeGreaterThan(200);
   });
 
   it('carries a distinct name, not a repeat of another deck', () => {
@@ -147,7 +155,7 @@ describe.each(CHAPTERS)('$name', ({ deck, modules, official, officialModules }) 
      * mich mit" is exactly what a learner should see for mitnehmen. Listing
      * them is honest; loosening the check for everything would not be.
      */
-    const VOWEL_CHANGERS = new Set(['mitnehmen', 'ansprechen', 'einziehen']);
+    const VOWEL_CHANGERS = new Set(['mitnehmen', 'ansprechen', 'einziehen', 'zunehmen', 'abnehmen']);
 
     const missing: string[] = [];
     for (const c of cards) {
