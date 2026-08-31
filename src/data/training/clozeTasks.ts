@@ -2161,6 +2161,161 @@ Damian Tauber`,
         explanation: 'Über eine Einladung freut man sich. bedanken bräuchte ein für.' },
     ],
   },
+  {
+    id: 'cloze-b2-10',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Ideen für die Verkehrswende',
+    instruction: 'Partizip I oder Partizip II? Wählen Sie a, b oder c.',
+    minutes: 12,
+    focus: 'Kapitel 3, Modul 1: die Entscheidung zwischen Partizip I und II — und die Verben, deren Partizip II trotzdem aktiv ist.',
+    text: `Wo man auch hinblickt, überall Autos, Autos, Autos. Verschiedene Städte möchten dagegen etwas tun.
+
+Ein von der Stadt Köln {{1}} Verkehrskonzept sieht unter anderem vor, dass viele Parkplätze in der Innenstadt wegfallen. Die {{2}} freien Flächen sollen dann zum Beispiel für Fahrradstellplätze genutzt werden. Für Radfahrer und Radfahrerinnen soll die Stadt attraktiver werden, und die neu {{3}} Radwege sollen das Radfahren sicherer machen.
+
+In München wird das {{4}} Verkehrsnetz weiter ausgebaut. {{5}} Verbindungen sollen für mehr Fahrgäste in Bus und Bahn sorgen. Ein viel {{6}} Thema ist außerdem, ob eine Seilbahn den Verkehr in der Stadt entlasten kann. Auch für außerhalb der Stadt {{7}} Menschen sollen die öffentlichen Verkehrsmittel attraktiver werden.
+
+In der Stadt Ulm dürfen Autos in weiten Teilen nur noch 30 km/h fahren. Durch die {{8}} Geschwindigkeit nehmen Lärm und Luftverschmutzung ab. Der in den letzten Jahrzehnten {{9}} Verkehr bleibt trotzdem ein Problem. Samstags fahren alle Ulmer und Ulmerinnen kostenlos mit Bus und Straßenbahn — und die {{10}} Fahrgastzahlen geben der Stadt recht.`,
+    gaps: [
+      { number: 1, options: ['entwickelndes', 'entwickeltes', 'entwickelnd'], correctIndex: 1,
+        tests: 'Partizip II als Adjektiv, passive Bedeutung', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Die Stadt hat das Konzept entwickelt, es entwickelt nicht selbst. Passiv, also Partizip II.' },
+      { number: 2, options: ['gewinnenden', 'gewonnenen', 'gewinnende'], correctIndex: 1,
+        tests: 'Partizip II eines starken Verbs', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Die Flächen wurden gewonnen. gewinnen bildet das Partizip II mit Vokalwechsel: gewonnen.' },
+      { number: 3, options: ['bauenden', 'gebauten', 'bauende'], correctIndex: 1,
+        tests: 'Partizip II nach einer Angabe', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Die Radwege wurden neu gebaut — sie bauen nichts. Passiv, also Partizip II.' },
+      { number: 4, options: ['bestehende', 'bestandene', 'bestehend'], correctIndex: 0,
+        tests: 'Partizip I, aktive Bedeutung', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Das Netz besteht selbst. Aktiv und gleichzeitig, also Partizip I mit Endung.' },
+      { number: 5, options: ['Verbessernde', 'Verbesserte', 'Verbessern'], correctIndex: 1,
+        tests: 'Partizip II ohne Artikel', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Die Verbindungen wurden verbessert. Ohne Artikel im Plural lautet die Endung -e.' },
+      { number: 6, options: ['diskutierendes', 'diskutiertes', 'diskutierend'], correctIndex: 1,
+        tests: 'Partizip II nach unbestimmtem Artikel', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Über das Thema wird diskutiert. Nach ein im Neutrum lautet die Endung -es.' },
+      { number: 7, options: ['lebende', 'gelebte', 'lebend'], correctIndex: 0,
+        tests: 'Partizip I in einem erweiterten Attribut', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Die Menschen leben selbst. Die Ergänzung außerhalb der Stadt steht davor.' },
+      { number: 8, options: ['reduzierende', 'reduzierte', 'reduzierend'], correctIndex: 1,
+        tests: 'Partizip II im Dativ nach durch die', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Die Geschwindigkeit wurde reduziert. Passiv, also Partizip II.' },
+      { number: 9, options: ['wachsende', 'gewachsene', 'gewachsen'], correctIndex: 1,
+        tests: 'Partizip II mit aktiver Bedeutung (sein-Perfekt)', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'wachsen bildet das Perfekt mit sein: der Verkehr ist gewachsen. Das Partizip II ist hier aktiv.' },
+      { number: 10, options: ['steigenden', 'gestiegenen', 'gestiegene'], correctIndex: 1,
+        tests: 'Partizip II Plural, sein-Perfekt', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Die Zahlen sind gestiegen. Nach dem Artikel im Plural lautet die Endung -en.' },
+    ],
+  },
+  {
+    id: 'cloze-b2-11',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Der Umzug — eine Mitteilung an alle',
+    instruction: 'Welches Wort passt? Wählen Sie a, b oder c.',
+    minutes: 12,
+    focus: 'Kapitel 3, Modul 3: Gründe nennen — mit Konnektor, mit Präposition oder mit einer festen Wendung.',
+    text: `Liebe Kolleginnen und Kollegen,
+
+wie Sie wissen, zieht unsere Firma im Sommer in ein neues Gebäude um. Der Umzug findet in den Ferien statt, {{1}} dann sind viele von uns im Urlaub.
+
+Einige von Ihnen haben gefragt, warum wir überhaupt umziehen. Wir brauchen weniger feste Arbeitsplätze, {{2}} inzwischen viele Kolleginnen und Kollegen zwei Tage pro Woche im Homeoffice arbeiten.
+
+Das neue Gebäude liegt {{3}} der hohen Mietkosten in der Innenstadt am Stadtrand. Die Fahrt dorthin dauert {{4}} der guten Verkehrsanbindung aber nicht länger als bisher. {{5}} der veränderten Raumsituation bekommen wir außerdem mehr Besprechungsräume.
+
+{{6}} alle Abteilungen betroffen sind, bitten wir Sie um etwas Geduld. {{7}} dessen haben wir für jede Abteilung eine Ansprechperson benannt.
+
+{{8}} Rücksichtnahme auf unsere neuen Nachbarn beginnen die Arbeiten erst um acht Uhr. Aus diesem {{9}} kann es an den ersten Tagen im Haus etwas lauter werden.
+
+Wir freuen uns alle auf das neue Gebäude. Direkt nebenan gibt es {{10}} einen großen Park.
+
+Mit freundlichen Grüßen
+Die Geschäftsleitung`,
+    gaps: [
+      { number: 1, options: ['weil', 'denn', 'da'], correctIndex: 1,
+        tests: 'denn auf Position 0 mit unverändertem Hauptsatz', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'Nach der Lücke folgt „dann sind viele im Urlaub" — ein Hauptsatz mit Verb auf Position 2. Das kann nur denn.' },
+      { number: 2, options: ['weil', 'denn', 'nämlich'], correctIndex: 0,
+        tests: 'weil mit Verb am Ende', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'Das Verb arbeiten steht am Ende, also ist es ein Nebensatz. denn und nämlich passen dort nicht.' },
+      { number: 3, options: ['aus', 'aufgrund', 'dank'], correctIndex: 1,
+        tests: 'aufgrund + Genitiv, neutraler Grund', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'Hohe Mietkosten sind kein Vorteil, also nicht dank. aus bräuchte den Dativ und einen inneren Grund.' },
+      { number: 4, options: ['aus', 'dank', 'wegen'], correctIndex: 1,
+        tests: 'dank + Genitiv, positiver Grund', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'Eine gute Verkehrsanbindung ist ein Vorteil. Genau dafür gibt es dank.' },
+      { number: 5, options: ['Aufgrund', 'Denn', 'Nämlich'], correctIndex: 0,
+        tests: 'Präposition vor einem Genitiv auf Position 1', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'Nach der Lücke steht ein Nomen im Genitiv, kein Satz. Also braucht es eine Präposition.' },
+      { number: 6, options: ['Da', 'Denn', 'Nämlich'], correctIndex: 0,
+        tests: 'da bei einem bekannten Grund, Verb am Ende', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'Das Verb sind steht am Ende des ersten Teils. denn kann nicht am Satzanfang stehen, nämlich nie auf Position 1.' },
+      { number: 7, options: ['Aufgrund', 'Wegen', 'Dank'], correctIndex: 0,
+        tests: 'die feste Wendung aufgrund dessen', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'aufgrund dessen weist auf den Satz davor zurück. wegen dessen und dank dessen gibt es so nicht.' },
+      { number: 8, options: ['Aus', 'Dank', 'Wegen'], correctIndex: 0,
+        tests: 'aus + Dativ bei einer inneren Haltung', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'Rücksichtnahme ist eine Haltung, kein äußerer Umstand. aus Rücksichtnahme steht ohne Artikel.' },
+      { number: 9, options: ['Grund', 'Anlass', 'Zweck'], correctIndex: 0,
+        tests: 'die feste Wendung aus diesem Grund', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'aus diesem Grund nennt eine Ursache. aus diesem Anlass wäre ein festlicher Anlass, kein Grund.' },
+      { number: 10, options: ['nämlich', 'denn', 'deshalb'], correctIndex: 0,
+        tests: 'nämlich auf Position 3', topicId: 'b2-kausale-zusammenhaenge',
+        explanation: 'Der Satz begründet die Freude davor. Position 1 ist besetzt, Position 2 ist das Verb — also nämlich.' },
+    ],
+  },
+  {
+    id: 'cloze-b2-12',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Eine Grafik beschreiben',
+    instruction: 'Welches Wort passt? Wählen Sie a, b oder c.',
+    minutes: 12,
+    focus: 'Kapitel 3, Kommunikation in Alltag und Beruf: die Wörter, mit denen man eine Entwicklung beschreibt.',
+    text: `In der Grafik geht es um die Konsumausgaben der privaten Haushalte in Deutschland von 1970 bis 2020.
+
+Unten, in Blau, kann man sehen, dass die Ausgaben für Lebensmittel von 25 % auf 15 % {{1}} sind. Eine {{2}} Tendenz gibt es auch bei Bekleidung und Schuhen. Im Gegensatz dazu sieht man in der Mitte, dass die Ausgaben rund um das Wohnen deutlich {{3}} sind, von knapp 20 % auf über 25 %.
+
+Neben dem Wohnen {{4}} nur die Ausgaben für Sonstiges einen Anstieg. Bei allen übrigen Bereichen liegt die {{5}} bei weniger als drei Prozentpunkten.
+
+Man kann an der Grafik gut erkennen, dass es in den fünfzig Jahren insgesamt nur kleine {{6}} gab. Die Zahlen sind abwechselnd mal höher, mal {{7}}. Die {{8}} Zahlen lassen vermuten, dass die weitere Entwicklung ähnlich verlaufen wird.
+
+Die Situation der Haushalte hat sich also weder deutlich verbessert noch {{9}}. Der {{10}} Anteil der Wohnkosten bleibt allerdings ein Thema, über das viel diskutiert wird.`,
+    gaps: [
+      { number: 1, options: ['zurückgegangen', 'zurückgekommen', 'zurückgefahren'], correctIndex: 0,
+        tests: 'zurückgehen für eine sinkende Zahl', topicId: 'b1-verb-prefixes-system',
+        explanation: 'Zahlen gehen zurück. zurückkommen und zurückfahren beschreiben eine Bewegung von Personen.' },
+      { number: 2, options: ['abnehmende', 'abgenommene', 'abnehmend'], correctIndex: 0,
+        tests: 'Partizip I als Adjektiv', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Die Tendenz nimmt selbst ab — aktiv, also Partizip I. Vor dem Nomen mit Endung.' },
+      { number: 3, options: ['angestiegen', 'ansteigend', 'anstiegen'], correctIndex: 0,
+        tests: 'Partizip II im Perfekt mit sein', topicId: 'b1-perfekt-vs-praeteritum',
+        explanation: 'Nach sind steht das Partizip II: angestiegen. ansteigend wäre ein Partizip I.' },
+      { number: 4, options: ['verzeichnen', 'bezeichnen', 'unterzeichnen'], correctIndex: 0,
+        tests: 'verzeichnen — eine Entwicklung registrieren', topicId: 'b2-meaning-differences',
+        explanation: 'Zahlen verzeichnen einen Anstieg. bezeichnen heißt benennen, unterzeichnen heißt unterschreiben.' },
+      { number: 5, options: ['Differenz', 'Bilanz', 'Tendenz'], correctIndex: 0,
+        tests: 'Redemittel: Die Differenz liegt bei … Prozent.', topicId: 'b2-nominalization',
+        explanation: 'Die Differenz ist der Unterschied zwischen zwei Zahlen. Eine Tendenz zeigt eine Richtung, keinen Abstand.' },
+      { number: 6, options: ['Veränderungen', 'Verwandlungen', 'Vertretungen'], correctIndex: 0,
+        tests: 'Wortfeld Veränderung', topicId: 'b2-wortbildung',
+        explanation: 'Zahlen verändern sich. Eine Verwandlung wäre ein vollständiger Wechsel in etwas anderes.' },
+      { number: 7, options: ['niedriger', 'langsamer', 'seltener'], correctIndex: 0,
+        tests: 'Gegensatzpaar hoch — niedrig bei Zahlen', topicId: 'b2-meaning-differences',
+        explanation: 'Zu höher gehört niedriger. langsamer und seltener beschreiben kein Niveau.' },
+      { number: 8, options: ['angegebenen', 'angebenden', 'angegebene'], correctIndex: 0,
+        tests: 'Partizip II Plural nach dem Artikel', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Die Zahlen wurden angegeben — passiv. Nach die im Plural lautet die Endung -en.' },
+      { number: 9, options: ['verschlechtert', 'verschlimmert', 'verkleinert'], correctIndex: 0,
+        tests: 'Gegensatzpaar verbessern — verschlechtern', topicId: 'b2-wortbildung',
+        explanation: 'Zu verbessert gehört verschlechtert. verschlimmern benutzt man vor allem für Krankheiten und Krisen.' },
+      { number: 10, options: ['steigende', 'gestiegene', 'gestiegenen'], correctIndex: 1,
+        tests: 'Partizip II, Nominativ maskulin', topicId: 'b2-partizip-i-und-ii',
+        explanation: 'Der Anstieg ist abgeschlossen, also Partizip II. Nach der im Nominativ lautet die Endung -e.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {

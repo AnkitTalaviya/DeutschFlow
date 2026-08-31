@@ -1359,6 +1359,127 @@ Meine Fähigkeiten und {{11}} konnte ich erst in der nächsten Woche zeigen, als
         explanation: 'aus + Dativ: aus dem Urlaub zurück.' },
     ],
   },
+  {
+    id: 'bank-b2-05',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B2',
+    title: 'Politik in Deutschland',
+    instruction: 'Welches Wort passt wo? Vier Wörter bleiben übrig.',
+    minutes: 10,
+    focus: 'Kapitel 3, Modul 2: die Wörter, mit denen über Wahlen und Politik gesprochen wird.',
+    text: `In Deutschland findet alle vier Jahre die Bundestagswahl statt. Wählen dürfen alle Personen, die die deutsche {{1}} haben und mindestens 18 Jahre alt sind.
+
+Bei der Wahl hat man zwei {{2}}. Mit der ersten entscheiden die Wählerinnen und Wähler, wer als Abgeordnete oder Abgeordneter in den {{3}} kommen soll. Mit der zweiten wird eine {{4}} gewählt.
+
+Um Sitze im Parlament zu bekommen, muss eine Liste mindestens fünf Prozent erreichen. Wer das beste Ergebnis erzielt, stellt im Normalfall den oder die {{5}}. Diese Person wird anschließend vom Parlament gewählt.
+
+Erreicht niemand über 50 Prozent, kommt es zu einer {{6}}, also zu einem Zusammenschluss mehrerer Parteien. Gemeinsam bilden sie dann die {{7}}.`,
+    bank: [
+      'Staatsangehörigkeit', 'Stimmen', 'Bundestag', 'Partei', 'Bundeskanzler/in',
+      'Koalition', 'Regierung', 'Verfassung', 'Mehrheit', 'Abstimmung', 'Bürgerinitiative',
+    ],
+    gaps: [
+      { number: 1, answer: 'Staatsangehörigkeit', tests: 'Voraussetzung für das Wahlrecht',
+        explanation: 'Die deutsche Staatsangehörigkeit ist die Bedingung, um wählen zu dürfen — nicht der Wohnort.' },
+      { number: 2, answer: 'Stimmen', tests: 'Erst- und Zweitstimme',
+        explanation: 'Jede Person hat bei der Bundestagswahl zwei Stimmen: eine für eine Person, eine für eine Partei.' },
+      { number: 3, answer: 'Bundestag', tests: 'das deutsche Parlament',
+        explanation: 'Abgeordnete kommen in den Bundestag. Das ist das Parlament auf Bundesebene.' },
+      { number: 4, answer: 'Partei', tests: 'Zweitstimme für eine Liste',
+        explanation: 'Mit der Zweitstimme wählt man keine Person, sondern eine Partei.' },
+      { number: 5, answer: 'Bundeskanzler/in', tests: 'die Regierungsspitze',
+        explanation: 'Die stärkste Partei schlägt die Person für dieses Amt vor, gewählt wird sie vom Parlament.' },
+      { number: 6, answer: 'Koalition', tests: 'Zusammenschluss mehrerer Parteien',
+        explanation: 'Ohne eigene Mehrheit schließen sich Parteien zu einer Koalition zusammen.' },
+      { number: 7, answer: 'Regierung', tests: 'was aus der Koalition entsteht',
+        explanation: 'Die Koalitionsparteien bilden gemeinsam die Regierung.' },
+    ],
+  },
+  {
+    id: 'bank-b2-06',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B2',
+    title: 'Wörter für Veränderung',
+    instruction: 'Welches Wort passt wo? Vier Wörter bleiben übrig.',
+    minutes: 10,
+    focus: 'Kapitel 3, Wortschatz: sechs Nomen für Veränderung, die sich sehr ähnlich anhören und doch Verschiedenes meinen.',
+    text: `Die technische {{1}} sorgt in allen Bereichen für Veränderung. Durch die Digitalisierung ist in der Arbeitswelt vieles im {{2}}.
+
+Durch den {{3}} zum mobilen Arbeiten ist es möglich, zeitlich und örtlich flexibler zu arbeiten. Für viele Unternehmen war die Pandemie ein {{4}}: Plötzlich war das Arbeiten im Homeoffice für sehr viele Menschen möglich.
+
+Der technische {{5}} sorgt aber auch dafür, dass manche Berufe nicht mehr gefragt sind. Auf der anderen Seite entstehen neue Berufe, die gerade im {{6}} liegen.
+
+Wer die Stelle {{7}} will, sollte sich früh informieren. Manche Menschen müssen sich beruflich völlig {{8}}, andere reduzieren nur ihre Arbeitszeit.`,
+    bank: [
+      'Entwicklung', 'Umbruch', 'Wandel', 'Wendepunkt', 'Fortschritt', 'Trend',
+      'wechseln', 'umstellen', 'Bewegung', 'Richtung', 'tauschen', 'ersetzen',
+    ],
+    gaps: [
+      { number: 1, answer: 'Entwicklung', tests: 'Entwicklung — der lange, laufende Prozess',
+        explanation: 'Eine Entwicklung läuft über längere Zeit und hat keine feste Grenze.' },
+      { number: 2, answer: 'Umbruch', tests: 'im Umbruch sein',
+        explanation: 'Etwas ist im Umbruch, wenn sich vieles gleichzeitig und schnell ändert.' },
+      { number: 3, answer: 'Wandel', tests: 'Wandel — die grundsätzliche Veränderung',
+        explanation: 'Der Wandel beschreibt, dass etwas grundsätzlich anders wird als vorher.' },
+      { number: 4, answer: 'Wendepunkt', tests: 'Wendepunkt — der eine Moment',
+        explanation: 'Ein Wendepunkt ist ein einzelner Moment, ab dem es anders weitergeht.' },
+      { number: 5, answer: 'Fortschritt', tests: 'Fortschritt — Veränderung nach vorn',
+        explanation: 'Fortschritt meint eine Verbesserung, hier in der Technik.' },
+      { number: 6, answer: 'Trend', tests: 'im Trend liegen',
+        explanation: 'Etwas liegt im Trend, wenn es gerade besonders gefragt ist.' },
+      { number: 7, answer: 'wechseln', tests: 'die Stelle wechseln',
+        explanation: 'Man wechselt die Stelle. tauschen bräuchte einen Partner, der die eigene Stelle übernimmt.' },
+      { number: 8, answer: 'umstellen', tests: 'sich umstellen — sich anpassen',
+        explanation: 'Wer sich umstellt, passt sich an etwas Neues an. ersetzen ginge nur mit einem Objekt.' },
+    ],
+  },
+  {
+    id: 'bank-b2-07',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B2',
+    title: 'Wie flexibel ist der Mensch?',
+    instruction: 'Welches Wort passt wo? Drei Wörter bleiben übrig. Achten Sie auf die richtige Form.',
+    minutes: 12,
+    focus: 'Kapitel 3, Modul 4: die Wörter, mit denen man über Umzug, Anpassung und Routine spricht.',
+    text: `Nach dem Umzug brauche ich noch etwas Zeit, um mich an die neue Umgebung zu {{1}}. Mein Zimmer ist aber schon toll {{2}}, da werde ich mich sicher bald einleben.
+
+Über den Sportverein habe ich gleich nette Leute kennengelernt und unternehme viel mit ihnen. So {{3}} ich auch hier keine tollen Events.
+
+Das neue Jobangebot habe ich einfach {{4}}. Ich ziehe doch nicht {{5}} in eine andere Stadt!
+
+Natürlich gibt es Routinen in meiner Arbeit, die mich manchmal {{6}}. Aber ich weiß es sehr zu {{7}}, dass ich viele spannende Projekte betreuen darf.
+
+Wo ich nach dem Studium hinziehe, weiß ich noch nicht. Ich bin da eigentlich ziemlich {{8}}. Manche Veränderungen sind ohnehin {{9}} — die Zeit kann man nicht {{10}}.`,
+    bank: [
+      'gewöhnen', 'eingerichtet', 'vermisse', 'ignoriert', 'freiwillig', 'nerven',
+      'schätzen', 'flexibel', 'unausweichlich', 'zurückdrehen', 'verpasse', 'gelassen', 'zunächst',
+    ],
+    gaps: [
+      { number: 1, answer: 'gewöhnen', tests: 'sich an etwas gewöhnen',
+        explanation: 'Man gewöhnt sich an eine neue Umgebung. Nach zu steht der Infinitiv.' },
+      { number: 2, answer: 'eingerichtet', tests: 'eine Wohnung einrichten, Partizip II',
+        explanation: 'Nach ist steht das Partizip II. Ein Zimmer wird eingerichtet, nicht möbliert gebaut.' },
+      { number: 3, answer: 'vermisse', tests: 'vermissen gegen verpassen',
+        explanation: 'vermissen heißt: etwas fehlt mir. verpassen hieße: ich komme zu spät und bin nicht dabei.' },
+      { number: 4, answer: 'ignoriert', tests: 'etwas ignorieren, Partizip II',
+        explanation: 'Wer ein Angebot ignoriert, reagiert bewusst nicht darauf.' },
+      { number: 5, answer: 'freiwillig', tests: 'freiwillig als Adverb',
+        explanation: 'freiwillig heißt: ohne Zwang, aus eigener Entscheidung.' },
+      { number: 6, answer: 'nerven', tests: 'jdn. nerven',
+        explanation: 'Routinen nerven jemanden, wenn sie auf Dauer stören.' },
+      { number: 7, answer: 'schätzen', tests: 'etwas zu schätzen wissen',
+        explanation: 'Die feste Wendung lautet: Ich weiß es zu schätzen. Sie drückt Dankbarkeit aus.' },
+      { number: 8, answer: 'flexibel', tests: 'flexibel als Adjektiv',
+        explanation: 'Wer flexibel ist, legt sich nicht fest. gelassen wäre ruhig, nicht offen.' },
+      { number: 9, answer: 'unausweichlich', tests: 'unausweichlich — nicht vermeidbar',
+        explanation: 'Was unausweichlich ist, kommt auf jeden Fall. Man kann ihm nicht ausweichen.' },
+      { number: 10, answer: 'zurückdrehen', tests: 'die Zeit zurückdrehen',
+        explanation: 'Die feste Wendung für „das Vergangene rückgängig machen" lautet: die Zeit zurückdrehen.' },
+    ],
+  },
 ];
 
 export const BANK_BY_LEVEL = BANK_TASKS.reduce<Record<string, BankTask[]>>((acc, task) => {

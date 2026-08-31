@@ -1844,6 +1844,101 @@ Frau Ortner: Wie viele Urlaubstage gibt es denn? Und wie ist das mit dem Freizei
         evidence: 'Darin habe ich mehrjährige Erfahrung' },
     ],
   },
+  {
+    id: 'lesen-b2-04',
+    skill: 'lesen',
+    level: 'B2',
+    title: 'Jobwechsel — welche Faktoren sind entscheidend?',
+    instruction: 'Lesen Sie den Artikel und beantworten Sie die Fragen.',
+    minutes: 15,
+    focus: 'Kapitel 3, Modul 4: Zahlen und Aussagen in einem Zeitschriftenartikel auseinanderhalten — und merken, wenn der Text etwas gar nicht sagt.',
+    text: `Die Mehrheit der Beschäftigten ist laut einer Umfrage mit dem aktuellen Job zufrieden, dennoch sind immerhin gut 30 Prozent grundsätzlich wechselbereit. In einer neuen Studie wurde untersucht, was einen neuen Job für die Wechselwilligen überhaupt interessant macht.
+
+Wie nicht anders zu erwarten, steht ein attraktives Gehalt an erster Stelle. Dicht gefolgt wird der Geld-Faktor von zwei menschlichen Faktoren: einem guten Verhältnis unter Kollegen und Kolleginnen sowie zu den Vorgesetzten. Denn man möchte in der Arbeit eine angenehme Zeit verbringen, und dabei spielen eben die Menschen eine wichtige Rolle, mit denen man so viele Stunden täglich zusammenarbeitet.
+
+So ist die Fahrtdauer zur Arbeit für immerhin 67 Prozent wichtig — sie wünschen sich einen kurzen Arbeitsweg. Ebenso wäre für mehr als die Hälfte der Befragten auch eine flexible Arbeitszeit entscheidend bei einem Jobwechsel. Ein fester Arbeitsbeginn ist also im Gegensatz zu früher nicht mehr unattraktiv, sondern für viele einfach kein Thema mehr.
+
+Außerdem wollen die Befragten keine monotonen oder langweiligen Aufgaben übernehmen, sondern suchen die Herausforderung. Dass dies auch mehr Stress und Belastung mit sich bringt, wird dabei wohl manchmal vergessen. Viele Menschen setzen aber auch, wie 39 Prozent der Befragten angaben, auf gute Weiterbildungsmöglichkeiten. Dank dieser Faktoren können nämlich die Karrierechancen steigen.
+
+Ein Drittel der Befragten bestätigt, dass gute Aufstiegsmöglichkeiten für sie bei einem Jobwechsel relevant sind. Ebenfalls rund ein Drittel gibt an, die Möglichkeit zum Homeoffice haben zu wollen. Schließlich hat man dies in der Pandemie kennen und schätzen gelernt.`,
+    questions: [
+      { number: 1, question: 'Wie viele Beschäftigte würden grundsätzlich den Job wechseln?',
+        options: ['Etwa ein Drittel', 'Die deutliche Mehrheit', 'Weniger als ein Zehntel'], correctIndex: 0,
+        evidence: 'dennoch sind immerhin gut 30 Prozent grundsätzlich wechselbereit',
+        explanation: 'Gut 30 Prozent sind ungefähr ein Drittel. Die Mehrheit ist dagegen zufrieden und bleibt.' },
+      { number: 2, question: 'Was steht bei einem neuen Job an erster Stelle?',
+        options: ['Ein attraktives Gehalt', 'Ein kurzer Arbeitsweg', 'Die Möglichkeit zum Homeoffice'], correctIndex: 0,
+        evidence: 'steht ein attraktives Gehalt an erster Stelle',
+        explanation: 'Das Gehalt kommt zuerst, die menschlichen Faktoren folgen dicht dahinter.' },
+      { number: 3, question: 'Warum sind die Kolleginnen und Kollegen so wichtig?',
+        options: ['Weil sie über die Bezahlung mitentscheiden.', 'Weil man täglich viele Stunden mit ihnen zusammenarbeitet.', 'Weil sie die Weiterbildung organisieren.'], correctIndex: 1,
+        evidence: 'mit denen man so viele Stunden täglich zusammenarbeitet',
+        explanation: 'Der Text begründet es mit der gemeinsamen Zeit, nicht mit Geld oder Weiterbildung.' },
+      { number: 4, question: 'Was wünscht sich mehr als die Hälfte der Befragten?',
+        options: ['Eine flexible Arbeitszeit', 'Einen festen Arbeitsbeginn', 'Weniger Verantwortung'], correctIndex: 0,
+        evidence: 'wäre für mehr als die Hälfte der Befragten auch eine flexible Arbeitszeit entscheidend',
+        explanation: 'Ein fester Arbeitsbeginn ist laut Text für viele schlicht kein Thema mehr.' },
+      { number: 5, question: 'Was wird bei der Suche nach Herausforderung oft vergessen?',
+        options: ['Dass sie mehr Stress und Belastung bringt.', 'Dass sie schlechter bezahlt wird.', 'Dass sie längere Arbeitswege bedeutet.'], correctIndex: 0,
+        evidence: 'Dass dies auch mehr Stress und Belastung mit sich bringt, wird dabei wohl manchmal vergessen',
+        explanation: 'Der Text nennt ausdrücklich Stress und Belastung als übersehene Folge.' },
+      { number: 6, question: 'Wer bezahlt die Weiterbildungen?',
+        options: ['Immer der Arbeitgeber', 'Immer die Beschäftigten selbst', 'Steht nicht im Text'], correctIndex: 2,
+        evidence: '',
+        explanation: 'Der Text sagt nur, dass 39 Prozent auf gute Weiterbildungsmöglichkeiten setzen. Über die Kosten steht dort nichts.' },
+    ],
+  },
+  {
+    id: 'hoeren-b2-04',
+    skill: 'hoeren',
+    format: 'truefalse',
+    level: 'B2',
+    title: 'Das neue Büro',
+    instruction: 'Hören Sie das Gespräch. Sind die Aussagen richtig oder falsch?',
+    minutes: 12,
+    focus: 'Kapitel 3, Modul 3: einem Planungsgespräch folgen — Vorschlag, Bedenken und Zustimmung unterscheiden.',
+    text: `Herr Pinotti: Also, im zukünftigen Büro haben wir leider nicht mehr für jeden einen festen Arbeitsplatz. Es wird für ungefähr siebzig Prozent der Belegschaft reichen.
+
+Nadine: Und wie soll das funktionieren? Ich habe da Bedenken, ob man das so genau planen kann.
+
+Herr Pinotti: Deshalb mein Vorschlag: Zwei Tage Homeoffice pro Woche, drei Tage im Büro. Mehr als zwei Tage zu Hause soll niemand arbeiten.
+
+Nadine: Könnten wir nicht gemeinsam die Tage festlegen, an denen man kommt? Eine starre Regelung ist nämlich keine gute Lösung.
+
+Herr Pinotti: Das sehe ich genauso wie Sie. Feste Bürozeiten sind für niemanden langfristig planbar.
+
+Nadine: Mir fällt dazu ein, dass wir die Bürotage einfach am Ende der Woche in einen gemeinsamen Wochenplan eintragen könnten.
+
+Herr Pinotti: Einen Wochenplan finde ich einen guten Vorschlag. Und bei dringenden Terminen helfen dann flexible Absprachen.
+
+Nadine: Genau. Wir profitieren sicher alle davon, wenn wir uns generell an den Wochenplan halten.`,
+    questions: [
+      { number: 1, question: 'Im zukünftigen Büro gibt es genug Arbeitsplätze für alle.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'], correctIndex: 1,
+        evidence: 'nicht mehr für jeden einen festen Arbeitsplatz',
+        explanation: 'Die Plätze reichen nur für ungefähr siebzig Prozent der Belegschaft.' },
+      { number: 2, question: 'Die Kolleginnen und Kollegen dürfen nicht mehr als zwei Tage im Homeoffice arbeiten.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'], correctIndex: 0,
+        evidence: 'Mehr als zwei Tage zu Hause soll niemand arbeiten',
+        explanation: 'Der Vorschlag lautet zwei Tage Homeoffice und drei Tage Büro.' },
+      { number: 3, question: 'Feste Bürozeiten sind für alle langfristig planbar.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'], correctIndex: 1,
+        evidence: 'Feste Bürozeiten sind für niemanden langfristig planbar',
+        explanation: 'Herr Pinotti sagt das Gegenteil und stimmt Nadine damit zu.' },
+      { number: 4, question: 'Die Bürotage sollen am Ende der Woche in den Plan eingetragen werden.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'], correctIndex: 0,
+        evidence: 'die Bürotage einfach am Ende der Woche in einen gemeinsamen Wochenplan eintragen',
+        explanation: 'Das ist Nadines Vorschlag, den Herr Pinotti anschließend gut findet.' },
+      { number: 5, question: 'Bei dringenden Terminen sollen flexible Absprachen helfen.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'], correctIndex: 0,
+        evidence: 'bei dringenden Terminen helfen dann flexible Absprachen',
+        explanation: 'Herr Pinotti nennt das als Ergänzung zum Wochenplan.' },
+      { number: 6, question: 'Der Wochenplan wird von der Geschäftsleitung kontrolliert.',
+        options: ['Richtig', 'Falsch', 'Steht nicht im Text'], correctIndex: 2,
+        evidence: '',
+        explanation: 'Über eine Kontrolle sprechen die beiden nicht. Nadine sagt nur, dass sich alle daran halten sollten.' },
+    ],
+  },
 ];
 
 export const READING_BY_LEVEL = READING_TASKS.reduce<Record<string, ReadingTask[]>>((acc, task) => {
