@@ -1305,6 +1305,60 @@ Der Verein bietet alles, um die {{9}} der Jugendlichen zu entfalten und ihnen {{
         explanation: 'Aufzeigen kann man Perspektiven, also mögliche Wege in die Zukunft.' },
     ],
   },
+  {
+    id: 'bank-b2-04',
+    skill: 'sprachbausteine',
+    format: 'bank',
+    level: 'B2',
+    title: 'Der erste Tag im neuen Job',
+    instruction: 'Welches Wort passt in welche Lücke? Es bleiben Wörter übrig.',
+    minutes: 11,
+    focus: 'Kapitel 2: der Wortschatz des Berufseinstiegs — vorstellen, begrüßen, einarbeiten, Personalabteilung.',
+    text: `Wie war dein erster Tag im neuen Job? Schreib uns, welche {{1}} du gemacht hast!
+
+Also, ich war am ersten Tag total {{2}}. Dann hat mich meine neue Chefin nett {{3}} und mir das ganze Team {{4}}.
+
+Besonders ein Kollege war hilfsbereit und hat mir meinen Arbeitsplatz {{5}} und mir die wichtigsten Sachen erklärt.
+
+Ich war echt erstaunt, wie viel hier schon {{6}} abläuft — bei meiner alten {{7}} war das anders.
+
+Mein erster Arbeitstag war der 2. Januar, und fast niemand war da. Ich musste mich am Empfang {{8}}, dann hat mich jemand aus der {{9}} abgeholt.
+
+Ich habe auch gleich meine Passwörter und meinen Laptop {{10}} und musste mich dann selbst etwas einarbeiten.
+
+Meine Fähigkeiten und {{11}} konnte ich erst in der nächsten Woche zeigen, als alle wieder aus dem {{12}} zurück waren.`,
+    bank: [
+      'Erfahrungen', 'aufgeregt', 'begrüßt', 'vorgestellt', 'gezeigt', 'digital',
+      'Stelle', 'anmelden', 'Personalabteilung', 'erhalten', 'Kenntnisse', 'Urlaub',
+      'Bewerbung', 'Vertrag', 'entspannt',
+    ],
+    gaps: [
+      { number: 1, answer: 'Erfahrungen', tests: 'Erfahrungen machen', topicId: 'a2-woerter-verbinden',
+        explanation: 'Erfahrungen macht man. Es ist eine feste Nomen-Verb-Verbindung.' },
+      { number: 2, answer: 'aufgeregt', tests: 'aufgeregt sein', topicId: 'a1-adjective-predicate',
+        explanation: 'Vor einem ersten Arbeitstag ist man aufgeregt, nicht entspannt.' },
+      { number: 3, answer: 'begrüßt', tests: 'jdn. begrüßen', topicId: 'b2-meaning-differences',
+        explanation: 'begrüßen heißt jemanden empfangen, wenn er ankommt.' },
+      { number: 4, answer: 'vorgestellt', tests: 'jdm. jdn. vorstellen', topicId: 'b2-meaning-differences',
+        explanation: 'Menschen stellt man einander vor. darstellen hieße: verkörpern.' },
+      { number: 5, answer: 'gezeigt', tests: 'jdm. etw. zeigen', topicId: 'a1-dative-verbs',
+        explanation: 'zeigen steht mit Dativ der Person und Akkusativ der Sache.' },
+      { number: 6, answer: 'digital', tests: 'digital als Adverb', topicId: 'a1-adjective-predicate',
+        explanation: 'Hier beschreibt digital, wie etwas abläuft, also ohne Endung.' },
+      { number: 7, answer: 'Stelle', tests: 'die alte Stelle', topicId: 'b2-meaning-differences',
+        explanation: 'Die Stelle ist der Arbeitsplatz. Eine Bewerbung wäre der Vorgang davor.' },
+      { number: 8, answer: 'anmelden', tests: 'sich anmelden', topicId: 'a2-reflexive-verbs-core',
+        explanation: 'Am Empfang meldet man sich an. Das Verb ist reflexiv und trennbar.' },
+      { number: 9, answer: 'Personalabteilung', tests: 'die Personalabteilung', topicId: 'b2-wortbildung',
+        explanation: 'Das Genus kommt vom letzten Teil: die Abteilung.' },
+      { number: 10, answer: 'erhalten', tests: 'etw. erhalten', topicId: 'b2-meaning-differences',
+        explanation: 'erhalten heißt bekommen. Es ist die formellere Variante.' },
+      { number: 11, answer: 'Kenntnisse', tests: 'Kenntnisse zeigen', topicId: 'b1-warum-diese-endungen',
+        explanation: 'die Kenntnis, die Kenntnisse — eine der femininen Ausnahmen bei -nis.' },
+      { number: 12, answer: 'Urlaub', tests: 'aus dem Urlaub zurück sein', topicId: 'a2-fixed-case-prepositions',
+        explanation: 'aus + Dativ: aus dem Urlaub zurück.' },
+    ],
+  },
 ];
 
 export const BANK_BY_LEVEL = BANK_TASKS.reduce<Record<string, BankTask[]>>((acc, task) => {

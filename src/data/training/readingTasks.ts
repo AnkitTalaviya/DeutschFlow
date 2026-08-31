@@ -1686,6 +1686,164 @@ Person 4: Ich gebe Kindern aus dem Viertel Fußballtraining, jeden Samstagvormit
       },
     ],
   },
+  {
+    id: 'lesen-b2-03',
+    skill: 'lesen',
+    level: 'B2',
+    title: 'Arbeiten ohne Führungskraft',
+    instruction: 'Lesen Sie die beiden Meinungen und beantworten Sie die Fragen.',
+    minutes: 14,
+    focus: 'Kapitel 2, Modul 3: in einem Pro-und-Contra-Text erkennen, wer was behauptet und womit er es begründet.',
+    text: `PRO — Vera Kislowski, 31 Jahre
+
+Seit zwei Jahren arbeite ich in einem kleinen Start-up-Unternehmen in Bremen. Vorher habe ich in einer klassisch strukturierten Firma gearbeitet. Wenn dort etwas entschieden werden musste, war allein die Chefetage zuständig.
+
+In meinem Job ist das ganz anders, und meiner Meinung nach ist eine Arbeit ohne Chefin eine tolle Chance für alle. Wenn eine Firma kreative Ideen umsetzen möchte, dann ist es wichtig, allen im Team viel Entscheidungsfreiheit zu geben.
+
+Braucht man für eine Idee Unterstützung, dann sucht man sich ein kleines Team. Falls man auch dann zu keinem Ergebnis kommt, holt man noch mehr Leute ins Team.
+
+Wir fühlen uns alle verantwortlich für die Projekte der Firma, deshalb engagiert man sich auch für andere. Die Identifikation mit der eigenen Firma ist dadurch groß, und die Leute wechseln viel seltener ihre Stelle.
+
+CONTRA — Felix Feneberg, 42 Jahre
+
+Arbeiten ohne Chef oder Chefin klingt erstmal reizvoll, aber so einfach ist das meines Erachtens nicht. Was ist mit Ehrgeiz und Karriere? Wenn man in einer cheflosen Firma arbeitet, dann kann man keine Karriere im klassischen Sinn machen.
+
+Eine Firma ohne Hierarchien ist deshalb vielleicht wenig attraktiv für Top-Personal. Außerdem gibt es auch viele Menschen, die nicht eigenverantwortlich arbeiten möchten. Brauchen sie Unterstützung, dann holen sie sich diese am liebsten von der Führungskraft.
+
+Ein wichtiger Aspekt ist auch, um welche Branche es sich handelt. Bei der Produktion von Waren muss es doch jemanden geben, der den Überblick hat und Aufgaben verteilt.
+
+Natürlich kann die Führungskraft auch die Mitarbeitenden einbinden, sofern diese das wollen und können. Aber niemand sollte gezwungen werden, diesen Trend mitzumachen, wenn er oder sie sich das nicht wünscht.`,
+    questions: [
+      { number: 1,
+        question: 'Was war in Vera Kislowskis früherer Firma anders?',
+        options: [
+          'Entscheidungen traf dort nur die Chefetage.',
+          'Es gab dort überhaupt keine Hierarchien.',
+          'Sie durfte dort keine eigenen Ideen einbringen.',
+        ],
+        correctIndex: 0,
+        explanation: 'Sie nennt genau diesen Unterschied als Erstes.',
+        evidence: 'war allein die Chefetage zuständig' },
+      { number: 2,
+        question: 'Warum wechseln die Leute in ihrer jetzigen Firma seltener die Stelle?',
+        options: [
+          'Weil die Bezahlung besser ist.',
+          'Weil die Identifikation mit der Firma groß ist.',
+          'Weil es kaum andere Stellen in Bremen gibt.',
+        ],
+        correctIndex: 1,
+        explanation: 'Sie führt die geringe Fluktuation direkt auf die Identifikation zurück.',
+        evidence: 'Die Identifikation mit der eigenen Firma ist dadurch groß' },
+      { number: 3,
+        question: 'Welches Problem sieht Felix Feneberg für ehrgeizige Beschäftigte?',
+        options: [
+          'Sie müssen zu viele Entscheidungen selbst treffen.',
+          'Sie können keine Karriere im klassischen Sinn machen.',
+          'Sie verdienen in flachen Hierarchien weniger.',
+        ],
+        correctIndex: 1,
+        explanation: 'Er verbindet Ehrgeiz und Karriere ausdrücklich mit diesem Nachteil.',
+        evidence: 'kann man keine Karriere im klassischen Sinn machen' },
+      { number: 4,
+        question: 'Wovon hängt es laut Feneberg ab, ob das Konzept funktioniert?',
+        options: ['Von der Größe der Firma', 'Von der Branche', 'Vom Alter der Mitarbeitenden'],
+        correctIndex: 1,
+        explanation: 'Er nennt die Branche als wichtigen Aspekt und begründet das mit der Warenproduktion.',
+        evidence: 'um welche Branche es sich handelt' },
+      { number: 5,
+        question: 'Was hält Feneberg für inakzeptabel?',
+        options: [
+          'Dass Führungskräfte Mitarbeitende einbinden.',
+          'Dass jemand zu diesem Arbeitsmodell gezwungen wird.',
+          'Dass Start-ups ohne Hierarchien arbeiten.',
+        ],
+        correctIndex: 1,
+        explanation: 'Sein Schlusssatz zieht genau diese Grenze.',
+        evidence: 'niemand sollte gezwungen werden' },
+      { number: 6,
+        question: 'Was sagen beide Texte übereinstimmend?',
+        options: [
+          'Flache Hierarchien passen zu jeder Firma.',
+          'Ohne Führungskraft arbeitet man effektiver.',
+          'Steht nicht im Text',
+        ],
+        correctIndex: 2,
+        explanation: 'Es gibt keine gemeinsame Aussage: Kislowski hält das Modell für eine Chance für alle, Feneberg sieht Grenzen.',
+        evidence: '' },
+    ],
+  },
+  {
+    id: 'hoeren-b2-03',
+    skill: 'hoeren',
+    level: 'B2',
+    title: 'Zwei Vorstellungsgespräche',
+    instruction: 'Hören Sie die beiden Ausschnitte und beantworten Sie die Fragen.',
+    minutes: 12,
+    focus: 'Kapitel 2, Modul 4: heraushören, wer souverän antwortet und wer sich selbst im Weg steht.',
+    text: `Gespräch 1
+
+Personalchefin: Guten Morgen, Herr Laue. Haben Sie den Weg zu uns gut gefunden?
+Herr Laue: Guten Morgen. Ja, danke. Ich hatte ja eine sehr gute Beschreibung von Ihnen bekommen. Das hat perfekt funktioniert.
+Personalchefin: Sehr schön. Vielleicht beginnen wir gleich mit der ersten Frage: Was reizt Sie an einer Tätigkeit als Informatiker bei uns?
+Herr Laue: Ihre Firma ist im Bereich der regenerativen Energien sehr bekannt. Diese Energien sind die Zukunft. Deshalb hat mich die Stelle sofort interessiert.
+Personalchefin: Was qualifiziert Sie für die Mitarbeit bei uns?
+Herr Laue: Sie haben geschrieben, dass Sie bei der Entwicklung von Datenbanken Unterstützung suchen. Darin habe ich mehrjährige Erfahrung.
+Personalchefin: Wir sind ein Unternehmen, das weltweit tätig ist. Könnten Sie sich vorstellen, für eine Weile im Ausland zu arbeiten?
+Herr Laue: Natürlich. Ich war bereits mehrfach beruflich im Ausland und habe sehr gern in internationalen Teams gearbeitet.
+
+Gespräch 2
+
+Personalchef: Schön, Sie kennenzulernen. Erzählen Sie doch kurz, warum Sie sich beworben haben.
+Frau Ortner: Ähm, ja. Also, ich suche halt etwas Neues.
+Personalchef: Und was sind Ihre Stärken?
+Frau Ortner: Schwer zu sagen. Das müssten eigentlich andere beurteilen.
+Personalchef: Wo sehen Sie sich in fünf Jahren?
+Frau Ortner: Puh. Darüber habe ich ehrlich gesagt noch nie nachgedacht.
+Personalchef: Haben Sie Fragen an uns?
+Frau Ortner: Wie viele Urlaubstage gibt es denn? Und wie ist das mit dem Freizeitausgleich?`,
+    questions: [
+      { number: 1,
+        question: 'Wie reagiert Herr Laue auf die erste Frage?',
+        options: ['Er antwortet knapp und unsicher.', 'Er begründet sein Interesse mit der Branche.', 'Er stellt sofort eine Gegenfrage.'],
+        correctIndex: 1,
+        explanation: 'Er nennt die regenerativen Energien und nennt sie die Zukunft.',
+        evidence: 'Diese Energien sind die Zukunft' },
+      { number: 2,
+        question: 'Womit begründet Herr Laue seine Qualifikation?',
+        options: ['Mit seinem Studium', 'Mit mehrjähriger Erfahrung mit Datenbanken', 'Mit einem Praktikum im Ausland'],
+        correctIndex: 1,
+        explanation: 'Er greift die Anforderung aus der Anzeige auf und belegt sie mit Erfahrung.',
+        evidence: 'Darin habe ich mehrjährige Erfahrung' },
+      { number: 3,
+        question: 'Wie steht Herr Laue zu einem Auslandseinsatz?',
+        options: ['Er lehnt ihn höflich ab.', 'Er zögert und will es sich überlegen.', 'Er stimmt zu und verweist auf Erfahrung.'],
+        correctIndex: 2,
+        explanation: 'Er sagt natürlich und nennt frühere Auslandseinsätze.',
+        evidence: 'Ich war bereits mehrfach beruflich im Ausland' },
+      { number: 4,
+        question: 'Was macht Frau Ortner bei der Frage nach ihren Stärken?',
+        options: ['Sie nennt zwei konkrete Stärken.', 'Sie weicht der Frage aus.', 'Sie fragt zurück, was gemeint ist.'],
+        correctIndex: 1,
+        explanation: 'Sie schiebt die Einschätzung auf andere ab, statt selbst zu antworten.',
+        evidence: 'Das müssten eigentlich andere beurteilen' },
+      { number: 5,
+        question: 'Was ist an Frau Ortners Frage am Ende problematisch?',
+        options: [
+          'Fragen sind im Vorstellungsgespräch nicht erlaubt.',
+          'Fragen nach Urlaub und Freizeitausgleich machen sich zu Beginn schlecht.',
+          'Sie hätte die Frage schriftlich stellen müssen.',
+        ],
+        correctIndex: 1,
+        explanation: 'Das Kapitel nennt genau diese Fragen als Fettnäpfchen im ersten Gespräch.',
+        evidence: 'Wie viele Urlaubstage gibt es denn?' },
+      { number: 6,
+        question: 'Welches Gespräch verläuft insgesamt souveräner?',
+        options: ['Gespräch 1', 'Gespräch 2', 'Beide etwa gleich'],
+        correctIndex: 0,
+        explanation: 'Herr Laue antwortet ausführlich und begründet; Frau Ortner antwortet knapp und ausweichend.',
+        evidence: 'Darin habe ich mehrjährige Erfahrung' },
+    ],
+  },
 ];
 
 export const READING_BY_LEVEL = READING_TASKS.reduce<Record<string, ReadingTask[]>>((acc, task) => {

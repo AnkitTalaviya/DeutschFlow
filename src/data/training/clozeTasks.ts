@@ -2100,6 +2100,67 @@ Ich muss zugeben, ich habe mich am Anfang etwas {{12}} — aber das hat sich sch
       },
     ],
   },
+  {
+    id: 'cloze-b2-09',
+    skill: 'sprachbausteine',
+    level: 'B2',
+    title: 'Ein Anschreiben',
+    instruction: 'Welches Wort passt? Wählen Sie a, b oder c.',
+    minutes: 12,
+    focus: 'Kapitel 2, Modul 2: die festen Wendungen eines Bewerbungsanschreibens und die Verben, die sich sehr ähnlich sehen.',
+    text: `Sehr geehrte Frau Polster,
+
+Ihr Unternehmen ist mir rund um das Thema Wohntrends sehr positiv {{1}}. Nun suchen Sie einen Social-Media-Manager, der Ihre Angebote in den digitalen Netzwerken präsentiert.
+
+Da ich mich beruflich {{2}} möchte, bin ich auf der Suche nach einer neuen Herausforderung. An dieser Stelle {{3}} mich besonders die unterschiedlichen Aufgaben.
+
+Seit drei Jahren bin ich als Projektleiter in einer Agentur {{4}} und bringe meine Erfahrungen aus diesem Bereich gern in Ihr Unternehmen ein.
+
+Bereits während meines Studiums arbeitete ich für mehrere Start-ups und {{5}} dabei viele Möglichkeiten kennen, Produkte in den sozialen Medien zu präsentieren.
+
+Ich {{6}} mehrere Sprachen auf hohem Niveau und arbeite gern mit Menschen unterschiedlicher Herkunft zusammen.
+
+Von der Tätigkeit in Ihrem Unternehmen {{7}} ich mir innovative berufliche Themenfelder. Von meinen Fähigkeiten {{8}} ich Sie gern in einem persönlichen Gespräch.
+
+Ab dem 1. Juli kann ich Ihnen meine Mitarbeit {{9}}.
+
+Über eine Einladung zu einem persönlichen Vorstellungsgespräch {{10}} ich mich sehr.
+
+Mit freundlichen Grüßen
+Damian Tauber`,
+    gaps: [
+      { number: 1, options: ['aufgefallen', 'angefallen', 'eingefallen'], correctIndex: 0,
+        tests: 'jdm. auffallen — einen Eindruck hinterlassen', topicId: 'b1-verb-prefixes-system',
+        explanation: 'Etwas fällt jemandem auf, wenn es bemerkt wird. einfallen heißt: eine Idee haben.' },
+      { number: 2, options: ['verwandeln', 'verändern', 'verwechseln'], correctIndex: 1,
+        tests: 'sich beruflich verändern', topicId: 'b2-meaning-differences',
+        explanation: 'sich verändern heißt hier: die Stelle wechseln. verwandeln wäre eine Verwandlung in etwas anderes.' },
+      { number: 3, options: ['passen', 'reizen', 'gefallen'], correctIndex: 1,
+        tests: 'jdn. an etw. reizen', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'An einer Stelle reizt einen etwas. Das ist die feste Wendung im Anschreiben.' },
+      { number: 4, options: ['tätig', 'arbeitend', 'beschäftigt'], correctIndex: 0,
+        tests: 'tätig sein in/bei + Dativ', topicId: 'b2-verb-patterns-advanced',
+        explanation: 'tätig sein ist die formelle Wendung für arbeiten und passt in ein Anschreiben.' },
+      { number: 5, options: ['lernte', 'kannte', 'wusste'], correctIndex: 0,
+        tests: 'etwas kennenlernen im Präteritum', topicId: 'b1-irregular-praeteritum',
+        explanation: 'kennenlernen wird getrennt: lernte … kennen. kannte hieße: schon vorher gewusst.' },
+      { number: 6, options: ['beherrsche', 'herrsche', 'verstehe'], correctIndex: 0,
+        tests: 'eine Sprache beherrschen', topicId: 'b2-meaning-differences',
+        explanation: 'Eine Sprache beherrscht man. herrschen allein bedeutet regieren.' },
+      { number: 7, options: ['verspreche', 'erhoffe', 'erwarte'], correctIndex: 1,
+        tests: 'sich erhoffen von + Dativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Von der Tätigkeit erhoffe ich mir etwas. Die Wendung ist reflexiv und steht mit von.' },
+      { number: 8, options: ['überzeuge', 'überrede', 'übernehme'], correctIndex: 0,
+        tests: 'jdn. von etw. überzeugen', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Von etwas überzeugt man jemanden. überreden hieße: zu etwas drängen.' },
+      { number: 9, options: ['anbieten', 'vorstellen', 'einstellen'], correctIndex: 0,
+        tests: 'jdm. seine Mitarbeit anbieten', topicId: 'b2-verb-patterns-advanced',
+        explanation: 'Die feste Schlussformel lautet: Ich kann Ihnen meine Mitarbeit anbieten.' },
+      { number: 10, options: ['freue', 'erfreue', 'bedanke'], correctIndex: 0,
+        tests: 'sich freuen über + Akkusativ', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Über eine Einladung freut man sich. bedanken bräuchte ein für.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {

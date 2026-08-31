@@ -28,13 +28,14 @@ export const B2_CATEGORIES = [
 ];
 
 export async function loadB2GrammarTopics(): Promise<GrammarTopic[]> {
-  const [part1, part2, part3, part4, part5, part6] = await Promise.all([
+  const [part1, part2, part3, part4, part5, part6, part7] = await Promise.all([
     import('./b2GrammarPart1'),
     import('./b2GrammarPart2'),
     import('./b2GrammarPart3'),
     import('./b2GrammarPart4'),
     import('./b2GrammarPart5'),
-    import('./b2GrammarPart6')
+    import('./b2GrammarPart6'),
+    import('./b2GrammarPart7')
   ]);
 
   const base = [
@@ -43,7 +44,8 @@ export async function loadB2GrammarTopics(): Promise<GrammarTopic[]> {
     ...part3.b2GrammarPart3,
     ...part4.b2GrammarPart4,
     ...part5.b2GrammarPart5,
-    ...part6.b2GrammarPart6
+    ...part6.b2GrammarPart6,
+    ...part7.b2GrammarPart7
   ];
 
   // Depth patches are appended, never substituted — see ../grammarDepth.ts.
