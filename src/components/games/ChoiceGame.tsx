@@ -20,6 +20,13 @@ export interface ChoiceQuestion {
   hint?: string;
   options: string[];
   answer: string;
+  /**
+   * A line shown only after answering — the rule the question was about.
+   *
+   * Separate from `hint` because `hint` is visible while choosing: putting
+   * "warten auf + Akkusativ" there would print the answer above the options.
+   */
+  note?: string;
 }
 
 interface ChoiceGameProps {
@@ -166,7 +173,20 @@ export function ChoiceGame({
           exit={{ opacity: 0, y: -12 }}
           className="rounded-3xl bg-gradient-to-br from-[#0E2547] to-[#1a3a6b] p-8 text-center shadow-lg"
         >
-          <p className="font-display text-4xl leading-tight tracking-tight text-white">
+          {/*
+            Sized to the prompt. This started at a fixed text-4xl, which is
+            right for "der Tisch" and far too large once a game began passing
+            whole sentences — the gapped-sentence games would have overflowed
+            the card on a phone.
+          */}
+          <p
+            className={cn(
+              'font-display leading-tight tracking-tight text-white',
+              question.prompt.length > 60 ? 'text-xl'
+                : question.prompt.length > 30 ? 'text-2xl'
+                : 'text-4xl',
+            )}
+          >
             {question.prompt}
           </p>
           {question.hint && (
@@ -204,11 +224,16 @@ export function ChoiceGame({
       </div>
 
       {/* The point of a round is learning which one it was, not the score. */}
-      <div className="min-h-[1.5rem] text-center">
+      <div className="min-h-[1.5rem] space-y-1 text-center">
         {answered && picked !== question.answer && (
           <p className="text-sm font-bold text-df-tx3">
             {t('games.correctWas', { answer: question.answer })}
           </p>
+        )}
+        {/* Shown whether the answer was right or wrong: getting a preposition
+            right without knowing its case is half the pair. */}
+        {answered && question.note && (
+          <p className="font-mono text-xs font-bold text-df-tx4">{question.note}</p>
         )}
       </div>
     </div>

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
-import { Gamepad2, Pencil, Plus, Puzzle, Scale, Search, Shuffle, Swords, Target, TextCursorInput, Trophy, X } from 'lucide-react';
+import { Gamepad2, Pencil, Plus, Link2, Puzzle, Scale, Search, Shuffle, Swords, Target, TextCursorInput, Trophy, X } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { sendGameReaction } from '../../lib/games/challengeService';
 import { modalRegistry } from '../../lib/navigation/modalRegistry';
@@ -26,6 +26,7 @@ const GAME_ICONS: Record<GameType, React.ComponentType<{ size: number; className
   'plural-meister': Plus,
   'wortsuche':      Search,
   'satzbau':        Puzzle,
+  'praepositionsjagd': Link2,
   'satzluecke':     TextCursorInput,
   'sortierduell':   Scale,
 };

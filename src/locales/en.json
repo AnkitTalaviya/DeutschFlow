@@ -241,6 +241,8 @@
     "correctWas": "It was {{answer}}",
     "satzbau": "Satzbau",
     "satzbauDesc": "Put the German sentence in the right order",
+    "praepositionsjagd": "Präpositionsjagd",
+    "praepositionsjagdDesc": "Which preposition does the verb take? warten … auf, not für",
     "satzluecke": "Satzlücke",
     "satzlueckeDesc": "Which word does the sentence need? B2.1 Kapitel 1-3",
     "kapitelSection": "B2.1 Kapitel",

@@ -86,6 +86,14 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     roundSize: 8,
     group: 'classic',
   },
+  'praepositionsjagd': {
+    labelKey: 'games.praepositionsjagd',
+    descKey: 'games.praepositionsjagdDesc',
+    emoji: '🔗',
+    bgClass: 'from-fuchsia-500 to-fuchsia-800',
+    roundSize: 12,
+    group: 'classic',
+  },
   'satzluecke': {
     labelKey: 'games.satzluecke',
     descKey: 'games.satzlueckeDesc',

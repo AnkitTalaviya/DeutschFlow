@@ -108,6 +108,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     'plural-meister': 'medium',
     'wortsuche': 'medium',
     'satzbau': 'medium',
+    'praepositionsjagd': 'medium',
     'satzluecke': 'medium',
     'sortierduell': 'medium',
   });

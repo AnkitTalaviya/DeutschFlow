@@ -8,6 +8,7 @@ export type GameType =
   | 'plural-meister'
   | 'wortsuche'
   | 'satzbau'
+  | 'praepositionsjagd'
   // Drawn from the B2.1 Kapitel 1-3 decks rather than the general word pool.
   | 'satzluecke'
   | 'sortierduell';
@@ -58,6 +59,7 @@ const GAME_CODES: Record<GameType, string> = {
   'plural-meister': 'PM',
   'wortsuche':      'WG',
   'satzbau':        'SZ',
+  'praepositionsjagd': 'PR',
   'satzluecke':     'SL',
   'sortierduell':   'SD',
 };

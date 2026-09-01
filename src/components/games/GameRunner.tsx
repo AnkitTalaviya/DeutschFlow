@@ -20,6 +20,7 @@ import { ArtikelDuell } from './ArtikelDuell';
 import { PluralMeister } from './PluralMeister';
 import { Wortsuche } from './Wortsuche';
 import { Satzbau } from './Satzbau';
+import { Praepositionsjagd } from './Praepositionsjagd';
 import { Satzluecke } from './Satzluecke';
 import { Sortierduell } from './Sortierduell';
 import { useLiveRace } from '../../hooks/useLiveRace';
@@ -120,6 +121,8 @@ export function GameRunner({
       return <Wortsuche seed={seed} wordCount={count} {...shared} />;
     case 'satzbau':
       return <Satzbau seed={seed} questionCount={count} {...shared} />;
+    case 'praepositionsjagd':
+      return <Praepositionsjagd seed={seed} questionCount={count} {...shared} />;
     case 'satzluecke':
       return <Satzluecke seed={seed} questionCount={count} kapitel={kapitel} {...shared} />;
     case 'sortierduell':
