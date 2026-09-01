@@ -14,6 +14,8 @@
 import { seededShuffle } from './gameTypes';
 import { KAPITEL_POOL } from '../../data/games/kapitelPool.generated';
 import type { KapitelWord } from '../../data/games/kapitelPool.generated';
+import { SORT_MODES } from '../../data/games/kapitelItems';
+import type { SortItem, SortMode, SortModeSpec } from '../../data/games/kapitelItems';
 import type { GameDifficulty, KapitelScope } from './gameTypes';
 
 // KapitelScope lives in gameTypes because it travels in a challenge payload,
@@ -104,4 +106,58 @@ export function buildSatzlueckeRound(
       options: seededShuffle([word.surface, ...distractors], seed + i),
     };
   });
+}
+
+// ── Sortierduell ─────────────────────────────────────────────────────────────
+
+export interface SortRound {
+  mode: SortMode;
+  titleKey: string;
+  leftKey: string;
+  rightKey: string;
+  items: SortItem[];
+}
+
+/**
+ * Which sorts a chapter offers.
+ *
+ * Kapitel 1 teaches duzen and siezen; Kapitel 3 teaches the participles and the
+ * genitive prepositions; the verb-position contrast runs through Kapitel 2 and
+ * 3 both. 'all' offers everything.
+ */
+export function sortModesFor(scope: KapitelScope): SortModeSpec[] {
+  if (scope === 'all') return SORT_MODES;
+  const matching = SORT_MODES.filter((m) => (m.kapitel as string[]).includes(scope));
+  // Kapitel 2 alone only has verbstellung, and a chapter must never come back
+  // empty — the learner picked it.
+  return matching.length > 0 ? matching : SORT_MODES;
+}
+
+/**
+ * One sort, balanced between the two baskets.
+ *
+ * The balance is the point. A round that happened to be nine lefts and one
+ * right can be won by tapping the same side ten times, which teaches the
+ * opposite of the contrast. Taking half from each side and shuffling the result
+ * means the only way through is to read each item.
+ */
+export function buildSortRound(
+  count: number,
+  seed: number,
+  scope: KapitelScope = 'all',
+): SortRound {
+  const modes = sortModesFor(scope);
+  const spec = modes[Math.abs(seed) % modes.length];
+
+  const half = Math.floor(count / 2);
+  const left = seededShuffle(spec.items.filter((i) => !i.right), seed).slice(0, count - half);
+  const right = seededShuffle(spec.items.filter((i) => i.right), seed + 101).slice(0, half);
+
+  return {
+    mode: spec.mode,
+    titleKey: spec.titleKey,
+    leftKey: spec.leftKey,
+    rightKey: spec.rightKey,
+    items: seededShuffle([...left, ...right], seed + 7),
+  };
 }

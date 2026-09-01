@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
-import { Gamepad2, Pencil, Plus, Puzzle, Search, Shuffle, Swords, Target, TextCursorInput, Trophy, X } from 'lucide-react';
+import { Gamepad2, Pencil, Plus, Puzzle, Scale, Search, Shuffle, Swords, Target, TextCursorInput, Trophy, X } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { sendGameReaction } from '../../lib/games/challengeService';
 import { modalRegistry } from '../../lib/navigation/modalRegistry';
@@ -27,6 +27,7 @@ const GAME_ICONS: Record<GameType, React.ComponentType<{ size: number; className
   'wortsuche':      Search,
   'satzbau':        Puzzle,
   'satzluecke':     TextCursorInput,
+  'sortierduell':   Scale,
 };
 // Labels come from the catalogue, which is the one place a game is described.
 // This used to be a local map of the original three games, so the four added

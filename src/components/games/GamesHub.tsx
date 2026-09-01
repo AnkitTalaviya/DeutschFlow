@@ -109,6 +109,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     'wortsuche': 'medium',
     'satzbau': 'medium',
     'satzluecke': 'medium',
+    'sortierduell': 'medium',
   });
 
   // On mount: check if we're arriving from a PendingChallengeModal "Accept & Play"

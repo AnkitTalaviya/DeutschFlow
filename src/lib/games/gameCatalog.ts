@@ -94,6 +94,14 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     roundSize: 12,
     group: 'kapitel',
   },
+  'sortierduell': {
+    labelKey: 'games.sortierduell',
+    descKey: 'games.sortierduellDesc',
+    emoji: '⚖️',
+    bgClass: 'from-cyan-500 to-cyan-800',
+    roundSize: 20,
+    group: 'kapitel',
+  },
 };
 
 /** Hub order. Object key order, so the catalogue above is the running order. */

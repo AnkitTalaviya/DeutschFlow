@@ -9,7 +9,8 @@ export type GameType =
   | 'wortsuche'
   | 'satzbau'
   // Drawn from the B2.1 Kapitel 1-3 decks rather than the general word pool.
-  | 'satzluecke';
+  | 'satzluecke'
+  | 'sortierduell';
 export type GameDifficulty = 'easy' | 'medium' | 'hard';
 export type GameMode = 'computer' | 'challenge';
 
@@ -58,6 +59,7 @@ const GAME_CODES: Record<GameType, string> = {
   'wortsuche':      'WG',
   'satzbau':        'SZ',
   'satzluecke':     'SL',
+  'sortierduell':   'SD',
 };
 
 const GAME_BY_CODE: Record<string, GameType> = Object.fromEntries(

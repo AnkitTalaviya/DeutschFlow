@@ -21,6 +21,7 @@ import { PluralMeister } from './PluralMeister';
 import { Wortsuche } from './Wortsuche';
 import { Satzbau } from './Satzbau';
 import { Satzluecke } from './Satzluecke';
+import { Sortierduell } from './Sortierduell';
 import { useLiveRace } from '../../hooks/useLiveRace';
 import type { GameDifficulty, GameMode, GameType, GameWord } from '../../lib/games/gameTypes';
 import type { KapitelScope } from '../../lib/games/kapitelRounds';
@@ -121,5 +122,7 @@ export function GameRunner({
       return <Satzbau seed={seed} questionCount={count} {...shared} />;
     case 'satzluecke':
       return <Satzluecke seed={seed} questionCount={count} kapitel={kapitel} {...shared} />;
+    case 'sortierduell':
+      return <Sortierduell seed={seed} itemCount={count} kapitel={kapitel} {...shared} />;
   }
 }
