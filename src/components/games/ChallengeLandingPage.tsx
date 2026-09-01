@@ -61,6 +61,9 @@ export function ChallengeLandingPage({ code, onSignIn }: { code: string; onSignI
           // Older links carry no difficulty; 'medium' is what this page used
           // to hardcode for everyone, so that stays the fallback.
           difficulty={payload.d ?? 'medium'}
+          // Same story for the chapter scope: a link made before the Kapitel
+          // games existed was a mixed round, so 'all' is the honest default.
+          kapitel={payload.k ?? 'all'}
           opponentName={payload.n}
           opponentScore={target}
           onComplete={(final) => { setScore(final); setPhase('result'); }}

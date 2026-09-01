@@ -13,6 +13,20 @@ export type GameType =
 export type GameDifficulty = 'easy' | 'medium' | 'hard';
 export type GameMode = 'computer' | 'challenge';
 
+/**
+ * Which B2.1 chapter a Kapitel game draws from; 'all' mixes the three.
+ *
+ * Declared here rather than beside the round builders because it travels in a
+ * challenge payload, and the payload must not depend on the generated pool.
+ */
+export type KapitelScope = 'all' | 'k1' | 'k2' | 'k3';
+
+export const KAPITEL_SCOPES: KapitelScope[] = ['all', 'k1', 'k2', 'k3'];
+
+export function isKapitelScope(value: unknown): value is KapitelScope {
+  return typeof value === 'string' && (KAPITEL_SCOPES as string[]).includes(value);
+}
+
 export interface AcceptedChallengeIntent {
   challengeId: string;
   challengerId: string;
@@ -21,6 +35,8 @@ export interface AcceptedChallengeIntent {
   difficulty: GameDifficulty;
   challengerScore: number;
   challengerName: string;
+  /** Absent on challenges sent before Kapitel games existed. */
+  kapitel?: KapitelScope;
 }
 
 export interface GameWord {
@@ -64,6 +80,17 @@ export interface ChallengePayload {
    * the same seed and then compared scores.
    */
   d?: GameDifficulty;
+  /**
+   * Chapter scope for the Kapitel games, for exactly the same reason as `d`.
+   *
+   * A Kapitel 1 round and a mixed round are different games even from one
+   * seed, so a sender who played Kapitel 1 and a recipient defaulted to the
+   * mixed pool would answer different sentences and still compare scores.
+   *
+   * Optional, so every link made before this existed still opens; it falls
+   * back to 'all', which is what those rounds were.
+   */
+  k?: KapitelScope;
 }
 
 /**

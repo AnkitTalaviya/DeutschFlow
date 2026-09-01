@@ -13,17 +13,14 @@
  */
 import { seededShuffle } from './gameTypes';
 import { KAPITEL_POOL } from '../../data/games/kapitelPool.generated';
-import type { Kapitel, KapitelWord } from '../../data/games/kapitelPool.generated';
-import type { GameDifficulty } from './gameTypes';
+import type { KapitelWord } from '../../data/games/kapitelPool.generated';
+import type { GameDifficulty, KapitelScope } from './gameTypes';
 
-/** 'all' plays the three chapters mixed. */
-export type KapitelScope = Kapitel | 'all';
-
-export const KAPITEL_SCOPES: KapitelScope[] = ['all', 'k1', 'k2', 'k3'];
-
-export function isKapitelScope(value: unknown): value is KapitelScope {
-  return typeof value === 'string' && (KAPITEL_SCOPES as string[]).includes(value);
-}
+// KapitelScope lives in gameTypes because it travels in a challenge payload,
+// which must not depend on the generated pool. Re-exported here so the round
+// builders and the games that use them have one import.
+export { KAPITEL_SCOPES, isKapitelScope } from './gameTypes';
+export type { KapitelScope } from './gameTypes';
 
 /**
  * Difficulty is CEFR level, the same way rounds.ts treats it — the clock is the

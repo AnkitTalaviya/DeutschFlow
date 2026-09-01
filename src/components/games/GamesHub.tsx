@@ -18,7 +18,7 @@ import { GameRunner } from './GameRunner';
 import { GAME_CATALOG, GAME_ROUND_SIZE, GAME_TYPES } from '../../lib/games/gameCatalog';
 import { ShareChallenge } from './ShareChallenge';
 import { completeChallenge, sendGameReaction } from '../../lib/games/challengeService';
-import type { GameWord } from '../../lib/games/gameTypes';
+import type { GameWord, KapitelScope } from '../../lib/games/gameTypes';
 import { ChallengeFriendPicker } from './ChallengeFriendPicker';
 import type { AppView } from '../../types';
 
@@ -35,6 +35,8 @@ interface GameSession {
   difficulty: GameDifficulty;
   words: GameWord[];
   seed: number;
+  /** Chapter scope for a Kapitel game; 'all' for everything else. */
+  kapitel: KapitelScope;
   // Set when accepting a friend's challenge
   acceptedChallenge?: AcceptedChallengeIntent;
 }
@@ -47,7 +49,26 @@ const DIFFICULTY_EMOJI: Record<GameDifficulty, string> = {
 
 const GAME_META = GAME_CATALOG;
 
+// Split once, at module scope: the two grids are fixed by the catalogue, so
+// re-filtering them on every render would be work for no reason.
+const CLASSIC_GAMES = GAME_TYPES.filter((g) => GAME_CATALOG[g].group === 'classic');
+const KAPITEL_GAMES = GAME_TYPES.filter((g) => GAME_CATALOG[g].group === 'kapitel');
+
 const DIFFICULTIES: GameDifficulty[] = ['easy', 'medium', 'hard'];
+
+/**
+ * The chapter chips, in the order the course teaches them.
+ *
+ * Labelled with the chapter's own German title, the same word the deck picker
+ * and the grammar lessons use — a second name for one chapter would be a
+ * second thing to learn.
+ */
+const KAPITEL_CHIPS: { scope: KapitelScope; labelKey: string }[] = [
+  { scope: 'all', labelKey: 'games.kapitelAll' },
+  { scope: 'k1',  labelKey: 'games.kapitel1' },
+  { scope: 'k2',  labelKey: 'games.kapitel2' },
+  { scope: 'k3',  labelKey: 'games.kapitel3' },
+];
 
 export function GamesHub({ setView, onBack }: GamesHubProps) {
   const { t } = useTranslation();
@@ -71,6 +92,14 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
    * and paid out a single round several times over.
    */
   const completedRef = useRef(false);
+  /**
+    * One scope for all the Kapitel games rather than one each.
+    *
+    * The chips sit above the whole section, so a per-game value would let the
+    * row disagree with the tile underneath it. A learner working through
+    * Kapitel 2 wants every chapter game on Kapitel 2.
+    */
+  const [selectedKapitel, setSelectedKapitel] = useState<KapitelScope>('all');
   const [selectedDifficulty, setSelectedDifficulty] = useState<Record<GameType, GameDifficulty>>({
     'word-duel': 'medium',
     'spelling-bee': 'medium',
@@ -103,6 +132,10 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
       difficulty: intent.difficulty,
       words,
       seed: intent.seed,
+      // Challenges sent before the Kapitel games existed carry no scope, and a
+      // backend-tracked challenge has nowhere to store one — see the note on
+      // the friend picker below. Both cases are mixed rounds.
+      kapitel: intent.kapitel ?? 'all',
       acceptedChallenge: intent,
     });
     setScreen('playing');
@@ -124,11 +157,13 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     // challenge ever sent compared two people on different questions.
     const words = buildChallengePool(meta.roundSize, seed);
     const difficulty = selectedDifficulty[gameType];
+    // Only the Kapitel games read this; for everything else 'all' is inert.
+    const kapitel = meta.group === 'kapitel' ? selectedKapitel : 'all';
     completedRef.current = false;
     setReactionSent(false);
-    setSession({ gameType, mode, difficulty, words, seed });
+    setSession({ gameType, mode, difficulty, words, seed, kapitel });
     setScreen('playing');
-  }, [selectedDifficulty]);
+  }, [selectedDifficulty, selectedKapitel]);
 
   const handleComplete = useCallback(async (score: number, correctAnswers = 0) => {
     if (!session || completedRef.current) return;
@@ -216,6 +251,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
             score={lastScore}
             playerName={profile?.displayName ?? 'Someone'}
             difficulty={session.difficulty}
+            kapitel={session.kapitel}
           />
         )}
 
@@ -257,8 +293,24 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
           )}
         </motion.div>
 
+        {/*
+          Friend challenges are tracked in the database, which has a column for
+          the difficulty a round was played at but none for its chapter scope.
+          A friend sent a Kapitel-2 round would be handed the mixed pool and the
+          two scores would be compared across different sentences.
+
+          Rather than add a column, a scoped round offers the share link above —
+          which carries the scope in the code itself and needs no account — and
+          says why the picker is absent. Mixed rounds challenge friends as before.
+        */}
+        {!accepted && session.kapitel !== 'all' && (
+          <p className="text-center text-xs text-slate-400 dark:text-slate-500 px-6">
+            {t('games.kapitelShareOnly')}
+          </p>
+        )}
+
         {/* Auto challenge prompt — solo games only */}
-        {!accepted && (
+        {!accepted && session.kapitel === 'all' && (
           <motion.div
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
@@ -333,6 +385,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
           count={GAME_ROUND_SIZE[session.gameType]}
           mode={session.mode}
           difficulty={session.difficulty}
+          kapitel={session.kapitel}
           words={session.words}
           opponentName={accepted?.challengerName}
           opponentScore={accepted?.challengerScore}
@@ -343,6 +396,63 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
       </div>
     );
   }
+
+  /**
+   * One tile, rendered for either section.
+   *
+   * Extracted rather than duplicated: the difficulty strip and the tap zone
+   * are identical in both grids, and this file already carries a comment
+   * about what happened the last time the list of games existed twice.
+   */
+  const renderGrid = (types: GameType[], delayFrom: number) => (
+    <div className="grid grid-cols-2 gap-3">
+      {types.map((gameType, i) => {
+        const idx = delayFrom + i;
+        const meta = GAME_META[gameType];
+        const diff = selectedDifficulty[gameType];
+
+        return (
+          <motion.div
+            key={gameType}
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: idx * 0.06 }}
+            className={cn(
+              'relative aspect-square rounded-3xl bg-gradient-to-br shadow-lg overflow-hidden flex flex-col',
+              meta.bgClass,
+            )}
+          >
+            {/* Tap zone — plays game */}
+            <button
+              onClick={() => startGame(gameType, 'computer')}
+              className="flex flex-1 flex-col items-center justify-center gap-2 active:brightness-90 transition-all"
+            >
+              <span className="text-5xl leading-none drop-shadow">{meta.emoji}</span>
+              <span className="text-sm font-black text-white text-center px-3 leading-tight">
+                {t(meta.labelKey)}
+              </span>
+            </button>
+
+            {/* Difficulty row — bottom strip */}
+            <div className="flex justify-center gap-2 pb-3">
+              {DIFFICULTIES.map((d) => (
+                <button
+                  key={d}
+                  onClick={() => setSelectedDifficulty((prev) => ({ ...prev, [gameType]: d }))}
+                  className={cn(
+                    'text-base leading-none transition-all',
+                    diff === d ? 'scale-125 opacity-100' : 'scale-90 opacity-40',
+                  )}
+                >
+                  {DIFFICULTY_EMOJI[d]}
+                </button>
+              ))}
+            </div>
+          </motion.div>
+        );
+      })}
+    </div>
+  );
 
   // ── Hub screen ─────────────────────────────────────────────────────────────
   return (
@@ -360,52 +470,36 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         <div className="w-16" />
       </div>
 
-      {/* 2-column square grid */}
-      <div className="grid grid-cols-2 gap-3">
-        {GAME_TYPES.map((gameType, idx) => {
-          const meta = GAME_META[gameType];
-          const diff = selectedDifficulty[gameType];
+      {renderGrid(CLASSIC_GAMES, 0)}
 
-          return (
-            <motion.div
-              key={gameType}
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: idx * 0.06 }}
+      {/*
+        The Kapitel games draw on the B2.1 chapter decks rather than the general
+        word pool, so they get their own section and the chips that scope them.
+        Keeping them out of the first grid also keeps the seven classic tiles
+        exactly where a returning player left them.
+      */}
+      <div className="pt-2">
+        <p className="px-1 pb-2 text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          {t('games.kapitelSection')}
+        </p>
+        <div className="flex flex-wrap gap-2 pb-3">
+          {KAPITEL_CHIPS.map(({ scope, labelKey }) => (
+            <button
+              key={scope}
+              type="button"
+              onClick={() => setSelectedKapitel(scope)}
               className={cn(
-                'relative aspect-square rounded-3xl bg-gradient-to-br shadow-lg overflow-hidden flex flex-col',
-                meta.bgClass,
+                'rounded-full px-3 py-1.5 text-xs font-bold transition-all',
+                selectedKapitel === scope
+                  ? 'bg-[#0E2547] text-white'
+                  : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
               )}
             >
-              {/* Tap zone — plays game */}
-              <button
-                onClick={() => startGame(gameType, 'computer')}
-                className="flex flex-1 flex-col items-center justify-center gap-2 active:brightness-90 transition-all"
-              >
-                <span className="text-5xl leading-none drop-shadow">{meta.emoji}</span>
-                <span className="text-sm font-black text-white text-center px-3 leading-tight">
-                  {t(meta.labelKey)}
-                </span>
-              </button>
-
-              {/* Difficulty row — bottom strip */}
-              <div className="flex justify-center gap-2 pb-3">
-                {DIFFICULTIES.map((d) => (
-                  <button
-                    key={d}
-                    onClick={() => setSelectedDifficulty((prev) => ({ ...prev, [gameType]: d }))}
-                    className={cn(
-                      'text-base leading-none transition-all',
-                      diff === d ? 'scale-125 opacity-100' : 'scale-90 opacity-40',
-                    )}
-                  >
-                    {DIFFICULTY_EMOJI[d]}
-                  </button>
-                ))}
-              </div>
-            </motion.div>
-          );
-        })}
+              {t(labelKey)}
+            </button>
+          ))}
+        </div>
+        {renderGrid(KAPITEL_GAMES, CLASSIC_GAMES.length)}
       </div>
     </div>
   );

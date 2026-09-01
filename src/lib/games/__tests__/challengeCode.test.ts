@@ -10,6 +10,8 @@ import {
   encodeChallengeCode,
   gameTypeFromCode,
   gameTypeToCode,
+  isKapitelScope,
+  KAPITEL_SCOPES,
 } from '../gameTypes';
 import { GAME_TYPES } from '../gameCatalog';
 
@@ -125,5 +127,52 @@ describe('difficulty travels with the link', () => {
     const p = decodeChallengeCode(code);
     expect(p).not.toBeNull();
     expect(p?.d).toBeUndefined();
+  });
+});
+
+/**
+ * The chapter scope travels for exactly the reason the difficulty does.
+ *
+ * A Kapitel-1 round and a mixed round are different games from the same seed —
+ * different sentences, different wrong answers — so a sender who played one
+ * chapter and a recipient handed the mixed pool would compare two scores earned
+ * on two different sets of questions, with nothing anywhere reporting an error.
+ */
+describe('chapter scope travels with the link', () => {
+  for (const k of KAPITEL_SCOPES) {
+    it(`round-trips ${k}`, () => {
+      const code = encodeChallengeCode({ v: 1, t: 'SL', s: 7, sc: 5, n: 'A', k });
+      expect(decodeChallengeCode(code)?.k).toBe(k);
+    });
+  }
+
+  it('carries the scope alongside the difficulty, not instead of it', () => {
+    const code = encodeChallengeCode({ v: 1, t: 'SL', s: 11, sc: 3, n: 'Lena', d: 'hard', k: 'k2' });
+    const p = decodeChallengeCode(code);
+    expect(p?.d).toBe('hard');
+    expect(p?.k).toBe('k2');
+  });
+
+  it('a link from before the Kapitel games still opens, with no scope', () => {
+    // Those rounds were drawn from the whole pool, so 'all' is what the reader
+    // falls back to — see ChallengeLandingPage and GamesHub.
+    const code = encodeChallengeCode({ v: 1, t: 'WD', s: 7, sc: 5, n: 'A', d: 'easy' });
+    const p = decodeChallengeCode(code);
+    expect(p).not.toBeNull();
+    expect(p?.k).toBeUndefined();
+  });
+
+  it('stays URL-safe and short enough to paste with a scope attached', () => {
+    const code = encodeChallengeCode({ v: 1, t: 'SL', s: 999999, sc: 1800, n: 'Änne Müller', d: 'hard', k: 'k3' });
+    expect(code).toMatch(/^[A-Za-z0-9_-]+$/);
+    expect(code.length).toBeLessThan(120);
+    expect(decodeChallengeCode(code)?.k).toBe('k3');
+  });
+
+  it('recognises a valid scope and rejects anything else', () => {
+    expect(isKapitelScope('k2')).toBe(true);
+    expect(isKapitelScope('all')).toBe(true);
+    expect(isKapitelScope('k9')).toBe(false);
+    expect(isKapitelScope(undefined)).toBe(false);
   });
 });
