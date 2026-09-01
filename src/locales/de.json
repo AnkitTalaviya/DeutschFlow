@@ -612,6 +612,9 @@
     "leaderboardRejoin": "Anzeigen"
   },
   "dictionary": {
+    "fromYourDecks": "Aus deinen Decks · {{deck}}",
+    "fromYourVocabulary": "Aus deinem Wortschatz",
+    "searchOnline": "Online suchen",
     "title": "Wörterbuch",
     "starred": "Favoriten",
     "dictionary": "Wörterbuch",

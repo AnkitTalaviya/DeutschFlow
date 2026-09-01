@@ -14,6 +14,7 @@ import { useAIProvider } from '../hooks/useAIProvider';
 import { useAIClient } from '../hooks/useAIClient';
 import { AIProviderGate } from './AIProviderGate';
 import { isPonsSearchConfigured, searchPons } from '../lib/pons';
+import { lookupLocal, type LocalLookup } from '../lib/search/localDictionary';
 import { languageService } from '../services/language';
 import type { WordLookupResult } from '../services/language';
 import type { AIDailyVocabularyEntry, AIDictionaryEntry, AIDictionaryExample } from '../lib/ai/types';
@@ -287,6 +288,11 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   const [suggestions, setSuggestions] = useState<string[]>([]);
   const [showSuggestions, setShowSuggestions] = useState(false);
   const [result, setResult] = useState<SearchResult | null>(null);
+  /**
+   * Set when the answer came from the learner's own decks rather than the
+   * network, so the result can say so and offer to look further.
+   */
+  const [localHit, setLocalHit] = useState<LocalLookup | null>(null);
   const [searchedQuery, setSearchedQuery] = useState('');
   const [loading, setLoading] = useState(false);
   const [adding, setAdding] = useState(false);
@@ -675,13 +681,14 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     return () => clearTimeout(timer);
   }, [client, generateWordSuggestions, queryStr, result, suggestionsFeature.enabled]);
 
-  const handleSearch = async (override?: string, depth = 0) => {
+  const handleSearch = async (override?: string, depth = 0, skipLocal = false) => {
     const searchTerm = (override || queryStr).trim();
     if (!searchTerm) return;
 
     setLoading(true);
     setSearchedQuery(searchTerm);
     setResult(null);
+    setLocalHit(null);
     setError(null);
     setSpeechTip(null);
     setShowSuggestions(false);
@@ -689,6 +696,45 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     if (depth === 0) setTranslatedFrom(null);
 
     try {
+      /**
+       * 0. The app's own vocabulary, before any network call.
+       *
+       * A large share of what gets typed here is a word from a deck the learner
+       * was revising minutes ago. Asking PONS, then a free dictionary API, then
+       * Gemini for something already on the device costs a wait and a credit for
+       * an answer we could give instantly and offline.
+       *
+       * A miss falls straight through to the chain below, unchanged. The
+       * "search online" button on the result sets skipLocal, so nobody is stuck
+       * with the short answer when they want the full one.
+       */
+      if (!skipLocal) {
+        try {
+          const local = await lookupLocal(searchTerm);
+          if (local) {
+            const { entry } = local;
+            setLocalHit(local);
+            setResult({
+              word: entry.a ? `${entry.a} ${entry.w}` : entry.w,
+              translation: entry.t,
+              pronunciation: '',
+              example: entry.ex ?? '',
+              grammar: [
+                local.partOfSpeech,
+                entry.p ? `Plural: ${entry.p}` : null,
+                entry.lv,
+              ].filter(Boolean).join(' · '),
+            });
+            setLoading(false);
+            return;
+          }
+        } catch (e) {
+          // The index is a dynamic import; a failed chunk must not take the
+          // dictionary down, only this shortcut.
+          console.warn('Local dictionary lookup failed:', e);
+        }
+      }
+
       let publicResult: SearchResult | null = null;
 
       // 1. PONS lookup (runs whenever the server-side proxy is configured)
@@ -1004,6 +1050,29 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         <p className="text-center text-[10px] font-bold uppercase tracking-widest text-df-tx4">
           {t('dictionary.translatedFrom', { word: translatedFrom })}
         </p>
+      )}
+
+      {/*
+        An answer from the learner's own decks says so, and offers the online
+        lookup rather than replacing it. Silently showing a shorter entry would
+        make the dictionary look like it had got worse; naming the source makes
+        it a feature — this is a word they have already met.
+      */}
+      {localHit && result && (
+        <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center">
+          <span className="text-[10px] font-bold uppercase tracking-widest text-df-mint">
+            {localHit.decks.length > 0
+              ? t('dictionary.fromYourDecks', { deck: localHit.decks[0] })
+              : t('dictionary.fromYourVocabulary')}
+          </span>
+          <button
+            type="button"
+            onClick={() => void handleSearch(searchedQuery || queryStr, 0, true)}
+            className="text-[10px] font-bold uppercase tracking-widest text-df-tx4 underline underline-offset-2 transition-colors hover:text-df-coral"
+          >
+            {t('dictionary.searchOnline')}
+          </button>
+        </div>
       )}
 
       <AnimatePresence mode="wait">
