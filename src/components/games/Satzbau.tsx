@@ -38,6 +38,13 @@ interface SatzbauProps {
 
 const SECONDS_PER_SENTENCE = 30;
 
+/**
+ * Per sentence built. This awarded 1, so a flawless 8/8 scored 8 against XP
+ * tiers that start paying at 150 — the game could not earn above the floor.
+ */
+const BASE_POINTS = 100;
+const SPEED_BONUS = 50;
+
 /** What the sentence is drilling, so a wrong answer teaches the rule. */
 const RULE_KEY = {
   v2: 'games.satzbauRuleV2',
@@ -64,6 +71,7 @@ export function Satzbau({
   const [index, setIndex] = useState(0);
   const [placed, setPlaced] = useState<number[]>([]);
   const [score, setScore] = useState(0);
+  const [correct, setCorrect] = useState(0);
   const [verdict, setVerdict] = useState<'right' | 'wrong' | null>(null);
   const [timeLeft, setTimeLeft] = useState(SECONDS_PER_SENTENCE);
   const [finished, setFinished] = useState(false);
@@ -87,11 +95,14 @@ export function Satzbau({
   const settle = useCallback((arrangement: number[]) => {
     if (!question || verdict) return;
     const correct = isValidArrangement(question.item, arrangement);
-    if (correct) setScore((s) => s + 1);
+    if (correct) {
+      setScore((s) => s + BASE_POINTS + Math.round((timeLeft / SECONDS_PER_SENTENCE) * SPEED_BONUS));
+      setCorrect((c) => c + 1);
+    }
     setVerdict(correct ? 'right' : 'wrong');
     // Long enough to read the rule when it was wrong.
     setTimeout(advance, correct ? 1200 : 2600);
-  }, [advance, question, verdict]);
+  }, [advance, question, verdict, timeLeft]);
 
   const place = (chunkIndex: number) => {
     if (verdict || !question) return;
@@ -121,8 +132,9 @@ export function Satzbau({
   }, [timeLeft, verdict, finished, question, advance]);
 
   useEffect(() => {
-    if (finished) onComplete(score, score);
-  }, [finished, onComplete, score]);
+    // Score and count are no longer the same number.
+    if (finished) onComplete(score, correct);
+  }, [finished, onComplete, score, correct]);
 
   useEffect(() => { onProgress?.(score); }, [score, onProgress]);
 

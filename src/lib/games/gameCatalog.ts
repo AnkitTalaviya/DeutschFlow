@@ -110,6 +110,22 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     roundSize: 20,
     group: 'kapitel',
   },
+  'paarjagd': {
+    labelKey: 'games.paarjagd',
+    descKey: 'games.paarjagdDesc',
+    emoji: '🔗',
+    bgClass: 'from-lime-500 to-lime-800',
+    roundSize: 6,
+    group: 'kapitel',
+  },
+  'trendpfeil': {
+    labelKey: 'games.trendpfeil',
+    descKey: 'games.trendpfeilDesc',
+    emoji: '📈',
+    bgClass: 'from-amber-500 to-amber-800',
+    roundSize: 10,
+    group: 'kapitel',
+  },
 };
 
 /** Hub order. Object key order, so the catalogue above is the running order. */

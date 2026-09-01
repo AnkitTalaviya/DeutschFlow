@@ -7,6 +7,7 @@
  * options, how long you get, how an option is tinted — comes in as props.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowLeft, Monitor, User } from 'lucide-react';
@@ -14,8 +15,20 @@ import { cn } from '../../lib/utils';
 import type { GameDifficulty, GameMode } from '../../lib/games/gameTypes';
 
 export interface ChoiceQuestion {
-  /** The German being asked about. */
+  /**
+   * The German being asked about.
+   *
+   * Still required when `promptVisual` is set: it is what a screen reader is
+   * given, since an SVG line carries nothing for anyone who cannot see it.
+   */
   prompt: string;
+  /**
+   * Drawn in place of the prompt text — a chart line, a diagram.
+   *
+   * Optional and additive: every question without one renders exactly as
+   * before.
+   */
+  promptVisual?: ReactNode;
   /** The gloss, shown small — a learner should not have to guess the meaning too. */
   hint?: string;
   options: string[];
@@ -44,6 +57,18 @@ interface ChoiceGameProps {
   onBack: () => void;
 }
 
+/**
+ * Per correct answer, on the scale the rest of the app assumes.
+ *
+ * This used to award 1. The XP tiers pay `game_good_score` at 150 and
+ * `game_great_score` at 300 (src/lib/progress/xpEngine.ts), so a flawless
+ * 12/12 Artikel-Duell scored 12 and earned the 5 XP floor — as did every
+ * Plural-Meister round ever played. The backend's plausibility cap is already
+ * written for this scale too: score <= wordCount * 300.
+ */
+const BASE_POINTS = 100;
+const SPEED_BONUS = 50;
+
 /** How fast and how well the computer plays. Same curve as WordDuel. */
 function cpuDelay(difficulty: GameDifficulty): number {
   if (difficulty === 'easy') return 4000 + Math.random() * 4000;
@@ -70,6 +95,7 @@ export function ChoiceGame({
   const { t } = useTranslation();
   const [index, setIndex] = useState(0);
   const [score, setScore] = useState(0);
+  const [correct, setCorrect] = useState(0);
   const [cpuScore, setCpuScore] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [timeLeft, setTimeLeft] = useState(secondsPerQuestion);
@@ -95,10 +121,15 @@ export function ChoiceGame({
   const choose = useCallback((option: string | null) => {
     if (picked !== null) return;
     setPicked(option ?? '');
-    if (option === question?.answer) setScore((s) => s + 1);
+    if (option === question?.answer) {
+      // Answering quickly is worth something, as it is in Word-Duel — the
+      // clock is the only thing separating a confident answer from a lucky one.
+      setScore((s) => s + BASE_POINTS + Math.round((timeLeft / secondsPerQuestion) * SPEED_BONUS));
+      setCorrect((c) => c + 1);
+    }
     // Long enough to read the correction, short enough not to stall a race.
     setTimeout(advance, 1100);
-  }, [advance, picked, question]);
+  }, [advance, picked, question, timeLeft, secondsPerQuestion]);
 
   // Countdown. Running out is an answer — a wrong one — so the round keeps moving.
   useEffect(() => {
@@ -120,13 +151,19 @@ export function ChoiceGame({
   useEffect(() => {
     if (mode !== 'computer' || answered || finished) return;
     cpuRef.current = setTimeout(() => {
-      if (Math.random() < cpuAccuracy(difficulty)) setCpuScore((s) => s + 1);
+      // Must move on the same scale, or the opponent's number beside yours is
+      // nonsense the moment either of them is read.
+      if (Math.random() < cpuAccuracy(difficulty)) {
+        setCpuScore((s) => s + BASE_POINTS + Math.round(Math.random() * SPEED_BONUS));
+      }
     }, cpuDelay(difficulty));
     return () => { if (cpuRef.current) clearTimeout(cpuRef.current); };
   }, [index, mode, difficulty, answered, finished]);
 
   useEffect(() => {
-    if (finished) onComplete(score, score);
+    // Two different numbers now that a point is not one answer: the score is
+    // what was earned, `correct` is how many were right.
+    if (finished) onComplete(score, correct);
   }, [finished, onComplete, score]);
 
   useEffect(() => { onProgress?.(score); }, [score, onProgress]);
@@ -179,16 +216,20 @@ export function ChoiceGame({
             whole sentences — the gapped-sentence games would have overflowed
             the card on a phone.
           */}
-          <p
-            className={cn(
-              'font-display leading-tight tracking-tight text-white',
-              question.prompt.length > 60 ? 'text-xl'
-                : question.prompt.length > 30 ? 'text-2xl'
-                : 'text-4xl',
-            )}
-          >
-            {question.prompt}
-          </p>
+          {question.promptVisual ? (
+            <div aria-label={question.prompt}>{question.promptVisual}</div>
+          ) : (
+            <p
+              className={cn(
+                'font-display leading-tight tracking-tight text-white',
+                question.prompt.length > 60 ? 'text-xl'
+                  : question.prompt.length > 30 ? 'text-2xl'
+                  : 'text-4xl',
+              )}
+            >
+              {question.prompt}
+            </p>
+          )}
           {question.hint && (
             <p className="mt-2 text-sm font-medium text-white/60">{question.hint}</p>
           )}

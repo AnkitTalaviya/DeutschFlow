@@ -16,6 +16,9 @@ import { KAPITEL_POOL } from '../../data/games/kapitelPool.generated';
 import type { KapitelWord } from '../../data/games/kapitelPool.generated';
 import { SORT_MODES } from '../../data/games/kapitelItems';
 import type { SortItem, SortMode, SortModeSpec } from '../../data/games/kapitelItems';
+import { PAIR_ITEMS } from '../../data/games/kapitelPairs';
+import type { PairItem } from '../../data/games/kapitelPairs';
+import { TREND_ITEMS } from '../../data/games/kapitelTrends';
 import type { GameDifficulty, KapitelScope } from './gameTypes';
 
 // KapitelScope lives in gameTypes because it travels in a challenge payload,
@@ -160,4 +163,92 @@ export function buildSortRound(
     rightKey: spec.rightKey,
     items: seededShuffle([...left, ...right], seed + 7),
   };
+}
+
+// ── Paarjagd ─────────────────────────────────────────────────────────────────
+
+export interface PairRound {
+  pairs: PairItem[];
+  /** The complements, shuffled independently of the verbs. */
+  left: string[];
+  /** The verbs, shuffled independently of the complements. */
+  right: string[];
+}
+
+/**
+ * Six collocations, their two halves shuffled apart.
+ *
+ * The two columns are shuffled separately and with different seeds — shuffling
+ * them together, or with one seed, can leave a pair sitting on the same row,
+ * and a learner who notices that stops reading and starts matching by position.
+ *
+ * A verb like `sein` or `gehen` belongs to several pairs, so a round must never
+ * hold two of them: with "in Erfüllung / gehen" and "auf die Nerven / gehen"
+ * both on screen there are two right answers for one tile, and one of them gets
+ * marked wrong.
+ */
+export function buildPaarjagdRound(
+  count: number,
+  seed: number,
+  scope: KapitelScope = 'all',
+): PairRound {
+  const inScope = scope === 'all' ? PAIR_ITEMS : PAIR_ITEMS.filter((p) => p.kapitel === scope);
+  const pool = inScope.length >= count ? inScope : PAIR_ITEMS;
+
+  const pairs: PairItem[] = [];
+  const usedVerbs = new Set<string>();
+  for (const candidate of seededShuffle(pool, seed)) {
+    if (pairs.length >= count) break;
+    if (usedVerbs.has(candidate.right)) continue;
+    usedVerbs.add(candidate.right);
+    pairs.push(candidate);
+  }
+
+  const left = seededShuffle(pairs.map((p) => p.left), seed + 31);
+  const right = seededShuffle(pairs.map((p) => p.right), seed + 977);
+
+  /**
+   * Force a derangement: no pair may end up on the same row.
+   *
+   * Two independent shuffles align a row about one time in six by chance, and
+   * three of six rows roughly one round in sixteen — often enough for a learner
+   * to notice that reading straight across sometimes works, and start matching
+   * by position instead of by German. Swapping each offender forward removes
+   * the possibility rather than making it rare, and stays deterministic, so two
+   * players still see the same board.
+   */
+  for (let i = 0; i < left.length; i += 1) {
+    const partner = pairs.find((p) => p.left === left[i])?.right;
+    if (right[i] !== partner) continue;
+    const swap = (i + 1) % right.length;
+    [right[i], right[swap]] = [right[swap], right[i]];
+  }
+
+  return { pairs, left, right };
+}
+
+// ── Trendpfeil ───────────────────────────────────────────────────────────────
+
+export interface TrendQuestion {
+  series: number[];
+  answer: string;
+  options: string[];
+}
+
+/**
+ * A chart line and four descriptions of it.
+ *
+ * The wrong answers come from the item itself rather than from the other items.
+ * Two Redemittel can describe one curve — "ist gestiegen" and "ist stark
+ * angestiegen" are both true of a steep rise — so only whoever chose the
+ * numbers can say which alternatives this particular line rules out.
+ */
+export function buildTrendRound(count: number, seed: number): TrendQuestion[] {
+  return seededShuffle(TREND_ITEMS, seed)
+    .slice(0, count)
+    .map((item, i) => ({
+      series: item.series,
+      answer: item.answer,
+      options: seededShuffle([item.answer, ...item.wrong], seed + i),
+    }));
 }

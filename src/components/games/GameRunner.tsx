@@ -23,6 +23,8 @@ import { Satzbau } from './Satzbau';
 import { Praepositionsjagd } from './Praepositionsjagd';
 import { Satzluecke } from './Satzluecke';
 import { Sortierduell } from './Sortierduell';
+import { Paarjagd } from './Paarjagd';
+import { Trendpfeil } from './Trendpfeil';
 import { useLiveRace } from '../../hooks/useLiveRace';
 import type { GameDifficulty, GameMode, GameType, GameWord } from '../../lib/games/gameTypes';
 import type { KapitelScope } from '../../lib/games/kapitelRounds';
@@ -127,5 +129,9 @@ export function GameRunner({
       return <Satzluecke seed={seed} questionCount={count} kapitel={kapitel} {...shared} />;
     case 'sortierduell':
       return <Sortierduell seed={seed} itemCount={count} kapitel={kapitel} {...shared} />;
+    case 'paarjagd':
+      return <Paarjagd seed={seed} pairCount={count} kapitel={kapitel} {...shared} />;
+    case 'trendpfeil':
+      return <Trendpfeil seed={seed} questionCount={count} {...shared} />;
   }
 }

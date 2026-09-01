@@ -111,6 +111,8 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     'praepositionsjagd': 'medium',
     'satzluecke': 'medium',
     'sortierduell': 'medium',
+    'paarjagd': 'medium',
+    'trendpfeil': 'medium',
   });
 
   // On mount: check if we're arriving from a PendingChallengeModal "Accept & Play"

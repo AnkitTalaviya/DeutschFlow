@@ -103,7 +103,10 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName
 
   useEffect(() => {
     if (finished) {
-      onComplete(playerScore);
+      // correctCount was already tracked and already in this effect's deps;
+      // it was simply never passed, so recordActivity logged 0 items correct
+      // for every round of these three games.
+      onComplete(playerScore, correctCount);
     }
   }, [finished, onComplete, playerScore, correctCount]);
 

@@ -110,7 +110,10 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
 
   useEffect(() => {
     if (finished) {
-      onComplete(playerScore);
+      // correctCount was already tracked and already in this effect's deps;
+      // it was simply never passed, so recordActivity logged 0 items correct
+      // for every round of these three games.
+      onComplete(playerScore, correctCount);
     }
   }, [finished, onComplete, playerScore, correctCount]);
 

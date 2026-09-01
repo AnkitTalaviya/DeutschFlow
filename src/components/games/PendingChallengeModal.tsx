@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
-import { Gamepad2, Pencil, Plus, Link2, Puzzle, Scale, Search, Shuffle, Swords, Target, TextCursorInput, X } from 'lucide-react';
+import { Gamepad2, Pencil, Plus, Link2, Puzzle, TrendingUp, Scale, Search, Shuffle, Swords, Target, TextCursorInput, X } from 'lucide-react';
 
 import type { GameChallengeDoc } from '../../lib/social/socialTypes';
 import type { GameDifficulty, GameType } from '../../lib/games/gameTypes';
@@ -21,6 +21,8 @@ const GAME_ICONS: Record<GameType, React.ComponentType<{ size: number; className
   'praepositionsjagd': Link2,
   'satzluecke':     TextCursorInput,
   'sortierduell':   Scale,
+  'paarjagd':       Link2,
+  'trendpfeil':     TrendingUp,
 };
 
 // Labels come from the catalogue, which is the one place a game is described.

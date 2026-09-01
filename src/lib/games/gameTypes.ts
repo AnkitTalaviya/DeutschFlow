@@ -11,7 +11,9 @@ export type GameType =
   | 'praepositionsjagd'
   // Drawn from the B2.1 Kapitel 1-3 decks rather than the general word pool.
   | 'satzluecke'
-  | 'sortierduell';
+  | 'sortierduell'
+  | 'paarjagd'
+  | 'trendpfeil';
 export type GameDifficulty = 'easy' | 'medium' | 'hard';
 export type GameMode = 'computer' | 'challenge';
 
@@ -62,6 +64,8 @@ const GAME_CODES: Record<GameType, string> = {
   'praepositionsjagd': 'PR',
   'satzluecke':     'SL',
   'sortierduell':   'SD',
+  'paarjagd':       'PJ',
+  'trendpfeil':     'TP',
 };
 
 const GAME_BY_CODE: Record<string, GameType> = Object.fromEntries(

@@ -32,6 +32,21 @@ interface WortsucheProps {
 
 const ROUND_SECONDS = 120;
 
+/**
+ * Per word found. The score used to be the count itself, so a perfect round
+ * scored 7 against XP tiers that pay out at 150 and 300 — every Wortsuche ever
+ * played earned the 5 XP floor.
+ */
+const PER_WORD = 150;
+/** Split across the whole grid, so finishing early is worth finishing early. */
+const TIME_BONUS = 350;
+
+/** Words found, plus what is left on the clock once the grid is cleared. */
+function scoreFor(found: number, total: number, timeLeft: number): number {
+  const base = found * PER_WORD;
+  return found === total ? base + Math.round((timeLeft / ROUND_SECONDS) * TIME_BONUS) : base;
+}
+
 export function Wortsuche({
   seed,
   wordCount,
@@ -75,10 +90,10 @@ export function Wortsuche({
   useEffect(() => {
     if (done || timeLeft > 0) return;
     setDone(true);
-    onComplete(found.size, found.size);
-  }, [timeLeft, done, found.size, onComplete]);
+    onComplete(scoreFor(found.size, round.placements.length, 0), found.size);
+  }, [timeLeft, done, found.size, onComplete, round.placements.length]);
 
-  useEffect(() => { onProgress?.(found.size); }, [found.size, onProgress]);
+  useEffect(() => { onProgress?.(found.size * PER_WORD); }, [found.size, onProgress]);
 
   /**
    * Tapping the first and last letter is the whole interaction. A drag would
@@ -114,9 +129,9 @@ export function Wortsuche({
     setFound(next);
     if (next.size === round.placements.length) {
       setDone(true);
-      onComplete(next.size, next.size);
+      onComplete(scoreFor(next.size, round.placements.length, timeLeft), next.size);
     }
-  }, [anchor, done, found, onComplete, round.placements]);
+  }, [anchor, done, found, onComplete, round.placements, timeLeft]);
 
   return (
     <div className="mx-auto flex max-w-lg flex-col gap-4">
