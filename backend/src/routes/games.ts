@@ -16,6 +16,7 @@ const router = Router();
 const GAME_TYPES = [
   'word-duel', 'spelling-bee', 'word-scramble',
   'artikel-duell', 'plural-meister', 'wortsuche', 'satzbau',
+  'satzluecke',
 ] as const;
 const DIFFICULTIES = ['easy', 'medium', 'hard'] as const;
 const GAME_LABELS: Record<string, string> = {
@@ -26,6 +27,7 @@ const GAME_LABELS: Record<string, string> = {
   'plural-meister': 'Plural-Meister',
   'wortsuche':      'Wortsuche',
   'satzbau':        'Satzbau',
+  'satzluecke':     'Satzlücke',
 };
 const MAX_SCORE_PER_WORD  = 300;  // games award 100-125 base + time bonus per word
 const MAX_WORD_COUNT      = 50;

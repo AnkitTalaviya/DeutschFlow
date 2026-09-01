@@ -7,7 +7,9 @@ export type GameType =
   | 'artikel-duell'
   | 'plural-meister'
   | 'wortsuche'
-  | 'satzbau';
+  | 'satzbau'
+  // Drawn from the B2.1 Kapitel 1-3 decks rather than the general word pool.
+  | 'satzluecke';
 export type GameDifficulty = 'easy' | 'medium' | 'hard';
 export type GameMode = 'computer' | 'challenge';
 
@@ -39,6 +41,7 @@ const GAME_CODES: Record<GameType, string> = {
   'plural-meister': 'PM',
   'wortsuche':      'WG',
   'satzbau':        'SZ',
+  'satzluecke':     'SL',
 };
 
 const GAME_BY_CODE: Record<string, GameType> = Object.fromEntries(

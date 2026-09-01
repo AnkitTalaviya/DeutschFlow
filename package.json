@@ -22,7 +22,8 @@
     "graph:build": "tsx scripts/graphify/build.ts",
     "graph:map": "tsx scripts/graphify/query.ts map",
     "graph:impact": "tsx scripts/graphify/query.ts impact",
-    "content:games": "tsx scripts/content/build-game-pool.ts"
+    "content:games": "tsx scripts/content/build-game-pool.ts",
+    "content:kapitel": "tsx scripts/content/build-kapitel-pool.ts"
   },
   "dependencies": {
     "@google/genai": "^1.29.0",

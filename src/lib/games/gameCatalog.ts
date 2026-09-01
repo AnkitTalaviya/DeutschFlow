@@ -19,6 +19,14 @@ export interface GameInfo {
   bgClass: string;
   /** Questions, or words, depending on the game. */
   roundSize: number;
+  /**
+   * Which pool the game draws from, which is also how the hub groups the tiles.
+   *
+   * 'classic' games use the general word pool and work at any level; 'kapitel'
+   * games are built from the B2.1 chapter decks and take a chapter scope, so
+   * they get their own section with the chapter chips above it.
+   */
+  group: 'classic' | 'kapitel';
 }
 
 export const GAME_CATALOG: Record<GameType, GameInfo> = {
@@ -28,6 +36,7 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     emoji: '⚔️',
     bgClass: 'from-indigo-500 to-indigo-800',
     roundSize: 10,
+    group: 'classic',
   },
   'spelling-bee': {
     labelKey: 'games.spellingBee',
@@ -35,6 +44,7 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     emoji: '🐝',
     bgClass: 'from-amber-400 to-amber-700',
     roundSize: 8,
+    group: 'classic',
   },
   'artikel-duell': {
     labelKey: 'games.artikelDuell',
@@ -42,6 +52,7 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     emoji: '🎯',
     bgClass: 'from-violet-500 to-violet-800',
     roundSize: 12,
+    group: 'classic',
   },
   'plural-meister': {
     labelKey: 'games.pluralMeister',
@@ -49,6 +60,7 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     emoji: '➕',
     bgClass: 'from-sky-500 to-sky-800',
     roundSize: 10,
+    group: 'classic',
   },
   'satzbau': {
     labelKey: 'games.satzbau',
@@ -56,6 +68,7 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     emoji: '🧩',
     bgClass: 'from-teal-500 to-teal-800',
     roundSize: 8,
+    group: 'classic',
   },
   'wortsuche': {
     labelKey: 'games.wortsuche',
@@ -63,6 +76,7 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     emoji: '🔎',
     bgClass: 'from-rose-500 to-rose-800',
     roundSize: 7,
+    group: 'classic',
   },
   'word-scramble': {
     labelKey: 'games.wordScramble',
@@ -70,6 +84,15 @@ export const GAME_CATALOG: Record<GameType, GameInfo> = {
     emoji: '🔀',
     bgClass: 'from-emerald-500 to-emerald-800',
     roundSize: 8,
+    group: 'classic',
+  },
+  'satzluecke': {
+    labelKey: 'games.satzluecke',
+    descKey: 'games.satzlueckeDesc',
+    emoji: '✏️',
+    bgClass: 'from-orange-500 to-orange-800',
+    roundSize: 12,
+    group: 'kapitel',
   },
 };
 

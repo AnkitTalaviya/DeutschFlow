@@ -20,8 +20,10 @@ import { ArtikelDuell } from './ArtikelDuell';
 import { PluralMeister } from './PluralMeister';
 import { Wortsuche } from './Wortsuche';
 import { Satzbau } from './Satzbau';
+import { Satzluecke } from './Satzluecke';
 import { useLiveRace } from '../../hooks/useLiveRace';
 import type { GameDifficulty, GameMode, GameType, GameWord } from '../../lib/games/gameTypes';
+import type { KapitelScope } from '../../lib/games/kapitelRounds';
 
 export interface GameRunnerProps {
   gameType: GameType;
@@ -32,6 +34,15 @@ export interface GameRunnerProps {
   difficulty: GameDifficulty;
   /** Supplied by the hub for a solo round, which personalises from your deck. */
   words?: GameWord[];
+  /**
+   * Which B2.1 chapter a Kapitel game draws from. Ignored by the classic games.
+   *
+   * Like `difficulty`, it has to travel with a challenge link: a Kapitel 1
+   * round and a mixed round are different games even from the same seed, so a
+   * sender and a recipient who disagreed on it would compare two scores from
+   * two different sets of questions.
+   */
+  kapitel?: KapitelScope;
   opponentName?: string;
   opponentScore?: number;
   /**
@@ -52,6 +63,7 @@ export function GameRunner({
   mode,
   difficulty,
   words,
+  kapitel,
   opponentName,
   opponentScore,
   liveChallengeId = null,
@@ -107,5 +119,7 @@ export function GameRunner({
       return <Wortsuche seed={seed} wordCount={count} {...shared} />;
     case 'satzbau':
       return <Satzbau seed={seed} questionCount={count} {...shared} />;
+    case 'satzluecke':
+      return <Satzluecke seed={seed} questionCount={count} kapitel={kapitel} {...shared} />;
   }
 }

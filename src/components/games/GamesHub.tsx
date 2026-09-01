@@ -79,6 +79,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     'plural-meister': 'medium',
     'wortsuche': 'medium',
     'satzbau': 'medium',
+    'satzluecke': 'medium',
   });
 
   // On mount: check if we're arriving from a PendingChallengeModal "Accept & Play"

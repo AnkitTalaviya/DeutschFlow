@@ -11,12 +11,18 @@ import {
   gameTypeFromCode,
   gameTypeToCode,
 } from '../gameTypes';
-import type { GameType } from '../gameTypes';
+import { GAME_TYPES } from '../gameCatalog';
 
-const GAMES: GameType[] = [
-  'word-duel', 'spelling-bee', 'word-scramble',
-  'artikel-duell', 'plural-meister', 'wortsuche', 'satzbau',
-];
+/**
+ * Taken from the catalogue rather than written out here.
+ *
+ * This list used to be a literal, so a game added to the union was not covered
+ * by any of the checks below until someone remembered to add it twice. That is
+ * the same drift that once left three shipped games missing from the hub and
+ * absent from the backend's allow-list; deriving it means an eighth game is
+ * tested the moment it is registered.
+ */
+const GAMES = GAME_TYPES;
 
 describe('challenge codes', () => {
   it('round-trips every game', () => {

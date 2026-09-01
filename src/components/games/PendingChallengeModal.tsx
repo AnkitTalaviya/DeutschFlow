@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
-import { Gamepad2, Pencil, Plus, Puzzle, Search, Shuffle, Swords, Target, X } from 'lucide-react';
+import { Gamepad2, Pencil, Plus, Puzzle, Search, Shuffle, Swords, Target, TextCursorInput, X } from 'lucide-react';
 
 import type { GameChallengeDoc } from '../../lib/social/socialTypes';
 import type { GameDifficulty, GameType } from '../../lib/games/gameTypes';
@@ -18,6 +18,7 @@ const GAME_ICONS: Record<GameType, React.ComponentType<{ size: number; className
   'plural-meister': Plus,
   'wortsuche':      Search,
   'satzbau':        Puzzle,
+  'satzluecke':     TextCursorInput,
 };
 
 // Labels come from the catalogue, which is the one place a game is described.
