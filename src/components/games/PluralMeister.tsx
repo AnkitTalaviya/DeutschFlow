@@ -20,6 +20,9 @@ interface PluralMeisterProps {
   questionCount: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** Practice settings — see ChoiceGame. */
+  timer?: boolean;
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number) => void;
@@ -33,6 +36,8 @@ export function PluralMeister({
   questionCount,
   mode,
   difficulty,
+  timer,
+  endless,
   opponentName,
   opponentScore,
   onComplete,
@@ -57,6 +62,8 @@ export function PluralMeister({
       questions={questions}
       mode={mode}
       difficulty={difficulty}
+      timer={timer}
+      endless={endless}
       secondsPerQuestion={10}
       opponentName={opponentName}
       opponentScore={opponentScore}

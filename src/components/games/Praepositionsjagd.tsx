@@ -22,6 +22,9 @@ interface PraepositionsjagdProps {
   questionCount: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** Practice settings — see ChoiceGame. */
+  timer?: boolean;
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number, correctAnswers?: number) => void;
@@ -35,6 +38,8 @@ export function Praepositionsjagd({
   questionCount,
   mode,
   difficulty,
+  timer,
+  endless,
   opponentName,
   opponentScore,
   onComplete,
@@ -68,6 +73,8 @@ export function Praepositionsjagd({
       questions={questions}
       mode={mode}
       difficulty={difficulty}
+      timer={timer}
+      endless={endless}
       // A sentence has to be read before the question starts, as in Satzlücke.
       secondsPerQuestion={14}
       opponentName={opponentName}

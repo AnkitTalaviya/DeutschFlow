@@ -47,6 +47,15 @@ export interface GameRunnerProps {
    * two different sets of questions.
    */
   kapitel?: KapitelScope;
+  /**
+   * Practice settings, applied to every game.
+   *
+   * `timer: false` removes the countdown and the speed bonus; `endless` turns
+   * the back button into the way a round ends, because an unlimited round has
+   * no last question.
+   */
+  timer?: boolean;
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   /**
@@ -68,6 +77,8 @@ export function GameRunner({
   difficulty,
   words,
   kapitel,
+  timer = true,
+  endless = false,
   opponentName,
   opponentScore,
   liveChallengeId = null,
@@ -101,6 +112,8 @@ export function GameRunner({
   const shared = {
     mode,
     difficulty,
+    timer,
+    endless,
     opponentName,
     opponentScore: rivalScore,
     onProgress: liveChallengeId === null ? undefined : setMyProgress,

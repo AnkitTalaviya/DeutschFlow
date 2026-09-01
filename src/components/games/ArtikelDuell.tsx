@@ -28,6 +28,9 @@ interface ArtikelDuellProps {
   questionCount: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** Practice settings — see ChoiceGame. */
+  timer?: boolean;
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number) => void;
@@ -41,6 +44,8 @@ export function ArtikelDuell({
   questionCount,
   mode,
   difficulty,
+  timer,
+  endless,
   opponentName,
   opponentScore,
   onComplete,
@@ -65,6 +70,8 @@ export function ArtikelDuell({
       questions={questions}
       mode={mode}
       difficulty={difficulty}
+      timer={timer}
+      endless={endless}
       secondsPerQuestion={8}
       opponentName={opponentName}
       opponentScore={opponentScore}

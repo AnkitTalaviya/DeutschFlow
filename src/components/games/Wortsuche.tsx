@@ -22,6 +22,10 @@ interface WortsucheProps {
   wordCount: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** false plays without a countdown, and without the speed bonus. */
+  timer?: boolean;
+  /** An unlimited round ends when the learner leaves, so Back banks it. */
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number, correctAnswers?: number) => void;
@@ -44,6 +48,8 @@ const TIME_BONUS = 350;
 /** Words found, plus what is left on the clock once the grid is cleared. */
 function scoreFor(found: number, total: number, timeLeft: number): number {
   const base = found * PER_WORD;
+  // timeLeft arrives as 0 in an untimed round, so the bonus falls away on its
+  // own — there is no speed to reward without a clock.
   return found === total ? base + Math.round((timeLeft / ROUND_SECONDS) * TIME_BONUS) : base;
 }
 
@@ -52,6 +58,8 @@ export function Wortsuche({
   wordCount,
   mode,
   difficulty,
+  timer = true,
+  endless = false,
   opponentScore,
   onComplete,
   onProgress,
@@ -82,16 +90,23 @@ export function Wortsuche({
 
   // The clock. Reaching zero ends the round with whatever was found by then.
   useEffect(() => {
-    if (done) return;
+    if (!timer || done) return;
     const id = setInterval(() => setTimeLeft((left) => Math.max(0, left - 1)), 1000);
     return () => clearInterval(id);
-  }, [done]);
+  }, [timer, done]);
+
+  /** End the round here and now, banking whatever has been found. */
+  const finishNow = useCallback(() => {
+    if (done) return;
+    setDone(true);
+    onComplete(scoreFor(found.size, round.placements.length, timer ? timeLeft : 0), found.size);
+  }, [done, found.size, onComplete, round.placements.length, timeLeft, timer]);
 
   useEffect(() => {
-    if (done || timeLeft > 0) return;
+    if (done || timeLeft > 0 || !timer) return;
     setDone(true);
     onComplete(scoreFor(found.size, round.placements.length, 0), found.size);
-  }, [timeLeft, done, found.size, onComplete, round.placements.length]);
+  }, [timeLeft, done, found.size, onComplete, round.placements.length, timer]);
 
   useEffect(() => { onProgress?.(found.size * PER_WORD); }, [found.size, onProgress]);
 
@@ -129,15 +144,15 @@ export function Wortsuche({
     setFound(next);
     if (next.size === round.placements.length) {
       setDone(true);
-      onComplete(scoreFor(next.size, round.placements.length, timeLeft), next.size);
+      onComplete(scoreFor(next.size, round.placements.length, timer ? timeLeft : 0), next.size);
     }
-  }, [anchor, done, found, onComplete, round.placements, timeLeft]);
+  }, [anchor, done, found, onComplete, round.placements, timeLeft, timer]);
 
   return (
     <div className="mx-auto flex max-w-lg flex-col gap-4">
       <div className="flex items-center justify-between gap-3">
         <button
-          onClick={onBack}
+          onClick={() => (endless ? finishNow() : onBack())}
           aria-label={t('common.back')}
           className="rounded-2xl bg-df-s2 p-2.5 text-df-tx3 transition-colors hover:bg-df-s3"
         >
@@ -155,13 +170,15 @@ export function Wortsuche({
         </span>
       </div>
 
-      <div className="h-1.5 overflow-hidden rounded-full bg-df-s2">
-        <motion.div
-          className={cn('h-full rounded-full', timeLeft <= 15 ? 'bg-df-rose' : 'bg-df-coral')}
-          animate={{ width: `${(timeLeft / ROUND_SECONDS) * 100}%` }}
-          transition={{ duration: 0.3 }}
-        />
-      </div>
+      {timer && (
+        <div className="h-1.5 overflow-hidden rounded-full bg-df-s2">
+          <motion.div
+            className={cn('h-full rounded-full', timeLeft <= 15 ? 'bg-df-rose' : 'bg-df-coral')}
+            animate={{ width: `${(timeLeft / ROUND_SECONDS) * 100}%` }}
+            transition={{ duration: 0.3 }}
+          />
+        </div>
+      )}
 
       <div
         className="grid gap-1 rounded-2xl bg-df-s1 p-2"

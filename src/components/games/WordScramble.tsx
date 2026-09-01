@@ -9,6 +9,10 @@ interface WordScrambleProps {
   words: GameWord[];
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** false plays without a countdown, and without the speed bonus. */
+  timer?: boolean;
+  /** An unlimited round ends when the learner leaves, so Back banks it. */
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number, correctAnswers?: number) => void;
@@ -53,11 +57,13 @@ interface LetterTile {
   id: number;
 }
 
-export function WordScramble({ words, mode, difficulty, opponentName, opponentScore, onComplete, onProgress, onBack }: WordScrambleProps) {
+export function WordScramble({ words, mode, difficulty, timer = true, endless = false, opponentName, opponentScore, onComplete, onProgress, onBack }: WordScrambleProps) {
   const { t } = useTranslation();
 
   const questions = useMemo(
-    () => words.filter((w) => w.de.length >= 4).slice(0, WORD_COUNT),
+    // The length filter stays — a three-letter scramble has one arrangement —
+    // but the count comes from GameRunner, not a module constant.
+    () => words.filter((w) => w.de.length >= 4),
     [words],
   );
 
@@ -121,7 +127,7 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
 
   // Timer
   useEffect(() => {
-    if (answered || !currentWord) return;
+    if (!timer || answered || !currentWord) return;
     timerRef.current = setInterval(() => {
       setTimeLeft((t) => {
         if (t <= 1) {
@@ -135,7 +141,7 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
       });
     }, 1000);
     return () => { if (timerRef.current) clearInterval(timerRef.current); };
-  }, [qIndex, answered, advance, currentWord]);
+  }, [timer, qIndex, answered, advance, currentWord]);
 
   // CPU
   useEffect(() => {
@@ -164,7 +170,7 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
     const isCorrect = answer.toLowerCase() === currentWord.de.toLowerCase();
 
     if (isCorrect) {
-      const timeBonus = timeLeft < 5 ? 75 : Math.round((timeLeft / TIME_PER_WORD) * 75);
+      const timeBonus = !timer ? 0 : timeLeft < 5 ? 75 : Math.round((timeLeft / TIME_PER_WORD) * 75);
       setPlayerScore((s) => s + 100 + timeBonus);
       setCorrectCount((c) => c + 1);
       setFeedback('correct');
@@ -215,7 +221,7 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
     <div className="flex flex-col gap-4 max-w-lg mx-auto">
       {/* Header */}
       <div className="flex items-center justify-between">
-        <button onClick={onBack} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
+        <button onClick={() => (endless ? setFinished(true) : onBack())} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
           <ArrowLeft size={16} />
           {t('common.back')}
         </button>
@@ -231,7 +237,11 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
           <User size={14} />
           <span className="text-sm font-black">{playerScore}</span>
         </div>
-        <div className="text-center text-2xl font-black text-slate-300 dark:text-slate-600 tabular-nums">{timeLeft}s</div>
+        {/* The clock reads as the centre of the header, so without one the row
+            keeps its shape with the question count instead of collapsing. */}
+        <div className="text-center text-2xl font-black text-slate-300 dark:text-slate-600 tabular-nums">
+          {timer ? `${timeLeft}s` : `${qIndex + 1}/${questions.length}`}
+        </div>
         <div className="flex items-center gap-2 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 rounded-2xl px-4 py-2">
           <Monitor size={14} />
           <span className="text-sm font-black">{cpuDisplayScore}</span>

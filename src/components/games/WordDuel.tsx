@@ -13,6 +13,10 @@ interface WordDuelProps {
   seed: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** false plays without a countdown, and without the speed bonus. */
+  timer?: boolean;
+  /** An unlimited round ends when the learner leaves, so Back banks it. */
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number, correctAnswers?: number) => void;
@@ -54,10 +58,12 @@ function buildOptions(correct: GameWord, pool: GameWord[], seed: number): GameWo
   return seededShuffle([...wrong, correct], seed + 1);
 }
 
-export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName, opponentScore, onComplete, onProgress, onBack }: WordDuelProps) {
+export function WordDuel({ words, allWords, seed, mode, difficulty, timer = true, endless = false, opponentName, opponentScore, onComplete, onProgress, onBack }: WordDuelProps) {
   const { t } = useTranslation();
 
-  const questions = words.slice(0, QUESTION_COUNT);
+  // GameRunner already built this list at the requested length; the old
+  // slice to a module constant would have capped every longer round.
+  const questions = words;
   const [qIndex, setQIndex] = useState(0);
   const [playerScore, setPlayerScore] = useState(0);
   // Points cannot be divided back into a number of right answers, and the
@@ -114,7 +120,7 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName
 
   // Timer
   useEffect(() => {
-    if (answered) return;
+    if (!timer || answered) return;
     timerRef.current = setInterval(() => {
       setTimeLeft((t) => {
         if (t <= 1) {
@@ -127,7 +133,7 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName
       });
     }, 1000);
     return () => { if (timerRef.current) clearInterval(timerRef.current); };
-  }, [qIndex, answered, advance]);
+  }, [timer, qIndex, answered, advance]);
 
   // CPU opponent
   useEffect(() => {
@@ -153,7 +159,7 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName
     if (cpuTimerRef.current) clearTimeout(cpuTimerRef.current);
 
     if (word.de === currentQuestion?.de) {
-      const bonus = Math.round((timeLeft / TIME_PER_QUESTION) * 50);
+      const bonus = (timer ? Math.round((timeLeft / TIME_PER_QUESTION) * 50) : 0);
       setPlayerScore((s) => s + 100 + bonus);
       setCorrectCount((c) => c + 1);
     }
@@ -172,7 +178,7 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName
     <div className="flex flex-col gap-4 max-w-lg mx-auto">
       {/* Header */}
       <div className="flex items-center justify-between">
-        <button onClick={onBack} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
+        <button onClick={() => (endless ? setFinished(true) : onBack())} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
           <ArrowLeft size={16} />
           {t('common.back')}
         </button>
@@ -222,13 +228,16 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, opponentName
         </motion.div>
       </AnimatePresence>
 
-      {/* Timer bar */}
-      <div className="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
-        <div
-          className={cn('h-full rounded-full transition-all duration-1000', timerColor)}
-          style={{ width: `${timerPct}%` }}
-        />
-      </div>
+      {/* Timer bar. The progress bar above it stays either way — that one shows
+          how far through the round you are, which is not the same thing. */}
+      {timer && (
+        <div className="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+          <div
+            className={cn('h-full rounded-full transition-all duration-1000', timerColor)}
+            style={{ width: `${timerPct}%` }}
+          />
+        </div>
+      )}
 
       {/* Options */}
       <div className="grid grid-cols-2 gap-3">

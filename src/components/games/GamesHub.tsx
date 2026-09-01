@@ -18,7 +18,8 @@ import { GameRunner } from './GameRunner';
 import { GAME_CATALOG, GAME_ROUND_SIZE, GAME_TYPES } from '../../lib/games/gameCatalog';
 import { ShareChallenge } from './ShareChallenge';
 import { completeChallenge, sendGameReaction } from '../../lib/games/challengeService';
-import type { GameWord, KapitelScope } from '../../lib/games/gameTypes';
+import type { GameWord, KapitelScope, PracticeSettings } from '../../lib/games/gameTypes';
+import { DEFAULT_PRACTICE, PRACTICE_COUNTS } from '../../lib/games/gameTypes';
 import { ChallengeFriendPicker } from './ChallengeFriendPicker';
 import type { AppView } from '../../types';
 
@@ -37,6 +38,10 @@ interface GameSession {
   seed: number;
   /** Chapter scope for a Kapitel game; 'all' for everything else. */
   kapitel: KapitelScope;
+  /** How the round was set up — see PracticeSettings. */
+  practice: PracticeSettings;
+  /** What `practice.count` actually came to for this game. */
+  resolvedCount: number;
   // Set when accepting a friend's challenge
   acceptedChallenge?: AcceptedChallengeIntent;
 }
@@ -55,6 +60,45 @@ const CLASSIC_GAMES = GAME_TYPES.filter((g) => GAME_CATALOG[g].group === 'classi
 const KAPITEL_GAMES = GAME_TYPES.filter((g) => GAME_CATALOG[g].group === 'kapitel');
 
 const DIFFICULTIES: GameDifficulty[] = ['easy', 'medium', 'hard'];
+
+const PRACTICE_KEY = 'sprako:games:practice';
+
+/**
+ * How many questions an unlimited round actually asks for.
+ *
+ * Nothing can be truly endless — every game is backed by a finite pool — so
+ * this is a number large enough that no one reaches the end of it, and every
+ * builder clamps it down to whatever its own material can supply. The learner
+ * ends the round by leaving, which is what "until I close it" means.
+ */
+const ENDLESS_REQUEST = 500;
+
+/**
+ * Whether a round can fairly be set against someone else's.
+ *
+ * A fifty-question untimed round and a twelve-question timed one are not the
+ * same game, so a round played on anything but the standard settings offers no
+ * link and no challenge — the same reasoning that keeps a chapter-scoped round
+ * off the friend picker.
+ */
+function isStandardRound(session: { practice: PracticeSettings; gameType: GameType }): boolean {
+  return session.practice.timer && session.practice.count === DEFAULT_PRACTICE.count;
+}
+
+function loadPractice(): PracticeSettings {
+  try {
+    const raw = window.localStorage.getItem(PRACTICE_KEY);
+    if (!raw) return DEFAULT_PRACTICE;
+    const parsed = JSON.parse(raw) as Partial<PracticeSettings>;
+    return {
+      timer: typeof parsed.timer === 'boolean' ? parsed.timer : DEFAULT_PRACTICE.timer,
+      count: PRACTICE_COUNTS.includes(parsed.count as never) ? parsed.count as PracticeSettings['count'] : DEFAULT_PRACTICE.count,
+    };
+  } catch {
+    // A private window, cleared site data, or a browser refusing storage.
+    return DEFAULT_PRACTICE;
+  }
+}
 
 /**
  * The chapter chips, in the order the course teaches them.
@@ -100,6 +144,13 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     * Kapitel 2 wants every chapter game on Kapitel 2.
     */
   const [selectedKapitel, setSelectedKapitel] = useState<KapitelScope>('all');
+  /**
+   * Remembered between visits, because it is a preference rather than a choice
+   * about this round: someone who wants to practise without a clock wants that
+   * every time, and re-picking it on every visit is the kind of friction that
+   * makes a setting not get used.
+   */
+  const [practice, setPractice] = useState<PracticeSettings>(loadPractice);
   const [selectedDifficulty, setSelectedDifficulty] = useState<Record<GameType, GameDifficulty>>({
     'word-duel': 'medium',
     'spelling-bee': 'medium',
@@ -114,6 +165,11 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     'paarjagd': 'medium',
     'trendpfeil': 'medium',
   });
+
+  useEffect(() => {
+    try { window.localStorage.setItem(PRACTICE_KEY, JSON.stringify(practice)); }
+    catch { /* storage can refuse; the setting just does not survive the visit */ }
+  }, [practice]);
 
   // On mount: check if we're arriving from a PendingChallengeModal "Accept & Play"
   useEffect(() => {
@@ -140,6 +196,10 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
       // backend-tracked challenge has nowhere to store one — see the note on
       // the friend picker below. Both cases are mixed rounds.
       kapitel: intent.kapitel ?? 'all',
+      // A challenge is answered on the challenger's terms, not the recipient's
+      // saved preferences — otherwise the two scores describe different rounds.
+      practice: DEFAULT_PRACTICE,
+      resolvedCount: meta.roundSize,
       acceptedChallenge: intent,
     });
     setScreen('playing');
@@ -159,15 +219,19 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     // hand-written words) while the recipient played GENERAL_POOL (900
     // generated ones) — different lists, zero overlap, same seed. Every
     // challenge ever sent compared two people on different questions.
-    const words = buildChallengePool(meta.roundSize, seed);
+    // Practice settings shape a solo round. A challenge is played at the
+    // catalogue's own length with the clock on, because a score earned over
+    // fifty untimed questions cannot be set against one earned over twelve.
+    const resolvedCount = practice.count === 'unlimited' ? ENDLESS_REQUEST : practice.count;
+    const words = buildChallengePool(resolvedCount, seed);
     const difficulty = selectedDifficulty[gameType];
     // Only the Kapitel games read this; for everything else 'all' is inert.
     const kapitel = meta.group === 'kapitel' ? selectedKapitel : 'all';
     completedRef.current = false;
     setReactionSent(false);
-    setSession({ gameType, mode, difficulty, words, seed, kapitel });
+    setSession({ gameType, mode, difficulty, words, seed, kapitel, practice, resolvedCount });
     setScreen('playing');
-  }, [selectedDifficulty, selectedKapitel]);
+  }, [selectedDifficulty, selectedKapitel, practice]);
 
   const handleComplete = useCallback(async (score: number, correctAnswers = 0) => {
     if (!session || completedRef.current) return;
@@ -307,14 +371,20 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
           which carries the scope in the code itself and needs no account — and
           says why the picker is absent. Mixed rounds challenge friends as before.
         */}
-        {!accepted && session.kapitel !== 'all' && (
+        {!accepted && !isStandardRound(session) && (
+          <p className="px-6 text-center text-xs text-slate-400 dark:text-slate-500">
+            {t('games.practiceRoundNote')}
+          </p>
+        )}
+
+        {!accepted && isStandardRound(session) && session.kapitel !== 'all' && (
           <p className="text-center text-xs text-slate-400 dark:text-slate-500 px-6">
             {t('games.kapitelShareOnly')}
           </p>
         )}
 
         {/* Auto challenge prompt — solo games only */}
-        {!accepted && session.kapitel === 'all' && (
+        {!accepted && session.kapitel === 'all' && isStandardRound(session) && (
           <motion.div
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
@@ -386,10 +456,12 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         <GameRunner
           gameType={session.gameType}
           seed={session.seed}
-          count={GAME_ROUND_SIZE[session.gameType]}
+          count={session.acceptedChallenge ? GAME_ROUND_SIZE[session.gameType] : session.resolvedCount}
           mode={session.mode}
           difficulty={session.difficulty}
           kapitel={session.kapitel}
+          timer={session.practice.timer}
+          endless={session.practice.count === 'unlimited'}
           words={session.words}
           opponentName={accepted?.challengerName}
           opponentScore={accepted?.challengerScore}
@@ -472,6 +544,66 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
           <span className="font-black text-slate-900 dark:text-white">{t('games.title')}</span>
         </div>
         <div className="w-16" />
+      </div>
+
+      {/*
+        Practice settings, above both grids because they apply to every game.
+        Two rows rather than a hidden menu: a learner who does not know the
+        clock can be turned off will never go looking for the switch.
+      */}
+      <div className="flex flex-col gap-2 rounded-2xl bg-slate-50 p-3 dark:bg-slate-800/50">
+        <div className="flex items-center justify-between gap-3">
+          <span className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+            {t('games.practiceTimer')}
+          </span>
+          <div className="flex gap-1.5">
+            {[true, false].map((on) => (
+              <button
+                key={String(on)}
+                type="button"
+                onClick={() => setPractice((prev) => ({ ...prev, timer: on }))}
+                className={cn(
+                  'rounded-full px-3 py-1.5 text-xs font-bold transition-all',
+                  practice.timer === on
+                    ? 'bg-[#0E2547] text-white'
+                    : 'bg-slate-200 text-slate-500 dark:bg-slate-700 dark:text-slate-400',
+                )}
+              >
+                {t(on ? 'games.practiceTimerOn' : 'games.practiceTimerOff')}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between gap-3">
+          <span className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+            {t('games.practiceCount')}
+          </span>
+          <div className="flex gap-1.5">
+            {PRACTICE_COUNTS.map((option) => (
+              <button
+                key={String(option)}
+                type="button"
+                onClick={() => setPractice((prev) => ({ ...prev, count: option }))}
+                className={cn(
+                  'rounded-full px-3 py-1.5 text-xs font-bold transition-all',
+                  practice.count === option
+                    ? 'bg-[#0E2547] text-white'
+                    : 'bg-slate-200 text-slate-500 dark:bg-slate-700 dark:text-slate-400',
+                )}
+              >
+                {option === 'unlimited' ? t('games.practiceUnlimited') : option}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Said plainly rather than discovered when the share button is absent. */}
+        {(!practice.timer || practice.count !== DEFAULT_PRACTICE.count) && (
+          <p className="text-[11px] leading-snug text-slate-400 dark:text-slate-500">
+            {t('games.practiceHint')}
+          </p>
+        )}
       </div>
 
       {renderGrid(CLASSIC_GAMES, 0)}

@@ -22,6 +22,9 @@ interface SatzlueckeProps {
   questionCount: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** Practice settings — see ChoiceGame. */
+  timer?: boolean;
+  endless?: boolean;
   /** Which chapter to draw from; travels in the challenge link. */
   kapitel?: KapitelScope;
   opponentName?: string;
@@ -37,6 +40,8 @@ export function Satzluecke({
   questionCount,
   mode,
   difficulty,
+  timer,
+  endless,
   kapitel = 'all',
   opponentName,
   opponentScore,
@@ -62,6 +67,8 @@ export function Satzluecke({
       questions={questions}
       mode={mode}
       difficulty={difficulty}
+      timer={timer}
+      endless={endless}
       // Longer than the single-word games: a sentence has to be read before the
       // question even starts, and rushing that turns it back into a guess.
       secondsPerQuestion={15}

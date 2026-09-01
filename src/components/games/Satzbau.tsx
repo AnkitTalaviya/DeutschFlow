@@ -28,6 +28,10 @@ interface SatzbauProps {
   questionCount: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** false plays without a countdown, and without the speed bonus. */
+  timer?: boolean;
+  /** An unlimited round ends when the learner leaves, so Back banks it. */
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number, correctAnswers?: number) => void;
@@ -57,6 +61,8 @@ export function Satzbau({
   questionCount,
   mode,
   difficulty,
+  timer = true,
+  endless = false,
   opponentScore,
   onComplete,
   onProgress,
@@ -96,13 +102,13 @@ export function Satzbau({
     if (!question || verdict) return;
     const correct = isValidArrangement(question.item, arrangement);
     if (correct) {
-      setScore((s) => s + BASE_POINTS + Math.round((timeLeft / SECONDS_PER_SENTENCE) * SPEED_BONUS));
+      setScore((s) => s + BASE_POINTS + (timer ? Math.round((timeLeft / SECONDS_PER_SENTENCE) * SPEED_BONUS) : 0));
       setCorrect((c) => c + 1);
     }
     setVerdict(correct ? 'right' : 'wrong');
     // Long enough to read the rule when it was wrong.
     setTimeout(advance, correct ? 1200 : 2600);
-  }, [advance, question, verdict, timeLeft]);
+  }, [advance, question, verdict, timeLeft, timer]);
 
   const place = (chunkIndex: number) => {
     if (verdict || !question) return;
@@ -119,10 +125,10 @@ export function Satzbau({
   };
 
   useEffect(() => {
-    if (verdict || finished) return;
+    if (!timer || verdict || finished) return;
     const id = setInterval(() => setTimeLeft((left) => Math.max(0, left - 1)), 1000);
     return () => clearInterval(id);
-  }, [verdict, finished, index]);
+  }, [timer, verdict, finished, index]);
 
   // Running out counts as a wrong answer, so the round keeps moving.
   useEffect(() => {
@@ -146,7 +152,7 @@ export function Satzbau({
     <div className="mx-auto flex max-w-lg flex-col gap-5">
       <div className="flex items-center justify-between gap-3">
         <button
-          onClick={onBack}
+          onClick={() => (endless ? setFinished(true) : onBack())}
           aria-label={t('common.back')}
           className="rounded-2xl bg-df-s2 p-2.5 text-df-tx3 transition-colors hover:bg-df-s3"
         >
@@ -164,13 +170,15 @@ export function Satzbau({
         </span>
       </div>
 
-      <div className="h-1.5 overflow-hidden rounded-full bg-df-s2">
-        <motion.div
-          className={cn('h-full rounded-full', timeLeft <= 6 ? 'bg-df-rose' : 'bg-df-coral')}
-          animate={{ width: `${(timeLeft / SECONDS_PER_SENTENCE) * 100}%` }}
-          transition={{ duration: 0.3 }}
-        />
-      </div>
+      {timer && (
+        <div className="h-1.5 overflow-hidden rounded-full bg-df-s2">
+          <motion.div
+            className={cn('h-full rounded-full', timeLeft <= 6 ? 'bg-df-rose' : 'bg-df-coral')}
+            animate={{ width: `${(timeLeft / SECONDS_PER_SENTENCE) * 100}%` }}
+            transition={{ duration: 0.3 }}
+          />
+        </div>
+      )}
 
       {/* What the sentence should mean — otherwise this is a puzzle about
           tokens rather than about German. */}

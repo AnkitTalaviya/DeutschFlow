@@ -34,6 +34,10 @@ interface SortierduellProps {
   itemCount: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** false plays without a countdown, and without the speed bonus. */
+  timer?: boolean;
+  /** An unlimited round ends when the learner leaves, so Back banks it. */
+  endless?: boolean;
   kapitel?: KapitelScope;
   opponentName?: string;
   opponentScore?: number;
@@ -58,6 +62,8 @@ export function Sortierduell({
   itemCount,
   mode,
   difficulty,
+  timer = true,
+  endless = false,
   kapitel = 'all',
   opponentName,
   opponentScore,
@@ -113,7 +119,7 @@ export function Sortierduell({
   // One clock for the round. Running out ends it where it stands, which is what
   // makes speed worth anything.
   useEffect(() => {
-    if (finished) return;
+    if (!timer || finished) return;
     tickRef.current = setInterval(() => {
       setTimeLeft((left) => {
         if (left <= 1) {
@@ -125,7 +131,7 @@ export function Sortierduell({
       });
     }, 1000);
     return () => { if (tickRef.current) clearInterval(tickRef.current); };
-  }, [finished]);
+  }, [timer, finished]);
 
   // The computer sorts on its own clock, so the score beside you moves.
   useEffect(() => {
@@ -153,11 +159,15 @@ export function Sortierduell({
       {/* Header — back, scores, position */}
       <div className="flex items-center justify-between pt-1">
         <button
-          onClick={onBack}
-          className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors"
+          onClick={() => (endless ? setFinished(true) : onBack())}
+          className={cn(
+            'flex items-center gap-1.5 text-sm font-bold transition-colors',
+            endless
+              ? 'rounded-full bg-df-coral px-3 py-1.5 text-white hover:brightness-110'
+              : 'text-slate-400 hover:text-slate-600 dark:hover:text-slate-300',
+          )}
         >
-          <ArrowLeft size={16} />
-          {t('common.back')}
+          {endless ? t('games.finishRound') : (<><ArrowLeft size={16} />{t('common.back')}</>)}
         </button>
         <div className="flex items-center gap-2 rounded-full bg-[#0E2547] px-3 py-1.5 text-white">
           <User size={12} />
@@ -176,7 +186,8 @@ export function Sortierduell({
         {t(round.titleKey)}
       </p>
 
-      {/* Round clock */}
+      {/* Round clock — absent when the learner asked for no clock */}
+      {timer && (
       <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
         <motion.div
           className={cn('h-full rounded-full', timeLeft <= 10 ? 'bg-df-rose' : 'bg-df-coral')}
@@ -184,6 +195,7 @@ export function Sortierduell({
           transition={{ ease: 'linear', duration: 0.9 }}
         />
       </div>
+      )}
 
       {/* The item, plus the streak flame once it is worth something */}
       <div className="relative flex min-h-[8.5rem] items-center justify-center">

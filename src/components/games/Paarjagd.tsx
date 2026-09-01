@@ -31,6 +31,10 @@ interface PaarjagdProps {
   pairCount: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** false plays without a countdown, and without the speed bonus. */
+  timer?: boolean;
+  /** An unlimited round ends when the learner leaves, so Back banks it. */
+  endless?: boolean;
   kapitel?: KapitelScope;
   opponentName?: string;
   opponentScore?: number;
@@ -54,6 +58,8 @@ export function Paarjagd({
   pairCount,
   mode,
   difficulty,
+  timer = true,
+  endless = false,
   kapitel = 'all',
   opponentName,
   opponentScore,
@@ -96,13 +102,14 @@ export function Paarjagd({
     }
 
     setWrong(true);
-    setTimeLeft((left) => Math.max(0, left - WRONG_PENALTY));
+    // Nothing to take away when there is no clock; the shake is the feedback.
+    if (timer) setTimeLeft((left) => Math.max(0, left - WRONG_PENALTY));
     shakeRef.current = setTimeout(() => {
       setWrong(false);
       setPickedLeft(null);
       setPickedRight(null);
     }, 520);
-  }, [pickedLeft, pickedRight, round.pairs, finished]);
+  }, [pickedLeft, pickedRight, round.pairs, finished, timer]);
 
   // The last pair is free — there is nothing left to confuse it with — so the
   // round ends on the clock or on the final match, whichever comes first.
@@ -111,7 +118,7 @@ export function Paarjagd({
   }, [done, finished]);
 
   useEffect(() => {
-    if (finished) return;
+    if (!timer || finished) return;
     tickRef.current = setInterval(() => {
       setTimeLeft((left) => {
         if (left <= 1) {
@@ -123,7 +130,7 @@ export function Paarjagd({
       });
     }, 1000);
     return () => { if (tickRef.current) clearInterval(tickRef.current); };
-  }, [finished]);
+  }, [timer, finished]);
 
   useEffect(() => {
     if (mode !== 'computer' || finished) return;
@@ -138,9 +145,9 @@ export function Paarjagd({
   const finalScore = useCallback(() => {
     // Only a completed board earns the time bonus; running out of clock is not
     // a fast round.
-    const bonus = done ? Math.round((timeLeft / ROUND_SECONDS) * BASE * round.pairs.length * 0.4) : 0;
+    const bonus = done && timer ? Math.round((timeLeft / ROUND_SECONDS) * BASE * round.pairs.length * 0.4) : 0;
     return score + bonus;
-  }, [done, timeLeft, score, round.pairs.length]);
+  }, [done, timeLeft, score, round.pairs.length, timer]);
 
   useEffect(() => {
     if (finished) onComplete(finalScore(), solved.length);
@@ -187,7 +194,7 @@ export function Paarjagd({
     <div className="mx-auto flex max-w-lg flex-col gap-4">
       <div className="flex items-center justify-between pt-1">
         <button
-          onClick={onBack}
+          onClick={() => (endless ? setFinished(true) : onBack())}
           className="flex items-center gap-1.5 text-sm font-bold text-slate-400 transition-colors hover:text-slate-600 dark:hover:text-slate-300"
         >
           <ArrowLeft size={16} />
@@ -205,13 +212,15 @@ export function Paarjagd({
         </span>
       </div>
 
-      <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
-        <motion.div
-          className={cn('h-full rounded-full', timeLeft <= 15 ? 'bg-df-rose' : 'bg-df-coral')}
-          animate={{ width: `${(timeLeft / ROUND_SECONDS) * 100}%` }}
-          transition={{ ease: 'linear', duration: 0.9 }}
-        />
-      </div>
+      {timer && (
+        <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
+          <motion.div
+            className={cn('h-full rounded-full', timeLeft <= 15 ? 'bg-df-rose' : 'bg-df-coral')}
+            animate={{ width: `${(timeLeft / ROUND_SECONDS) * 100}%` }}
+            transition={{ ease: 'linear', duration: 0.9 }}
+          />
+        </div>
+      )}
 
       <div className="grid grid-cols-2 gap-2.5">
         <div className="flex flex-col gap-2.5">{round.left.map((textValue) => tile(textValue, 'left'))}</div>

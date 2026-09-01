@@ -47,6 +47,20 @@ interface ChoiceGameProps {
   mode: GameMode;
   difficulty: GameDifficulty;
   secondsPerQuestion: number;
+  /**
+   * false removes the countdown entirely — no bar, no auto-advance, and no
+   * speed bonus, since there is no speed to reward.
+   *
+   * Without this the clock is the game's only pressure, and pressure is
+   * exactly what a learner meeting a structure for the first time does not
+   * need. Answering slowly and correctly is the point of a practice round.
+   */
+  timer?: boolean;
+  /**
+   * An unlimited round has no last question, so leaving is how it ends.
+   * Back banks the score instead of throwing the round away.
+   */
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   /** Tints the option chips — the gender game uses the der/die/das colours. */
@@ -85,6 +99,8 @@ export function ChoiceGame({
   mode,
   difficulty,
   secondsPerQuestion,
+  timer = true,
+  endless = false,
   opponentName,
   opponentScore,
   optionColor,
@@ -124,16 +140,16 @@ export function ChoiceGame({
     if (option === question?.answer) {
       // Answering quickly is worth something, as it is in Word-Duel — the
       // clock is the only thing separating a confident answer from a lucky one.
-      setScore((s) => s + BASE_POINTS + Math.round((timeLeft / secondsPerQuestion) * SPEED_BONUS));
+      setScore((s) => s + BASE_POINTS + (timer ? Math.round((timeLeft / secondsPerQuestion) * SPEED_BONUS) : 0));
       setCorrect((c) => c + 1);
     }
     // Long enough to read the correction, short enough not to stall a race.
     setTimeout(advance, 1100);
-  }, [advance, picked, question, timeLeft, secondsPerQuestion]);
+  }, [advance, picked, question, timeLeft, secondsPerQuestion, timer]);
 
   // Countdown. Running out is an answer — a wrong one — so the round keeps moving.
   useEffect(() => {
-    if (answered || finished) return;
+    if (!timer || answered || finished) return;
     tickRef.current = setInterval(() => {
       setTimeLeft((left) => {
         if (left <= 1) {
@@ -145,7 +161,7 @@ export function ChoiceGame({
       });
     }, 1000);
     return () => { if (tickRef.current) clearInterval(tickRef.current); };
-  }, [answered, finished, choose]);
+  }, [timer, answered, finished, choose]);
 
   // The computer answers on its own clock, so the score beside you moves.
   useEffect(() => {
@@ -154,7 +170,7 @@ export function ChoiceGame({
       // Must move on the same scale, or the opponent's number beside yours is
       // nonsense the moment either of them is read.
       if (Math.random() < cpuAccuracy(difficulty)) {
-        setCpuScore((s) => s + BASE_POINTS + Math.round(Math.random() * SPEED_BONUS));
+        setCpuScore((s) => s + BASE_POINTS + (timer ? Math.round(Math.random() * SPEED_BONUS) : 0));
       }
     }, cpuDelay(difficulty));
     return () => { if (cpuRef.current) clearTimeout(cpuRef.current); };
@@ -176,11 +192,16 @@ export function ChoiceGame({
     <div className="mx-auto flex max-w-lg flex-col gap-5">
       <div className="flex items-center justify-between gap-3">
         <button
-          onClick={onBack}
-          aria-label={t('common.back')}
-          className="rounded-2xl bg-df-s2 p-2.5 text-df-tx3 transition-colors hover:bg-df-s3"
+          onClick={() => (endless ? setFinished(true) : onBack())}
+          aria-label={endless ? t('games.finishRound') : t('common.back')}
+          className={cn(
+            'rounded-2xl p-2.5 transition-colors',
+            endless
+              ? 'bg-df-coral px-4 text-sm font-bold text-white hover:brightness-110'
+              : 'bg-df-s2 text-df-tx3 hover:bg-df-s3',
+          )}
         >
-          <ArrowLeft size={18} />
+          {endless ? t('games.finishRound') : <ArrowLeft size={18} />}
         </button>
         <div className="flex items-center gap-2 rounded-2xl bg-[#0E2547] px-4 py-2 text-white">
           <User size={14} />
@@ -194,13 +215,15 @@ export function ChoiceGame({
         </span>
       </div>
 
-      <div className="h-1.5 overflow-hidden rounded-full bg-df-s2">
-        <motion.div
-          className={cn('h-full rounded-full', timeLeft <= 3 ? 'bg-df-rose' : 'bg-df-coral')}
-          animate={{ width: `${(timeLeft / secondsPerQuestion) * 100}%` }}
-          transition={{ duration: 0.3 }}
-        />
-      </div>
+      {timer && (
+        <div className="h-1.5 overflow-hidden rounded-full bg-df-s2">
+          <motion.div
+            className={cn('h-full rounded-full', timeLeft <= 3 ? 'bg-df-rose' : 'bg-df-coral')}
+            animate={{ width: `${(timeLeft / secondsPerQuestion) * 100}%` }}
+            transition={{ duration: 0.3 }}
+          />
+        </div>
+      )}
 
       <AnimatePresence mode="wait">
         <motion.div

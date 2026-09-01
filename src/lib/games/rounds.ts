@@ -151,6 +151,15 @@ export function buildWortsucheRound(
   size = 10,
 ): WortsucheRound {
   const random = rng(seed);
+  /**
+   * A grid holds what a grid holds.
+   *
+   * An unlimited round asks for far more words than any 10x10 could take, and
+   * without this the loop would try every candidate in the pool and hand back a
+   * grid so dense it is unreadable. Two more than the grid's width is about
+   * where a puzzle stops being solvable and starts being a wall of letters.
+   */
+  const target = Math.min(wordCount, size + 2);
   const candidates = seededShuffle(atLevel(GENERAL_POOL, difficulty), seed)
     .map((w) => ({ ...w, grid: gridForm(w.de) }))
     .filter((w) => w.grid.length >= 3 && w.grid.length <= size);
@@ -171,7 +180,7 @@ export function buildWortsucheRound(
   };
 
   for (const candidate of candidates) {
-    if (placements.length >= wordCount) break;
+    if (placements.length >= target) break;
     // Bounded attempts: a crowded grid can simply have no room left, and the
     // round is still perfectly playable with the words that did fit.
     for (let attempt = 0; attempt < 60; attempt += 1) {

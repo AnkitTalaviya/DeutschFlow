@@ -31,6 +31,31 @@ export function isKapitelScope(value: unknown): value is KapitelScope {
   return typeof value === 'string' && (KAPITEL_SCOPES as string[]).includes(value);
 }
 
+/**
+ * How long a round runs and whether it is against the clock.
+ *
+ * Kept apart from difficulty, which chooses *which* questions get asked. These
+ * choose the shape of the session: a learner working through a chapter wants a
+ * long, quiet round, and the same learner five minutes before a train wants
+ * twenty questions and a timer.
+ */
+export interface PracticeSettings {
+  /** false plays without a countdown, and without the speed bonus. */
+  timer: boolean;
+  /**
+   * Questions per round, or 'unlimited' to keep going until the learner stops.
+   *
+   * Every game clamps this to what its own material can supply — Trendpfeil has
+   * twenty curves, so fifty is twenty — and shows the real number in its
+   * counter rather than the number that was asked for.
+   */
+  count: 20 | 50 | 'unlimited';
+}
+
+export const PRACTICE_COUNTS: PracticeSettings['count'][] = [20, 50, 'unlimited'];
+
+export const DEFAULT_PRACTICE: PracticeSettings = { timer: true, count: 20 };
+
 export interface AcceptedChallengeIntent {
   challengeId: string;
   challengerId: string;
@@ -99,6 +124,20 @@ export interface ChallengePayload {
    * back to 'all', which is what those rounds were.
    */
   k?: KapitelScope;
+  /**
+   * Questions in the round, and whether it was timed.
+   *
+   * Same reasoning as `d` and `k`: a twenty-question timed round and a fifty
+   * question untimed one are not comparable, so a link that did not carry these
+   * would invite two people to compare scores earned under different rules.
+   *
+   * Both optional, so every link made before practice settings existed still
+   * opens — those rounds were the catalogue's own length, with the clock on.
+   * An unlimited round has no fixed length and is never shareable.
+   */
+  q?: number;
+  /** 1 means the round was played without a clock. */
+  nt?: 1;
 }
 
 /**

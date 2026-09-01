@@ -21,6 +21,9 @@ interface TrendpfeilProps {
   questionCount: number;
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** Practice settings — see ChoiceGame. */
+  timer?: boolean;
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number, correctAnswers?: number) => void;
@@ -76,6 +79,8 @@ export function Trendpfeil({
   questionCount,
   mode,
   difficulty,
+  timer,
+  endless,
   opponentName,
   opponentScore,
   onComplete,
@@ -101,6 +106,8 @@ export function Trendpfeil({
       questions={questions}
       mode={mode}
       difficulty={difficulty}
+      timer={timer}
+      endless={endless}
       // Four full phrases to read against a curve; the single-word games' eight
       // seconds would make this a coin toss.
       secondsPerQuestion={16}

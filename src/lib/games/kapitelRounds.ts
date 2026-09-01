@@ -192,13 +192,20 @@ export function buildPaarjagdRound(
   seed: number,
   scope: KapitelScope = 'all',
 ): PairRound {
+  /**
+   * Two columns of eight is the most a phone can show without scrolling, and
+   * scrolling is fatal here — a tile you cannot see beside the one you are
+   * looking at cannot be matched against it. An unlimited round therefore means
+   * a full board, not a longer one.
+   */
+  const boardSize = Math.min(count, 8);
   const inScope = scope === 'all' ? PAIR_ITEMS : PAIR_ITEMS.filter((p) => p.kapitel === scope);
-  const pool = inScope.length >= count ? inScope : PAIR_ITEMS;
+  const pool = inScope.length >= boardSize ? inScope : PAIR_ITEMS;
 
   const pairs: PairItem[] = [];
   const usedVerbs = new Set<string>();
   for (const candidate of seededShuffle(pool, seed)) {
-    if (pairs.length >= count) break;
+    if (pairs.length >= boardSize) break;
     if (usedVerbs.has(candidate.right)) continue;
     usedVerbs.add(candidate.right);
     pairs.push(candidate);

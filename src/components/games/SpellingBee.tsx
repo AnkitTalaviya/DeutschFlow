@@ -9,6 +9,10 @@ interface SpellingBeeProps {
   words: GameWord[];
   mode: GameMode;
   difficulty: GameDifficulty;
+  /** false plays without a countdown, and without the speed bonus. */
+  timer?: boolean;
+  /** An unlimited round ends when the learner leaves, so Back banks it. */
+  endless?: boolean;
   opponentName?: string;
   opponentScore?: number;
   onComplete: (score: number, correctAnswers?: number) => void;
@@ -41,10 +45,11 @@ function buildHint(word: string): string {
   return word[0] + ' ' + word.slice(1).split('').map(() => '_').join(' ');
 }
 
-export function SpellingBee({ words, mode, difficulty, opponentName, opponentScore, onComplete, onProgress, onBack }: SpellingBeeProps) {
+export function SpellingBee({ words, mode, difficulty, timer = true, endless = false, opponentName, opponentScore, onComplete, onProgress, onBack }: SpellingBeeProps) {
   const { t } = useTranslation();
 
-  const questions = words.slice(0, WORD_COUNT);
+  // Sized by GameRunner — see the note in WordDuel.
+  const questions = words;
   const [qIndex, setQIndex] = useState(0);
   const [playerScore, setPlayerScore] = useState(0);
   // Points cannot be divided back into a number of right answers, and the
@@ -95,7 +100,7 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
 
   // Timer
   useEffect(() => {
-    if (answered) return;
+    if (!timer || answered) return;
     timerRef.current = setInterval(() => {
       setTimeLeft((t) => {
         if (t <= 1) {
@@ -109,7 +114,7 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
       });
     }, 1000);
     return () => { if (timerRef.current) clearInterval(timerRef.current); };
-  }, [qIndex, answered, advance]);
+  }, [timer, qIndex, answered, advance]);
 
   // CPU opponent
   useEffect(() => {
@@ -135,7 +140,7 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
 
     const isCorrect = input.trim().toLowerCase() === currentWord.de.toLowerCase();
     if (isCorrect) {
-      const bonus = Math.round((timeLeft / TIME_PER_WORD) * 50);
+      const bonus = (timer ? Math.round((timeLeft / TIME_PER_WORD) * 50) : 0);
       setPlayerScore((s) => s + 125 + bonus);
       setCorrectCount((c) => c + 1);
       setFeedback('correct');
@@ -158,7 +163,7 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
     <div className="flex flex-col gap-4 max-w-lg mx-auto">
       {/* Header */}
       <div className="flex items-center justify-between">
-        <button onClick={onBack} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
+        <button onClick={() => (endless ? setFinished(true) : onBack())} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
           <ArrowLeft size={16} />
           {t('common.back')}
         </button>
@@ -182,9 +187,11 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
       </div>
 
       {/* Timer bar */}
-      <div className="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
-        <div className={cn('h-full rounded-full transition-all duration-1000', timerColor)} style={{ width: `${timerPct}%` }} />
-      </div>
+      {timer && (
+        <div className="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+          <div className={cn('h-full rounded-full transition-all duration-1000', timerColor)} style={{ width: `${timerPct}%` }} />
+        </div>
+      )}
 
       {/* Question card */}
       <AnimatePresence mode="wait">
