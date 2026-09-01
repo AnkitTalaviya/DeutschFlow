@@ -242,7 +242,15 @@ const THEME_INDEX: Map<string, StaticFlashcard[]> = new Map();
 const RULE_TAG = 'regelkarte';
 
 function isRuleCard(card: StaticFlashcard): boolean {
-  return card.tags.includes(RULE_TAG);
+  // Array.isArray rather than a bare .includes: three cards in a2Flashcards
+  // had their fields written one key out of step, so `tags` held the frequency
+  // rank — the number 400. Calling .includes on it threw, and because this runs
+  // inside a .some() over every card of a theme, one malformed card took the
+  // whole deck down. A2 / a2-chapter-10-reasons-connectors would not open.
+  //
+  // The data is repaired, but the guard stays: a deck should not be destroyed
+  // by one bad field, and nothing else in the pipeline validates this.
+  return Array.isArray(card.tags) && card.tags.includes(RULE_TAG);
 }
 
 function add(card: StaticFlashcard) {

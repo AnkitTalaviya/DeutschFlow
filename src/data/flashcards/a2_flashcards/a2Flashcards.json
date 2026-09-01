@@ -12665,30 +12665,28 @@
           "english": "I have a lot to do. Therefore I cannot come."
         },
         "example2": {
-          "german": [
-            "deshalb",
-            "deswegen"
-          ],
-          "english": []
+          "german": "Darum lerne ich jeden Tag Deutsch.",
+          "english": "That is why I learn German every day."
         },
-        "synonyms": "Same inversion pattern as deshalb.",
-        "antonyms": "dah-ROOM",
-        "grammarTip": "",
-        "pronunciationTip": [
+        "synonyms": [
+          "deshalb",
+          "deswegen"
+        ],
+        "antonyms": [],
+        "grammarTip": "Same inversion pattern as deshalb: darum + verb + subject.",
+        "pronunciationTip": "dah-ROOM",
+        "commonMistake": "da-RUM = there-ROUND",
+        "tags": [
           "A2",
           "connectors"
         ],
-        "commonMistake": "da-RUM = there-ROUND",
-        "tags": 400,
-        "mnemonic": "neutral",
-        "frequencyRank": "reasons",
-        "formality": "",
-        "chapterRelevance": [
-          "inversion"
-        ],
+        "mnemonic": "Darum points back at the reason you just gave.",
+        "frequencyRank": 400,
+        "formality": "neutral",
+        "chapterRelevance": "reasons",
         "memoryHook": "Darum + Verb + Subjekt",
         "relatedGrammar": "Consequences",
-        "speakingPattern": "",
+        "speakingPattern": "Darum + Verb + Subjekt",
         "realLifeContext": "",
         "collocations": [],
         "verbForms": {}
@@ -16573,32 +16571,32 @@
         "english": "dürfen = permission, können = ability",
         "phonetics": "DEWR-fen vs KERN-en",
         "audioText": "",
-        "partOfSpeech": "Ich kann schwimmen. (ability)",
-        "gender": "I can swim.",
-        "plural": "Ich darf schwimmen. (permission)",
+        "partOfSpeech": "modal verb",
+        "gender": "",
+        "plural": "",
         "example1": {
-          "german": "I am allowed to swim.",
-          "english": []
+          "german": "Ich kann schwimmen.",
+          "english": "I can swim. (ability)"
         },
         "example2": {
-          "german": [],
-          "english": "Important distinction!"
+          "german": "Ich darf schwimmen.",
+          "english": "I am allowed to swim. (permission)"
         },
         "synonyms": [],
         "antonyms": [],
-        "grammarTip": [
+        "grammarTip": "können = ability, dürfen = permission.",
+        "pronunciationTip": "",
+        "commonMistake": "Using können where permission is meant.",
+        "tags": [
           "A2",
           "modal"
         ],
-        "pronunciationTip": "",
-        "commonMistake": 350,
-        "tags": "neutral",
-        "mnemonic": "modal",
-        "frequencyRank": "",
-        "formality": [],
+        "mnemonic": "Important distinction: able to, versus allowed to.",
+        "frequencyRank": 350,
+        "formality": "neutral",
         "chapterRelevance": "dürfen/können",
         "memoryHook": "Nuanced meaning",
-        "relatedGrammar": [],
+        "relatedGrammar": "Modalverben",
         "speakingPattern": "",
         "realLifeContext": "",
         "collocations": [],
@@ -16612,32 +16610,32 @@
         "english": "sollen = should (external advice), müssen = must (necessity)",
         "phonetics": "ZOH-len vs MUS-sen",
         "audioText": "",
-        "partOfSpeech": "Ich soll mehr lernen. (my teacher says)",
-        "gender": "I should study more.",
-        "plural": "Ich muss mehr lernen. (I feel the need)",
+        "partOfSpeech": "modal verb",
+        "gender": "",
+        "plural": "",
         "example1": {
-          "german": "I must study more.",
-          "english": []
+          "german": "Ich soll mehr lernen.",
+          "english": "I should study more. (my teacher says)"
         },
         "example2": {
-          "german": [],
-          "english": "External vs internal motivation."
+          "german": "Ich muss mehr lernen.",
+          "english": "I must study more. (I feel the need)"
         },
         "synonyms": [],
         "antonyms": [],
-        "grammarTip": [
+        "grammarTip": "sollen = advice from outside, müssen = necessity felt within.",
+        "pronunciationTip": "",
+        "commonMistake": "Using müssen for someone else’s advice.",
+        "tags": [
           "A2",
           "modal"
         ],
-        "pronunciationTip": "",
-        "commonMistake": 360,
-        "tags": "neutral",
-        "mnemonic": "modal",
-        "frequencyRank": "",
-        "formality": [],
+        "mnemonic": "External vs internal motivation.",
+        "frequencyRank": 360,
+        "formality": "neutral",
         "chapterRelevance": "sollen/müssen",
         "memoryHook": "Nuanced meaning",
-        "relatedGrammar": [],
+        "relatedGrammar": "Modalverben",
         "speakingPattern": "",
         "realLifeContext": "",
         "collocations": [],
