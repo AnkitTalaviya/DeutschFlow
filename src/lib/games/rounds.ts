@@ -14,47 +14,7 @@ import { seededShuffle } from './gameTypes';
 import { GENDER_POOL, PLURAL_POOL, GENERAL_POOL } from '../../data/games/wordPool.generated';
 import type { GenderWord, PluralWord, PoolWord } from '../../data/games/wordPool.generated';
 import type { GameDifficulty } from './gameTypes';
-import type { CEFRLevel } from '../../types';
-
-/**
- * A round is drawn from the chosen level, widening to its neighbours only if
- * that level is thin.
- *
- * The old version had three bands and a fallback to the entire pool whenever a
- * band held fewer than forty words. That fallback is the dangerous part: a
- * narrow selection would silently become *every* level, so the learner who
- * picked the easiest setting could be shown C2 vocabulary and nothing would
- * report a problem.
- *
- * Widening to neighbours cannot do that. A1 reaches A2 and stops; C2 reaches
- * C1 and stops. An A1 learner never meets a C1 word by accident.
- */
-const NEIGHBOURS: Record<GameDifficulty, CEFRLevel[]> = {
-  A1: ['A1', 'A2'],
-  A2: ['A2', 'A1', 'B1'],
-  B1: ['B1', 'A2', 'B2'],
-  B2: ['B2', 'B1', 'C1'],
-  C1: ['C1', 'B2', 'C2'],
-  C2: ['C2', 'C1', 'B2'],
-};
-
-/** Enough to build a round without the same word coming round twice. */
-const MIN_POOL = 40;
-
-function atLevel<T extends PoolWord>(pool: T[], difficulty: GameDifficulty): T[] {
-  const wanted: CEFRLevel[] = [];
-  let picked: T[] = [];
-  // Add one neighbour at a time and stop as soon as there is enough, so a level
-  // with plenty of words of its own is never diluted by the level above it.
-  for (const level of NEIGHBOURS[difficulty]) {
-    wanted.push(level);
-    picked = pool.filter((w) => w.level && wanted.includes(w.level));
-    if (picked.length >= MIN_POOL) return picked;
-  }
-  // Every neighbour exhausted and still thin: better a short round of the right
-  // words than a long one of the wrong ones.
-  return picked.length > 0 ? picked : pool;
-}
+import { atLevel } from './levelBands';
 
 // ── Artikel-Duell ────────────────────────────────────────────────────────────
 

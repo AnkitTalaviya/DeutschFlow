@@ -11,8 +11,7 @@
  * someone who just opened a link.
  */
 import { useMemo, useState } from 'react';
-import { buildChallengePool } from '../../lib/games/wordPool';
-import { GAME_WORD_POOL } from '../../lib/games/wordPool';
+import { buildChallengePool, buildDistractorPool } from '../../lib/games/wordPool';
 import { WordDuel } from './WordDuel';
 import { SpellingBee } from './SpellingBee';
 import { WordScramble } from './WordScramble';
@@ -89,12 +88,21 @@ export function GameRunner({
   const live = useLiveRace(liveChallengeId, myProgress);
   // The word games take a list; the German ones build their own from the seed.
   const list = useMemo(
-    () => words ?? buildChallengePool(count, seed),
-    [words, count, seed],
+    () => words ?? buildChallengePool(count, seed, difficulty),
+    [words, count, seed, difficulty],
   );
+  /**
+   * The pool the wrong answers come from — same level as the right one.
+   *
+   * This used to be the round's own words plus GAME_WORD_POOL, a hand-written
+   * hundred of A1 nouns. A B1 round therefore offered a B1 answer beside Hund,
+   * Katze and Haus, and could be won by picking whichever word looked hardest
+   * without reading the question at all.
+   */
   const allWords = useMemo(
-    () => [...list, ...GAME_WORD_POOL].filter((w, i, arr) => arr.findIndex((x) => x.de === w.de) === i),
-    [list],
+    () => [...list, ...buildDistractorPool(seed, difficulty)]
+      .filter((w, i, arr) => arr.findIndex((x) => x.de === w.de) === i),
+    [list, seed, difficulty],
   );
 
   // The highest of everything known, rather than a preference order.

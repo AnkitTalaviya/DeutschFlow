@@ -1,5 +1,6 @@
 import type { SRSItem } from '../../types';
-import { seededShuffle, type GameWord } from './gameTypes';
+import { seededShuffle, DEFAULT_GAME_LEVEL, type GameWord, type GameDifficulty } from './gameTypes';
+import { atLevel, MIN_POOL } from './levelBands';
 import { GENERAL_POOL } from '../../data/games/wordPool.generated';
 
 export const GAME_WORD_POOL: GameWord[] = [
@@ -145,7 +146,33 @@ export function buildGamePool(deckItems: SRSItem[], count: number, seed?: number
  * by side as though they had played the same game. The shared generated pool
  * is identical in both bundles, so the same seed genuinely means the same round.
  */
-export function buildChallengePool(count: number, seed: number): GameWord[] {
-  const shared: GameWord[] = GENERAL_POOL.map((w) => ({ de: w.de, en: w.en }));
-  return pickWords(shared, count, seed);
+export function buildChallengePool(
+  count: number,
+  seed: number,
+  difficulty: GameDifficulty = DEFAULT_GAME_LEVEL,
+): GameWord[] {
+  const banded = atLevel(GENERAL_POOL, difficulty, Math.max(MIN_POOL, count));
+  return pickWords(banded.map((w) => ({ de: w.de, en: w.en })), count, seed);
+}
+
+/**
+ * Wrong answers, from the same level as the right one.
+ *
+ * Word-Duel drew its options from the round's words plus GAME_WORD_POOL — a
+ * hand-written list of a hundred A1 nouns. So a B1 round could ask for
+ * "payment in instalments" and offer Ratenzahlung beside Bibliothek, Kind and
+ * Stuhl: three words a beginner knows, next to one they do not. The answer was
+ * whichever word looked unfamiliar, and the question never had to be read.
+ *
+ * Deeper than a round because every question needs three of these, and drawing
+ * them from the twelve words being asked would mean each option had already
+ * been an answer.
+ */
+export function buildDistractorPool(
+  seed: number,
+  difficulty: GameDifficulty = DEFAULT_GAME_LEVEL,
+  size = 120,
+): GameWord[] {
+  const banded = atLevel(GENERAL_POOL, difficulty, size);
+  return pickWords(banded.map((w) => ({ de: w.de, en: w.en })), size, seed + 7717);
 }

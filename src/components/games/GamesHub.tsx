@@ -181,7 +181,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
 
     const meta = GAME_META[intent.gameType];
     // Shared pool, not the player's own deck — both sides must get the same round.
-    const words = buildChallengePool(meta.roundSize, intent.seed);
+    const words = buildChallengePool(meta.roundSize, intent.seed, normaliseDifficulty(intent.difficulty));
     completedRef.current = false;
     setReactionSent(false);
     setSession({
@@ -221,7 +221,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     // catalogue's own length with the clock on, because a score earned over
     // fifty untimed questions cannot be set against one earned over twelve.
     const resolvedCount = practice.count === 'unlimited' ? ENDLESS_REQUEST : practice.count;
-    const words = buildChallengePool(resolvedCount, seed);
+    const words = buildChallengePool(resolvedCount, seed, level);
     const difficulty = level;
     // Only the Kapitel games read this; for everything else 'all' is inert.
     const kapitel = meta.group === 'kapitel' ? selectedKapitel : 'all';
