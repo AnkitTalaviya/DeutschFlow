@@ -111,11 +111,11 @@ describe('names outside Latin-1', () => {
 
 /**
  * Difficulty selects the CEFR band the seeded games draw from. Without it in
- * the payload the landing page forced 'medium', so a sender who played on
- * 'hard' and their recipient answered different questions from one seed.
+ * the payload the landing page forced 'B1', so a sender who played on
+ * 'B2' and their recipient answered different questions from one seed.
  */
 describe('difficulty travels with the link', () => {
-  for (const d of ['easy', 'medium', 'hard'] as const) {
+  for (const d of ['A2', 'B1', 'B2'] as const) {
     it(`round-trips ${d}`, () => {
       const code = encodeChallengeCode({ v: 1, t: 'AD', s: 7, sc: 5, n: 'A', d });
       expect(decodeChallengeCode(code)?.d).toBe(d);
@@ -147,23 +147,23 @@ describe('chapter scope travels with the link', () => {
   }
 
   it('carries the scope alongside the difficulty, not instead of it', () => {
-    const code = encodeChallengeCode({ v: 1, t: 'SL', s: 11, sc: 3, n: 'Lena', d: 'hard', k: 'k2' });
+    const code = encodeChallengeCode({ v: 1, t: 'SL', s: 11, sc: 3, n: 'Lena', d: 'B2', k: 'k2' });
     const p = decodeChallengeCode(code);
-    expect(p?.d).toBe('hard');
+    expect(p?.d).toBe('B2');
     expect(p?.k).toBe('k2');
   });
 
   it('a link from before the Kapitel games still opens, with no scope', () => {
     // Those rounds were drawn from the whole pool, so 'all' is what the reader
     // falls back to — see ChallengeLandingPage and GamesHub.
-    const code = encodeChallengeCode({ v: 1, t: 'WD', s: 7, sc: 5, n: 'A', d: 'easy' });
+    const code = encodeChallengeCode({ v: 1, t: 'WD', s: 7, sc: 5, n: 'A', d: 'A2' });
     const p = decodeChallengeCode(code);
     expect(p).not.toBeNull();
     expect(p?.k).toBeUndefined();
   });
 
   it('stays URL-safe and short enough to paste with a scope attached', () => {
-    const code = encodeChallengeCode({ v: 1, t: 'SL', s: 999999, sc: 1800, n: 'Änne Müller', d: 'hard', k: 'k3' });
+    const code = encodeChallengeCode({ v: 1, t: 'SL', s: 999999, sc: 1800, n: 'Änne Müller', d: 'B2', k: 'k3' });
     expect(code).toMatch(/^[A-Za-z0-9_-]+$/);
     expect(code.length).toBeLessThan(120);
     expect(decodeChallengeCode(code)?.k).toBe('k3');

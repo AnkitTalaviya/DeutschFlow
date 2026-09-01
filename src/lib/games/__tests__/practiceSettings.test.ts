@@ -105,10 +105,10 @@ describe('practice settings', () => {
      * large number and each builder clamps it to what it can supply. The point
      * is that none of them hang, throw, or return an empty round.
      */
-    expect(buildSatzlueckeRound(ENDLESS, 7, 'medium').length).toBeGreaterThan(50);
-    expect(buildPraepositionRound(ENDLESS, 7, 'medium').length).toBeGreaterThan(20);
-    expect(buildArtikelRound(ENDLESS, 7, 'medium').length).toBeGreaterThan(50);
-    expect(buildPluralRound(ENDLESS, 7, 'medium').length).toBeGreaterThan(50);
+    expect(buildSatzlueckeRound(ENDLESS, 7, 'B1').length).toBeGreaterThan(50);
+    expect(buildPraepositionRound(ENDLESS, 7, 'B1').length).toBeGreaterThan(20);
+    expect(buildArtikelRound(ENDLESS, 7, 'B1').length).toBeGreaterThan(50);
+    expect(buildPluralRound(ENDLESS, 7, 'B1').length).toBeGreaterThan(50);
     expect(buildTrendRound(ENDLESS, 7).length).toBeGreaterThanOrEqual(16);
     expect(buildSortRound(ENDLESS, 7, 'all').items.length).toBeGreaterThan(8);
   });
@@ -121,14 +121,14 @@ describe('practice settings', () => {
     expect(board.left).toHaveLength(board.pairs.length);
     expect(board.right).toHaveLength(board.pairs.length);
 
-    const grid = buildWortsucheRound(ENDLESS, 7, 'medium');
+    const grid = buildWortsucheRound(ENDLESS, 7, 'B1');
     expect(grid.placements.length).toBeLessThanOrEqual(12);
     expect(grid.placements.length).toBeGreaterThan(3);
   });
 
   it('still deals a shorter round when one is asked for', () => {
-    expect(buildSatzlueckeRound(20, 7, 'medium')).toHaveLength(20);
-    expect(buildSatzlueckeRound(50, 7, 'medium')).toHaveLength(50);
+    expect(buildSatzlueckeRound(20, 7, 'B1')).toHaveLength(20);
+    expect(buildSatzlueckeRound(50, 7, 'B1')).toHaveLength(50);
   });
 
   it('translates every label the settings row shows', () => {

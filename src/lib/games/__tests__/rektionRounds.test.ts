@@ -82,24 +82,24 @@ describe('the Rektion pool', () => {
 
 describe('Präpositionsjagd rounds', () => {
   it('gives two players the same round from one seed', () => {
-    expect(buildPraepositionRound(12, 4242, 'medium')).toEqual(buildPraepositionRound(12, 4242, 'medium'));
+    expect(buildPraepositionRound(12, 4242, 'B1')).toEqual(buildPraepositionRound(12, 4242, 'B1'));
   });
 
   it('gives the same wrong answers, not just the same right ones', () => {
-    const a = buildPraepositionRound(12, 77, 'hard');
-    const b = buildPraepositionRound(12, 77, 'hard');
+    const a = buildPraepositionRound(12, 77, 'B2');
+    const b = buildPraepositionRound(12, 77, 'B2');
     expect(a.map((q) => q.options)).toEqual(b.map((q) => q.options));
   });
 
   it('gives different seeds different rounds', () => {
-    const a = buildPraepositionRound(12, 1, 'medium').map((q) => q.gapped);
-    const b = buildPraepositionRound(12, 2, 'medium').map((q) => q.gapped);
+    const a = buildPraepositionRound(12, 1, 'B1').map((q) => q.gapped);
+    const b = buildPraepositionRound(12, 2, 'B1').map((q) => q.gapped);
     expect(a).not.toEqual(b);
   });
 
   it('always offers four options with the answer among them', () => {
     for (const seed of [1, 500, 12345]) {
-      for (const q of buildPraepositionRound(12, seed, 'medium')) {
+      for (const q of buildPraepositionRound(12, seed, 'B1')) {
         expect(q.options).toHaveLength(4);
         expect(q.options).toContain(q.answer);
         expect(new Set(q.options).size).toBe(4);
@@ -116,7 +116,7 @@ describe('Präpositionsjagd rounds', () => {
      */
     const bad: string[] = [];
     for (const seed of [1, 7, 99, 4242, 90210]) {
-      for (const q of buildPraepositionRound(20, seed, 'hard')) {
+      for (const q of buildPraepositionRound(20, seed, 'B2')) {
         const source = REKTION_POOL.find((r) => r.gapped === q.gapped && r.surface === q.answer);
         if (!source) continue;
         for (const opt of q.options) {
@@ -139,7 +139,7 @@ describe('Präpositionsjagd rounds', () => {
     const CONTRACTED = new Set(['am', 'ans', 'im', 'ins', 'beim', 'vom', 'zum', 'zur', 'aufs', 'übers', 'fürs', 'vorm', 'durchs']);
     const bad: string[] = [];
     for (const seed of [3, 33, 333, 3333]) {
-      for (const q of buildPraepositionRound(20, seed, 'medium')) {
+      for (const q of buildPraepositionRound(20, seed, 'B1')) {
         const answerContracted = CONTRACTED.has(q.answer.toLowerCase());
         const answerCapital = q.answer[0] === q.answer[0].toUpperCase();
         for (const opt of q.options) {
@@ -157,13 +157,13 @@ describe('Präpositionsjagd rounds', () => {
 
   it('never repeats a sentence within a round', () => {
     for (const seed of [1, 55, 909]) {
-      const gaps = buildPraepositionRound(20, seed, 'medium').map((q) => q.gapped);
+      const gaps = buildPraepositionRound(20, seed, 'B1').map((q) => q.gapped);
       expect(new Set(gaps).size).toBe(gaps.length);
     }
   });
 
   it('names the verb and its case', () => {
-    for (const q of buildPraepositionRound(20, 606, 'medium')) {
+    for (const q of buildPraepositionRound(20, 606, 'B1')) {
       expect(q.verb.length).toBeGreaterThan(1);
       expect(q.note).toMatch(/(Akkusativ|Dativ)$/);
     }
@@ -200,8 +200,8 @@ describe('Präpositionsjagd rounds', () => {
   });
 
   it('shifts which pairs get asked with difficulty', () => {
-    const easy = new Set(buildPraepositionRound(40, 11, 'easy').map((q) => q.verb));
-    const hard = new Set(buildPraepositionRound(40, 11, 'hard').map((q) => q.verb));
+    const easy = new Set(buildPraepositionRound(40, 11, 'A2').map((q) => q.verb));
+    const hard = new Set(buildPraepositionRound(40, 11, 'B2').map((q) => q.verb));
     expect(easy).not.toEqual(hard);
   });
 
@@ -210,7 +210,7 @@ describe('Präpositionsjagd rounds', () => {
       ...REKTION_PREPS,
       'am', 'ans', 'im', 'ins', 'beim', 'vom', 'zum', 'zur', 'aufs', 'übers', 'fürs', 'vorm', 'durchs',
     ]);
-    for (const q of buildPraepositionRound(20, 8080, 'hard')) {
+    for (const q of buildPraepositionRound(20, 8080, 'B2')) {
       for (const opt of q.options) expect(known, opt).toContain(opt.toLowerCase());
     }
   });

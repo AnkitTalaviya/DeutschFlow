@@ -16,10 +16,18 @@ export interface SatzbauQuestion {
   shuffled: number[];
 }
 
+/**
+ * The 28 authored sentences run A1 to B1 — word order is taught early and the
+ * items get longer rather than more advanced, so there is nothing above B1 to
+ * offer. The upper levels get the longest sentences the set has.
+ */
 const LEVELS_FOR: Record<GameDifficulty, CEFRLevel[]> = {
-  easy: ['A1'],
-  medium: ['A1', 'A2'],
-  hard: ['A2', 'B1'],
+  A1: ['A1'],
+  A2: ['A1', 'A2'],
+  B1: ['A2', 'B1'],
+  B2: ['B1', 'A2'],
+  C1: ['B1', 'A2'],
+  C2: ['B1', 'A2'],
 };
 
 /** True when this arrangement is one the language actually allows. */

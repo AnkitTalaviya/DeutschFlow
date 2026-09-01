@@ -12,6 +12,7 @@ import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowLeft, Monitor, User } from 'lucide-react';
 import { cn } from '../../lib/utils';
+import { cpuAccuracyFor, cpuDelayFor } from '../../lib/games/gameTypes';
 import type { GameDifficulty, GameMode } from '../../lib/games/gameTypes';
 
 export interface ChoiceQuestion {
@@ -83,16 +84,7 @@ interface ChoiceGameProps {
 const BASE_POINTS = 100;
 const SPEED_BONUS = 50;
 
-/** How fast and how well the computer plays. Same curve as WordDuel. */
-function cpuDelay(difficulty: GameDifficulty): number {
-  if (difficulty === 'easy') return 4000 + Math.random() * 4000;
-  if (difficulty === 'medium') return 2500 + Math.random() * 3500;
-  return 1200 + Math.random() * 2200;
-}
 
-function cpuAccuracy(difficulty: GameDifficulty): number {
-  return difficulty === 'easy' ? 0.6 : difficulty === 'medium' ? 0.8 : 0.94;
-}
 
 export function ChoiceGame({
   questions,
@@ -169,10 +161,10 @@ export function ChoiceGame({
     cpuRef.current = setTimeout(() => {
       // Must move on the same scale, or the opponent's number beside yours is
       // nonsense the moment either of them is read.
-      if (Math.random() < cpuAccuracy(difficulty)) {
+      if (Math.random() < cpuAccuracyFor(difficulty)) {
         setCpuScore((s) => s + BASE_POINTS + (timer ? Math.round(Math.random() * SPEED_BONUS) : 0));
       }
-    }, cpuDelay(difficulty));
+    }, cpuDelayFor(difficulty, 2500));
     return () => { if (cpuRef.current) clearTimeout(cpuRef.current); };
   }, [index, mode, difficulty, answered, finished]);
 

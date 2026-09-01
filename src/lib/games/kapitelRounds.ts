@@ -28,17 +28,21 @@ export { KAPITEL_SCOPES, isKapitelScope } from './gameTypes';
 export type { KapitelScope } from './gameTypes';
 
 /**
- * Difficulty is CEFR level, the same way rounds.ts treats it — the clock is the
- * game's tension, the vocabulary is the difficulty.
+ * The chapter decks are B2.1 material: they hold B1, B2 and C1 words and
+ * nothing below.
  *
- * The bands are narrower here because a B2.1 chapter only spans B1 to C1: there
- * is no A1 vocabulary to make an easy round out of, so 'easy' means the B1
- * words the chapter assumes you already know.
+ * So the six levels map onto the three that exist here rather than pretending
+ * otherwise. Choosing A1 gives the B1 end of the chapter — the words it assumes
+ * you already know — because a Kapitel game with no B2.1 vocabulary in it would
+ * not be the game the learner picked.
  */
 const LEVELS_FOR: Record<GameDifficulty, string[]> = {
-  easy:   ['B1'],
-  medium: ['B1', 'B2'],
-  hard:   ['B2', 'C1'],
+  A1: ['B1'],
+  A2: ['B1'],
+  B1: ['B1', 'B2'],
+  B2: ['B2'],
+  C1: ['B2', 'C1'],
+  C2: ['C1', 'B2'],
 };
 
 /**

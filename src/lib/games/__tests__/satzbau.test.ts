@@ -82,23 +82,23 @@ describe('satzbau sentence data', () => {
 
 describe('buildSatzbauRound', () => {
   it('is reproducible from the seed, shuffled chunks included', () => {
-    expect(buildSatzbauRound(6, 314, 'medium')).toEqual(buildSatzbauRound(6, 314, 'medium'));
+    expect(buildSatzbauRound(6, 314, 'B1')).toEqual(buildSatzbauRound(6, 314, 'B1'));
   });
 
   it('does not repeat a sentence inside a round', () => {
-    const round = buildSatzbauRound(8, 7, 'medium');
+    const round = buildSatzbauRound(8, 7, 'B1');
     const seen = round.map((q) => q.item.english);
     expect(new Set(seen).size).toBe(seen.length);
   });
 
   it('presents the chunks out of order, so there is something to solve', () => {
-    const round = buildSatzbauRound(12, 21, 'medium');
+    const round = buildSatzbauRound(12, 21, 'B1');
     const alreadySolved = round.filter((q) => q.shuffled.every((c, i) => c === i));
     expect(alreadySolved.length).toBeLessThan(round.length);
   });
 
   it('keeps the shuffled chunks a permutation of the sentence', () => {
-    for (const q of buildSatzbauRound(10, 5, 'hard')) {
+    for (const q of buildSatzbauRound(10, 5, 'B2')) {
       expect([...q.shuffled].sort((a, b) => a - b)).toEqual(q.item.chunks.map((_, i) => i));
     }
   });

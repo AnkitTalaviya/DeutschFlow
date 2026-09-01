@@ -36,9 +36,14 @@ const CONTRACTED_FORMS = Object.keys(CONTRACTED);
  * warten auf, which they have met, and sich sehnen nach, which they have not.
  */
 const LEVELS_FOR: Record<GameDifficulty, string[]> = {
-  easy:   ['A2', 'B1'],
-  medium: ['A2', 'B1', 'B2'],
-  hard:   ['B1', 'B2', 'C1'],
+  // The Rektion deck runs A2 to C1; there are no A1 verb-preposition pairs,
+  // because the structure itself is not taught before A2.
+  A1: ['A2'],
+  A2: ['A2', 'B1'],
+  B1: ['B1', 'A2'],
+  B2: ['B2', 'B1'],
+  C1: ['C1', 'B2'],
+  C2: ['C1', 'B2'],
 };
 
 export interface PraepositionQuestion {

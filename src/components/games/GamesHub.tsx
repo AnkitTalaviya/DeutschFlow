@@ -19,7 +19,7 @@ import { GAME_CATALOG, GAME_ROUND_SIZE, GAME_TYPES } from '../../lib/games/gameC
 import { ShareChallenge } from './ShareChallenge';
 import { completeChallenge, sendGameReaction } from '../../lib/games/challengeService';
 import type { GameWord, KapitelScope, PracticeSettings } from '../../lib/games/gameTypes';
-import { DEFAULT_PRACTICE, PRACTICE_COUNTS } from '../../lib/games/gameTypes';
+import { DEFAULT_PRACTICE, PRACTICE_COUNTS, GAME_LEVELS, DEFAULT_GAME_LEVEL, normaliseDifficulty } from '../../lib/games/gameTypes';
 import { ChallengeFriendPicker } from './ChallengeFriendPicker';
 import type { AppView } from '../../types';
 
@@ -46,12 +46,6 @@ interface GameSession {
   acceptedChallenge?: AcceptedChallengeIntent;
 }
 
-const DIFFICULTY_EMOJI: Record<GameDifficulty, string> = {
-  easy: '🟢',
-  medium: '🟡',
-  hard: '🔴',
-};
-
 const GAME_META = GAME_CATALOG;
 
 // Split once, at module scope: the two grids are fixed by the catalogue, so
@@ -59,9 +53,9 @@ const GAME_META = GAME_CATALOG;
 const CLASSIC_GAMES = GAME_TYPES.filter((g) => GAME_CATALOG[g].group === 'classic');
 const KAPITEL_GAMES = GAME_TYPES.filter((g) => GAME_CATALOG[g].group === 'kapitel');
 
-const DIFFICULTIES: GameDifficulty[] = ['easy', 'medium', 'hard'];
 
 const PRACTICE_KEY = 'sprako:games:practice';
+const LEVEL_KEY = 'sprako:games:level';
 
 /**
  * How many questions an unlimited round actually asks for.
@@ -151,20 +145,24 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
    * makes a setting not get used.
    */
   const [practice, setPractice] = useState<PracticeSettings>(loadPractice);
-  const [selectedDifficulty, setSelectedDifficulty] = useState<Record<GameType, GameDifficulty>>({
-    'word-duel': 'medium',
-    'spelling-bee': 'medium',
-    'word-scramble': 'medium',
-    'artikel-duell': 'medium',
-    'plural-meister': 'medium',
-    'wortsuche': 'medium',
-    'satzbau': 'medium',
-    'praepositionsjagd': 'medium',
-    'satzluecke': 'medium',
-    'sortierduell': 'medium',
-    'paarjagd': 'medium',
-    'trendpfeil': 'medium',
+  /**
+   * One level for every game, because it describes the learner rather than the
+   * round: someone is A2 at Artikel-Duell and A2 at Wortsuche. It replaced a
+   * per-game easy/medium/hard, which asked the same person the same question
+   * eleven times and answered it in a vocabulary band rather than a level.
+   */
+  const [level, setLevel] = useState<GameDifficulty>(() => {
+    try {
+      const saved = window.localStorage.getItem(LEVEL_KEY);
+      return (GAME_LEVELS as string[]).includes(saved ?? '') ? saved as GameDifficulty : DEFAULT_GAME_LEVEL;
+    } catch {
+      return DEFAULT_GAME_LEVEL;
+    }
   });
+
+  useEffect(() => {
+    try { window.localStorage.setItem(LEVEL_KEY, level); } catch { /* storage can refuse */ }
+  }, [level]);
 
   useEffect(() => {
     try { window.localStorage.setItem(PRACTICE_KEY, JSON.stringify(practice)); }
@@ -189,7 +187,7 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     setSession({
       gameType: intent.gameType,
       mode: 'challenge',
-      difficulty: intent.difficulty,
+      difficulty: normaliseDifficulty(intent.difficulty),
       words,
       seed: intent.seed,
       // Challenges sent before the Kapitel games existed carry no scope, and a
@@ -224,14 +222,14 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
     // fifty untimed questions cannot be set against one earned over twelve.
     const resolvedCount = practice.count === 'unlimited' ? ENDLESS_REQUEST : practice.count;
     const words = buildChallengePool(resolvedCount, seed);
-    const difficulty = selectedDifficulty[gameType];
+    const difficulty = level;
     // Only the Kapitel games read this; for everything else 'all' is inert.
     const kapitel = meta.group === 'kapitel' ? selectedKapitel : 'all';
     completedRef.current = false;
     setReactionSent(false);
     setSession({ gameType, mode, difficulty, words, seed, kapitel, practice, resolvedCount });
     setScreen('playing');
-  }, [selectedDifficulty, selectedKapitel, practice]);
+  }, [level, selectedKapitel, practice]);
 
   const handleComplete = useCallback(async (score: number, correctAnswers = 0) => {
     if (!session || completedRef.current) return;
@@ -485,7 +483,6 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
       {types.map((gameType, i) => {
         const idx = delayFrom + i;
         const meta = GAME_META[gameType];
-        const diff = selectedDifficulty[gameType];
 
         return (
           <motion.div
@@ -509,21 +506,6 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
               </span>
             </button>
 
-            {/* Difficulty row — bottom strip */}
-            <div className="flex justify-center gap-2 pb-3">
-              {DIFFICULTIES.map((d) => (
-                <button
-                  key={d}
-                  onClick={() => setSelectedDifficulty((prev) => ({ ...prev, [gameType]: d }))}
-                  className={cn(
-                    'text-base leading-none transition-all',
-                    diff === d ? 'scale-125 opacity-100' : 'scale-90 opacity-40',
-                  )}
-                >
-                  {DIFFICULTY_EMOJI[d]}
-                </button>
-              ))}
-            </div>
           </motion.div>
         );
       })}
@@ -552,6 +534,34 @@ export function GamesHub({ setView, onBack }: GamesHubProps) {
         clock can be turned off will never go looking for the switch.
       */}
       <div className="flex flex-col gap-2 rounded-2xl bg-slate-50 p-3 dark:bg-slate-800/50">
+        {/*
+          The level comes first because it is the setting that decides whether a
+          round is playable at all. It is one choice for every game: a learner is
+          A2, not A2 at one game and B1 at another.
+        */}
+        <div className="flex items-center justify-between gap-3">
+          <span className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+            {t('games.level')}
+          </span>
+          <div className="flex flex-wrap justify-end gap-1.5">
+            {GAME_LEVELS.map((option) => (
+              <button
+                key={option}
+                type="button"
+                onClick={() => setLevel(option)}
+                className={cn(
+                  'rounded-full px-2.5 py-1.5 font-mono text-xs font-bold transition-all',
+                  level === option
+                    ? 'bg-df-coral text-white'
+                    : 'bg-slate-200 text-slate-500 dark:bg-slate-700 dark:text-slate-400',
+                )}
+              >
+                {option}
+              </button>
+            ))}
+          </div>
+        </div>
+
         <div className="flex items-center justify-between gap-3">
           <span className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
             {t('games.practiceTimer')}

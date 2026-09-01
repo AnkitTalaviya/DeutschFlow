@@ -14,7 +14,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Check, Copy, Share2 } from 'lucide-react';
-import { encodeChallengeCode, gameTypeToCode } from '../../lib/games/gameTypes';
+import { encodeChallengeCode, gameTypeToCode, DEFAULT_GAME_LEVEL } from '../../lib/games/gameTypes';
 import type { GameDifficulty, GameType, KapitelScope } from '../../lib/games/gameTypes';
 
 interface ShareChallengeProps {
@@ -33,7 +33,7 @@ export function buildChallengeUrl(
   seed: number,
   score: number,
   playerName: string,
-  difficulty: GameDifficulty = 'medium',
+  difficulty: GameDifficulty = DEFAULT_GAME_LEVEL,
   kapitel: KapitelScope = 'all',
 ): string {
   const code = encodeChallengeCode({

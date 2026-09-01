@@ -14,7 +14,60 @@ export type GameType =
   | 'sortierduell'
   | 'paarjagd'
   | 'trendpfeil';
-export type GameDifficulty = 'easy' | 'medium' | 'hard';
+/**
+ * Difficulty is the learner's CEFR level, not a vague easy/medium/hard.
+ *
+ * It used to be three bands, where 'easy' meant A1 and A2 together. The pool
+ * behind it was two thirds A2, so an "easy" round was A2 vocabulary — which is
+ * why A1 learners reported that the easiest setting was too hard. Six levels
+ * with a pool quota each means A1 asks A1 words.
+ */
+export type GameDifficulty = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+
+export const GAME_LEVELS: GameDifficulty[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+export const DEFAULT_GAME_LEVEL: GameDifficulty = 'A2';
+
+/**
+ * Old challenge links and stored challenges carry easy/medium/hard.
+ *
+ * They map to the middle of the band each used to cover, so a link someone
+ * sent last week still opens and still plays roughly the round it described.
+ * Anything unrecognised falls to the default rather than crashing a round.
+ */
+export function normaliseDifficulty(value: string | null | undefined): GameDifficulty {
+  if (value && (GAME_LEVELS as string[]).includes(value)) return value as GameDifficulty;
+  if (value === 'easy') return 'A2';
+  if (value === 'medium') return 'B1';
+  if (value === 'hard') return 'B2';
+  return DEFAULT_GAME_LEVEL;
+}
+
+/**
+ * How well and how fast the computer plays, by level.
+ *
+ * One definition rather than the six near-copies that had accumulated across
+ * the game components — they had already drifted apart by a few percent, and
+ * an A1 learner should not meet the same opponent as a C2 one.
+ */
+export function cpuAccuracyFor(level: GameDifficulty): number {
+  return { A1: 0.5, A2: 0.62, B1: 0.72, B2: 0.82, C1: 0.9, C2: 0.95 }[level];
+}
+
+/**
+ * How long the computer takes, scaled from a base the game supplies.
+ *
+ * The base has to come from the caller because it is a property of the task,
+ * not of the level: unscrambling a word takes far longer than tapping der or
+ * die, and Word-Scramble's opponent waited ten seconds where Choice-Game's
+ * waited two and a half. One flat delay would have made the scramble opponent
+ * four times faster overnight.
+ */
+export function cpuDelayFor(level: GameDifficulty, baseMs: number): number {
+  const factor = { A1: 1.7, A2: 1.35, B1: 1, B2: 0.78, C1: 0.6, C2: 0.45 }[level];
+  const scaled = baseMs * factor;
+  return scaled + Math.random() * scaled * 0.7;
+}
 export type GameMode = 'computer' | 'challenge';
 
 /**

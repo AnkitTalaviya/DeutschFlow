@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { ArrowLeft, Monitor, User } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { seededShuffle } from '../../lib/games/gameTypes';
+import { cpuAccuracyFor, cpuDelayFor } from '../../lib/games/gameTypes';
 import type { GameWord, GameMode, GameDifficulty } from '../../lib/games/gameTypes';
 
 interface WordDuelProps {
@@ -28,21 +29,7 @@ interface WordDuelProps {
 const QUESTION_COUNT = 10;
 const TIME_PER_QUESTION = 12;
 
-function getComputerDelay(difficulty: GameDifficulty): number {
-  switch (difficulty) {
-    case 'easy':   return 5000 + Math.random() * 5000;
-    case 'medium': return 3000 + Math.random() * 4000;
-    case 'hard':   return 1000 + Math.random() * 3000;
-  }
-}
 
-function getComputerAccuracy(difficulty: GameDifficulty): number {
-  switch (difficulty) {
-    case 'easy':   return 0.60;
-    case 'medium': return 0.80;
-    case 'hard':   return 0.95;
-  }
-}
 
 /**
  * The wrong answers, and where the right one sits, both come from the seed.
@@ -138,10 +125,10 @@ export function WordDuel({ words, allWords, seed, mode, difficulty, timer = true
   // CPU opponent
   useEffect(() => {
     if (mode !== 'computer' || answered) return;
-    const delay = getComputerDelay(difficulty);
+    const delay = cpuDelayFor(difficulty, 3000);
     cpuTimerRef.current = setTimeout(() => {
       if (!answered) {
-        const correct = Math.random() < getComputerAccuracy(difficulty);
+        const correct = Math.random() < cpuAccuracyFor(difficulty);
         if (correct) {
           const bonus = Math.max(0, Math.round(((TIME_PER_QUESTION - delay / 1000) / TIME_PER_QUESTION) * 50));
           setCpuScore((s) => s + 100 + bonus);

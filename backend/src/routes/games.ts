@@ -18,7 +18,14 @@ const GAME_TYPES = [
   'artikel-duell', 'plural-meister', 'wortsuche', 'satzbau',
   'satzluecke', 'sortierduell', 'praepositionsjagd', 'paarjagd', 'trendpfeil',
 ] as const;
-const DIFFICULTIES = ['easy', 'medium', 'hard'] as const;
+// CEFR levels, plus the three names they replaced: a challenge stored before
+// the change still has to validate, and a link from an older build still
+// arrives with 'medium'. game_challenge.difficulty is a text column, so this
+// needs no migration.
+const DIFFICULTIES = [
+  'A1', 'A2', 'B1', 'B2', 'C1', 'C2',
+  'easy', 'medium', 'hard',
+] as const;
 const GAME_LABELS: Record<string, string> = {
   'word-duel':      'Word Duel',
   'spelling-bee':   'Spelling Bee',

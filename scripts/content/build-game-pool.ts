@@ -19,8 +19,21 @@ import { DatabaseSync } from 'node:sqlite';
 const DB = resolve(process.cwd(), 'content/db/deutschflow.db');
 const OUT = resolve(process.cwd(), 'src/data/games/wordPool.generated.ts');
 
-/** Enough for a long round without bloating the bundle both players download. */
-const MAX_PER_BUCKET = 900;
+/**
+ * Per CEFR level, not per bucket.
+ *
+ * This used to be one cap of 900 across the whole bucket, filled by an evenly
+ * spaced alphabetical slice. That preserved the source's level distribution,
+ * and the source is two thirds A2 — so the pool came out with 47 A1 general
+ * words against 606 A2 ones, and an "easy" round was A2 vocabulary with a
+ * rounding error of A1 in it. Which is exactly what A1 learners reported.
+ *
+ * A quota per level gives every level a pool of its own. The levels that
+ * cannot fill it — C1 and C2 are thin everywhere — contribute what they have.
+ */
+const MAX_PER_LEVEL = 220;
+
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
 
 interface Row {
   german: string;
@@ -45,21 +58,57 @@ const db = new DatabaseSync(DB, { readOnly: true });
  * is deterministic, so both players still get byte-identical pools.
  */
 function query(where: string): Row[] {
-  const all = db.prepare(`
-    SELECT german, english, level, gender, plural
-    FROM (
-      SELECT german, english, level, gender, plural,
-             ROW_NUMBER() OVER (PARTITION BY lower(german) ORDER BY id) AS rn
-      FROM card
-      WHERE german <> '' AND english <> '' AND ${where}
-    )
-    WHERE rn = 1
-    ORDER BY german
-  `).all() as unknown as Row[];
+  const out: Row[] = [];
 
-  if (all.length <= MAX_PER_BUCKET) return all;
-  const step = all.length / MAX_PER_BUCKET;
-  return Array.from({ length: MAX_PER_BUCKET }, (_, i) => all[Math.floor(i * step)]);
+  for (const level of LEVELS) {
+    const all = db.prepare(`
+      SELECT german, english, level, gender, plural
+      FROM (
+        SELECT german, english, level, gender, plural,
+               ROW_NUMBER() OVER (PARTITION BY lower(german) ORDER BY id) AS rn
+        FROM card
+        WHERE german <> '' AND english <> '' AND level = ? AND ${where}
+      )
+      WHERE rn = 1
+      ORDER BY german
+    `).all(level) as unknown as Row[];
+
+    // Even spacing rather than the first N alphabetically, which once produced
+    // a pool running A to Handtuch. Deterministic either way, so both players
+    // still get byte-identical pools.
+    if (all.length <= MAX_PER_LEVEL) {
+      out.push(...all);
+    } else {
+      const step = all.length / MAX_PER_LEVEL;
+      for (let i = 0; i < MAX_PER_LEVEL; i += 1) out.push(all[Math.floor(i * step)]);
+    }
+  }
+
+  /**
+   * One entry per word, at the lowest level any deck teaches it.
+   *
+   * The old single query deduplicated across the whole bucket. Querying per
+   * level does not: a word tagged A2 in one deck and C1 in another came back
+   * twice, so a round could show it twice, and a C1 round could contain a word
+   * the app itself calls A2. Abonnement was in the pool as both.
+   *
+   * Lowest wins because that is the honest claim — if any deck introduces it at
+   * A2 then an A2 learner has met it, and calling it C1 elsewhere would put it
+   * out of reach of the level that actually teaches it. LEVELS runs A1 first,
+   * so the first occurrence is already the lowest.
+   */
+  const seen = new Set<string>();
+  const unique = out.filter((row) => {
+    const key = row.german.toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+
+  // One order for everyone, and not grouped by level — a seeded shuffle picks
+  // from this, and a pool sorted by level would make an unshuffled slice a
+  // single-level round by accident.
+  return unique.sort((a, b) => a.german.localeCompare(b.german, 'de'));
 }
 
 // A word only belongs in a gender round if the gender is unambiguous.

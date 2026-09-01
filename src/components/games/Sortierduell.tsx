@@ -19,6 +19,7 @@ import { ArrowLeft, Flame, Monitor, User } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { buildSortRound } from '../../lib/games/kapitelRounds';
 import type { KapitelScope } from '../../lib/games/kapitelRounds';
+import { cpuAccuracyFor, cpuDelayFor } from '../../lib/games/gameTypes';
 import type { GameDifficulty, GameMode } from '../../lib/games/gameTypes';
 
 /** Base award per correct item, on the same scale as the other games. */
@@ -46,16 +47,7 @@ interface SortierduellProps {
   onBack: () => void;
 }
 
-/** How well the computer sorts. Same curve as the other games. */
-function cpuAccuracy(difficulty: GameDifficulty): number {
-  return difficulty === 'easy' ? 0.6 : difficulty === 'medium' ? 0.8 : 0.94;
-}
 
-function cpuDelay(difficulty: GameDifficulty): number {
-  if (difficulty === 'easy') return 3000 + Math.random() * 3000;
-  if (difficulty === 'medium') return 2000 + Math.random() * 2000;
-  return 1100 + Math.random() * 1400;
-}
 
 export function Sortierduell({
   seed,
@@ -137,8 +129,8 @@ export function Sortierduell({
   useEffect(() => {
     if (mode !== 'computer' || finished) return;
     cpuRef.current = setTimeout(() => {
-      if (Math.random() < cpuAccuracy(difficulty)) setCpuScore((s) => s + BASE);
-    }, cpuDelay(difficulty));
+      if (Math.random() < cpuAccuracyFor(difficulty)) setCpuScore((s) => s + BASE);
+    }, cpuDelayFor(difficulty, 2000));
     return () => { if (cpuRef.current) clearTimeout(cpuRef.current); };
   }, [index, mode, difficulty, finished]);
 

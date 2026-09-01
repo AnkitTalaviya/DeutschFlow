@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowLeft, Monitor, User } from 'lucide-react';
 import { cn } from '../../lib/utils';
+import { cpuAccuracyFor, cpuDelayFor } from '../../lib/games/gameTypes';
 import type { GameWord, GameMode, GameDifficulty } from '../../lib/games/gameTypes';
 
 interface SpellingBeeProps {
@@ -24,21 +25,7 @@ interface SpellingBeeProps {
 const WORD_COUNT = 8;
 const TIME_PER_WORD = 20;
 
-function getComputerDelay(difficulty: GameDifficulty): number {
-  switch (difficulty) {
-    case 'easy':   return 8000 + Math.random() * 7000;
-    case 'medium': return 5000 + Math.random() * 5000;
-    case 'hard':   return 2000 + Math.random() * 3000;
-  }
-}
 
-function getComputerAccuracy(difficulty: GameDifficulty): number {
-  switch (difficulty) {
-    case 'easy':   return 0.55;
-    case 'medium': return 0.75;
-    case 'hard':   return 0.92;
-  }
-}
 
 function buildHint(word: string): string {
   if (word.length === 0) return '';
@@ -119,10 +106,10 @@ export function SpellingBee({ words, mode, difficulty, timer = true, endless = f
   // CPU opponent
   useEffect(() => {
     if (mode !== 'computer' || answered) return;
-    const delay = getComputerDelay(difficulty);
+    const delay = cpuDelayFor(difficulty, 5000);
     cpuTimerRef.current = setTimeout(() => {
       if (!answered) {
-        const correct = Math.random() < getComputerAccuracy(difficulty);
+        const correct = Math.random() < cpuAccuracyFor(difficulty);
         if (correct) {
           const bonus = Math.max(0, Math.round(((TIME_PER_WORD - delay / 1000) / TIME_PER_WORD) * 50));
           setCpuScore((s) => s + 125 + bonus);

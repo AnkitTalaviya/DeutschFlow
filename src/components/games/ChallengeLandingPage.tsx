@@ -14,7 +14,7 @@ import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
 import { ArrowRight, Trophy } from 'lucide-react';
 import logo from '../../assets/icon-mark.svg?url';
-import { decodeChallengeCode, gameTypeFromCode } from '../../lib/games/gameTypes';
+import { decodeChallengeCode, gameTypeFromCode, normaliseDifficulty } from '../../lib/games/gameTypes';
 import { GAME_ROUND_SIZE, GAME_LABEL_KEY } from '../../lib/games/gameCatalog';
 import { GameRunner } from './GameRunner';
 import type { GameType } from '../../lib/games/gameTypes';
@@ -58,9 +58,11 @@ export function ChallengeLandingPage({ code, onSignIn }: { code: string; onSignI
           seed={payload.s}
           count={rounds}
           mode="challenge"
-          // Older links carry no difficulty; 'medium' is what this page used
-          // to hardcode for everyone, so that stays the fallback.
-          difficulty={payload.d ?? 'medium'}
+          // Older links carry the old easy/medium/hard, or no difficulty at
+          // all. normaliseDifficulty maps both onto a CEFR level, so a link
+          // sent before the six levels existed still opens and still plays
+          // roughly the round it described.
+          difficulty={normaliseDifficulty(payload.d)}
           // Same story for the chapter scope: a link made before the Kapitel
           // games existed was a mixed round, so 'all' is the honest default.
           kapitel={payload.k ?? 'all'}

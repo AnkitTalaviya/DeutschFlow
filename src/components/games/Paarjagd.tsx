@@ -18,6 +18,7 @@ import { ArrowLeft, Check, Monitor, User } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { buildPaarjagdRound } from '../../lib/games/kapitelRounds';
 import type { KapitelScope } from '../../lib/games/kapitelRounds';
+import { cpuAccuracyFor, cpuDelayFor } from '../../lib/games/gameTypes';
 import type { GameDifficulty, GameMode } from '../../lib/games/gameTypes';
 
 /** Per matched pair, on the same scale as every other game. */
@@ -43,15 +44,7 @@ interface PaarjagdProps {
   onBack: () => void;
 }
 
-function cpuAccuracy(difficulty: GameDifficulty): number {
-  return difficulty === 'easy' ? 0.6 : difficulty === 'medium' ? 0.8 : 0.94;
-}
 
-function cpuDelay(difficulty: GameDifficulty): number {
-  if (difficulty === 'easy') return 9000 + Math.random() * 6000;
-  if (difficulty === 'medium') return 6000 + Math.random() * 5000;
-  return 4000 + Math.random() * 3500;
-}
 
 export function Paarjagd({
   seed,
@@ -135,8 +128,8 @@ export function Paarjagd({
   useEffect(() => {
     if (mode !== 'computer' || finished) return;
     cpuRef.current = setTimeout(() => {
-      if (Math.random() < cpuAccuracy(difficulty)) setCpuScore((s) => s + BASE);
-    }, cpuDelay(difficulty));
+      if (Math.random() < cpuAccuracyFor(difficulty)) setCpuScore((s) => s + BASE);
+    }, cpuDelayFor(difficulty, 6000));
     return () => { if (cpuRef.current) clearTimeout(cpuRef.current); };
   }, [solved.length, mode, difficulty, finished]);
 

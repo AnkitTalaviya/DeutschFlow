@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowLeft, Monitor, User } from 'lucide-react';
 import { cn } from '../../lib/utils';
-import { seededShuffle, type GameWord, type GameMode, type GameDifficulty } from '../../lib/games/gameTypes';
+import { seededShuffle, cpuAccuracyFor, cpuDelayFor, type GameWord, type GameMode, type GameDifficulty } from '../../lib/games/gameTypes';
 
 interface WordScrambleProps {
   words: GameWord[];
@@ -34,22 +34,6 @@ function scrambleWord(word: string, seed: number): string[] {
     shuffled[shuffled.length - 1] = tmp;
   }
   return shuffled;
-}
-
-function getComputerDelay(difficulty: GameDifficulty): number {
-  switch (difficulty) {
-    case 'easy':   return 18000 + Math.random() * 7000;
-    case 'medium': return 10000 + Math.random() * 8000;
-    case 'hard':   return 3000  + Math.random() * 7000;
-  }
-}
-
-function getComputerAccuracy(difficulty: GameDifficulty): number {
-  switch (difficulty) {
-    case 'easy':   return 0.60;
-    case 'medium': return 0.80;
-    case 'hard':   return 0.95;
-  }
 }
 
 interface LetterTile {
@@ -146,10 +130,10 @@ export function WordScramble({ words, mode, difficulty, timer = true, endless = 
   // CPU
   useEffect(() => {
     if (mode !== 'computer' || answered || !currentWord) return;
-    const delay = getComputerDelay(difficulty);
+    const delay = cpuDelayFor(difficulty, 10000);
     cpuTimerRef.current = setTimeout(() => {
       if (!answered) {
-        const correct = Math.random() < getComputerAccuracy(difficulty);
+        const correct = Math.random() < cpuAccuracyFor(difficulty);
         if (correct) {
           const bonus = Math.max(0, Math.round(((TIME_PER_WORD - delay / 1000) / TIME_PER_WORD) * 75));
           setCpuScore((s) => s + 100 + bonus);
