@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "084ee64ed08a08321918ed675fd3370a",
+  "itemId": "dat-helfen-mann",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch helfe ___ Mann.",
+  "text": "dem",
+  "usage": {
+    "inputTokens": 49,
+    "outputTokens": 1
+  },
+  "durationMs": 305,
+  "createdAt": "2026-09-02T11:23:28.063Z",
+  "error": null
+}

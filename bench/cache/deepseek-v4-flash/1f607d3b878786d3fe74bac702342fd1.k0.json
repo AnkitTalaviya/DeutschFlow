@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "1f607d3b878786d3fe74bac702342fd1",
+  "itemId": "akk-hund",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch sehe ___ Hund.",
+  "text": "den",
+  "usage": {
+    "inputTokens": 49,
+    "outputTokens": 1
+  },
+  "durationMs": 299,
+  "createdAt": "2026-09-02T11:23:26.199Z",
+  "error": null
+}

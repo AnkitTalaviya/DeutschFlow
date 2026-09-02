@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "7d4a89143f46d0a0a08cba07f3f1cb0e",
+  "itemId": "plu-ziel",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"das Ziel\"? Answer with the plural noun only, without an article.",
+  "text": "Ziele",
+  "usage": {
+    "inputTokens": 51,
+    "outputTokens": 2
+  },
+  "durationMs": 301,
+  "createdAt": "2026-09-02T11:30:52.567Z",
+  "error": null
+}

@@ -36,8 +36,12 @@ import type { BenchDataset, BenchItem, BenchSplit } from './lib/types.ts';
 const DB_FILE = path.join(ROOT, 'content', 'db', 'deutschflow.db');
 const OUT     = path.join(DATASET_DIR, 'grammar.v2.json');
 
-/** How many items to derive per category. Thresholds need >= 50 in a category. */
-const TARGET = { gender: 60, akkusativ: 50, dativ: 50, plural: 50 } as const;
+/**
+ * How many items to derive per category. Thresholds need >= 50 in a category, and
+ * >= 150 in the split actually being measured — plural is oversized because the
+ * held-out split is ~60% of the suite and 50 here left the test split at 149.
+ */
+const TARGET = { gender: 60, akkusativ: 50, dativ: 50, plural: 58 } as const;
 
 /**
  * Nouns whose gender genuinely depends on which word you mean. Every one of these was
@@ -101,8 +105,45 @@ function loadNouns(): NounRow[] {
   // Single capitalised word: no spaces, no hyphens, no digits. That drops the
   // multi-word phrases and meta-entries ("W-Fragen") that make poor test items.
   return rows.filter((r) =>
-    /^[A-ZÄÖÜ][a-zäöüßA-ZÄÖÜ]{2,}$/.test(r.german) && !AMBIGUOUS_GENDER.has(r.german),
+    /^[A-ZÄÖÜ][a-zäöüßA-ZÄÖÜ]{2,}$/.test(r.german)
+    && !AMBIGUOUS_GENDER.has(r.german)
+    && !isPluralHeadword(r),
   );
+}
+
+/**
+ * Plural-only headwords, caught by rule rather than by name.
+ *
+ * German has no feminine noun whose plural equals its singular, so "gender is die and
+ * plural equals the headword" reliably means the headword IS a plural: Eltern, Ferien,
+ * Geschwister, Daten, Nebenkosten, Hausaufgaben. Asking for the accusative *singular*
+ * of one of those is an incoherent question, and the first baseline run found exactly
+ * that — a model sensibly answered "die Hausaufgabe" and was marked wrong.
+ *
+ * It also drops a few invariant loanwords (die Ananas, die Cola, die Jeans) that would
+ * have been fine. Out of a pool of ~2,600 that is a cheap price for not asking
+ * nonsense.
+ */
+function isPluralHeadword(row: NounRow): boolean {
+  return row.gender === 'die' && row.plural !== null && row.plural.trim() === row.german;
+}
+
+/**
+ * Whether it is coherent to ask for this noun's *singular* declension.
+ *
+ * The rule above catches plural headwords that record their own form as the plural,
+ * but not ones that record no plural at all — "die Hausaufgaben" (homework) has a null
+ * plural and slipped through, so the first run asked for its accusative singular and
+ * marked the sensible answer "die Hausaufgabe" wrong.
+ *
+ * A plural headword is always feminine, because the German plural article is always
+ * die. So for declension only, a feminine noun has to come with a recorded plural
+ * before we will treat it as a singular. Masculine and neuter headwords cannot be
+ * plurals and need no such check. This costs a few genuine singulars whose plural data
+ * is simply missing (die Polizei), which is the right trade against asking nonsense.
+ */
+function canDeclineInSingular(row: NounRow): boolean {
+  return row.gender !== 'die' || (row.plural !== null && row.plural.trim() !== '');
 }
 
 /** Plurals arrive mostly bare but sometimes carry an article; a few are unusable. */
@@ -163,11 +204,20 @@ function genderItem(row: NounRow): BenchItem {
 /**
  * The nominative article is given, so this isolates the case transformation from
  * knowing the gender — that is what the `gender` category measures separately.
+ *
+ * The full declined phrase is accepted alongside the bare article. The first baseline
+ * run scored deepseek-v4-flash at 6.9% here, and every single "failure" was the right
+ * article with the noun still attached ("den Schnaps" for "den"). That is correct
+ * German answering a question about German, so marking it wrong was a dataset bug,
+ * and a dataset bug outranks any model result. Note that this category now measures
+ * declension ONLY — how well a model obeys "answer with one word" is a different
+ * skill and needs its own category rather than a silent penalty inside this one.
  */
 function declensionItem(row: NounRow, kase: 'akkusativ' | 'dativ'): BenchItem {
   const table = kase === 'akkusativ' ? ACCUSATIVE : DATIVE;
   const id = `${kase.slice(0, 3)}-${row.german.toLowerCase()}`;
   const caseName = kase === 'akkusativ' ? 'accusative' : 'dative';
+  const article = table[row.gender as keyof typeof table];
 
   return {
     id,
@@ -177,9 +227,11 @@ function declensionItem(row: NounRow, kase: 'akkusativ' | 'dativ'): BenchItem {
     prompt:
       `Put the German noun "${row.gender} ${row.german}" into the ${caseName} singular. ` +
       `Answer with the definite article only, one word.`,
-    expected: table[row.gender as keyof typeof table],
+    expected: article,
+    acceptableAlternatives: [`${article} ${row.german}`],
     scorer: 'normalized',
     source: 'content-db',
+    note: 'The full declined phrase is correct German and is accepted; only the article is being measured.',
   };
 }
 
@@ -212,9 +264,11 @@ const handAuthoredWords = new Set(
 
 const used = new Set<string>(handAuthoredWords);
 
+const declinable = nouns.filter(canDeclineInSingular);
+
 const genderRows = balancedPick(nouns, TARGET.gender, 'gender', used);
-const akkRows    = balancedPick(nouns, TARGET.akkusativ, 'akk', used);
-const datRows    = balancedPick(nouns, TARGET.dativ, 'dat', used);
+const akkRows    = balancedPick(declinable, TARGET.akkusativ, 'akk', used);
+const datRows    = balancedPick(declinable, TARGET.dativ, 'dat', used);
 
 const pluralPool = nouns
   .filter((r) => !used.has(r.german) && cleanPlural(r.plural) !== null)

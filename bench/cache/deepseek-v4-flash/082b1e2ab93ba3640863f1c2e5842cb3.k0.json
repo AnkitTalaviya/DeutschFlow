@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "082b1e2ab93ba3640863f1c2e5842cb3",
+  "itemId": "gen-prävention",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Which definite article does the German noun \"Prävention\" take? Answer with one word: der, die or das.",
+  "text": "die",
+  "usage": {
+    "inputTokens": 53,
+    "outputTokens": 1
+  },
+  "durationMs": 286,
+  "createdAt": "2026-09-02T11:23:55.299Z",
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "619af649ee8ec534026b353cf87664d2",
+  "itemId": "akk-ohne-auto",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nOhne ___ Auto geht es nicht.",
+  "text": "das",
+  "usage": {
+    "inputTokens": 51,
+    "outputTokens": 1
+  },
+  "durationMs": 303,
+  "createdAt": "2026-09-02T11:30:48.396Z",
+  "error": null
+}

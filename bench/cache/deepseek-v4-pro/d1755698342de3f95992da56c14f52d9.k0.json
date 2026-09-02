@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "d1755698342de3f95992da56c14f52d9",
+  "itemId": "plu-stundenplan",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"der Stundenplan\"? Answer with the plural noun only, without an article.",
+  "text": "Stundenpläne",
+  "usage": {
+    "inputTokens": 52,
+    "outputTokens": 5
+  },
+  "durationMs": 303,
+  "createdAt": "2026-09-02T11:27:48.111Z",
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "6ab0f03603af854f3f376642ea4b38f1",
+  "itemId": "plu-umwelt",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"die Umwelt\"? Answer with the plural noun only, without an article.",
+  "text": "Umwelten",
+  "usage": {
+    "inputTokens": 51,
+    "outputTokens": 3
+  },
+  "durationMs": 291,
+  "createdAt": "2026-09-02T11:25:11.063Z",
+  "error": null
+}

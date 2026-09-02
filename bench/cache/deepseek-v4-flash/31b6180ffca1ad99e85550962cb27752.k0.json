@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "31b6180ffca1ad99e85550962cb27752",
+  "itemId": "verb-morgen-gehen",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Fill the gap with the correct form of the verb in brackets. Answer with one word only.\n\nMorgen ___ ich ins Kino. (gehen)",
+  "text": "gehe",
+  "usage": {
+    "inputTokens": 59,
+    "outputTokens": 2
+  },
+  "durationMs": 307,
+  "createdAt": "2026-09-02T11:23:32.320Z",
+  "error": null
+}

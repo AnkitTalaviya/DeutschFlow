@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "f3e71e9d487e57355385d92f28a7d435",
+  "itemId": "gen-kleid",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Which definite article does the German noun \"Kleid\" take? Answer with one word: der, die or das.",
+  "text": "das",
+  "usage": {
+    "inputTokens": 53,
+    "outputTokens": 1
+  },
+  "durationMs": 302,
+  "createdAt": "2026-09-02T11:24:09.775Z",
+  "error": null
+}

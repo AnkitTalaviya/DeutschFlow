@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "3738f99a54311b5ecb2afe2c6364bc1d",
+  "itemId": "gen-mülleimer",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Which definite article does the German noun \"Mülleimer\" take? Answer with one word: der, die or das.",
+  "text": "der",
+  "usage": {
+    "inputTokens": 54,
+    "outputTokens": 1
+  },
+  "durationMs": 314,
+  "createdAt": "2026-09-02T11:23:34.711Z",
+  "error": null
+}

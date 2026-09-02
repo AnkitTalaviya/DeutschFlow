@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "bac82f9941e6f230242dc48e9c5cb135",
+  "itemId": "plu-skandal",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"der Skandal\"? Answer with the plural noun only, without an article.",
+  "text": "Skandale",
+  "usage": {
+    "inputTokens": 52,
+    "outputTokens": 3
+  },
+  "durationMs": 335,
+  "createdAt": "2026-09-02T11:28:02.491Z",
+  "error": null
+}

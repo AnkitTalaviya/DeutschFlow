@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "544bea6356dd1bc16f62c284fdd33647",
+  "itemId": "plu-fliege",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"die Fliege\"? Answer with the plural noun only, without an article.",
+  "text": "Fliegen",
+  "usage": {
+    "inputTokens": 53,
+    "outputTokens": 3
+  },
+  "durationMs": 364,
+  "createdAt": "2026-09-02T11:25:24.888Z",
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "ee7465ad58c981e96b39e567095505e5",
+  "itemId": "plu-flughafen",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"der Flughafen\"? Answer with the plural noun only, without an article.",
+  "text": "Flughäfen",
+  "usage": {
+    "inputTokens": 53,
+    "outputTokens": 4
+  },
+  "durationMs": 303,
+  "createdAt": "2026-09-02T11:28:00.141Z",
+  "error": null
+}

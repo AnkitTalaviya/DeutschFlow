@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "bdbd9f7968e34170050db7cb1afb7f60",
+  "itemId": "akk-notizbuch",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Put the German noun \"das Notizbuch\" into the accusative singular. Answer with the definite article only, one word.",
+  "text": "das Notizbuch",
+  "usage": {
+    "inputTokens": 54,
+    "outputTokens": 4
+  },
+  "durationMs": 340,
+  "createdAt": "2026-09-02T11:24:32.101Z",
+  "error": null
+}

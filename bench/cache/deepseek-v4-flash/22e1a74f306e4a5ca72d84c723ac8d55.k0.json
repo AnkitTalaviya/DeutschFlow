@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "22e1a74f306e4a5ca72d84c723ac8d55",
+  "itemId": "plu-modell",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"das Modell\"? Answer with the plural noun only, without an article.",
+  "text": "Modelle",
+  "usage": {
+    "inputTokens": 52,
+    "outputTokens": 2
+  },
+  "durationMs": 347,
+  "createdAt": "2026-09-02T11:25:01.192Z",
+  "error": null
+}

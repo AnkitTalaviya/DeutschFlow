@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "3cfbdadf17d68719a54b9411fd46d656",
+  "itemId": "dat-teppichboden",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Put the German noun \"der Teppichboden\" into the dative singular. Answer with the definite article only, one word.",
+  "text": "dem",
+  "usage": {
+    "inputTokens": 56,
+    "outputTokens": 1
+  },
+  "durationMs": 389,
+  "createdAt": "2026-09-02T11:27:03.197Z",
+  "error": null
+}

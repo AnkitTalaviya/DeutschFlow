@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "8cb27d0cf09ffae243a8c58716d63183",
+  "itemId": "plu-nachteil",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"der Nachteil\"? Answer with the plural noun only, without an article.",
+  "text": "Nachteile",
+  "usage": {
+    "inputTokens": 52,
+    "outputTokens": 3
+  },
+  "durationMs": 393,
+  "createdAt": "2026-09-02T11:25:15.786Z",
+  "error": null
+}

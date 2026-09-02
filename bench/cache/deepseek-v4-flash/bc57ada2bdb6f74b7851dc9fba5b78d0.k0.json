@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "bc57ada2bdb6f74b7851dc9fba5b78d0",
+  "itemId": "akk-kompromiss",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Put the German noun \"der Kompromiss\" into the accusative singular. Answer with the definite article only, one word.",
+  "text": "den Kompromiss",
+  "usage": {
+    "inputTokens": 54,
+    "outputTokens": 4
+  },
+  "durationMs": 309,
+  "createdAt": "2026-09-02T11:24:19.946Z",
+  "error": null
+}

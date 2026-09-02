@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "6318c371f3a815c995f49689157c933f",
+  "itemId": "plu-sanierung",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"die Sanierung\"? Answer with the plural noun only, without an article.",
+  "text": "Sanierungen",
+  "usage": {
+    "inputTokens": 52,
+    "outputTokens": 3
+  },
+  "durationMs": 316,
+  "createdAt": "2026-09-02T11:31:03.436Z",
+  "error": null
+}

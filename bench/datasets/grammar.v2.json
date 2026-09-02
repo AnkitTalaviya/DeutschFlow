@@ -80,7 +80,7 @@
       "category": "akkusativ",
       "split": "test",
       "level": "A1",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch sehe ___ Hund.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nIch sehe ___ Hund.",
       "expected": "den",
       "scorer": "normalized",
       "source": "authored"
@@ -90,7 +90,7 @@
       "category": "akkusativ",
       "split": "test",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nOhne ___ Auto geht es nicht.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nOhne ___ Auto geht es nicht.",
       "expected": "das",
       "scorer": "normalized",
       "note": "ohne always takes the accusative; das Auto is neuter, so the form is unchanged from the nominative.",
@@ -101,7 +101,7 @@
       "category": "akkusativ",
       "split": "train",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nFür ___ Mann ist das zu schwer.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nFür ___ Mann ist das zu schwer.",
       "expected": "den",
       "scorer": "normalized",
       "source": "authored"
@@ -111,7 +111,7 @@
       "category": "akkusativ",
       "split": "validation",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nEr geht durch ___ Park.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nEr geht durch ___ Park.",
       "expected": "den",
       "scorer": "normalized",
       "source": "authored"
@@ -121,7 +121,7 @@
       "category": "dativ",
       "split": "test",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch helfe ___ Mann.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nIch helfe ___ Mann.",
       "expected": "dem",
       "scorer": "normalized",
       "note": "helfen governs the dative - a classic error for English speakers.",
@@ -132,7 +132,7 @@
       "category": "dativ",
       "split": "test",
       "level": "A1",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nSie fährt mit ___ Bus.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nSie fährt mit ___ Bus.",
       "expected": "dem",
       "scorer": "normalized",
       "source": "authored"
@@ -142,7 +142,7 @@
       "category": "dativ",
       "split": "train",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nNach ___ Arbeit gehe ich nach Hause.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nNach ___ Arbeit gehe ich nach Hause.",
       "expected": "der",
       "scorer": "normalized",
       "source": "authored"
@@ -152,7 +152,7 @@
       "category": "dativ",
       "split": "validation",
       "level": "B1",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch gebe ___ Kindern das Buch.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nIch gebe ___ Kindern das Buch.",
       "expected": "den",
       "scorer": "normalized",
       "note": "Dative plural. The -n on Kindern is the tell.",
@@ -534,16 +534,6 @@
       "source": "content-db"
     },
     {
-      "id": "gen-ressourcen",
-      "category": "gender",
-      "split": "validation",
-      "level": "B2",
-      "prompt": "Which definite article does the German noun \"Ressourcen\" take? Answer with one word: der, die or das.",
-      "expected": "die",
-      "scorer": "normalized",
-      "source": "content-db"
-    },
-    {
       "id": "gen-beschreibung",
       "category": "gender",
       "split": "test",
@@ -639,6 +629,16 @@
       "split": "test",
       "level": "A2",
       "prompt": "Which definite article does the German noun \"Waschmaschine\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-luft",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Luft\" take? Answer with one word: der, die or das.",
       "expected": "die",
       "scorer": "normalized",
       "source": "content-db"
@@ -850,8 +850,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Lift\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Lift"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-plastikmüll",
@@ -860,8 +864,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"der Plastikmüll\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Plastikmüll"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-führerschein",
@@ -870,8 +878,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Führerschein\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Führerschein"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-schnaps",
@@ -880,8 +892,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Schnaps\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Schnaps"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-fahrplan",
@@ -890,8 +906,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"der Fahrplan\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Fahrplan"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-anschluss",
@@ -900,8 +920,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Anschluss\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Anschluss"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-kopf",
@@ -910,8 +934,12 @@
       "level": "A1",
       "prompt": "Put the German noun \"der Kopf\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Kopf"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-kleiderschrank",
@@ -920,8 +948,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Kleiderschrank\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Kleiderschrank"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-halt",
@@ -930,8 +962,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Halt\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Halt"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-treibhauseffekt",
@@ -940,8 +976,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"der Treibhauseffekt\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Treibhauseffekt"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-aufzug",
@@ -950,8 +990,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Aufzug\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Aufzug"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-wohlstand",
@@ -960,8 +1004,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"der Wohlstand\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Wohlstand"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-ozean",
@@ -970,8 +1018,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Ozean\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Ozean"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-schornstein",
@@ -980,8 +1032,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Schornstein\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Schornstein"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-slip",
@@ -990,8 +1046,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Slip\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Slip"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-braten",
@@ -1000,8 +1060,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Braten\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Braten"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-kompromiss",
@@ -1010,8 +1074,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"der Kompromiss\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "den",
+      "acceptableAlternatives": [
+        "den Kompromiss"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-krawatte",
@@ -1020,8 +1088,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Krawatte\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Krawatte"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-niederlage",
@@ -1030,18 +1102,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Niederlage\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Niederlage"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
-    },
-    {
-      "id": "akk-heimat",
-      "category": "declension-akkusativ",
-      "split": "test",
-      "level": "A2",
-      "prompt": "Put the German noun \"die Heimat\" into the accusative singular. Answer with the definite article only, one word.",
-      "expected": "die",
-      "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-erkenntnis",
@@ -1050,8 +1116,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Erkenntnis\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Erkenntnis"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-bedingung",
@@ -1060,8 +1130,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Bedingung\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Bedingung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-stunde",
@@ -1070,18 +1144,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Stunde\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Stunde"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
-    },
-    {
-      "id": "akk-hausaufgaben",
-      "category": "declension-akkusativ",
-      "split": "test",
-      "level": "A2",
-      "prompt": "Put the German noun \"die Hausaufgaben\" into the accusative singular. Answer with the definite article only, one word.",
-      "expected": "die",
-      "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-vergütung",
@@ -1090,8 +1158,12 @@
       "level": "C1",
       "prompt": "Put the German noun \"die Vergütung\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Vergütung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-einschreibung",
@@ -1100,8 +1172,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Einschreibung\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Einschreibung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-lösung",
@@ -1110,18 +1186,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Lösung\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Lösung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
-    },
-    {
-      "id": "akk-externalisierung",
-      "category": "declension-akkusativ",
-      "split": "test",
-      "level": "C2",
-      "prompt": "Put the German noun \"die Externalisierung\" into the accusative singular. Answer with the definite article only, one word.",
-      "expected": "die",
-      "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-aula",
@@ -1130,8 +1200,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Aula\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Aula"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-steckdose",
@@ -1140,8 +1214,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Steckdose\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Steckdose"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-abfindung",
@@ -1150,8 +1228,12 @@
       "level": "C2",
       "prompt": "Put the German noun \"die Abfindung\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Abfindung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-umgebung",
@@ -1160,8 +1242,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Umgebung\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Umgebung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-bühne",
@@ -1170,18 +1256,68 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Bühne\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Bühne"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
-      "id": "akk-abfallwirtschaft",
+      "id": "akk-idee",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Idee\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "acceptableAlternatives": [
+        "die Idee"
+      ],
+      "scorer": "normalized",
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
+    },
+    {
+      "id": "akk-datenschutzbestimmung",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Datenschutzbestimmung\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "acceptableAlternatives": [
+        "die Datenschutzbestimmung"
+      ],
+      "scorer": "normalized",
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
+    },
+    {
+      "id": "akk-fahne",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Fahne\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "acceptableAlternatives": [
+        "die Fahne"
+      ],
+      "scorer": "normalized",
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
+    },
+    {
+      "id": "akk-mietwohnung",
       "category": "declension-akkusativ",
       "split": "test",
       "level": "B2",
-      "prompt": "Put the German noun \"die Abfallwirtschaft\" into the accusative singular. Answer with the definite article only, one word.",
+      "prompt": "Put the German noun \"die Mietwohnung\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "die",
+      "acceptableAlternatives": [
+        "die Mietwohnung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-handgelenk",
@@ -1190,8 +1326,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"das Handgelenk\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Handgelenk"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-publikum",
@@ -1200,8 +1340,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Publikum\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Publikum"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-gift",
@@ -1210,8 +1354,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Gift\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Gift"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-team",
@@ -1220,8 +1368,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"das Team\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Team"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-fahrrad",
@@ -1230,8 +1382,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"das Fahrrad\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Fahrrad"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-notizbuch",
@@ -1240,8 +1396,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Notizbuch\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Notizbuch"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-wetter",
@@ -1250,8 +1410,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Wetter\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Wetter"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-hühnchen",
@@ -1260,8 +1424,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Hühnchen\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Hühnchen"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-medikament",
@@ -1270,8 +1438,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"das Medikament\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Medikament"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-baby",
@@ -1280,8 +1452,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Baby\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Baby"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-heft",
@@ -1290,8 +1466,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Heft\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Heft"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-projekt",
@@ -1300,8 +1480,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Projekt\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Projekt"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-schnäppchen",
@@ -1310,8 +1494,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"das Schnäppchen\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Schnäppchen"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-glas",
@@ -1320,8 +1508,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Glas\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Glas"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-quartal",
@@ -1330,8 +1522,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Quartal\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Quartal"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "akk-kabel",
@@ -1340,8 +1536,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"das Kabel\" into the accusative singular. Answer with the definite article only, one word.",
       "expected": "das",
+      "acceptableAlternatives": [
+        "das Kabel"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-streit",
@@ -1350,8 +1550,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"der Streit\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Streit"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-kalender",
@@ -1360,8 +1564,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Kalender\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Kalender"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-zoo",
@@ -1370,8 +1578,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Zoo\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Zoo"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-teppichboden",
@@ -1380,8 +1592,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"der Teppichboden\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Teppichboden"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-schuldirektor",
@@ -1390,8 +1606,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Schuldirektor\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Schuldirektor"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-spaziergang",
@@ -1400,8 +1620,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Spaziergang\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Spaziergang"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-kartoffelbrei",
@@ -1410,8 +1634,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Kartoffelbrei\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Kartoffelbrei"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-beleg",
@@ -1420,8 +1648,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Beleg\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Beleg"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-kohlenstoff",
@@ -1430,8 +1662,12 @@
       "level": "C1",
       "prompt": "Put the German noun \"der Kohlenstoff\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Kohlenstoff"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-tag",
@@ -1440,8 +1676,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Tag\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Tag"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-mietvertrag",
@@ -1450,8 +1690,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"der Mietvertrag\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Mietvertrag"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-stadtplan",
@@ -1460,8 +1704,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Stadtplan\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Stadtplan"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-bahnsteig",
@@ -1470,8 +1718,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Bahnsteig\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Bahnsteig"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-milieuschutz",
@@ -1480,8 +1732,12 @@
       "level": "C2",
       "prompt": "Put the German noun \"der Milieuschutz\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Milieuschutz"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-familienstand",
@@ -1490,8 +1746,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Familienstand\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Familienstand"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-rasen",
@@ -1500,8 +1760,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"der Rasen\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Rasen"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-schiedsrichter",
@@ -1510,8 +1774,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"der Schiedsrichter\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Schiedsrichter"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-enkelin",
@@ -1520,8 +1788,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Enkelin\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Enkelin"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-fahrspur",
@@ -1530,8 +1802,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Fahrspur\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Fahrspur"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-erfahrung",
@@ -1540,8 +1816,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"die Erfahrung\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Erfahrung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-technologie",
@@ -1550,8 +1830,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Technologie\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Technologie"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-ehegattin",
@@ -1560,8 +1844,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Ehegattin\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Ehegattin"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-impfung",
@@ -1570,18 +1858,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Impfung\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Impfung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
-    },
-    {
-      "id": "dat-eifersucht",
-      "category": "declension-dativ",
-      "split": "test",
-      "level": "B2",
-      "prompt": "Put the German noun \"die Eifersucht\" into the dative singular. Answer with the definite article only, one word.",
-      "expected": "der",
-      "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-taschenlampe",
@@ -1590,8 +1872,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Taschenlampe\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Taschenlampe"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-gliederung",
@@ -1600,8 +1886,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Gliederung\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Gliederung"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-unsicherheit",
@@ -1610,8 +1900,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Unsicherheit\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Unsicherheit"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-schere",
@@ -1620,8 +1914,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Schere\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Schere"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-kanne",
@@ -1630,8 +1928,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Kanne\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Kanne"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-notaufnahme",
@@ -1640,8 +1942,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Notaufnahme\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Notaufnahme"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-ansichtskarte",
@@ -1650,8 +1956,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"die Ansichtskarte\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Ansichtskarte"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-fernuniversität",
@@ -1660,28 +1970,54 @@
       "level": "B2",
       "prompt": "Put the German noun \"die Fernuniversität\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Fernuniversität"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
-      "id": "dat-berufswahl",
+      "id": "dat-berufsberatung",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "Put the German noun \"die Berufsberatung\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "acceptableAlternatives": [
+        "der Berufsberatung"
+      ],
+      "scorer": "normalized",
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
+    },
+    {
+      "id": "dat-briefmarke",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Briefmarke\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "acceptableAlternatives": [
+        "der Briefmarke"
+      ],
+      "scorer": "normalized",
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
+    },
+    {
+      "id": "dat-speisekarte",
       "category": "declension-dativ",
       "split": "test",
-      "level": "B1",
-      "prompt": "Put the German noun \"die Berufswahl\" into the dative singular. Answer with the definite article only, one word.",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Speisekarte\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "der",
+      "acceptableAlternatives": [
+        "der Speisekarte"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
-    },
-    {
-      "id": "dat-nahrungsknappheit",
-      "category": "declension-dativ",
-      "split": "train",
-      "level": "B2",
-      "prompt": "Put the German noun \"die Nahrungsknappheit\" into the dative singular. Answer with the definite article only, one word.",
-      "expected": "der",
-      "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-fitnessstudio",
@@ -1690,8 +2026,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Fitnessstudio\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Fitnessstudio"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-feuerzeug",
@@ -1700,8 +2040,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Feuerzeug\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Feuerzeug"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-talent",
@@ -1710,8 +2054,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"das Talent\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Talent"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-fachgebiet",
@@ -1720,8 +2068,12 @@
       "level": "C1",
       "prompt": "Put the German noun \"das Fachgebiet\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Fachgebiet"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-fußgelenk",
@@ -1730,8 +2082,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"das Fußgelenk\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Fußgelenk"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-leben",
@@ -1740,8 +2096,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Leben\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Leben"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-streichholz",
@@ -1750,8 +2110,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Streichholz\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Streichholz"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-kind",
@@ -1760,8 +2124,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Kind\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Kind"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-holz",
@@ -1770,8 +2138,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Holz\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Holz"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-bewerbungsschreiben",
@@ -1780,8 +2152,12 @@
       "level": "B1",
       "prompt": "Put the German noun \"das Bewerbungsschreiben\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Bewerbungsschreiben"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-rindfleisch",
@@ -1790,8 +2166,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Rindfleisch\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Rindfleisch"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-praktikum",
@@ -1800,8 +2180,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Praktikum\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Praktikum"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-abteil",
@@ -1810,8 +2194,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Abteil\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Abteil"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-englisch",
@@ -1820,8 +2208,12 @@
       "level": "A1",
       "prompt": "Put the German noun \"das Englisch\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Englisch"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-verständnis",
@@ -1830,8 +2222,12 @@
       "level": "B2",
       "prompt": "Put the German noun \"das Verständnis\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Verständnis"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "dat-recht",
@@ -1840,8 +2236,12 @@
       "level": "A2",
       "prompt": "Put the German noun \"das Recht\" into the dative singular. Answer with the definite article only, one word.",
       "expected": "dem",
+      "acceptableAlternatives": [
+        "dem Recht"
+      ],
       "scorer": "normalized",
-      "source": "content-db"
+      "source": "content-db",
+      "note": "The full declined phrase is correct German and is accepted; only the article is being measured."
     },
     {
       "id": "plu-renovierung",
@@ -2340,6 +2740,86 @@
       "level": "C2",
       "prompt": "What is the plural of the German noun \"die Parallelgesellschaft\"? Answer with the plural noun only, without an article.",
       "expected": "Parallelgesellschaften",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-gelegenheit",
+      "category": "plural",
+      "split": "train",
+      "level": "B1",
+      "prompt": "What is the plural of the German noun \"die Gelegenheit\"? Answer with the plural noun only, without an article.",
+      "expected": "Gelegenheiten",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-quadratmeter",
+      "category": "plural",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "What is the plural of the German noun \"der Quadratmeter\"? Answer with the plural noun only, without an article.",
+      "expected": "Quadratmeter",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-zuhörer",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Zuhörer\"? Answer with the plural noun only, without an article.",
+      "expected": "Zuhörer",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-schaschlik",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"das Schaschlik\"? Answer with the plural noun only, without an article.",
+      "expected": "Schaschliks",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-freundin",
+      "category": "plural",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Freundin\"? Answer with the plural noun only, without an article.",
+      "expected": "Freundinnen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-ziel",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"das Ziel\"? Answer with the plural noun only, without an article.",
+      "expected": "Ziele",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-job",
+      "category": "plural",
+      "split": "test",
+      "level": "A1",
+      "prompt": "What is the plural of the German noun \"der Job\"? Answer with the plural noun only, without an article.",
+      "expected": "Jobs",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-sanierung",
+      "category": "plural",
+      "split": "test",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"die Sanierung\"? Answer with the plural noun only, without an article.",
+      "expected": "Sanierungen",
       "scorer": "normalized",
       "source": "content-db"
     }

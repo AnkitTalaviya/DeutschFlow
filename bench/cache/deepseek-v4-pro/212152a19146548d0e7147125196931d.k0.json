@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "212152a19146548d0e7147125196931d",
+  "itemId": "plu-zuhörer",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"der Zuhörer\"? Answer with the plural noun only, without an article.",
+  "text": "Zuhörer",
+  "usage": {
+    "inputTokens": 54,
+    "outputTokens": 4
+  },
+  "durationMs": 304,
+  "createdAt": "2026-09-02T11:30:59.474Z",
+  "error": null
+}

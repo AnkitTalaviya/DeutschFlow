@@ -71,7 +71,7 @@
       "category": "akkusativ",
       "split": "test",
       "level": "A1",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch sehe ___ Hund.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nIch sehe ___ Hund.",
       "expected": "den",
       "scorer": "normalized"
     },
@@ -80,7 +80,7 @@
       "category": "akkusativ",
       "split": "test",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nOhne ___ Auto geht es nicht.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nOhne ___ Auto geht es nicht.",
       "expected": "das",
       "scorer": "normalized",
       "note": "ohne always takes the accusative; das Auto is neuter, so the form is unchanged from the nominative."
@@ -90,7 +90,7 @@
       "category": "akkusativ",
       "split": "train",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nFür ___ Mann ist das zu schwer.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nFür ___ Mann ist das zu schwer.",
       "expected": "den",
       "scorer": "normalized"
     },
@@ -99,7 +99,7 @@
       "category": "akkusativ",
       "split": "validation",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nEr geht durch ___ Park.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nEr geht durch ___ Park.",
       "expected": "den",
       "scorer": "normalized"
     },
@@ -109,7 +109,7 @@
       "category": "dativ",
       "split": "test",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch helfe ___ Mann.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nIch helfe ___ Mann.",
       "expected": "dem",
       "scorer": "normalized",
       "note": "helfen governs the dative - a classic error for English speakers."
@@ -119,7 +119,7 @@
       "category": "dativ",
       "split": "test",
       "level": "A1",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nSie fährt mit ___ Bus.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nSie fährt mit ___ Bus.",
       "expected": "dem",
       "scorer": "normalized"
     },
@@ -128,7 +128,7 @@
       "category": "dativ",
       "split": "train",
       "level": "A2",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nNach ___ Arbeit gehe ich nach Hause.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nNach ___ Arbeit gehe ich nach Hause.",
       "expected": "der",
       "scorer": "normalized"
     },
@@ -137,7 +137,7 @@
       "category": "dativ",
       "split": "validation",
       "level": "B1",
-      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch gebe ___ Kindern das Buch.",
+      "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nIch gebe ___ Kindern das Buch.",
       "expected": "den",
       "scorer": "normalized",
       "note": "Dative plural. The -n on Kindern is the tell."

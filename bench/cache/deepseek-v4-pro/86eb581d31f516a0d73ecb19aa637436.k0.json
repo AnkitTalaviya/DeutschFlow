@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "86eb581d31f516a0d73ecb19aa637436",
+  "itemId": "perf-gefahren",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Fill the gap with the correct auxiliary verb. Answer with one word only.\n\nIch ___ gestern nach Berlin gefahren.",
+  "text": "bin",
+  "usage": {
+    "inputTokens": 52,
+    "outputTokens": 1
+  },
+  "durationMs": 294,
+  "createdAt": "2026-09-02T11:25:38.130Z",
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "8f0ffc8e7a67e2a09b5e67e1ad07d6eb",
+  "itemId": "plu-unterhose",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"die Unterhose\"? Answer with the plural noun only, without an article.",
+  "text": "Unterhosen",
+  "usage": {
+    "inputTokens": 53,
+    "outputTokens": 4
+  },
+  "durationMs": 290,
+  "createdAt": "2026-09-02T11:25:21.756Z",
+  "error": null
+}

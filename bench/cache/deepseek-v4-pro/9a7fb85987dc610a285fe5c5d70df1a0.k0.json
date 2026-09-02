@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "9a7fb85987dc610a285fe5c5d70df1a0",
+  "itemId": "plu-bruder",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"der Bruder\"? Answer with the plural noun only, without an article.",
+  "text": "Brüder",
+  "usage": {
+    "inputTokens": 52,
+    "outputTokens": 3
+  },
+  "durationMs": 304,
+  "createdAt": "2026-09-02T11:27:41.256Z",
+  "error": null
+}

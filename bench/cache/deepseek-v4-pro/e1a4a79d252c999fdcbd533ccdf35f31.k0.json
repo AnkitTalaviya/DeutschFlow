@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "e1a4a79d252c999fdcbd533ccdf35f31",
+  "itemId": "gen-zoll",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Which definite article does the German noun \"Zoll\" take? Answer with one word: der, die or das.",
+  "text": "der",
+  "usage": {
+    "inputTokens": 52,
+    "outputTokens": 1
+  },
+  "durationMs": 362,
+  "createdAt": "2026-09-02T11:25:57.022Z",
+  "error": null
+}

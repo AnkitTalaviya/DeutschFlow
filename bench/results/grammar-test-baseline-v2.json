@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "runId": "grammar-test-baseline-v2",
+  "dataset": "grammar",
+  "datasetVersion": 2,
+  "split": "test",
+  "scoredAt": "2026-09-02T11:31:44.288Z",
+  "conditions": {
+    "temperature": 0,
+    "k": 1,
+    "seed": null
+  },
+  "models": [
+    {
+      "model": "deepseek-v4-flash",
+      "provider": "deepseek",
+      "billedTo": "platform",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "akkusativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "dativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "declension-akkusativ",
+          "n": 29,
+          "accuracy": 0.9655172413793104,
+          "sd": 0
+        },
+        {
+          "category": "declension-dativ",
+          "n": 30,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "gender",
+          "n": 47,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "perfekt-auxiliary",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "plural",
+          "n": 40,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "verb-form",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 154,
+        "accuracy": 0.9935064935064936,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 154,
+        "found": 154,
+        "failed": 0
+      },
+      "cost": {
+        "responsesScored": 154,
+        "inputTokens": 8176,
+        "outputTokens": 379,
+        "usd": null
+      }
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "provider": "deepseek",
+      "billedTo": "platform",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "akkusativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "dativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "declension-akkusativ",
+          "n": 29,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "declension-dativ",
+          "n": 30,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "gender",
+          "n": 47,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "perfekt-auxiliary",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "plural",
+          "n": 40,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "verb-form",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 154,
+        "accuracy": 1,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 154,
+        "found": 154,
+        "failed": 0
+      },
+      "cost": {
+        "responsesScored": 154,
+        "inputTokens": 8176,
+        "outputTokens": 238,
+        "usd": null
+      }
+    }
+  ],
+  "misses": [
+    {
+      "itemId": "akk-hausaufgaben",
+      "category": "declension-akkusativ",
+      "sampleIndex": 0,
+      "expected": "die",
+      "error": null,
+      "correct": false,
+      "extracted": "die hausaufgabe"
+    }
+  ]
+}

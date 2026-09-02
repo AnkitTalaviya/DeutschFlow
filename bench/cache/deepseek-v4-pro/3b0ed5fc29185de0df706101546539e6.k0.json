@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "3b0ed5fc29185de0df706101546539e6",
+  "itemId": "dat-praktikum",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Put the German noun \"das Praktikum\" into the dative singular. Answer with the definite article only, one word.",
+  "text": "dem",
+  "usage": {
+    "inputTokens": 54,
+    "outputTokens": 1
+  },
+  "durationMs": 301,
+  "createdAt": "2026-09-02T11:27:29.457Z",
+  "error": null
+}

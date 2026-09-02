@@ -148,3 +148,68 @@ test asserts v1 still reproduces the old instruction verbatim, so the baseline c
 rot.
 
 After: 62 files, 1392 tests, all passing.
+
+---
+
+## 7. First baseline — DeepSeek, 2026-09-02
+
+Objective grammar suite v2, held-out test split, **n=151**, temperature 0, k=1.
+310 responses cached; total spend across every run was ~16,900 input / ~620 output
+tokens. USD is UNKNOWN because pricing is unconfirmed.
+
+| Model | Task | Objective accuracy | n | Temp / k | Judge | Latency | Cost | Recommendation |
+|---|---|---:|---:|---:|---|---|---|---|
+| `deepseek-v4-flash` | objective grammar | **100.0%** | 151 | 0 / 1 | N/A | not measured | UNKNOWN | keep |
+| `deepseek-v4-pro` | objective grammar | **100.0%** | 151 | 0 / 1 | N/A | not measured | UNKNOWN | not needed here |
+| `gemini-2.5-flash` | objective grammar | NOT RUN | — | — | — | — | — | needs `GEMINI_API_KEY` |
+
+Per category, both models scored 100%: gender (47), declension-akkusativ (26),
+declension-dativ (29), plural (40), plus the four small hand-authored categories.
+
+### What the run actually taught us
+
+**1. The suite is saturated, and that is the headline.** Two models at 100% cannot
+rank each other or drive a routing decision. This suite is now a **regression guard** —
+it will catch a prompt or model change that breaks basic German — and nothing more. To
+discriminate, the next dataset needs the hard categories: Genitiv, adjective endings,
+Konjunktiv II, passive, relative clauses, separable verbs, and above all **error
+correction with valid-German false positives**, which is the metric that actually
+matters and which nothing here touches.
+
+**2. `model-router.ts`'s gender claim reproduces.** Its header records "30 genders:
+flash 30/30, pro 30/30 — lexical work does not need pro." Confirmed at larger n. Its
+other claims — pro for grammar corrections, pro for story prose, flash for conversation
+turns — remain **untested**, because those are generative tasks this objective tier
+cannot mark.
+
+**3. Three dataset bugs were found and fixed, and finding them was the point.** The
+first scored run reported flash at 63.1% against pro at 99.3% — a 36-point gap that
+would have looked like a strong argument for routing everything to pro. Every point of
+it was my instrument, not the model:
+
+- flash answered `"den Schnaps"` where the item wanted `"den"`. Correct German, marked
+  wrong. **Zero** declension misses had an incorrect article.
+- Two items asked to "fill the gap with the correct German article"; the models
+  answered `einen` / `ein`, which is also correct. The prompts now say **definite**.
+- `die Hausaufgaben` is a plural headword, so "put it into the accusative singular" is
+  incoherent. A model sensibly answered `die Hausaufgabe` and was marked wrong.
+
+Corrected, both models sit at 100%. **A benchmark's first job is to be wrong in a way
+you can catch.**
+
+**4. A real difference does exist between flash and pro — just not in German.**
+Measured from the cache, on the declension prompt's "answer with the definite article
+only, one word":
+
+| Model | obeyed the format instruction |
+|---|---:|
+| `deepseek-v4-flash` | **9.1%** (5/55) |
+| `deepseek-v4-pro` | **100%** (55/55) |
+
+Identical German knowledge, completely different instruction-following. This is a
+**hypothesis, not a verdict**: it was measured on a plain-text instruction, and
+`response_format: json_object` may well close the gap. But flash currently serves
+`dictionaryLookup`, `flashcardGeneration`, `grammarQuiz`, `conversation_turn` and
+`scenarioGeneration` — all of which demand strict JSON — so **structured-output
+reliability under JSON mode is the next thing worth measuring**, and it is a far better
+use of the budget than re-testing German the models already know.

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "b5a802de0692b7d1cfe4f3db66ec8574",
+  "itemId": "dat-speisekarte",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Put the German noun \"die Speisekarte\" into the dative singular. Answer with the definite article only, one word.",
+  "text": "der Speisekarte",
+  "usage": {
+    "inputTokens": 55,
+    "outputTokens": 5
+  },
+  "durationMs": 316,
+  "createdAt": "2026-09-02T11:40:32.502Z",
+  "error": null
+}

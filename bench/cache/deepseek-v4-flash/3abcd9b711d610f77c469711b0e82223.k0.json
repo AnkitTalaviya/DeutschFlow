@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "3abcd9b711d610f77c469711b0e82223",
+  "itemId": "plu-hof",
+  "datasetName": "grammar",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"der Hof\"? Answer with the plural noun only, without an article.",
+  "text": "Höfe",
+  "usage": {
+    "inputTokens": 51,
+    "outputTokens": 3
+  },
+  "durationMs": 311,
+  "createdAt": "2026-09-02T11:25:10.188Z",
+  "error": null
+}
