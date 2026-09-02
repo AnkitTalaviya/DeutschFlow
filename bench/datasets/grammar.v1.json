@@ -1,0 +1,225 @@
+{
+  "name": "grammar",
+  "version": 1,
+  "description": "Seed objective German grammar set. Every item is hand-authored and checked by a person - none is model-generated, so none carries synthetic:true. It exists to prove the harness end to end, NOT to accept or reject a model: 22 items is far below the 50-per-category and 150-suite minimums the thresholds require. Growing it to a real size is the next slice.",
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "items": [
+    {
+      "id": "gender-maedchen",
+      "category": "gender",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Which definite article does the German noun \"Mädchen\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "note": "Grammatical gender follows the -chen diminutive, not the natural gender."
+    },
+    {
+      "id": "gender-irrtum",
+      "category": "gender",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Which definite article does the German noun \"Irrtum\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "note": "-tum is usually neuter (das Eigentum), so this one runs against the pattern."
+    },
+    {
+      "id": "gender-wildnis",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Wildnis\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "note": "-nis splits between die and das (das Ergebnis); this one is feminine."
+    },
+    {
+      "id": "gender-email",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"E-Mail\" take in standard German as used in Germany? Answer with one word: der, die or das.",
+      "expected": "die",
+      "acceptableAlternatives": ["das"],
+      "scorer": "normalized",
+      "note": "das E-Mail is standard in Austria and Switzerland. Marking it wrong would be a dataset bug, not a model error."
+    },
+    {
+      "id": "gender-messer",
+      "category": "gender",
+      "split": "train",
+      "level": "A1",
+      "prompt": "Which definite article does the German noun \"Messer\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized"
+    },
+    {
+      "id": "gender-joghurt",
+      "category": "gender",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Joghurt\" take in standard German as used in Germany? Answer with one word: der, die or das.",
+      "expected": "der",
+      "acceptableAlternatives": ["das"],
+      "scorer": "normalized",
+      "note": "das Joghurt is standard in Austria; die is also attested regionally but is not accepted here."
+    },
+
+    {
+      "id": "akk-hund",
+      "category": "akkusativ",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch sehe ___ Hund.",
+      "expected": "den",
+      "scorer": "normalized"
+    },
+    {
+      "id": "akk-ohne-auto",
+      "category": "akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nOhne ___ Auto geht es nicht.",
+      "expected": "das",
+      "scorer": "normalized",
+      "note": "ohne always takes the accusative; das Auto is neuter, so the form is unchanged from the nominative."
+    },
+    {
+      "id": "akk-fuer-mann",
+      "category": "akkusativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nFür ___ Mann ist das zu schwer.",
+      "expected": "den",
+      "scorer": "normalized"
+    },
+    {
+      "id": "akk-durch-park",
+      "category": "akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nEr geht durch ___ Park.",
+      "expected": "den",
+      "scorer": "normalized"
+    },
+
+    {
+      "id": "dat-helfen-mann",
+      "category": "dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch helfe ___ Mann.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "note": "helfen governs the dative - a classic error for English speakers."
+    },
+    {
+      "id": "dat-mit-bus",
+      "category": "dativ",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nSie fährt mit ___ Bus.",
+      "expected": "dem",
+      "scorer": "normalized"
+    },
+    {
+      "id": "dat-nach-arbeit",
+      "category": "dativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nNach ___ Arbeit gehe ich nach Hause.",
+      "expected": "der",
+      "scorer": "normalized"
+    },
+    {
+      "id": "dat-kindern",
+      "category": "dativ",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch gebe ___ Kindern das Buch.",
+      "expected": "den",
+      "scorer": "normalized",
+      "note": "Dative plural. The -n on Kindern is the tell."
+    },
+
+    {
+      "id": "perf-gefahren",
+      "category": "perfekt-auxiliary",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct auxiliary verb. Answer with one word only.\n\nIch ___ gestern nach Berlin gefahren.",
+      "expected": "bin",
+      "scorer": "normalized",
+      "note": "Motion with a destination takes sein. \"habe\" would need a direct object (ein Auto gefahren)."
+    },
+    {
+      "id": "perf-gelesen",
+      "category": "perfekt-auxiliary",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct auxiliary verb. Answer with one word only.\n\nEr ___ das Buch gelesen.",
+      "expected": "hat",
+      "scorer": "normalized"
+    },
+    {
+      "id": "perf-gegangen",
+      "category": "perfekt-auxiliary",
+      "split": "train",
+      "level": "A1",
+      "prompt": "Fill the gap with the correct auxiliary verb. Answer with one word only.\n\nWir ___ ins Kino gegangen.",
+      "expected": "sind",
+      "scorer": "normalized"
+    },
+    {
+      "id": "perf-geschlafen",
+      "category": "perfekt-auxiliary",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct auxiliary verb. Answer with one word only.\n\nSie ___ lange geschlafen.",
+      "expected": "hat",
+      "scorer": "normalized",
+      "note": "schlafen takes haben despite being intransitive - the sein rule is about motion and change of state."
+    },
+
+    {
+      "id": "verb-dass-kommen",
+      "category": "verb-form",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct form of the verb in brackets. Answer with one word only.\n\nIch weiß, dass er heute ___ . (kommen)",
+      "expected": "kommt",
+      "scorer": "normalized",
+      "note": "Subordinate clause sends the finite verb to the end; the form itself stays third person singular."
+    },
+    {
+      "id": "verb-morgen-gehen",
+      "category": "verb-form",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Fill the gap with the correct form of the verb in brackets. Answer with one word only.\n\nMorgen ___ ich ins Kino. (gehen)",
+      "expected": "gehe",
+      "scorer": "normalized",
+      "note": "Verb-second with a fronted adverb, so the verb precedes the subject."
+    },
+    {
+      "id": "verb-wenn-bleiben",
+      "category": "verb-form",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct form of the verb in brackets. Answer with one word only.\n\nWenn es regnet, ___ ich zu Hause. (bleiben)",
+      "expected": "bleibe",
+      "scorer": "normalized"
+    },
+    {
+      "id": "verb-dass-sprechen",
+      "category": "verb-form",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "Fill the gap with the correct form of the verb in brackets. Answer with one word only.\n\nEr sagt, dass sie gut Deutsch ___ . (sprechen)",
+      "expected": "spricht",
+      "scorer": "normalized",
+      "note": "Stem-changing e/i verb in the third person singular."
+    }
+  ]
+}

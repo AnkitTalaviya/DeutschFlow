@@ -25,7 +25,10 @@
     "content:games": "tsx scripts/content/build-game-pool.ts",
     "content:kapitel": "tsx scripts/content/build-kapitel-pool.ts",
     "content:rektion": "tsx scripts/content/build-rektion-pool.ts",
-    "content:dictionary": "tsx scripts/content/build-local-dictionary.ts"
+    "content:dictionary": "tsx scripts/content/build-local-dictionary.ts",
+    "bench:generate": "tsx scripts/bench/generate.ts",
+    "bench:score": "tsx scripts/bench/score.ts",
+    "bench:report": "tsx scripts/bench/report.ts"
   },
   "dependencies": {
     "@google/genai": "^1.29.0",
