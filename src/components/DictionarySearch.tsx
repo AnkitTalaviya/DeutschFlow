@@ -12,13 +12,12 @@ import { useAuth } from '../hooks/useAuth';
 import { cn } from '../lib/utils';
 import { useAIProvider } from '../hooks/useAIProvider';
 import { useAIClient } from '../hooks/useAIClient';
-import { AIProviderGate } from './AIProviderGate';
 import { isPonsSearchConfigured, searchPons } from '../lib/pons';
 import { lookupLocal, type LocalLookup } from '../lib/search/localDictionary';
+import { buildDailySelection } from '../lib/search/dailySelection';
 import { languageService } from '../services/language';
 import type { WordLookupResult } from '../services/language';
 import type { AIDailyVocabularyEntry, AIDictionaryEntry, AIDictionaryExample } from '../lib/ai/types';
-import { canAutoFetch, incrementDailyCallCount } from '../lib/ai/aiFeatureToggles';
 import { useFeatureToggle } from '../hooks/useAIFeatureToggles';
 import { FeatureOffBanner } from './billing/FeatureOffBanner';
 import { readContentCache, writeContentCache } from '../lib/content/contentCache';
@@ -283,7 +282,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   const { t } = useTranslation();
   const { user, profile } = useAuth();
   const { client, getFeatureAvailability, formatProviderError } = useAIProvider();
-  const { generateDailyVocabulary, generateWordSuggestions, lookupDictionaryFallback } = useAIClient();
+  const { generateWordSuggestions, lookupDictionaryFallback } = useAIClient();
   const [queryStr, setQueryStr] = useState('');
   const [suggestions, setSuggestions] = useState<string[]>([]);
   const [showSuggestions, setShowSuggestions] = useState(false);
@@ -365,21 +364,33 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         return [];
       }
 
-      const generatedWords = await generateDailyVocabulary({
+      /**
+       * From the library, not from a model.
+       *
+       * The app knows exactly which words it teaches at each level, with their
+       * meanings and parts of speech. Asking Gemini to invent a list of B1
+       * nouns was doing that work a second time, worse, for credits — and it
+       * only ran at all for learners who had configured a provider.
+       *
+       * The shape is unchanged, so everything downstream — the cache, the
+       * prev/next navigation, starring, the tap-through to a full lookup —
+       * carries on untouched.
+       */
+      const words = await buildDailySelection({
         level: profile.level,
         count,
-        excludeWords: existingWords
+        exclude: existingWords
           .slice(-excludeWordsLimit)
           .map(({ word }) => word)
           .filter(Boolean),
       });
 
       return sanitizeDailyVocabularyEntries(
-        Array.isArray(generatedWords) ? generatedWords : [],
+        words,
         new Set(existingWords.map(({ word }) => normalizeDailyWordKey(word))),
       );
     },
-    [generateDailyVocabulary, profile?.level],
+    [profile?.level],
   );
 
   const loadFreshDailyVocabularyBatch = useCallback(
@@ -425,14 +436,24 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       count?: number;
       source?: 'background' | 'manual';
     } = {}) => {
-    // Background fetches respect the user toggle and daily call cap; manual always proceeds.
-    if (!client || !dailyFeature.enabled || !profile?.level) {
-      return 0;
-    }
-    if (source === 'background' && !canAutoFetch('dailyVocab')) {
-      return 0;
-    }
-    if (!vocabToggled) {
+    /**
+      * Only one gate left, and it is the only one that was ever about the
+      * learner rather than the bill.
+      *
+      * This used to also require an AI client, the dailyVocab feature flag, the
+      * per-feature credit toggle and a daily call budget. All four guarded
+      * spend on a Gemini call that no longer happens — and `!client` meant
+      * anyone who had never configured a provider saw no daily selection at
+      * all, which is a strange fate for the one part of the app that is
+      * supposed to turn up on its own every morning.
+      */
+    // The only two questions left. The level decides which words; the toggle is
+    // the learner saying whether they want this section at all. Everything else
+    // that used to be asked here — an AI client, a feature flag, a credit
+    // toggle, a daily call budget — was about paying for a Gemini call that no
+    // longer happens, and `!client` meant anyone without a provider configured
+    // never saw a daily selection in the first place.
+    if (!profile?.level || !vocabToggled) {
       return 0;
     }
 
@@ -453,9 +474,6 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         if (!requestScope || requestScope !== dailyScopeRef.current) {
           return 0;
         }
-
-        // Track daily API usage so we cap automatic re-fetches.
-        incrementDailyCallCount('dailyVocab');
 
         const nextWords = [...existingWords, ...nextBatch];
         dailyWordsRef.current = nextWords;
@@ -484,7 +502,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     dailyPrefetchPromiseRef.current = request;
     return request;
     },
-    [client, dailyFeature.enabled, formatProviderError, loadFreshDailyVocabularyBatch, persistDailyWords, profile?.level],
+    [formatProviderError, loadFreshDailyVocabularyBatch, persistDailyWords, profile?.level],
   );
 
   const topUpDailyVocabularyBuffer = useCallback(
@@ -497,11 +515,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       requestScope: string;
       targetCount: number;
     }) => {
-      if (!client || !dailyFeature.enabled || !profile?.level || existingWords.length >= targetCount) {
-        return existingWords;
-      }
-      // Top-up is always a background operation — respect the daily cap.
-      if (!canAutoFetch('dailyVocab') || !vocabToggled) {
+      if (!profile?.level || !vocabToggled || existingWords.length >= targetCount) {
         return existingWords;
       }
 
@@ -515,8 +529,6 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           return existingWords;
         }
 
-        incrementDailyCallCount('dailyVocab');
-
         const nextWords = [...existingWords, ...nextBatch];
         dailyWordsRef.current = nextWords;
         setDailyWords(nextWords);
@@ -527,7 +539,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         return existingWords;
       }
     },
-    [client, dailyFeature.enabled, loadFreshDailyVocabularyBatch, persistDailyWords, profile?.level],
+    [loadFreshDailyVocabularyBatch, persistDailyWords, profile?.level, vocabToggled],
   );
 
   useEffect(() => {
@@ -572,7 +584,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           }
         }
 
-        if (!client || !dailyFeature.enabled || !vocabToggled) {
+        if (!vocabToggled) {
           dailyWordsRef.current = [];
           setDailyWords([]);
           setDailyWordIndex(0);
@@ -593,9 +605,6 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           return;
         }
 
-        // Count this as one auto-fetch for today's cap.
-        incrementDailyCallCount('dailyVocab');
-
         dailyWordsRef.current = initialWords;
         setDailyWords(initialWords);
         setDailyWordIndex(0);
@@ -611,8 +620,6 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
 
     void fetchDaily();
   }, [
-    client,
-    dailyFeature.enabled,
     vocabToggled,
     formatProviderError,
     loadFreshDailyVocabularyBatch,
@@ -635,7 +642,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   const currentDailyWord = dailyWords[dailyWordIndex] ?? null;
 
   useEffect(() => {
-    if (!client || !dailyFeature.enabled || dailyWords.length === 0 || dailyPrefetching) {
+    if (dailyWords.length === 0 || dailyPrefetching) {
       return;
     }
 
@@ -654,7 +661,6 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   }, [
     appendDailyVocabularyBatch,
     client,
-    dailyFeature.enabled,
     dailyPrefetching,
     dailyWordIndex,
     dailyWords.length,
@@ -928,7 +934,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       return current;
     });
 
-    if (!needsMoreWords || !client || !dailyFeature.enabled) {
+    if (!needsMoreWords) {
       return;
     }
 
@@ -940,7 +946,9 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   };
 
   const canGoPrevious = dailyWordIndex > 0;
-  const canGoNext = dailyWordIndex < dailyWords.length - 1 || Boolean(client && dailyFeature.enabled);
+  // Always true now that the next batch is a local read rather than a call
+  // that might not be affordable, permitted, or possible without a provider.
+  const canGoNext = dailyWordIndex < dailyWords.length - 1 || dailyWords.length > 0;
 
   const ponsExamples = buildFallbackDictionaryExamples(result);
   const ponsSynonyms = sanitizeDictionaryRelatedWords(result?.synonyms);
@@ -1339,8 +1347,6 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                 )}
               </div>
             </div>
-          ) : !dailyFeature.enabled ? (
-            <AIProviderGate feature="daily_vocabulary" />
           ) : (
             <div className="rounded-3xl border border-dashed border-df-line p-10 text-center text-sm font-medium text-df-tx3">
               {t('dictionary.noVocabYet')}

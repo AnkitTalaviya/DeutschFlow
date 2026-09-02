@@ -19,10 +19,12 @@ export interface AIToggleFeatureMeta {
 export const AI_TOGGLE_FEATURES: Record<AIToggleFeature, AIToggleFeatureMeta> = {
   dailyVocab: {
     label: 'Daily Vocabulary',
-    description: 'Auto-generates new German vocabulary words each day in the Dictionary tab',
-    creditCost: '10 / batch',
-    dailyCap: 2,
-    automatic: true,
+    // No longer generated. The day's words are drawn from the app's own decks,
+    // so this costs nothing, has no cap, and works without an AI provider — the
+    // toggle is now only whether the learner wants the section on screen.
+    description: 'Shows a new word from your decks each day in the Dictionary tab',
+    creditCost: 'Free',
+    automatic: false,
   },
   dailyTip: {
     label: 'Daily Tip',
