@@ -10,7 +10,7 @@ import {
   buildGrammarPrompt,
   buildGrammarQuizQuestionPrompt,
   buildStoryPrompt,
-  buildStorySystemInstruction,
+  buildSystemInstruction,
   buildThemedVocabularyPrompt,
   buildWordEnrichmentPrompt,
   buildWordSuggestionsPrompt,
@@ -38,7 +38,8 @@ export function useAIClient() {
     return client;
   }, [client]);
 
-  // `feature` tags the call for both billing and server-side model routing. It was
+  // `feature` tags the call for billing, server-side model routing, and now the
+  // system-instruction role too — one identity per feature across all three. It was
   // missing here, so writing and speaking feedback fell through to `default` on both.
   const generateText = useCallback(
     async ({
@@ -50,7 +51,7 @@ export function useAIClient() {
 
       return activeClient.generateText({
         prompt,
-        systemInstruction: buildStorySystemInstruction(level),
+        systemInstruction: buildSystemInstruction(feature, level),
         feature,
       });
     },
@@ -63,7 +64,7 @@ export function useAIClient() {
 
       return activeClient.generateJSON<AIWordEnrichment>({
         prompt: buildWordEnrichmentPrompt({ word, level }),
-        systemInstruction: buildStorySystemInstruction(level),
+        systemInstruction: buildSystemInstruction('dictionaryLookup', level),
         responseSchema: aiSchemas.wordEnrichment,
         schemaName: aiSchemaNames.wordEnrichment,
         feature: 'dictionaryLookup',
@@ -90,7 +91,7 @@ export function useAIClient() {
 
       return activeClient.generateJSON<AIStoryResult>({
         prompt: buildStoryPrompt({ level, topic, length, starredWords, focusWords }),
-        systemInstruction: buildStorySystemInstruction(level),
+        systemInstruction: buildSystemInstruction('storyGeneration', level),
         responseSchema: aiSchemas.storyResult,
         schemaName: aiSchemaNames.storyResult,
         feature: 'storyGeneration',
@@ -105,7 +106,7 @@ export function useAIClient() {
 
       return activeClient.generateJSON<AIGrammarExplanation>({
         prompt: buildGrammarPrompt({ topic, level }),
-        systemInstruction: buildStorySystemInstruction(level),
+        systemInstruction: buildSystemInstruction('grammarExplanation', level),
         responseSchema: aiSchemas.grammarExplanation,
         schemaName: aiSchemaNames.grammarExplanation,
         feature: 'grammarExplanation',
@@ -128,7 +129,7 @@ export function useAIClient() {
 
       return activeClient.generateJSON<AIDailyVocabularyEntry[]>({
         prompt: buildDailyVocabularyPrompt({ level, count, excludeWords }),
-        systemInstruction: buildStorySystemInstruction(level),
+        systemInstruction: buildSystemInstruction('vocabularyGeneration', level),
         responseSchema: aiSchemas.dailyVocabulary,
         schemaName: aiSchemaNames.dailyVocabulary,
         feature: 'vocabularyGeneration',
@@ -149,7 +150,7 @@ export function useAIClient() {
 
       return activeClient.generateJSON<AIDictionaryEntry>({
         prompt: buildDictionaryPrompt({ searchTerm, publicResult }),
-        systemInstruction: buildStorySystemInstruction('A2'),
+        systemInstruction: buildSystemInstruction('dictionaryLookup', 'A2'),
         responseSchema: aiSchemas.dictionaryLookup,
         schemaName: aiSchemaNames.dictionaryLookup,
         feature: 'dictionaryLookup',
@@ -164,7 +165,7 @@ export function useAIClient() {
 
       return activeClient.generateJSON<string[]>({
         prompt: buildWordSuggestionsPrompt(query),
-        systemInstruction: buildStorySystemInstruction('A1'),
+        systemInstruction: buildSystemInstruction('dictionaryLookup', 'A1'),
         responseSchema: aiSchemas.wordSuggestions,
         schemaName: aiSchemaNames.wordSuggestions,
         feature: 'dictionaryLookup',
@@ -187,7 +188,7 @@ export function useAIClient() {
 
       return activeClient.generateJSON<AIThemedVocabularyItem[]>({
         prompt: buildThemedVocabularyPrompt({ level, theme, count }),
-        systemInstruction: buildStorySystemInstruction(level),
+        systemInstruction: buildSystemInstruction('vocabularyGeneration', level),
         responseSchema: aiSchemas.themedVocabulary,
         schemaName: aiSchemaNames.themedVocabulary,
         feature: 'vocabularyGeneration',
@@ -208,7 +209,7 @@ export function useAIClient() {
 
       return activeClient.generateJSON<AIFlashcardEnrichmentResult>({
         prompt: buildFlashcardEnrichmentPrompt({ level, word }),
-        systemInstruction: buildStorySystemInstruction(level),
+        systemInstruction: buildSystemInstruction('flashcardGeneration', level),
         responseSchema: aiSchemas.flashcardEnrichment,
         schemaName: aiSchemaNames.flashcardEnrichment,
         feature: 'flashcardGeneration',
@@ -230,7 +231,7 @@ export function useAIClient() {
       const activeClient = requireClient();
       return activeClient.generateJSON<AIGrammarQuizQuestion>({
         prompt: buildGrammarQuizQuestionPrompt({ topic, level, existingPrompts }),
-        systemInstruction: buildStorySystemInstruction(level),
+        systemInstruction: buildSystemInstruction('grammarQuiz', level),
         responseSchema: aiSchemas.grammarQuizQuestion,
         schemaName: aiSchemaNames.grammarQuizQuestion,
         // Same price as grammarExplanation, but a short generation rather than long

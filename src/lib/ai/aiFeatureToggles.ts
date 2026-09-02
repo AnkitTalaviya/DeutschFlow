@@ -1,3 +1,5 @@
+import { CREDIT_COSTS, type CreditFeature } from '../billing/creditTypes';
+
 export type AIToggleFeature =
   | 'dailyVocab'
   | 'dailyTip'
@@ -16,6 +18,35 @@ export interface AIToggleFeatureMeta {
   automatic: boolean;
 }
 
+/**
+ * The billed feature behind each toggle, or null when the toggle never calls AI.
+ *
+ * `creditCost` used to be a hardcoded string here and drifted from the server: the
+ * panel advertised 8 credits for writing feedback while the gateway charged 5.
+ * Deriving it means this screen cannot quote a price the server will not honour.
+ */
+const TOGGLE_BILLED_FEATURE: Record<AIToggleFeature, CreditFeature | null> = {
+  // Drawn from the app's own decks now — no provider call, so nothing to bill.
+  dailyVocab:          null,
+  // tipGenerator.ts sends no feature tag, so the gateway bills it as `default`.
+  dailyTip:            'default',
+  storyGeneration:     'storyGeneration',
+  grammarExplanation:  'grammarExplanation',
+  flashcardEnrichment: 'flashcardGeneration',
+  dictionaryLookup:    'dictionaryLookup',
+  writingFeedback:     'writingFeedback',
+};
+
+/** Exposed so a test can assert the quoted price matches the billed price. */
+export function getBilledFeature(feature: AIToggleFeature): CreditFeature | null {
+  return TOGGLE_BILLED_FEATURE[feature];
+}
+
+function creditCostFor(feature: AIToggleFeature): string {
+  const billed = TOGGLE_BILLED_FEATURE[feature];
+  return billed === null ? 'Free' : String(CREDIT_COSTS[billed]);
+}
+
 export const AI_TOGGLE_FEATURES: Record<AIToggleFeature, AIToggleFeatureMeta> = {
   dailyVocab: {
     label: 'Daily Vocabulary',
@@ -23,44 +54,44 @@ export const AI_TOGGLE_FEATURES: Record<AIToggleFeature, AIToggleFeatureMeta> = 
     // so this costs nothing, has no cap, and works without an AI provider — the
     // toggle is now only whether the learner wants the section on screen.
     description: 'Shows a new word from your decks each day in the Dictionary tab',
-    creditCost: 'Free',
+    creditCost: creditCostFor('dailyVocab'),
     automatic: false,
   },
   dailyTip: {
     label: 'Daily Tip',
     description: 'Generates a personalized German learning tip each day',
-    creditCost: '5',
+    creditCost: creditCostFor('dailyTip'),
     dailyCap: 1,
     automatic: true,
   },
   storyGeneration: {
     label: 'AI Stories',
     description: 'Generates AI-powered German reading stories with vocabulary',
-    creditCost: '15',
+    creditCost: creditCostFor('storyGeneration'),
     automatic: false,
   },
   grammarExplanation: {
     label: 'Grammar Explanation',
     description: 'AI-powered explanations and quiz questions for grammar topics',
-    creditCost: '5',
+    creditCost: creditCostFor('grammarExplanation'),
     automatic: false,
   },
   flashcardEnrichment: {
     label: 'Flashcard AI',
     description: 'Enriches flashcards with examples and detailed context',
-    creditCost: '10',
+    creditCost: creditCostFor('flashcardEnrichment'),
     automatic: false,
   },
   dictionaryLookup: {
     label: 'Dictionary AI',
     description: 'AI fallback when a word is not found in the standard dictionary',
-    creditCost: '3',
+    creditCost: creditCostFor('dictionaryLookup'),
     automatic: false,
   },
   writingFeedback: {
     label: 'Writing Feedback',
     description: 'AI feedback and corrections on your German writing exercises',
-    creditCost: '8',
+    creditCost: creditCostFor('writingFeedback'),
     automatic: false,
   },
 };

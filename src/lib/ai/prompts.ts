@@ -279,6 +279,57 @@ Match CEFR level ${level} precisely.
 Prefer natural, modern standard German.`;
 }
 
+/**
+ * Which system-instruction scheme a call uses.
+ *
+ * 'v1-storyteller' is what every feature used to get — buildStorySystemInstruction()
+ * above. It opened a dictionary lookup, a grammar quiz and writing feedback alike
+ * with "You are a master German storyteller and linguist", and writing feedback then
+ * contradicted it inside its own prompt with "You are a German language teacher".
+ *
+ * 'v2-per-feature' casts the model for the job it is actually doing. It ships as the
+ * default but is UNMEASURED — there is no benchmark in this repo yet. v1 is kept
+ * verbatim so the objective suite can A/B the two and settle it against real
+ * acceptance thresholds rather than taste, and so a revert is a one-word change.
+ */
+export type SystemInstructionVariant = 'v1-storyteller' | 'v2-per-feature';
+
+export const DEFAULT_SYSTEM_INSTRUCTION_VARIANT: SystemInstructionVariant = 'v2-per-feature';
+
+/**
+ * Keyed on the same `feature` string the gateway bills on and model-router.ts routes
+ * on, so a feature keeps exactly one identity across cost, model and role.
+ */
+export const FEATURE_ROLES: Record<string, string> = {
+  storyGeneration:       'You are a master German storyteller and linguist.',
+  grammarExplanation:    'You are a German grammar teacher explaining one topic clearly.',
+  grammarQuiz:           'You are a German grammar teacher writing exam-quality practice questions.',
+  dictionaryLookup:      'You are a German lexicographer writing precise dictionary entries.',
+  vocabularyGeneration:  'You are a German vocabulary curator choosing words a learner will really use.',
+  flashcardGeneration:   'You are a German vocabulary curator writing flashcard content.',
+  writingFeedback:       "You are a German writing tutor correcting a learner's own text.",
+  // Named for what it actually receives. A speech-recognition transcript is already
+  // normalised text, so no pronunciation survives in it to assess.
+  pronunciationFeedback: 'You are a German tutor assessing a transcript of a learner speaking.',
+  default:               'You are a German language tutor.',
+};
+
+/** Never throws: an unrecognised feature falls back to the `default` role. */
+export function buildSystemInstruction(
+  feature: string | undefined,
+  level: string,
+  variant: SystemInstructionVariant = DEFAULT_SYSTEM_INSTRUCTION_VARIANT,
+) {
+  if (variant === 'v1-storyteller') return buildStorySystemInstruction(level);
+
+  const role = FEATURE_ROLES[feature ?? 'default'] ?? FEATURE_ROLES.default;
+
+  return `${AI_BASE_SYSTEM_INSTRUCTION}
+${role}
+Match CEFR level ${level} precisely.
+Prefer natural, modern standard German.`;
+}
+
 export function buildWordEnrichmentPrompt({
   word,
   level,

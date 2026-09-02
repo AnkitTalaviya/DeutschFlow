@@ -52,10 +52,10 @@
     },
     {
       "name": "ai",
-      "summary": "Gemini story generator and AI gateway. BYOK plus server proxy, credit-metered.",
+      "summary": "Two vendors behind one gateway: Gemini for BYOK keys, DeepSeek for credit-metered calls, with per-feature model routing and refund-on-failure.",
       "status": "shipping",
       "preserve": true,
-      "globs": ["src/components/AIStoryGenerator.tsx", "src/components/AIProvider*.tsx", "src/lib/ai/**", "src/hooks/useAI*.ts*", "src/hooks/useStoryReading.ts", "backend/src/routes/ai.ts", "backend/src/lib/ai-gateway.ts", "backend/src/lib/gemini.ts", "backend/src/routes/api-keys.ts"]
+      "globs": ["src/components/AIStoryGenerator.tsx", "src/components/AIProvider*.tsx", "src/lib/ai/**", "src/hooks/useAI*.ts*", "src/hooks/useStoryReading.ts", "src/lib/billing/proxyAIClient.ts", "src/components/settings/GeminiKeySettings.tsx", "backend/src/routes/ai.ts", "backend/src/lib/ai-gateway.ts", "backend/src/lib/gemini.ts", "backend/src/lib/deepseek.ts", "backend/src/lib/model-router.ts", "backend/src/lib/ai-errors.ts", "backend/src/routes/api-keys.ts"]
     },
     {
       "name": "dictionary",

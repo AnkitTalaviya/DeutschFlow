@@ -377,7 +377,10 @@ export function ChapterDetailPage({
         level: chapter.level,
         feature: 'writingFeedback',
         prompt: [
-          `You are a German language teacher grading a CEFR ${chapter.level} writing task.`,
+          // The tutor role now comes from the system instruction (buildSystemInstruction,
+          // feature 'writingFeedback'). Restating it here is what made the model read two
+          // conflicting personas in one request.
+          `Grade this CEFR ${chapter.level} writing task.`,
           `Chapter: ${chapter.title}`,
           `Writing prompt: ${chapter.writingPrompt.prompt}`,
           `Minimum words required: ${chapter.writingPrompt.minWords}`,
@@ -449,7 +452,8 @@ export function ChapterDetailPage({
         level: chapter.level,
         feature: 'pronunciationFeedback',
         prompt: [
-          `You are a German language teacher rating a spoken German transcript for CEFR ${chapter.level}.`,
+          // Role comes from the system instruction (feature 'pronunciationFeedback').
+          `Rate this transcript of spoken German for CEFR ${chapter.level}.`,
           `Chapter: ${chapter.title}`,
           `Speaking goal: ${chapter.realLifeGoal}`,
           `Transcript:\n${speakingTranscript}`,
