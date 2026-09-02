@@ -5,6 +5,7 @@ This is the instrument that can. It is a **script family**, not a test suite —
 network-bound, and never run by `npm test`.
 
 ```bash
+npm run bench:build      # regenerates the dataset from the app's curated vocabulary
 npm run bench:generate   # calls models, writes the response cache — the only command that spends
 npm run bench:score      # scores from the cache. No network, ever.
 npm run bench:report     # renders the table, the cost, and the acceptance verdict
@@ -78,27 +79,64 @@ Nothing is ever accepted because the output looked better.
 
 ## The dataset is the instrument
 
-`bench/datasets/grammar.v1.json` is hand-authored and person-checked. It is validated on
-load — duplicate ids, unknown scorers, empty prompts and an expected answer repeated in
-its own alternatives all throw — and `scripts/bench/__tests__/scoring.test.ts` asserts in
-`npm test` that it scores its own answers as correct, keeps its splits separate, covers
-every category in the held-out split, and explains every alternative it accepts.
+`bench/datasets/grammar.v2.json` — **232 items**, of which 149 are in the held-out test
+split.
 
-Three rules:
+| category | n | acceptance-capable |
+|---|---:|---|
+| `gender` | 66 | yes |
+| `declension-akkusativ` | 50 | yes |
+| `declension-dativ` | 50 | yes |
+| `plural` | 50 | yes |
+| `akkusativ`, `dativ`, `perfekt-auxiliary`, `verb-form` | 4 each | **no — n < 50** |
+
+The four small categories are hand-authored seeds for sentence-level case, auxiliary
+choice and verb position. They describe behaviour but cannot accept or reject a change
+until they are grown.
+
+### Where the ground truth comes from
+
+Hand-typing 200 German nouns would put a typo in the instrument that every later
+measurement inherits. So the bulk is **derived from the 4,281 curated nouns the app
+already ships to learners** (`content/db/deutschflow.db`) — human-authored teaching
+content, not model output, so nothing is `synthetic`. Every item carries `source`:
+`content-db` or `authored`.
+
+`npm run bench:build` regenerates it deterministically: sampling is ordered by a hash of
+the word, never by chance, so a rebuild is byte-identical and cached responses stay
+valid.
+
+Two invariants the generator will not break:
+
+- **Splits are never reassigned.** An item in `test` stays in `test`. Reshuffling leaks
+  held-out data into whatever was tuned against it. Hand-authored splits carry over
+  verbatim; generated ones take a split from a hash of their own id.
+- **Gender is balanced** (22 / 22 / 22). The source vocabulary is 46% feminine — sampled
+  straight, a model that always answered "die" would score 46% and read as partial
+  competence.
+
+Nineteen genuinely dual-gender nouns are excluded **by name**, each confirmed present in
+the database first: der Leiter (leader) / die Leiter (ladder), das Gehalt (salary) / der
+Gehalt (content), der See (lake) / die See (sea), and so on. Asking for "the" article of
+any of them would mark correct German wrong.
+
+### Three rules
 
 - **`acceptableAlternatives` is not optional politeness.** A valid German answer marked
   wrong is a **dataset bug**, and fixing it outranks any model change. That is what
   `--misses` is for: read it before concluding a model is bad.
 - **Model-generated items carry `synthetic: true`** and may pad coverage but may never
-  be the sole ground truth behind an accepted change. The seed set has none.
-- **train / validation / test stay separate** from day one. Never tune against `test`.
+  be the sole ground truth behind an accepted change. This set has none.
+- **train / validation / test stay separate.** Never tune against `test`.
 
-### Current size — read this before quoting a number
+### It validates itself in `npm test`
 
-The seed set is **22 items**, far below the 50-per-category and 150-suite minimums. It
-exists to prove the harness end to end. It can describe behaviour; it **cannot accept or
-reject anything yet**, and `bench:report` says so on every run. Growing it is the next
-slice.
+`scripts/bench/__tests__/scoring.test.ts` asserts that the dataset scores its own
+answers as correct, keeps its splits separate and disjoint, covers every category in the
+held-out split, explains every alternative it accepts, traces every item to a source,
+keeps the genders balanced, excludes the ambiguous nouns — and **re-derives every
+declension answer from the case tables independently of the generator**, so a bug in the
+generator's tables cannot quietly become ground truth.
 
 ## What is not here yet
 
@@ -120,8 +158,11 @@ slice.
 bench/datasets/     ground truth, versioned, committed
 bench/cache/        raw responses, committed — this is what makes re-scoring free
 bench/results/      scored runs, committed, so before/after survives across sessions
-scripts/bench/      generate.ts · score.ts · report.ts · lib/
+scripts/bench/      build-dataset.ts · generate.ts · score.ts · report.ts · lib/
 ```
+
+A full three-model baseline over the held-out split is **447 calls** (149 items × 3).
+Check it yourself before spending — the dry run prints exactly that number.
 
 `score.ts` does not import `lib/providers.ts`. Its offline guarantee is structural
 rather than a promise: there is no code path from scoring to a provider.

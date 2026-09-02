@@ -169,4 +169,66 @@ describe('the shipped grammar dataset', () => {
       .map((i) => i.id);
     expect(disagreeing).toEqual([]);
   });
+
+  it('is large enough for the suite threshold', () => {
+    expect(dataset.items.length).toBeGreaterThanOrEqual(150);
+  });
+
+  it('has at least four categories big enough to accept a change', () => {
+    const counts = new Map<string, number>();
+    for (const i of dataset.items) counts.set(i.category, (counts.get(i.category) ?? 0) + 1);
+
+    const capable = [...counts.values()].filter((n) => n >= 50);
+    expect(capable.length).toBeGreaterThanOrEqual(4);
+  });
+
+  it('records where the ground truth for every item came from', () => {
+    // 'content-db' items inherit the shipped vocabulary's errors and 'authored' ones
+    // inherit mine. Which is which has to be visible when a miss is investigated.
+    const untraced = dataset.items.filter((i) => i.source !== 'authored' && i.source !== 'content-db');
+    expect(untraced).toEqual([]);
+  });
+
+  it('balances the genders so guessing the commonest cannot look like knowledge', () => {
+    // The source vocabulary is 46% feminine. Sampled straight, "always die" would
+    // score 46% and read as partial competence.
+    const gender = dataset.items.filter((i) => i.category === 'gender');
+    for (const article of ['der', 'die', 'das']) {
+      const share = gender.filter((i) => i.expected === article).length / gender.length;
+      expect(share).toBeGreaterThan(0.28);
+      expect(share).toBeLessThan(0.39);
+    }
+  });
+
+  it('derives every declension answer correctly from the case tables', () => {
+    // Re-applies the rule independently of the generator. A bug in its tables would
+    // otherwise become ground truth and mark correct German as wrong forever.
+    const ACCUSATIVE: Record<string, string> = { der: 'den', die: 'die', das: 'das' };
+    const DATIVE:     Record<string, string> = { der: 'dem', die: 'der', das: 'dem' };
+
+    const wrong = dataset.items
+      .filter((i) => i.category.startsWith('declension-'))
+      .filter((i) => {
+        // The prompt states the noun as `"<nominative article> <noun>"`.
+        const stated = /"(der|die|das) /.exec(i.prompt)?.[1];
+        if (!stated) return true;
+        const table = i.category === 'declension-akkusativ' ? ACCUSATIVE : DATIVE;
+        return table[stated] !== i.expected;
+      })
+      .map((i) => i.id);
+
+    expect(wrong).toEqual([]);
+  });
+
+  it('never asks about a noun whose gender depends on which word you mean', () => {
+    // der Leiter (leader) / die Leiter (ladder) and friends. Either answer is right,
+    // so scoring one wrong would be a dataset bug rather than a model error.
+    const ambiguous = ['Leiter', 'Teil', 'Möbel', 'See', 'Schild', 'Tor', 'Steuer', 'Kunde', 'Weise'];
+    const offenders = dataset.items
+      .filter((i) => i.category === 'gender' && i.source === 'content-db')
+      .filter((i) => ambiguous.includes(/"([^"]+)"/.exec(i.prompt)?.[1] ?? ''))
+      .map((i) => i.id);
+
+    expect(offenders).toEqual([]);
+  });
 });

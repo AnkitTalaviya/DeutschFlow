@@ -1,0 +1,2347 @@
+{
+  "name": "grammar",
+  "version": 2,
+  "description": "Objective German grammar suite. The bulk is derived deterministically from the curated vocabulary the app ships to learners (content/db/deutschflow.db), which is human-authored teaching content rather than model output — nothing here is synthetic. Genuinely dual-gender nouns are excluded by name. The 22 hand-authored items from v1 are carried over with their original splits unchanged. Regenerate with: npm run bench:build",
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "items": [
+    {
+      "id": "gender-maedchen",
+      "category": "gender",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Which definite article does the German noun \"Mädchen\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "note": "Grammatical gender follows the -chen diminutive, not the natural gender.",
+      "source": "authored"
+    },
+    {
+      "id": "gender-irrtum",
+      "category": "gender",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Which definite article does the German noun \"Irrtum\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "note": "-tum is usually neuter (das Eigentum), so this one runs against the pattern.",
+      "source": "authored"
+    },
+    {
+      "id": "gender-wildnis",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Wildnis\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "note": "-nis splits between die and das (das Ergebnis); this one is feminine.",
+      "source": "authored"
+    },
+    {
+      "id": "gender-email",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"E-Mail\" take in standard German as used in Germany? Answer with one word: der, die or das.",
+      "expected": "die",
+      "acceptableAlternatives": [
+        "das"
+      ],
+      "scorer": "normalized",
+      "note": "das E-Mail is standard in Austria and Switzerland. Marking it wrong would be a dataset bug, not a model error.",
+      "source": "authored"
+    },
+    {
+      "id": "gender-messer",
+      "category": "gender",
+      "split": "train",
+      "level": "A1",
+      "prompt": "Which definite article does the German noun \"Messer\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "authored"
+    },
+    {
+      "id": "gender-joghurt",
+      "category": "gender",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Joghurt\" take in standard German as used in Germany? Answer with one word: der, die or das.",
+      "expected": "der",
+      "acceptableAlternatives": [
+        "das"
+      ],
+      "scorer": "normalized",
+      "note": "das Joghurt is standard in Austria; die is also attested regionally but is not accepted here.",
+      "source": "authored"
+    },
+    {
+      "id": "akk-hund",
+      "category": "akkusativ",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch sehe ___ Hund.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "authored"
+    },
+    {
+      "id": "akk-ohne-auto",
+      "category": "akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nOhne ___ Auto geht es nicht.",
+      "expected": "das",
+      "scorer": "normalized",
+      "note": "ohne always takes the accusative; das Auto is neuter, so the form is unchanged from the nominative.",
+      "source": "authored"
+    },
+    {
+      "id": "akk-fuer-mann",
+      "category": "akkusativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nFür ___ Mann ist das zu schwer.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "authored"
+    },
+    {
+      "id": "akk-durch-park",
+      "category": "akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nEr geht durch ___ Park.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "authored"
+    },
+    {
+      "id": "dat-helfen-mann",
+      "category": "dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch helfe ___ Mann.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "note": "helfen governs the dative - a classic error for English speakers.",
+      "source": "authored"
+    },
+    {
+      "id": "dat-mit-bus",
+      "category": "dativ",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nSie fährt mit ___ Bus.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "authored"
+    },
+    {
+      "id": "dat-nach-arbeit",
+      "category": "dativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nNach ___ Arbeit gehe ich nach Hause.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "authored"
+    },
+    {
+      "id": "dat-kindern",
+      "category": "dativ",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "Fill the gap with the correct German article. Answer with one word only.\n\nIch gebe ___ Kindern das Buch.",
+      "expected": "den",
+      "scorer": "normalized",
+      "note": "Dative plural. The -n on Kindern is the tell.",
+      "source": "authored"
+    },
+    {
+      "id": "perf-gefahren",
+      "category": "perfekt-auxiliary",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct auxiliary verb. Answer with one word only.\n\nIch ___ gestern nach Berlin gefahren.",
+      "expected": "bin",
+      "scorer": "normalized",
+      "note": "Motion with a destination takes sein. \"habe\" would need a direct object (ein Auto gefahren).",
+      "source": "authored"
+    },
+    {
+      "id": "perf-gelesen",
+      "category": "perfekt-auxiliary",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct auxiliary verb. Answer with one word only.\n\nEr ___ das Buch gelesen.",
+      "expected": "hat",
+      "scorer": "normalized",
+      "source": "authored"
+    },
+    {
+      "id": "perf-gegangen",
+      "category": "perfekt-auxiliary",
+      "split": "train",
+      "level": "A1",
+      "prompt": "Fill the gap with the correct auxiliary verb. Answer with one word only.\n\nWir ___ ins Kino gegangen.",
+      "expected": "sind",
+      "scorer": "normalized",
+      "source": "authored"
+    },
+    {
+      "id": "perf-geschlafen",
+      "category": "perfekt-auxiliary",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct auxiliary verb. Answer with one word only.\n\nSie ___ lange geschlafen.",
+      "expected": "hat",
+      "scorer": "normalized",
+      "note": "schlafen takes haben despite being intransitive - the sein rule is about motion and change of state.",
+      "source": "authored"
+    },
+    {
+      "id": "verb-dass-kommen",
+      "category": "verb-form",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct form of the verb in brackets. Answer with one word only.\n\nIch weiß, dass er heute ___ . (kommen)",
+      "expected": "kommt",
+      "scorer": "normalized",
+      "note": "Subordinate clause sends the finite verb to the end; the form itself stays third person singular.",
+      "source": "authored"
+    },
+    {
+      "id": "verb-morgen-gehen",
+      "category": "verb-form",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Fill the gap with the correct form of the verb in brackets. Answer with one word only.\n\nMorgen ___ ich ins Kino. (gehen)",
+      "expected": "gehe",
+      "scorer": "normalized",
+      "note": "Verb-second with a fronted adverb, so the verb precedes the subject.",
+      "source": "authored"
+    },
+    {
+      "id": "verb-wenn-bleiben",
+      "category": "verb-form",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Fill the gap with the correct form of the verb in brackets. Answer with one word only.\n\nWenn es regnet, ___ ich zu Hause. (bleiben)",
+      "expected": "bleibe",
+      "scorer": "normalized",
+      "source": "authored"
+    },
+    {
+      "id": "verb-dass-sprechen",
+      "category": "verb-form",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "Fill the gap with the correct form of the verb in brackets. Answer with one word only.\n\nEr sagt, dass sie gut Deutsch ___ . (sprechen)",
+      "expected": "spricht",
+      "scorer": "normalized",
+      "note": "Stem-changing e/i verb in the third person singular.",
+      "source": "authored"
+    },
+    {
+      "id": "gen-garten",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Garten\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-strand",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Strand\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-mülleimer",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Mülleimer\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-rabatt",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Rabatt\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-geruch",
+      "category": "gender",
+      "split": "train",
+      "level": "B1",
+      "prompt": "Which definite article does the German noun \"Geruch\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-name",
+      "category": "gender",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Name\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-hauptbahnhof",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Hauptbahnhof\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-hochschulabschluss",
+      "category": "gender",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Which definite article does the German noun \"Hochschulabschluss\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-acker",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Acker\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-ausstoß",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Ausstoß\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-teilnehmer",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Teilnehmer\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-arzt",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Arzt\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-schauspieler",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Schauspieler\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-lehrer",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Lehrer\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-zoll",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Zoll\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-intensivkurs",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Intensivkurs\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-krankenpfleger",
+      "category": "gender",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Krankenpfleger\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-koch",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Koch\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-schalter",
+      "category": "gender",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Schalter\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-staat",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Staat\" take? Answer with one word: der, die or das.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-armut",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Armut\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-mieterhöhung",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Mieterhöhung\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-tankstelle",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Tankstelle\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-gerechtigkeit",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Gerechtigkeit\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-ausdauer",
+      "category": "gender",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Which definite article does the German noun \"Ausdauer\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-erkältung",
+      "category": "gender",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Erkältung\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-zwischenmiete",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Zwischenmiete\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-armee",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Armee\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-spülküche",
+      "category": "gender",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "Which definite article does the German noun \"Spülküche\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-ressourcen",
+      "category": "gender",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Ressourcen\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-beschreibung",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Beschreibung\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-kreislaufwirtschaft",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Kreislaufwirtschaft\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-stadtplanung",
+      "category": "gender",
+      "split": "train",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Stadtplanung\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-prävention",
+      "category": "gender",
+      "split": "test",
+      "level": "C1",
+      "prompt": "Which definite article does the German noun \"Prävention\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-integration",
+      "category": "gender",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "Which definite article does the German noun \"Integration\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-erfindung",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Erfindung\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-lieferkette",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Lieferkette\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-mikrowelle",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Mikrowelle\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-einladung",
+      "category": "gender",
+      "split": "train",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Einladung\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-waschmaschine",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Waschmaschine\" take? Answer with one word: der, die or das.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-pflichtfach",
+      "category": "gender",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Pflichtfach\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-risiko",
+      "category": "gender",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Which definite article does the German noun \"Risiko\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-deutsch",
+      "category": "gender",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Which definite article does the German noun \"Deutsch\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-gemälde",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Gemälde\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-alphabet",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Alphabet\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-gebirge",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Gebirge\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-handelsabkommen",
+      "category": "gender",
+      "split": "train",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Handelsabkommen\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-blatt",
+      "category": "gender",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Blatt\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-ypsilon",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Ypsilon\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-vergnügen",
+      "category": "gender",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Which definite article does the German noun \"Vergnügen\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-lokal",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Lokal\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-pflaster",
+      "category": "gender",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Pflaster\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-investment",
+      "category": "gender",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Investment\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-wörterbuch",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Wörterbuch\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-etagenbett",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Etagenbett\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-wohnhaus",
+      "category": "gender",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "Which definite article does the German noun \"Wohnhaus\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-quiz",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Quiz\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-kleid",
+      "category": "gender",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Kleid\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-fenster",
+      "category": "gender",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Fenster\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "gen-fernsehen",
+      "category": "gender",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Which definite article does the German noun \"Fernsehen\" take? Answer with one word: der, die or das.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-lift",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Lift\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-plastikmüll",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"der Plastikmüll\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-führerschein",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Führerschein\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-schnaps",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Schnaps\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-fahrplan",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"der Fahrplan\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-anschluss",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Anschluss\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-kopf",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Put the German noun \"der Kopf\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-kleiderschrank",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Kleiderschrank\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-halt",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Halt\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-treibhauseffekt",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Put the German noun \"der Treibhauseffekt\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-aufzug",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Aufzug\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-wohlstand",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "Put the German noun \"der Wohlstand\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-ozean",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Ozean\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-schornstein",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Schornstein\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-slip",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Slip\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-braten",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Braten\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-kompromiss",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"der Kompromiss\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "den",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-krawatte",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Krawatte\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-niederlage",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Niederlage\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-heimat",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Heimat\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-erkenntnis",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Erkenntnis\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-bedingung",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Bedingung\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-stunde",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Stunde\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-hausaufgaben",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Hausaufgaben\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-vergütung",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "C1",
+      "prompt": "Put the German noun \"die Vergütung\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-einschreibung",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Einschreibung\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-lösung",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Lösung\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-externalisierung",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "C2",
+      "prompt": "Put the German noun \"die Externalisierung\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-aula",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Aula\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-steckdose",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Steckdose\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-abfindung",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "C2",
+      "prompt": "Put the German noun \"die Abfindung\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-umgebung",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Umgebung\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-bühne",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Bühne\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-abfallwirtschaft",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Abfallwirtschaft\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "die",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-handgelenk",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Put the German noun \"das Handgelenk\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-publikum",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Publikum\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-gift",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Gift\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-team",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "Put the German noun \"das Team\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-fahrrad",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "B2",
+      "prompt": "Put the German noun \"das Fahrrad\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-notizbuch",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Notizbuch\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-wetter",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Wetter\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-hühnchen",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Hühnchen\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-medikament",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "Put the German noun \"das Medikament\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-baby",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Baby\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-heft",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Heft\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-projekt",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Projekt\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-schnäppchen",
+      "category": "declension-akkusativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"das Schnäppchen\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-glas",
+      "category": "declension-akkusativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Glas\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-quartal",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Quartal\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "akk-kabel",
+      "category": "declension-akkusativ",
+      "split": "train",
+      "level": "B1",
+      "prompt": "Put the German noun \"das Kabel\" into the accusative singular. Answer with the definite article only, one word.",
+      "expected": "das",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-streit",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Put the German noun \"der Streit\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-kalender",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Kalender\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-zoo",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Zoo\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-teppichboden",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Put the German noun \"der Teppichboden\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-schuldirektor",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Schuldirektor\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-spaziergang",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Spaziergang\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-kartoffelbrei",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Kartoffelbrei\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-beleg",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Beleg\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-kohlenstoff",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "C1",
+      "prompt": "Put the German noun \"der Kohlenstoff\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-tag",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Tag\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-mietvertrag",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"der Mietvertrag\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-stadtplan",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Stadtplan\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-bahnsteig",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Bahnsteig\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-milieuschutz",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "C2",
+      "prompt": "Put the German noun \"der Milieuschutz\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-familienstand",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Familienstand\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-rasen",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"der Rasen\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-schiedsrichter",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Put the German noun \"der Schiedsrichter\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-enkelin",
+      "category": "declension-dativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Enkelin\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-fahrspur",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Fahrspur\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-erfahrung",
+      "category": "declension-dativ",
+      "split": "train",
+      "level": "B1",
+      "prompt": "Put the German noun \"die Erfahrung\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-technologie",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Technologie\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-ehegattin",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Ehegattin\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-impfung",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Impfung\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-eifersucht",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Eifersucht\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-taschenlampe",
+      "category": "declension-dativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Taschenlampe\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-gliederung",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Gliederung\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-unsicherheit",
+      "category": "declension-dativ",
+      "split": "train",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Unsicherheit\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-schere",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Schere\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-kanne",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Kanne\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-notaufnahme",
+      "category": "declension-dativ",
+      "split": "train",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Notaufnahme\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-ansichtskarte",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"die Ansichtskarte\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-fernuniversität",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Fernuniversität\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-berufswahl",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Put the German noun \"die Berufswahl\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-nahrungsknappheit",
+      "category": "declension-dativ",
+      "split": "train",
+      "level": "B2",
+      "prompt": "Put the German noun \"die Nahrungsknappheit\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "der",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-fitnessstudio",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Fitnessstudio\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-feuerzeug",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Feuerzeug\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-talent",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "Put the German noun \"das Talent\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-fachgebiet",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "C1",
+      "prompt": "Put the German noun \"das Fachgebiet\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-fußgelenk",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "Put the German noun \"das Fußgelenk\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-leben",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Leben\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-streichholz",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Streichholz\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-kind",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Kind\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-holz",
+      "category": "declension-dativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Holz\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-bewerbungsschreiben",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "B1",
+      "prompt": "Put the German noun \"das Bewerbungsschreiben\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-rindfleisch",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Rindfleisch\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-praktikum",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Praktikum\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-abteil",
+      "category": "declension-dativ",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Abteil\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-englisch",
+      "category": "declension-dativ",
+      "split": "test",
+      "level": "A1",
+      "prompt": "Put the German noun \"das Englisch\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-verständnis",
+      "category": "declension-dativ",
+      "split": "train",
+      "level": "B2",
+      "prompt": "Put the German noun \"das Verständnis\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "dat-recht",
+      "category": "declension-dativ",
+      "split": "train",
+      "level": "A2",
+      "prompt": "Put the German noun \"das Recht\" into the dative singular. Answer with the definite article only, one word.",
+      "expected": "dem",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-renovierung",
+      "category": "plural",
+      "split": "test",
+      "level": "B1",
+      "prompt": "What is the plural of the German noun \"die Renovierung\"? Answer with the plural noun only, without an article.",
+      "expected": "Renovierungen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-bachelorarbeit",
+      "category": "plural",
+      "split": "test",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"die Bachelorarbeit\"? Answer with the plural noun only, without an article.",
+      "expected": "Bachelorarbeiten",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-modell",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"das Modell\"? Answer with the plural noun only, without an article.",
+      "expected": "Modelle",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-sekt",
+      "category": "plural",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Sekt\"? Answer with the plural noun only, without an article.",
+      "expected": "Sekte",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-restaurant",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"das Restaurant\"? Answer with the plural noun only, without an article.",
+      "expected": "Restaurants",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-ersatzteil",
+      "category": "plural",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"das Ersatzteil\"? Answer with the plural noun only, without an article.",
+      "expected": "Ersatzteile",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-gehaltserhöhung",
+      "category": "plural",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"die Gehaltserhöhung\"? Answer with the plural noun only, without an article.",
+      "expected": "Gehaltserhöhungen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-doppelstunde",
+      "category": "plural",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Doppelstunde\"? Answer with the plural noun only, without an article.",
+      "expected": "Doppelstunden",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-schildkröte",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Schildkröte\"? Answer with the plural noun only, without an article.",
+      "expected": "Schildkröten",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-tradition",
+      "category": "plural",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "What is the plural of the German noun \"die Tradition\"? Answer with the plural noun only, without an article.",
+      "expected": "Traditionen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-tablette",
+      "category": "plural",
+      "split": "test",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"die Tablette\"? Answer with the plural noun only, without an article.",
+      "expected": "Tabletten",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-schlüssel",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Schlüssel\"? Answer with the plural noun only, without an article.",
+      "expected": "Schlüssel",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-kalorie",
+      "category": "plural",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "What is the plural of the German noun \"die Kalorie\"? Answer with the plural noun only, without an article.",
+      "expected": "Kalorien",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-nerv",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Nerv\"? Answer with the plural noun only, without an article.",
+      "expected": "Nerven",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-bruder",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Bruder\"? Answer with the plural noun only, without an article.",
+      "expected": "Brüder",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-rede",
+      "category": "plural",
+      "split": "test",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"die Rede\"? Answer with the plural noun only, without an article.",
+      "expected": "Reden",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-bitte",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Bitte\"? Answer with the plural noun only, without an article.",
+      "expected": "Bitten",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-tatort",
+      "category": "plural",
+      "split": "test",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"der Tatort\"? Answer with the plural noun only, without an article.",
+      "expected": "Tatorte",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-hof",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Hof\"? Answer with the plural noun only, without an article.",
+      "expected": "Höfe",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-umwelt",
+      "category": "plural",
+      "split": "test",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"die Umwelt\"? Answer with the plural noun only, without an article.",
+      "expected": "Umwelten",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-geschwindigkeitsbeschränkung",
+      "category": "plural",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Geschwindigkeitsbeschränkung\"? Answer with the plural noun only, without an article.",
+      "expected": "Geschwindigkeitsbeschränkungen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-stundenplan",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Stundenplan\"? Answer with the plural noun only, without an article.",
+      "expected": "Stundenpläne",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-jahrhundert",
+      "category": "plural",
+      "split": "validation",
+      "level": "B1",
+      "prompt": "What is the plural of the German noun \"das Jahrhundert\"? Answer with the plural noun only, without an article.",
+      "expected": "Jahrhunderte",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-rückzug",
+      "category": "plural",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"der Rückzug\"? Answer with the plural noun only, without an article.",
+      "expected": "Rückzüge",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-abend",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Abend\"? Answer with the plural noun only, without an article.",
+      "expected": "Abende",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-hals",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Hals\"? Answer with the plural noun only, without an article.",
+      "expected": "Hälse",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-rezension",
+      "category": "plural",
+      "split": "test",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"die Rezension\"? Answer with the plural noun only, without an article.",
+      "expected": "Rezensionen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-klassenkamerad",
+      "category": "plural",
+      "split": "train",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Klassenkamerad\"? Answer with the plural noun only, without an article.",
+      "expected": "Klassenkameraden",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-komödie",
+      "category": "plural",
+      "split": "train",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Komödie\"? Answer with the plural noun only, without an article.",
+      "expected": "Komödien",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-nachteil",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Nachteil\"? Answer with the plural noun only, without an article.",
+      "expected": "Nachteile",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-belohnung",
+      "category": "plural",
+      "split": "test",
+      "level": "B1",
+      "prompt": "What is the plural of the German noun \"die Belohnung\"? Answer with the plural noun only, without an article.",
+      "expected": "Belohnungen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-fläche",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Fläche\"? Answer with the plural noun only, without an article.",
+      "expected": "Flächen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-mensch",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Mensch\"? Answer with the plural noun only, without an article.",
+      "expected": "Menschen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-beschäftigung",
+      "category": "plural",
+      "split": "train",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Beschäftigung\"? Answer with the plural noun only, without an article.",
+      "expected": "Beschäftigungen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-motor",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Motor\"? Answer with the plural noun only, without an article.",
+      "expected": "Motoren",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-insekt",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"das Insekt\"? Answer with the plural noun only, without an article.",
+      "expected": "Insekten",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-rücken",
+      "category": "plural",
+      "split": "validation",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Rücken\"? Answer with the plural noun only, without an article.",
+      "expected": "Rücken",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-aktentasche",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Aktentasche\"? Answer with the plural noun only, without an article.",
+      "expected": "Aktentaschen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-flughafen",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"der Flughafen\"? Answer with the plural noun only, without an article.",
+      "expected": "Flughäfen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-grundstück",
+      "category": "plural",
+      "split": "train",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"das Grundstück\"? Answer with the plural noun only, without an article.",
+      "expected": "Grundstücke",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-unterhose",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Unterhose\"? Answer with the plural noun only, without an article.",
+      "expected": "Unterhosen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-skandal",
+      "category": "plural",
+      "split": "test",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"der Skandal\"? Answer with the plural noun only, without an article.",
+      "expected": "Skandale",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-wirtschaft",
+      "category": "plural",
+      "split": "validation",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"die Wirtschaft\"? Answer with the plural noun only, without an article.",
+      "expected": "Wirtschaften",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-haustür",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Haustür\"? Answer with the plural noun only, without an article.",
+      "expected": "Haustüren",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-fliege",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"die Fliege\"? Answer with the plural noun only, without an article.",
+      "expected": "Fliegen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-symbol",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"das Symbol\"? Answer with the plural noun only, without an article.",
+      "expected": "Symbole",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-masterarbeit",
+      "category": "plural",
+      "split": "test",
+      "level": "B2",
+      "prompt": "What is the plural of the German noun \"die Masterarbeit\"? Answer with the plural noun only, without an article.",
+      "expected": "Masterarbeiten",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-obergeschoss",
+      "category": "plural",
+      "split": "test",
+      "level": "A2",
+      "prompt": "What is the plural of the German noun \"das Obergeschoss\"? Answer with the plural noun only, without an article.",
+      "expected": "Obergeschosse",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-ellbogen",
+      "category": "plural",
+      "split": "test",
+      "level": "B1",
+      "prompt": "What is the plural of the German noun \"der Ellbogen\"? Answer with the plural noun only, without an article.",
+      "expected": "Ellbogen",
+      "scorer": "normalized",
+      "source": "content-db"
+    },
+    {
+      "id": "plu-parallelgesellschaft",
+      "category": "plural",
+      "split": "test",
+      "level": "C2",
+      "prompt": "What is the plural of the German noun \"die Parallelgesellschaft\"? Answer with the plural noun only, without an article.",
+      "expected": "Parallelgesellschaften",
+      "scorer": "normalized",
+      "source": "content-db"
+    }
+  ]
+}

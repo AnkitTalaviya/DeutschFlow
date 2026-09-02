@@ -58,6 +58,16 @@ export interface BenchItem {
    * truth behind an accepted change.
    */
   synthetic?: boolean;
+  /**
+   * Where the ground truth came from.
+   *
+   * 'authored'   — written and checked by a person, in this file
+   * 'content-db' — derived from the curated vocabulary the app already ships to
+   *                learners (content/db/deutschflow.db). Human-authored teaching
+   *                content, so not synthetic — but it inherits that data's errors,
+   *                which is why `--misses` review is part of the workflow.
+   */
+  source?: 'authored' | 'content-db';
   /** Why this item is here, or why an alternative is accepted. */
   note?: string;
 }
