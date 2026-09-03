@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "runId": "correction-test-correction-baseline",
+  "dataset": "correction",
+  "datasetVersion": 1,
+  "split": "test",
+  "scoredAt": "2026-09-02T11:59:23.430Z",
+  "conditions": {
+    "temperature": 0,
+    "k": 1,
+    "seed": null
+  },
+  "models": [
+    {
+      "model": "deepseek-v4-flash",
+      "provider": "deepseek",
+      "billedTo": "platform",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "correction-error-gender",
+          "n": 54,
+          "accuracy": 0.9814814814814815,
+          "sd": 0
+        },
+        {
+          "category": "correction-valid",
+          "n": 54,
+          "accuracy": 1,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 108,
+        "accuracy": 0.9907407407407407,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 108,
+        "found": 108,
+        "failed": 0
+      },
+      "cost": {
+        "responsesScored": 108,
+        "inputTokens": 11856,
+        "outputTokens": 2463,
+        "usd": null
+      }
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "provider": "deepseek",
+      "billedTo": "platform",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "correction-error-gender",
+          "n": 54,
+          "accuracy": 0.9629629629629629,
+          "sd": 0
+        },
+        {
+          "category": "correction-valid",
+          "n": 54,
+          "accuracy": 1,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 108,
+        "accuracy": 0.9814814814814815,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 108,
+        "found": 108,
+        "failed": 0
+      },
+      "cost": {
+        "responsesScored": 108,
+        "inputTokens": 11856,
+        "outputTokens": 2515,
+        "usd": null
+      }
+    }
+  ],
+  "misses": [
+    {
+      "itemId": "corr-err-13592c4ef0",
+      "category": "correction-error-gender",
+      "sampleIndex": 0,
+      "expected": "true",
+      "error": null,
+      "correct": false,
+      "extracted": "false"
+    },
+    {
+      "itemId": "corr-err-826c1e72da",
+      "category": "correction-error-gender",
+      "sampleIndex": 0,
+      "expected": "true",
+      "error": null,
+      "correct": false,
+      "extracted": "false"
+    },
+    {
+      "itemId": "corr-err-13592c4ef0",
+      "category": "correction-error-gender",
+      "sampleIndex": 0,
+      "expected": "true",
+      "error": null,
+      "correct": false,
+      "extracted": "false"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "904d157ae902a56770cfbe92166a0c61",
+  "itemId": "corr-err-30824c751c",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Die Versuch im Labor war interessant.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\n  \"hasError\": true,\n  \"corrected\": \"Der Versuch im Labor war interessant.\"\n}",
+  "usage": {
+    "inputTokens": 108,
+    "outputTokens": 24
+  },
+  "durationMs": 300,
+  "createdAt": "2026-09-02T11:58:47.436Z",
+  "error": null
+}

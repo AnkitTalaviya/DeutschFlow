@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "7dcff86fb7d018d74a7a9f8139651da5",
+  "itemId": "corr-err-93fb055ba4",
+  "datasetName": "correction",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der Ministerium für Gesundheit hat neue Regeln erlassen.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Das Ministerium für Gesundheit hat neue Regeln erlassen.\"}",
+  "usage": {
+    "inputTokens": 112,
+    "outputTokens": 25
+  },
+  "durationMs": 296,
+  "createdAt": "2026-09-02T11:56:31.992Z",
+  "error": null
+}

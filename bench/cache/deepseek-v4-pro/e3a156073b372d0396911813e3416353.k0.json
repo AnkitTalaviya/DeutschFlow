@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "e3a156073b372d0396911813e3416353",
+  "itemId": "corr-err-03028a456e",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der Drehbuch wurde mehrmals umgeschrieben.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Das Drehbuch wurde mehrmals umgeschrieben.\"}",
+  "usage": {
+    "inputTokens": 112,
+    "outputTokens": 25
+  },
+  "durationMs": 295,
+  "createdAt": "2026-09-02T11:57:49.917Z",
+  "error": null
+}

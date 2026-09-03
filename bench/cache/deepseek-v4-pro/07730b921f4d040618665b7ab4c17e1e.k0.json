@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "07730b921f4d040618665b7ab4c17e1e",
+  "itemId": "corr-err-f10e1d26b6",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der System stürzt regelmäßig ab.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Das System stürzt regelmäßig ab.\"}",
+  "usage": {
+    "inputTokens": 108,
+    "outputTokens": 21
+  },
+  "durationMs": 306,
+  "createdAt": "2026-09-02T11:58:44.769Z",
+  "error": null
+}

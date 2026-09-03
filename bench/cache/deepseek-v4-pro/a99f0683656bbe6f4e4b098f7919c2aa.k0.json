@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "a99f0683656bbe6f4e4b098f7919c2aa",
+  "itemId": "corr-ok-dba9322180",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Das Wohnhaus wurde komplett saniert.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Das Wohnhaus wurde komplett saniert.\"}",
+  "usage": {
+    "inputTokens": 109,
+    "outputTokens": 22
+  },
+  "durationMs": 297,
+  "createdAt": "2026-09-02T11:58:22.905Z",
+  "error": null
+}

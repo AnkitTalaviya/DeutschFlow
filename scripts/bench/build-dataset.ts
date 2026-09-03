@@ -24,13 +24,14 @@
  *      always answered "die" would score 46% and look like it knew something.
  */
 
-import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 
 import { DATASET_DIR, ROOT } from './lib/cache.ts';
 import { loadDataset } from './lib/dataset.ts';
+import { AMBIGUOUS_GENDER } from './lib/german.ts';
+import { hashInt, splitFor } from './lib/sampling.ts';
 import type { BenchDataset, BenchItem, BenchSplit } from './lib/types.ts';
 
 const DB_FILE = path.join(ROOT, 'content', 'db', 'deutschflow.db');
@@ -43,42 +44,10 @@ const OUT     = path.join(DATASET_DIR, 'grammar.v2.json');
  */
 const TARGET = { gender: 60, akkusativ: 50, dativ: 50, plural: 58 } as const;
 
-/**
- * Nouns whose gender genuinely depends on which word you mean. Every one of these was
- * confirmed present in the content database before being listed — this is not a
- * speculative blocklist.
- *
- *   der Leiter (leader) / die Leiter (ladder)      der Teil (portion) / das Teil (part)
- *   das Möbel (item) / die Möbel (furniture)       der See (lake) / die See (sea)
- *   das Schild (sign) / der Schild (shield)        das Tor (gate) / der Tor (fool)
- *   die Steuer (tax) / das Steuer (wheel)          das Gehalt (salary) / der Gehalt (content)
- *   der Moment (instant) / das Moment (factor)     der Kunde (customer) / die Kunde (tidings)
- *   der Laster (truck) / das Laster (vice)         die Weise (manner) / der Weise (wise man)
- *   der Flur (hallway) / die Flur (open field)     der Junge (boy) / das Junge (animal young)
- *   der/das Joghurt, Liter, Meter                  der Bauer (farmer) / das Bauer (birdcage)
- *
- * Asking for "the" article of any of these would score a correct answer as wrong,
- * which is a dataset bug and outranks any model result.
- */
-const AMBIGUOUS_GENDER = new Set([
-  'Leiter', 'Teil', 'Möbel', 'See', 'Schild', 'Tor', 'Steuer', 'Gehalt', 'Moment',
-  'Kunde', 'Laster', 'Weise', 'Flur', 'Junge', 'Joghurt', 'Liter', 'Meter', 'Bauer',
-  'Messer',
-]);
-
-// ── Deterministic helpers ─────────────────────────────────────────────────────
-
-function hashInt(value: string): number {
-  return parseInt(createHash('sha256').update(value).digest('hex').slice(0, 8), 16);
-}
-
-/** 60% test / 20% train / 20% validation, from the id alone so it never moves. */
-function splitFor(id: string): BenchSplit {
-  const bucket = hashInt(`split:${id}`) % 10;
-  if (bucket < 6) return 'test';
-  if (bucket < 8) return 'train';
-  return 'validation';
-}
+// Dual-gender nouns live in lib/german.ts so every builder that reasons about gender
+// agrees. Exact match is enough here: this dataset only asserts that the SHIPPED gender
+// is right, which a compound does not endanger. The correction suite, which asserts an
+// injected form is definitely wrong, uses the stricter compound-aware check instead.
 
 // ── Source rows ───────────────────────────────────────────────────────────────
 

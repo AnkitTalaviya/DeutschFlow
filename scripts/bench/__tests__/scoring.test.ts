@@ -10,6 +10,7 @@ import { describe, expect, it } from 'vitest';
 
 import { requestHash } from '../lib/cache.ts';
 import { categoriesOf, loadDataset, selectItems, syntheticCount } from '../lib/dataset.ts';
+import { hasAmbiguousGender } from '../lib/german.ts';
 import { acceptedAnswers, mean, normalize, scoreResponse, stdDev } from '../lib/scoring.ts';
 import type { BenchItem, BenchRequest } from '../lib/types.ts';
 
@@ -232,3 +233,75 @@ describe('the shipped grammar dataset', () => {
     expect(offenders).toEqual([]);
   });
 });
+
+describe('the error-correction suite', () => {
+  const dataset = loadDataset('correction');
+  const valid  = dataset.items.filter((i) => i.category === 'correction-valid');
+  const errors = dataset.items.filter((i) => i.category === 'correction-error-gender');
+
+  it('is balanced, so answering "no error" to everything scores 50%', () => {
+    // An unbalanced set lets a model that never flags anything look competent.
+    expect(valid.length).toBe(errors.length);
+    expect(valid.length).toBeGreaterThanOrEqual(50);
+  });
+
+  it('asks for a boolean verdict that can be machine-checked', () => {
+    for (const item of valid)  expect(item.expected).toBe('false');
+    for (const item of errors) expect(item.expected).toBe('true');
+    for (const item of dataset.items) {
+      expect(item.scorer).toBe('json-field');
+      expect(item.jsonField).toBe('hasError');
+    }
+  });
+
+  it('pairs every corrupted sentence with its untouched original', () => {
+    const validKeys = new Set(valid.map((i) => i.id.replace(/^corr-ok-/, '')));
+    const orphans = errors
+      .map((i) => i.id.replace(/^corr-err-/, ''))
+      .filter((key) => !validKeys.has(key));
+
+    expect(orphans).toEqual([]);
+  });
+
+  it('keeps both halves of a pair in the same split', () => {
+    // Otherwise the false-positive rate and the detection rate are measured on
+    // different sentences and cannot be read against each other.
+    const splitOfValid = new Map(valid.map((i) => [i.id.replace(/^corr-ok-/, ''), i.split]));
+    const mismatched = errors.filter(
+      (i) => splitOfValid.get(i.id.replace(/^corr-err-/, '')) !== i.split,
+    ).map((i) => i.id);
+
+    expect(mismatched).toEqual([]);
+  });
+
+  it('injects errors only into nouns with one settled gender', () => {
+    // "Der Gehalt" is real German (content, as against das Gehalt, salary), so
+    // injecting it as an "error" would punish a model for being right. The strict
+    // compound-aware check exists for exactly this and was once a silent no-op.
+    const offenders = errors
+      .filter((i) => hasAmbiguousGender(/Satz: "(?:Der|Die|Das) ([^\s"]+)/.exec(i.prompt)?.[1] ?? ''))
+      .map((i) => i.id);
+
+    expect(offenders).toEqual([]);
+  });
+});
+
+describe('hasAmbiguousGender', () => {
+  it('catches the bare headwords', () => {
+    expect(hasAmbiguousGender('Gehalt')).toBe(true);
+    expect(hasAmbiguousGender('Leiter')).toBe(true);
+  });
+
+  it('catches compounds, whose second element is lowercased', () => {
+    // Straßenschild ends with "schild", not "Schild" — a case-sensitive endsWith made
+    // this function a no-op for every compound it was written to catch.
+    expect(hasAmbiguousGender('Straßenschild')).toBe(true);
+    expect(hasAmbiguousGender('Mindestgehalt')).toBe(true);
+  });
+
+  it('leaves unrelated nouns alone', () => {
+    expect(hasAmbiguousGender('Flugzeug')).toBe(false);
+    expect(hasAmbiguousGender('Semesterbeitrag')).toBe(false);
+  });
+});
+

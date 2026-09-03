@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "29d6b4ab8fa275b1505c657b089bb931",
+  "itemId": "corr-ok-bcb23a05d7",
+  "datasetName": "correction",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der Skandal zwang den Minister zum Rücktritt.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Der Skandal zwang den Minister zum Rücktritt.\"}",
+  "usage": {
+    "inputTokens": 111,
+    "outputTokens": 24
+  },
+  "durationMs": 300,
+  "createdAt": "2026-09-02T11:55:50.644Z",
+  "error": null
+}

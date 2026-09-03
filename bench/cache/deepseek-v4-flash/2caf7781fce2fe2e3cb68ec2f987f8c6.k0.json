@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "2caf7781fce2fe2e3cb68ec2f987f8c6",
+  "itemId": "corr-ok-e25c1a5414",
+  "datasetName": "correction",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der Polizist regelt den Verkehr.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Der Polizist regelt den Verkehr.\"}",
+  "usage": {
+    "inputTokens": 108,
+    "outputTokens": 21
+  },
+  "durationMs": 316,
+  "createdAt": "2026-09-02T11:55:27.171Z",
+  "error": null
+}

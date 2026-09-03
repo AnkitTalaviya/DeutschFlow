@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "21571b47454c7e4fa02e862396cf660a",
+  "itemId": "corr-err-2e04d39262",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Die Sekretär schreibt die Briefe.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Die Sekretärin schreibt die Briefe.\"}",
+  "usage": {
+    "inputTokens": 109,
+    "outputTokens": 23
+  },
+  "durationMs": 313,
+  "createdAt": "2026-09-02T11:58:14.365Z",
+  "error": null
+}

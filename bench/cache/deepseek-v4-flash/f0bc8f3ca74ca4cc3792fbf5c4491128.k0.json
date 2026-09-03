@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "f0bc8f3ca74ca4cc3792fbf5c4491128",
+  "itemId": "corr-err-0308c0c323",
+  "datasetName": "correction",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Die Geschäftsmann reist sehr viel.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Der Geschäftsmann reist sehr viel.\"}",
+  "usage": {
+    "inputTokens": 109,
+    "outputTokens": 22
+  },
+  "durationMs": 291,
+  "createdAt": "2026-09-02T11:56:08.735Z",
+  "error": null
+}

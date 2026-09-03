@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "c8eaebf832a7c682eaad6b9ed182bf53",
+  "itemId": "corr-ok-d214200784",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der Fluss ist leider verschmutzt.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Der Fluss ist leider verschmutzt.\"}",
+  "usage": {
+    "inputTokens": 109,
+    "outputTokens": 22
+  },
+  "durationMs": 297,
+  "createdAt": "2026-09-02T11:57:09.557Z",
+  "error": null
+}

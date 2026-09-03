@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "72f3c06136e6e6906075847f66517775",
+  "itemId": "corr-err-94836606eb",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Die Gewinn wurde neu investiert.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\n  \"hasError\": true,\n  \"corrected\": \"Der Gewinn wurde neu investiert.\"\n}",
+  "usage": {
+    "inputTokens": 107,
+    "outputTokens": 23
+  },
+  "durationMs": 299,
+  "createdAt": "2026-09-02T11:58:54.620Z",
+  "error": null
+}

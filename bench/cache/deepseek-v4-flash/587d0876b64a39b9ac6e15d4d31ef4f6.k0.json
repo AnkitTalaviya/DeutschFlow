@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "587d0876b64a39b9ac6e15d4d31ef4f6",
+  "itemId": "corr-err-80e5cd4f7e",
+  "datasetName": "correction",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Die Slip ist aus Baumwolle.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Der Slip ist aus Baumwolle.\"}",
+  "usage": {
+    "inputTokens": 108,
+    "outputTokens": 21
+  },
+  "durationMs": 301,
+  "createdAt": "2026-09-02T11:55:03.000Z",
+  "error": null
+}

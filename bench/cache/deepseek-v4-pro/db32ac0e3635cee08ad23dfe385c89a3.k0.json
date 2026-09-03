@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "db32ac0e3635cee08ad23dfe385c89a3",
+  "itemId": "corr-ok-fe5d56718b",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Das Gesetz tritt nächsten Monat in Kraft.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Das Gesetz tritt nächsten Monat in Kraft.\"}",
+  "usage": {
+    "inputTokens": 111,
+    "outputTokens": 24
+  },
+  "durationMs": 303,
+  "createdAt": "2026-09-02T11:57:25.021Z",
+  "error": null
+}

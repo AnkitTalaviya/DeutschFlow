@@ -65,6 +65,34 @@ function costLine(run: ModelRun): string {
   return `${run.cost.responsesScored} responses · ${tokens} · ${usd} · billed to ${run.billedTo}`;
 }
 
+/**
+ * On the correction suite, plain accuracy buries the number that decides whether the
+ * tutor can be trusted. A model that flags every sentence as broken scores 50% overall
+ * and looks mediocre; what it actually does is tell learners their correct German is
+ * wrong, which is the worst thing a language tutor can do. So the false-positive rate
+ * is printed as a headline rather than left for the reader to derive.
+ */
+function renderCorrectionHeadline(run: ModelRun): void {
+  const valid  = run.categories.find((c) => c.category === 'correction-valid');
+  const errors = run.categories.find((c) => c.category.startsWith('correction-error'));
+  if (!valid && !errors) return;
+
+  console.log('');
+  if (valid) {
+    const fp = 1 - valid.accuracy;
+    const verdict = fp === 0 ? 'never flags correct German'
+                  : fp <= 0.05 ? 'acceptable'
+                  : 'TOO HIGH — this tells learners their correct German is wrong';
+    console.log(`    FALSE POSITIVE RATE   ${pct(fp).padStart(7)}  (n=${valid.n})  ${verdict}`);
+  }
+  if (errors) {
+    console.log(`    ERROR DETECTION       ${pct(errors.accuracy).padStart(7)}  (n=${errors.n})`);
+  }
+  if (valid && errors && valid.accuracy === 0 && errors.accuracy === 1) {
+    console.log(`    ⚠  Flags everything: perfect detection, zero specificity. Not a working corrector.`);
+  }
+}
+
 function renderRun(result: RunResult): void {
   console.log(`\n${result.runId}`);
   console.log(`  dataset ${result.dataset} v${result.datasetVersion} · split ${result.split} · scored ${result.scoredAt}`);
@@ -81,6 +109,8 @@ function renderRun(result: RunResult): void {
     const gap = run.coverage.expected - run.coverage.found;
     if (gap > 0) console.log(`    ⚠  ${gap} of ${run.coverage.expected} responses were never generated — accuracy is over a partial suite.`);
     if (run.coverage.failed > 0) console.log(`    ⚠  ${run.coverage.failed} responses recorded a provider error and scored wrong.`);
+
+    renderCorrectionHeadline(run);
 
     console.log(`    cost: ${costLine(run)}`);
   }

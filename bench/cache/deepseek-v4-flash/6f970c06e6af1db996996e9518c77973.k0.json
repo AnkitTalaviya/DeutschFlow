@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "6f970c06e6af1db996996e9518c77973",
+  "itemId": "corr-ok-589783b069",
+  "datasetName": "correction",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Das Konzert war fantastisch.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Das Konzert war fantastisch.\"}",
+  "usage": {
+    "inputTokens": 108,
+    "outputTokens": 21
+  },
+  "durationMs": 295,
+  "createdAt": "2026-09-02T11:55:03.758Z",
+  "error": null
+}

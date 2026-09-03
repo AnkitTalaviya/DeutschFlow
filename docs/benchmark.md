@@ -120,6 +120,46 @@ the database first: der Leiter (leader) / die Leiter (ladder), das Gehalt (salar
 Gehalt (content), der See (lake) / die See (sea), and so on. Asking for "the" article of
 any of them would mark correct German wrong.
 
+## The correction suite — the metric that actually decides things
+
+`bench/datasets/correction.v1.json` — **180 items, 90 matched pairs**, 108 in the
+held-out split.
+
+The project's success criteria say *"valid German is not incorrectly marked as wrong —
+measured, not asserted."* This measures it.
+
+**Every sentence appears twice**: once exactly as the app ships it to learners, and once
+with a single provably-wrong article injected. Both halves share a split, so the two
+rates are read off the same sentences.
+
+| category | what it measures |
+|---|---|
+| `correction-valid` | **1 − accuracy is the FALSE-POSITIVE RATE.** A tutor that "corrects" correct German teaches an error and destroys trust. This is the headline. |
+| `correction-error-gender` | Detection rate on a blatant error. The control: a model that flags everything scores 100% here and 0% above. |
+
+`bench:report` prints both as a headline block, plus a warning if a model flags
+everything — perfect detection with zero specificity is not a working corrector.
+
+The valid half carries no authoring risk: those sentences are already shipped as correct
+examples. The corrupted half only uses substitutions with **no valid reading**:
+
+```
+"Der <masculine>" → "Die <masculine>"     die never agrees with a masculine singular
+"Das <neuter>"    → "Der <neuter>"        der never agrees with a neuter singular
+```
+
+Both are gated on the noun having a plural form *different* from its singular — without
+that, "Die Lehrer" is a fine plural and "Der Messer" a fine genitive plural, and the
+"error" item would be correct German.
+
+Nouns with two genders are excluded by the **compound-aware** check in
+`lib/german.ts`, not just the bare-headword set: the generator's first output offered
+`"Das Gehalt" → "Der Gehalt"` as an error, and *der Gehalt* (content) is a real word.
+
+Answers are requested as JSON in the shape `conversations.ts` already parses, so this
+doubles as a **structured-output reliability** test — a response that is not valid JSON
+scores wrong and is reported as `invalid JSON`.
+
 ### Three rules
 
 - **`acceptableAlternatives` is not optional politeness.** A valid German answer marked

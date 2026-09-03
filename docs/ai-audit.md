@@ -197,7 +197,7 @@ it was my instrument, not the model:
 Corrected, both models sit at 100%. **A benchmark's first job is to be wrong in a way
 you can catch.**
 
-**4. A real difference does exist between flash and pro — just not in German.**
+**4. A real difference appeared between flash and pro — but §8 below overturns it.**
 Measured from the cache, on the declension prompt's "answer with the definite article
 only, one word":
 
@@ -213,3 +213,66 @@ Identical German knowledge, completely different instruction-following. This is 
 `scenarioGeneration` — all of which demand strict JSON — so **structured-output
 reliability under JSON mode is the next thing worth measuring**, and it is a far better
 use of the budget than re-testing German the models already know.
+
+---
+
+## 8. Correction baseline — false positives and structured output, 2026-09-02
+
+Correction suite v1, held-out test split, **n=108** (54 matched pairs), temperature 0,
+k=1, maxTokens 250. 216 calls, 0 provider errors, ~11,900 input / ~2,500 output tokens
+per model.
+
+| Model | Overall | **False-positive rate** | Error detection | Valid JSON | Recommendation |
+|---|---:|---:|---:|---:|---|
+| `deepseek-v4-flash` | **99.1%** | **0.0%** (0/54) | 98.1% | 108/108 | **keep — it wins** |
+| `deepseek-v4-pro` | 98.1% | **0.0%** (0/54) | 96.3% | 108/108 | no advantage here |
+
+### The headline: zero false positives
+
+Neither model flagged a single one of 54 correct German sentences as broken. The
+project's success criterion — *"valid German is not incorrectly marked as wrong"* — is
+**met and measured** rather than asserted, on the credit path as it ships today.
+
+This is the one result worth trusting most, because it is the failure that destroys a
+learner's trust fastest, and because the valid half of the suite carries no authoring
+risk: those sentences are the app's own shipped examples.
+
+### The cheap model is the better model here
+
+Flash beat pro on overall accuracy (99.1% vs 98.1%) and on detection (98.1% vs 96.3%),
+at roughly the same token cost. **Routing correction work to pro would cost ~3× more for
+measurably worse results.**
+
+### §7's instruction-following finding is OVERTURNED under JSON mode
+
+The grammar run measured flash obeying a plain-text "answer with one word only"
+instruction just 9.1% of the time against pro's 100%, and flagged it as a hypothesis
+about structured-output reliability. Measured directly:
+
+**Both models returned valid JSON on 108/108 responses, with zero markdown fences.**
+
+So flash's loose prose formatting does **not** carry into `response_format:
+json_object`. The five flash-routed features that demand strict JSON are not at risk
+from this, and the §7 hypothesis is closed as **not supported**. Recording it that way
+matters: acting on the 9.1% figure would have meant an expensive and unnecessary
+re-routing.
+
+### The two genuine misses
+
+Reviewed for dataset bugs first, as required. Neither is one:
+
+- `Die Chirurg operiert am Herzen.` — missed by **both** models
+- `Die Praktikant hilft im Büro.` — missed by one
+
+Both are genuinely ungrammatical, so the dataset is sound. Both are also masculine
+**person nouns with a common feminine counterpart** (Chirurgin, Praktikantin), which is
+where a learner errs too. n=2 is far too small to call this a pattern, but it is the
+shape of thing the next dataset expansion should probe deliberately.
+
+### What this run does not cover
+
+One error type only (article/gender disagreement). It says nothing about case errors,
+verb position, auxiliary choice, or the WRONG / LESS-NATURAL / ALTERNATIVE-STYLE
+distinction, which remains unbuilt. A 0% false-positive rate on blatant gender errors is
+genuinely good news; it is not yet evidence that the system leaves *stylistically
+unusual but valid* German alone, which is the harder half of the problem.

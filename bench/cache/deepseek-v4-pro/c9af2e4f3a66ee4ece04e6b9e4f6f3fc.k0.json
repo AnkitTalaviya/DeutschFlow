@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "c9af2e4f3a66ee4ece04e6b9e4f6f3fc",
+  "itemId": "corr-err-f75affd176",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Die Konflikt wurde friedlich gelöst.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Der Konflikt wurde friedlich gelöst.\"}",
+  "usage": {
+    "inputTokens": 109,
+    "outputTokens": 22
+  },
+  "durationMs": 300,
+  "createdAt": "2026-09-02T11:58:16.558Z",
+  "error": null
+}

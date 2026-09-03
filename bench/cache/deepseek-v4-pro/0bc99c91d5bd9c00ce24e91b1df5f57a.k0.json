@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "0bc99c91d5bd9c00ce24e91b1df5f57a",
+  "itemId": "corr-err-a843886117",
+  "datasetName": "correction",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der Original ist für Sie. Wir bekommen die Kopie.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Das Original ist für Sie. Wir bekommen die Kopie.\"}",
+  "usage": {
+    "inputTokens": 112,
+    "outputTokens": 25
+  },
+  "durationMs": 318,
+  "createdAt": "2026-09-02T11:58:00.835Z",
+  "error": null
+}

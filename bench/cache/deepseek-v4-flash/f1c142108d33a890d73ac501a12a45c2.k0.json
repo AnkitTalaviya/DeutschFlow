@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "f1c142108d33a890d73ac501a12a45c2",
+  "itemId": "corr-ok-4576da63cf",
+  "datasetName": "correction",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der Markt für Elektroautos wächst schnell.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Der Markt für Elektroautos wächst schnell.\"}",
+  "usage": {
+    "inputTokens": 111,
+    "outputTokens": 24
+  },
+  "durationMs": 419,
+  "createdAt": "2026-09-02T11:55:58.200Z",
+  "error": null
+}

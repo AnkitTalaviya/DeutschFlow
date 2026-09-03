@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "e959287387fb7890ca9b9787be6e2f2c",
+  "itemId": "corr-err-4d908825e1",
+  "datasetName": "correction",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Die Wettbewerb senkt die Preise.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Der Wettbewerb senkt die Preise.\"}",
+  "usage": {
+    "inputTokens": 109,
+    "outputTokens": 22
+  },
+  "durationMs": 302,
+  "createdAt": "2026-09-02T11:56:24.231Z",
+  "error": null
+}
