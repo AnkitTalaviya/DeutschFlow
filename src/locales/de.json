@@ -1013,7 +1013,9 @@
     "grammarWatchlist": "Grammatik-Beobachtungsliste",
     "topicsToRevisit": "Themen zum Wiederholen",
     "openLibrary": "Grammatikbibliothek öffnen, um dieses Thema neu zu laden.",
-    "markDifficult": "Markiere schwierige Grammatikthemen und sie erscheinen hier."
+    "markDifficult": "Markiere schwierige Grammatikthemen und sie erscheinen hier.",
+    "recentMistakes_one": "{{count}} Fehler in letzter Zeit",
+    "recentMistakes_other": "{{count}} Fehler in letzter Zeit"
   },
   "dailyFocus": {
     "eyebrow": "TAGESTHEMA",

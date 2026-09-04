@@ -7,6 +7,8 @@ import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
 import type { AppView, SRSItem } from '../../types';
 import type { GrammarProgressRecord } from '../../hooks/useGrammarProgress';
 import type { GrammarTopicDefinition } from '../../data/grammarTopics';
+import type { PracticeConcept } from '../../lib/api/index.js';
+import { conceptLabel } from '../../lib/learn/conceptLabels';
 
 /**
  * This card named your weak words and shaky grammar topics and had not a
@@ -17,10 +19,21 @@ import type { GrammarTopicDefinition } from '../../data/grammarTopics';
 export function WeakAreasCard({
   weakWords,
   weakGrammar,
+  practiceConcepts = [],
   setView,
 }: {
   weakWords: SRSItem[];
   weakGrammar: Array<GrammarProgressRecord & { topic: GrammarTopicDefinition | null }>;
+  /**
+   * Concepts ranked by decayed error memory. Preferred over `weakGrammar` when present,
+   * because `weakGrammar` ranks on a BEST quiz score that never falls — score 90% once
+   * and the old list believes you know Dativ forever.
+   *
+   * Optional and defaulted, so the card behaves exactly as before when the list is
+   * empty: a new learner with no history, or any deploy where the backing migration
+   * has not landed yet.
+   */
+  practiceConcepts?: PracticeConcept[];
   setView: (view: AppView) => void;
 }) {
   const { t } = useTranslation();
@@ -94,7 +107,31 @@ export function WeakAreasCard({
         </div>
 
         <div className="mt-4 space-y-3">
-          {weakGrammar.length > 0 ? (
+          {practiceConcepts.length > 0 ? (
+            // Ranked by what the learner is still getting wrong, lately — mistakes from
+            // quizzes and from conversation corrections, decayed so recent ones weigh
+            // most. A concept with no lesson attached still opens the grammar library.
+            practiceConcepts.map((entry) => (
+              <button
+                key={entry.concept}
+                type="button"
+                onClick={() => entry.topicId ? openTopic(entry.topicId) : setView('grammar-browser')}
+                className="w-full rounded-[1.3rem] bg-df-s2 px-4 py-3 text-left transition-colors bg-df-bg hover:bg-df-s3"
+              >
+                <div className="flex items-center justify-between gap-3">
+                  <p className="min-w-0 truncate font-black text-df-tx">
+                    {conceptLabel(entry.concept)}
+                  </p>
+                  <span className="flex shrink-0 items-center gap-1.5">
+                    <ChevronRight size={15} className="text-df-tx4" />
+                  </span>
+                </div>
+                <p className="mt-1 text-xs font-medium text-df-tx3">
+                  {t('weakAreas.recentMistakes', { count: entry.errorCount })}
+                </p>
+              </button>
+            ))
+          ) : weakGrammar.length > 0 ? (
             weakGrammar.map((entry) => (
               <button
                 key={entry.id}

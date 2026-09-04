@@ -1013,7 +1013,9 @@
     "grammarWatchlist": "Grammar Watchlist",
     "topicsToRevisit": "Topics to revisit",
     "openLibrary": "Open the grammar library to reload this backend topic.",
-    "markDifficult": "Mark tricky grammar topics as difficult and they will appear here."
+    "markDifficult": "Mark tricky grammar topics as difficult and they will appear here.",
+    "recentMistakes_one": "{{count}} recent mistake",
+    "recentMistakes_other": "{{count}} recent mistakes"
   },
   "dailyFocus": {
     "eyebrow": "TODAY'S FOCUS",

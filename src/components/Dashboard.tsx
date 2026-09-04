@@ -15,6 +15,7 @@ import { GRAMMAR_TOPIC_ID_KEY } from './grammar/GrammarTopicPage';
 import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
 import { useDailyPlan } from '../hooks/useDailyPlan';
 import { useProgress } from '../hooks/useProgress';
+import { usePracticePriorities } from '../hooks/usePracticePriorities';
 import { useSRSDeck } from '../hooks/useSRSDeck';
 import type { AppView } from '../types';
 import { StreakCalendarModal } from './dashboard/StreakCalendarModal';
@@ -123,6 +124,9 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     [items],
   );
   const progress = useProgress(items);
+  // Empty until the topic_mastery migration lands, at which point the grammar list
+  // starts ranking on recent mistakes instead of a best score that never falls.
+  const { concepts: practiceConcepts } = usePracticePriorities();
   const dailyPlan = useDailyPlan({
     dueCount,
     todayReviewCount: progress.todayReviewCount,
@@ -557,7 +561,12 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.25 }}
         >
-          <WeakAreasCard weakWords={progress.weakWords} weakGrammar={progress.weakGrammar} setView={setView} />
+          <WeakAreasCard
+            weakWords={progress.weakWords}
+            weakGrammar={progress.weakGrammar}
+            practiceConcepts={practiceConcepts}
+            setView={setView}
+          />
         </motion.div>
       )}
 

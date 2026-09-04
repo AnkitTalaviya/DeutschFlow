@@ -311,11 +311,25 @@ export const billingApi = {
 
 // ── Grammar ───────────────────────────────────────────────────────────────────
 
+/** One grammar concept the learner keeps getting wrong, ranked by decayed error memory. */
+export interface PracticeConcept {
+  concept:      string;
+  priority:     number;
+  weakness:     number;
+  errorCount:   number;
+  successCount: number;
+  /** Concrete topic to open, when one has been seen for this concept. */
+  topicId:      string | null;
+  lastErrorAt:  string | null;
+}
+
 export const grammarApi = {
   progress:      () => api.get<unknown[]>('/api/grammar/progress'),
   updateProgress:(data: unknown) => api.post<unknown>('/api/grammar/progress', data),
   recordAttempt: (data: unknown) => api.post<unknown>('/api/grammar/quiz/attempt', data),
   quizHistory:   (topicId: string) => api.get<unknown[]>(`/api/grammar/quiz/history/${topicId}`),
+  practiceNext:  (limit = 4) =>
+    api.get<{ concepts: PracticeConcept[] }>(`/api/grammar/practice-next?limit=${limit}`),
 };
 
 // ── Games ─────────────────────────────────────────────────────────────────────

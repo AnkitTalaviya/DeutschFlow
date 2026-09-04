@@ -112,13 +112,22 @@ export interface MasteryView {
 export async function getPracticePriorities(userId: string, limit = 5): Promise<MasteryView[]> {
   const now = new Date();
 
-  const rows = await db.select()
-    .from(topicMastery)
-    .where(eq(topicMastery.userId, userId))
-    // Cheap pre-filter: decay only ever shrinks a score, so anything at zero now was
-    // zero before. Ordering is still done in JS, on the decayed values.
-    .orderBy(desc(topicMastery.errorScore))
-    .limit(50);
+  let rows;
+  try {
+    rows = await db.select()
+      .from(topicMastery)
+      .where(eq(topicMastery.userId, userId))
+      // Cheap pre-filter: decay only ever shrinks a score, so anything at zero now was
+      // zero before. Ordering is still done in JS, on the decayed values.
+      .orderBy(desc(topicMastery.errorScore))
+      .limit(50);
+  } catch (err) {
+    // "Nothing to suggest" is a correct answer for a dashboard hint, and this table
+    // arrives in a migration that lands on the next release — a 500 per dashboard load
+    // during that window would be noise, not signal.
+    logger.warn('topic-mastery:read-failed', { userId }, err as Error);
+    return [];
+  }
 
   return rows
     .map((row): MasteryView => {
