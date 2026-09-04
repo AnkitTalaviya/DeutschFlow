@@ -345,6 +345,35 @@ Return JSON with:
 Return valid JSON only.`;
 }
 
+/**
+ * Language policy for generated grammar content — see docs/german-only-plan.md §0/§0a.
+ * This does not invent a policy; it applies the one the project already settled.
+ *
+ *   R2  A1 and A2 grammar explanations stay ENGLISH — an explicit exception.
+ *   R3  B1 and above are GERMAN ONLY.
+ *   R4  Calibration follows the ITEM's level, never the learner's.
+ *
+ * Until now `buildGrammarPrompt` asked for an English explanation at every level, so
+ * AI-generated B1–C2 grammar explanations broke the product's own rule on every call.
+ */
+export function isGermanOnlyGrammarLevel(level: string): boolean {
+  return /^\s*(B1|B2|C1|C2)\s*$/i.test(level);
+}
+
+/**
+ * §0a: teach each level in the language of the level just below it, so the learner
+ * spends effort on the new structure rather than on decoding the prose. Example
+ * sentences stay at the topic's real level — they are what the learner is aiming at.
+ *
+ * The word ceilings are §0a rule 3; sentence length carries more load than vocabulary.
+ */
+const EXPLANATION_REGISTER: Record<string, { prose: string; maxWords: number }> = {
+  B1: { prose: 'A2–B1', maxWords: 18 },
+  B2: { prose: 'B1',    maxWords: 22 },
+  C1: { prose: 'B2',    maxWords: 26 },
+  C2: { prose: 'C1',    maxWords: 30 },
+};
+
 export function buildGrammarPrompt({
   topic,
   level,
@@ -352,15 +381,57 @@ export function buildGrammarPrompt({
   topic: string;
   level: string;
 }) {
-  return `Explain the German grammar topic "${topic}" for a ${level} learner.
+  if (!isGermanOnlyGrammarLevel(level)) {
+    // A1 / A2 — English, and now it SAYS so.
+    //
+    // This prompt never stated a language. It happened to produce English while the
+    // system instruction cast every call as "a master German storyteller and linguist",
+    // and flipped to German the moment that was re-cast as "a German grammar teacher" —
+    // caught by a real call, not by reading. Compliance that depends on an unrelated
+    // sentence elsewhere in the request is not compliance, so the rule is explicit here.
+    return `Explain the German grammar topic "${topic}" for a ${level} learner.
+
+LANGUAGE: Write the explanation, the rules and the pitfalls in ENGLISH. A1 and A2 are
+taught in English — a deliberate exception to this app's German-only rule, not an
+oversight. German belongs only in the example sentences and in grammar terms
+(Akkusativ, Nebensatz).
+
 Use standard Goethe-style pedagogy.
 Return JSON with:
 - topic
 - explanation
 - rules: list of key rules
-- examples: list of objects with german and english
+- examples: list of objects with german (the German sentence) and english (its English translation)
 - common_pitfalls: list of common mistakes learners make
 Return valid JSON only.`;
+  }
+
+  const register = EXPLANATION_REGISTER[level.trim().toUpperCase()] ?? EXPLANATION_REGISTER.B1;
+
+  return `Erkläre das deutsche Grammatikthema "${topic}" für Niveau ${level}.
+
+SPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.
+
+REGISTER DER ERKLÄRUNG: ${register.prose}-Deutsch. Die Erklärung muss LEICHTER sein als
+die Grammatik, die sie erklärt. Kurze Sätze (höchstens ${register.maxWords} Wörter), ein
+Gedanke pro Satz, häufige Wörter.
+
+Erkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.
+Grammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden
+konsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.
+
+Die Beispielsätze bleiben auf Niveau ${level} — sie sind das Ziel, nicht die Erklärung.
+
+Antworte mit JSON:
+- topic
+- explanation: die Erklärung
+- rules: Liste der wichtigsten Regeln
+- examples: Liste von Objekten mit "german" und "english".
+  ACHTUNG: Das Feld heißt "english", enthält aber eine KURZE, EINFACHE DEUTSCHE
+  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App
+  ihn weiter lesen kann.
+- common_pitfalls: typische Fehler von Lernenden
+Nur gültiges JSON.`;
 }
 
 export function buildDailyVocabularyPrompt({
@@ -495,17 +566,28 @@ export function buildGrammarQuizQuestionPrompt({
 }) {
   const avoidBlock =
     existingPrompts.length > 0
-      ? `Do not repeat these existing questions: ${existingPrompts.slice(0, 3).join(' | ')}.`
+      ? `Wiederhole diese Fragen NICHT: ${existingPrompts.slice(0, 3).join(' | ')}.`
       : '';
-  return `Generate one multiple-choice quiz question about the German grammar topic "${topic}" for a ${level} learner.
+
+  // R1 of docs/german-only-plan.md: quizzes are German only — prompts, options AND
+  // explanations, at every level, with no A1/A2 exception. That exception (R2) covers
+  // grammar *explanations*, not quizzes, and all 540 static questions were converted.
+  // This prompt asked for "the question prompt in English", so every AI-generated
+  // question arrived in English beside German static ones on the same screen.
+  return `Schreibe eine Multiple-Choice-Frage zum deutschen Grammatikthema "${topic}" für Niveau ${level}.
 ${avoidBlock}
-The question must test practical usage with a realistic German sentence, not just definitions.
-Return JSON with:
-- question: the question prompt in English
-- options: array of exactly 3 or 4 short German answer strings
-- correctIndex: 0-based index of the correct option
-- explanation: one sentence explaining why the answer is correct
-Return valid JSON only.`;
+Die Frage muss die praktische Anwendung prüfen — mit einem realistischen deutschen Satz,
+nicht als Definitionsfrage.
+
+SPRACHE: Alles auf Deutsch — Frage, Antwortmöglichkeiten und Erklärung. Kein Englisch.
+Halte die Sprache auf Niveau ${level}.
+
+Antworte mit JSON:
+- question: die Frage auf Deutsch
+- options: genau 3 oder 4 kurze deutsche Antwortmöglichkeiten
+- correctIndex: 0-basierter Index der richtigen Antwort
+- explanation: ein Satz auf Deutsch, warum die Antwort richtig ist
+Nur gültiges JSON.`;
 }
 
 export const aiSchemaNames = {

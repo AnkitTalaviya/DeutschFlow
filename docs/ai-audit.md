@@ -147,6 +147,10 @@ suite can A/B the two and either confirm v2 or revert it against real thresholds
 test asserts v1 still reproduces the old instruction verbatim, so the baseline cannot
 rot.
 
+> **Update (§11): shipping it unmeasured cost something.** The v2 role change silently
+> flipped A1/A2 grammar explanations from English into German, breaking the product's own
+> R2 exception. Keeping v1 available is what made the cause provable in two API calls.
+
 After: 62 files, 1392 tests, all passing.
 
 ---
@@ -427,3 +431,55 @@ screen, so it is deliberately separate from the data work.
 
 Like §9, the migration applies on the next Heroku deploy via the `release:` phase and
 was not run by hand against production.
+
+---
+
+## 11. German-only compliance — fixed 2026-09-02
+
+The §3 finding: **AI-generated grammar content broke the project's own language rules on
+every call.** `docs/german-only-plan.md` settled these, and nothing in the AI path
+implemented them.
+
+| rule | requirement | what the code did |
+|---|---|---|
+| R1 | Quizzes German only, **every level**, prompts + options + explanations | asked for "the question prompt in English" |
+| R2 | A1/A2 grammar explanations stay English | named no language at all |
+| R3 / §0a | B1–C2 explanations German, calibrated to **target − 1** | asked for English + `{german, english}` examples |
+
+### The fix
+
+`buildGrammarPrompt` now branches on the item's level (R4 — the *item's* level, never the
+learner's). B1+ demands German, states the register explicitly (B1 → A2–B1 German,
+B2 → B1, C1 → B2, C2 → C1), carries §0a's sentence-length ceilings, forbids explaining a
+structure with itself, and keeps example sentences at the topic's real level. The
+`examples[].english` field keeps its name — the type and UI read it — but carries a short
+German gloss, mirroring what §3 of the plan already decided for static content.
+
+`buildGrammarQuizQuestionPrompt` is German throughout. R1 has no level exception, and all
+540 static questions were converted, so an English AI question was appearing beside German
+ones on the same screen.
+
+### A regression this work uncovered — introduced by §6
+
+Verified with real calls rather than by reading, which is the only reason it was found:
+
+| system instruction | A2 explanation came back in |
+|---|---|
+| `v1-storyteller` (before §6) | **English** ✓ |
+| `v2-per-feature` (after §6) | **German** ✗ |
+
+**The §6 persona change caused it.** The A1/A2 prompt named no language, and produced
+English only because the system instruction happened to cast the model as "a master
+German storyteller and linguist". Re-casting that as "a German grammar teacher" flipped
+it into German and broke R2 — silently, with every test still green, because nothing
+asserted the language.
+
+The fix is not to revert §6. v1 complied **by accident**, and compliance that depends on
+an unrelated sentence elsewhere in the request is not compliance. Every grammar prompt now
+names its own language at every level, and a test asserts that. Re-verified: A2 returns
+English under *both* variants now.
+
+**The wider lesson, which applies to the remaining prompt work:** a prompt change can
+break a product rule in a completely different feature, and neither the type system nor
+the test suite will notice, because the output is still valid JSON of the right shape.
+Language and policy compliance need assertions of their own.
