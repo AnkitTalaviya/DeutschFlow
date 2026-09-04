@@ -303,6 +303,51 @@ export interface AIGrammarQuizQuestion {
   explanation: string;
 }
 
+/**
+ * How a piece of the learner's writing differs from what a German speaker would write.
+ *
+ * The three-way split is the whole point. Feedback that files "grammatically valid but
+ * I'd say it differently" under the same heading as "this is wrong" teaches learners
+ * that correct German is incorrect, which is the fastest way to destroy their trust in
+ * a tutor.
+ *
+ *   'error'       — grammatically wrong. Must be fixed.
+ *   'unnatural'   — grammatically valid; a German speaker would phrase it differently.
+ *                   A suggestion, never a correction.
+ *   'alternative' — a valid alternative the model noticed. Explicitly NOT a fault.
+ *                   It exists so the model has somewhere to put valid-but-different
+ *                   phrasing instead of being forced to call it an error.
+ */
+export type AIWritingIssueKind = 'error' | 'unnatural' | 'alternative';
+
+export interface AIWritingIssue {
+  original:    string;
+  corrected:   string;
+  kind:        AIWritingIssueKind;
+  /** Grammar area, e.g. "Akkusativ", "Wortstellung". Free text from the model. */
+  category:    string;
+  explanation: string;
+  severity:    'high' | 'medium' | 'low';
+  /**
+   * 0..1. Below the threshold in writingFeedback.ts an 'error' is presented as
+   * uncertain rather than as a fault — a suppressed correction beats a confident
+   * wrong one.
+   */
+  confidence:  number;
+}
+
+export interface AIWritingFeedback {
+  /** The learner's text, corrected. Errors only — never restyled to taste. */
+  correctedText:       string;
+  issues:              AIWritingIssue[];
+  strengths:           string[];
+  vocabularyFeedback:  string;
+  coherenceFeedback:   string;
+  /** An ESTIMATE. Never presented as a placement or certification. */
+  cefrEstimate:        string;
+  recommendedPractice: string[];
+}
+
 export interface AIProviderActionResult {
   ok: boolean;
   message: string;

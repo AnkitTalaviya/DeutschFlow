@@ -9,6 +9,7 @@ import type {
   AIStoryResult,
   AIThemedVocabularyItem,
   AIWordEnrichment,
+  AIWritingFeedback,
   JSONSchema,
 } from './types';
 
@@ -18,6 +19,34 @@ Return plain text or JSON exactly as requested.
 Never wrap JSON in markdown code fences.`;
 
 export const aiSchemas = {
+  writingFeedback: {
+    type: 'object',
+    properties: {
+      correctedText: { type: 'string' },
+      issues: {
+        type: 'array',
+        items: {
+          type: 'object',
+          properties: {
+            original:    { type: 'string' },
+            corrected:   { type: 'string' },
+            kind:        { type: 'string', enum: ['error', 'unnatural', 'alternative'] },
+            category:    { type: 'string' },
+            explanation: { type: 'string' },
+            severity:    { type: 'string', enum: ['high', 'medium', 'low'] },
+            confidence:  { type: 'number' },
+          },
+          required: ['original', 'corrected', 'kind', 'category', 'explanation', 'severity', 'confidence'],
+        },
+      },
+      strengths:           { type: 'array', items: { type: 'string' } },
+      vocabularyFeedback:  { type: 'string' },
+      coherenceFeedback:   { type: 'string' },
+      cefrEstimate:        { type: 'string' },
+      recommendedPractice: { type: 'array', items: { type: 'string' } },
+    },
+    required: ['correctedText', 'issues', 'strengths', 'vocabularyFeedback', 'coherenceFeedback', 'cefrEstimate', 'recommendedPractice'],
+  } satisfies JSONSchema,
   wordEnrichment: {
     type: 'object',
     properties: {
@@ -551,6 +580,82 @@ Keep the wording practical, correct, and appropriate for level ${level}.
 Return valid JSON only.`;
 }
 
+/**
+ * Writing feedback, structured.
+ *
+ * This prompt used to live inline in ChapterDetailPage.tsx and asked for a free-text
+ * blob shaped by "Score: [X/100] / Mistakes: / Corrected version: / Tip:". Three things
+ * were wrong with that: nothing could be validated, an unvalidated score was rendered as
+ * if it meant something, and there was no way for the model to say "this is valid German
+ * phrased differently" other than by calling it a mistake.
+ *
+ * LANGUAGE: English, deliberately and explicitly. docs/german-only-plan.md governs
+ * quizzes (R1) and grammar explanations (R2/R3) and says nothing about writing feedback,
+ * so making it German would be inventing policy. It is pinned rather than left to the
+ * model's default, because that default is exactly what silently flipped A1/A2 grammar
+ * explanations into German — see docs/ai-audit.md §11.
+ */
+export function buildWritingFeedbackPrompt({
+  level,
+  chapterTitle,
+  task,
+  minWords,
+  text,
+}: {
+  level: string;
+  chapterTitle: string;
+  task: string;
+  minWords: number;
+  text: string;
+}) {
+  return `A learner has written a German text for a CEFR ${level} writing task. Assess it.
+
+Chapter: ${chapterTitle}
+Task: ${task}
+Minimum words required: ${minWords}
+
+Learner's text:
+"""
+${text}
+"""
+
+TWO FAILURES MATTER EQUALLY, and you must avoid both:
+
+  · Marking correct German as wrong. The learner stops trusting you.
+  · Missing a real mistake. The learner keeps making it.
+
+So: report EVERY genuine grammatical error, confidently and without hedging. Wrong
+auxiliary (habe/bin), wrong case, wrong gender, wrong verb position, wrong ending — these
+are errors, and staying silent about them is not caution, it is a failure to teach.
+
+At the same time, German usually allows several correct phrasings. If the learner's
+wording is grammatically valid, it is NOT an error, however you would have written it.
+
+Classify every observation:
+
+- "error"       — grammatically wrong. It breaks a rule of German. Report all of these.
+- "unnatural"   — grammatically valid, but a German speaker would rarely say it.
+                  A suggestion. Never call it a mistake.
+- "alternative" — valid German, simply a different choice from yours. Not a fault at all.
+
+The distinction is about GRAMMAR, not about taste. When something is genuinely
+ungrammatical, say so with high confidence. When it is merely not your preference, it
+belongs in "unnatural" or "alternative".
+
+Set "confidence" between 0 and 1: how sure you are that this classification is right.
+
+"correctedText" must fix EVERY error you found, and change nothing else. Do not restyle
+the learner's writing to your own taste — it is their text, and they should recognise it.
+If there are no errors, return their text unchanged and report an empty issues list.
+
+Write your feedback in ENGLISH. German belongs in the quoted examples and corrections.
+
+"cefrEstimate" is an estimate of the level this text demonstrates (A1-C2). It is a
+rough impression, not a placement test.
+
+Return valid JSON only.`;
+}
+
 export function createSchemaName(base: string) {
   return `sprako_${base}`;
 }
@@ -591,6 +696,7 @@ Nur gültiges JSON.`;
 }
 
 export const aiSchemaNames = {
+  writingFeedback: createSchemaName('writing_feedback'),
   wordEnrichment: createSchemaName('word_enrichment'),
   storyResult: createSchemaName('story_result'),
   grammarExplanation: createSchemaName('grammar_explanation'),
@@ -603,6 +709,7 @@ export const aiSchemaNames = {
 };
 
 export type PromptResultTypes = {
+  writingFeedback: AIWritingFeedback;
   wordEnrichment: AIWordEnrichment;
   storyResult: AIStoryResult;
   grammarExplanation: AIGrammarExplanation;

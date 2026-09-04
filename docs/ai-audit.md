@@ -483,3 +483,74 @@ English under *both* variants now.
 break a product rule in a completely different feature, and neither the type system nor
 the test suite will notice, because the output is still valid JSON of the right shape.
 Language and policy compliance need assertions of their own.
+
+---
+
+## 12. Structured writing feedback — shipped 2026-09-02
+
+Writing feedback shipped as a **free-text blob** whose only structure was four headings
+inside a prompt (`Score: [X/100] / Mistakes: / Corrected version: / Tip:`), assembled
+inline in `ChapterDetailPage.tsx` and rendered raw. Nothing could be validated, the score
+was displayed as if it meant something, and — the real defect — the model had **nowhere
+to put valid-but-different German except under "Mistakes"**.
+
+Now: `AIWritingFeedback` with a corrected text, classified issues, strengths, vocabulary
+and coherence notes, a labelled CEFR estimate, and recommended practice. The prompt moved
+into `src/lib/ai/prompts.ts`, removing one of the four prompt homes §16 warns about.
+
+### The three-way distinction, and why it is carried by the layout
+
+| kind | meaning | shown as |
+|---|---|---|
+| `error` | grammatically wrong | **Mistakes** (rose) |
+| `unnatural` | valid, but rarely said | **More natural** (amber) — a suggestion |
+| `alternative` | valid, simply a different choice | same group, never a fault |
+
+`alternative` exists so the model has somewhere to put valid-but-different phrasing
+instead of being forced to call it an error. The grouping is rendered as separate blocks
+because presenting an unconfident guess and a definite mistake under one heading is
+exactly what made the old output untrustworthy.
+
+Every `error` also carries a **confidence**; below 0.6 it is demoted to "Worth checking"
+rather than presented as a fault. The asymmetry is deliberate — a suppressed correction
+costs a little feedback, a confident wrong one teaches the learner that correct German is
+broken. An unrecognised `kind` degrades to `unnatural`, never to `error`.
+
+### Prompt balance — the second thing real calls caught
+
+The first version of this prompt led with "THE MOST IMPORTANT RULE: do not mark correct
+German as wrong" and "saying nothing is better than telling a learner their correct
+German is broken". Measured against two real texts:
+
+| text | before rebalancing | after |
+|---|---|---|
+| contains `habe gefahren` (needs `bin`) | **0 errors — missed it entirely** | 1 error, confidence 0.99, corrected |
+| entirely correct B1 German | 0 errors ✓ | 0 errors ✓ |
+
+Over-weighting one failure mode simply produced the other. A tutor that never corrects
+anything is as useless as one that corrects everything. The prompt now states that
+**both failures matter equally** — report every genuine grammatical error confidently,
+*and* leave valid German alone — and names the error classes worth reporting (auxiliary,
+case, gender, verb position, endings) so "caution" cannot be read as silence.
+
+Neither version would have been caught by the type system or the test suite: both
+returned valid JSON of the correct shape.
+
+### Migration path
+
+`writingReport` (structured) and `writingFeedback` (plain string) are separate pieces of
+state. Provider errors still render exactly as before, and a response that survives JSON
+parsing but contains nothing usable falls back to a plain message rather than rendering
+an empty report that would read as "your writing is perfect".
+
+Language is pinned to **English, explicitly**. `docs/german-only-plan.md` governs quizzes
+and grammar explanations and is silent on writing feedback, so making it German would be
+inventing policy — but leaving it to the model's default is what caused §11, so it is
+stated rather than assumed. **Open question for review:** should B1+ writing feedback be
+German, to match B1+ grammar explanations? That is a product decision, not mine.
+
+### Still not covered
+
+`pronunciationFeedback` remains a free-text blob and still analyses a Web Speech
+transcript, which contains no pronunciation. It is untouched here and its naming decision
+is still open (§3, finding 2).

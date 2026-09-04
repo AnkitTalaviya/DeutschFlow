@@ -38,6 +38,8 @@ import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
 import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import type { AppView } from '../../types';
+import type { AIWritingFeedback, AIWritingIssue } from '../../lib/ai/types';
+import { partitionIssues } from '../../lib/ai/writingFeedback';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
 import { colors, fonts, radius } from '../../lib/theme/tokens';
 import { ProgressBar } from '../ui/ProgressBar';
@@ -99,11 +101,15 @@ export function ChapterDetailPage({
 }: ChapterDetailPageProps) {
   const { t } = useTranslation();
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
-  const { generateText } = useAIClient();
+  const { generateText, checkWriting } = useAIClient();
   const { speak, stop, error: speechError, mobileTip } = useSpeechSynthesis();
   const [listeningRate, setListeningRate] = useState(1.0);
   const [activePanel, setActivePanel] = useState<ActivePanel>(null);
   const [writingText, setWritingText] = useState('');
+  // Two slots on purpose. `writingReport` is the structured result; `writingFeedback`
+  // stays for provider errors, which are still plain strings and still render the way
+  // they always did.
+  const [writingReport, setWritingReport] = useState<AIWritingFeedback | null>(null);
   const [writingFeedback, setWritingFeedback] = useState<string | null>(null);
   const [writingChecking, setWritingChecking] = useState(false);
   const [speakingTranscript, setSpeakingTranscript] = useState('');
@@ -372,29 +378,27 @@ export function ChapterDetailPage({
 
     setWritingChecking(true);
     setWritingFeedback(null);
+    setWritingReport(null);
     try {
-      const feedback = await generateText({
-        level: chapter.level,
-        feature: 'writingFeedback',
-        prompt: [
-          // The tutor role now comes from the system instruction (buildSystemInstruction,
-          // feature 'writingFeedback'). Restating it here is what made the model read two
-          // conflicting personas in one request.
-          `Grade this CEFR ${chapter.level} writing task.`,
-          `Chapter: ${chapter.title}`,
-          `Writing prompt: ${chapter.writingPrompt.prompt}`,
-          `Minimum words required: ${chapter.writingPrompt.minWords}`,
-          `Student answer:\n${writingText}`,
-          '',
-          'Give your feedback as plain readable text (no JSON, no code blocks). Use this structure:',
-          'Score: [X/100]',
-          'Mistakes: [list each error]',
-          'Corrected version: [rewrite the student text correctly]',
-          'Tip: [one actionable improvement suggestion]',
-        ].join('\n'),
+      // The prompt moved into src/lib/ai/prompts.ts. It used to be assembled here, which
+      // is how writing feedback ended up with a shape nothing could validate and a
+      // "Score: [X/100]" that was rendered as if it meant something.
+      const report = await checkWriting({
+        level:        chapter.level,
+        chapterTitle: chapter.title,
+        task:         chapter.writingPrompt.prompt,
+        minWords:     chapter.writingPrompt.minWords,
+        text:         writingText,
       });
-      setWritingFeedback(feedback.trim());
-      markActivity(`${chapter.id}-${ACTIVITY_ANCHOR.writing}`, { writingCompleted: true });
+
+      if (report) {
+        setWritingReport(report);
+        markActivity(`${chapter.id}-${ACTIVITY_ANCHOR.writing}`, { writingCompleted: true });
+      } else {
+        // Valid JSON, nothing usable in it. Better to say so than to render an empty
+        // report that looks like "your writing is perfect".
+        setWritingFeedback(t('chapterDetail.feedbackUnavailable'));
+      }
     } catch (error) {
       setWritingFeedback(formatProviderError(error));
     } finally {
@@ -1062,6 +1066,7 @@ export function ChapterDetailPage({
                     {t('chapterDetail.checkWithAI')}
                   </button>
                 </div>
+                {writingReport && <WritingReportView report={writingReport} />}
                 {writingFeedback && (
                   <div style={{
                     marginTop: 16, whiteSpace: 'pre-wrap', borderRadius: radius['2xl'],
@@ -1192,6 +1197,107 @@ function PanelTitle({
       }}>
         {title}
       </h3>
+    </div>
+  );
+}
+
+/**
+ * Structured writing feedback.
+ *
+ * The grouping is the point, so it is carried by the layout rather than left in the
+ * prose: mistakes, suggestions and unconfident guesses each get their own block with its
+ * own colour. Rendering them as one list — which is what the old free-text "Mistakes:"
+ * heading did — is what teaches a learner that their correct German is broken.
+ */
+function WritingReportView({ report }: { report: AIWritingFeedback }) {
+  const { t } = useTranslation();
+  const { errors, suggestions, uncertain } = partitionIssues(report);
+
+  const block: CSSProperties = {
+    marginTop: 12, borderRadius: radius['2xl'], padding: 14,
+    fontFamily: fonts.body, fontSize: 14, lineHeight: 1.6,
+  };
+
+  const heading: CSSProperties = {
+    margin: '0 0 8px', fontSize: 11, fontWeight: 800,
+    letterSpacing: '0.16em', textTransform: 'uppercase',
+  };
+
+  const renderIssues = (
+    items: AIWritingIssue[],
+    label: string,
+    accent: string,
+    tint: string,
+  ) => items.length > 0 && (
+    <div style={{ ...block, border: `${accent}40 1px solid`, background: tint }}>
+      <p style={{ ...heading, color: accent }}>{label}</p>
+      <div style={{ display: 'grid', gap: 10 }}>
+        {items.map((issue, index) => (
+          <div key={`${issue.original}-${index}`}>
+            <p style={{ margin: 0, color: colors.text.primary }}>
+              <span style={{ textDecoration: 'line-through', opacity: 0.7 }}>{issue.original}</span>
+              {issue.corrected && (
+                <>
+                  {' → '}
+                  <strong style={{ color: accent }}>{issue.corrected}</strong>
+                </>
+              )}
+            </p>
+            <p style={{ margin: '2px 0 0', fontSize: 13, color: colors.text.tertiary }}>
+              {issue.category}: {issue.explanation}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+
+  return (
+    <div style={{ marginTop: 16 }}>
+      {report.correctedText && (
+        <div style={{ ...block, marginTop: 0, border: `${colors.semantic.success}40 1px solid`, background: 'rgba(107,226,181,0.06)' }}>
+          <p style={{ ...heading, color: colors.semantic.success }}>{t('chapterDetail.correctedVersion')}</p>
+          <p style={{ margin: 0, whiteSpace: 'pre-wrap', color: colors.text.primary }}>{report.correctedText}</p>
+        </div>
+      )}
+
+      {renderIssues(errors, t('chapterDetail.mistakes'), colors.semantic.error, 'rgba(255,122,138,0.06)')}
+      {renderIssues(suggestions, t('chapterDetail.moreNatural'), colors.semantic.attention, 'rgba(255,178,62,0.06)')}
+      {/* Shown as "worth checking", never as a fault — the model said it was unsure. */}
+      {renderIssues(uncertain, t('chapterDetail.worthChecking'), colors.text.tertiary, 'rgba(153,153,163,0.06)')}
+
+      {report.strengths.length > 0 && (
+        <div style={{ ...block, border: `${colors.semantic.success}40 1px solid`, background: 'rgba(107,226,181,0.06)' }}>
+          <p style={{ ...heading, color: colors.semantic.success }}>{t('chapterDetail.strengths')}</p>
+          <ul style={{ margin: 0, paddingLeft: 18, color: colors.text.secondary }}>
+            {report.strengths.map((s, i) => <li key={i}>{s}</li>)}
+          </ul>
+        </div>
+      )}
+
+      {(report.vocabularyFeedback || report.coherenceFeedback || report.recommendedPractice.length > 0) && (
+        <div style={{ ...block, border: 'rgba(123,140,255,0.25) 1px solid', background: 'rgba(123,140,255,0.06)' }}>
+          {report.vocabularyFeedback && (
+            <p style={{ margin: 0, color: colors.text.secondary }}>{report.vocabularyFeedback}</p>
+          )}
+          {report.coherenceFeedback && (
+            <p style={{ margin: '8px 0 0', color: colors.text.secondary }}>{report.coherenceFeedback}</p>
+          )}
+          {report.recommendedPractice.length > 0 && (
+            <ul style={{ margin: '8px 0 0', paddingLeft: 18, color: colors.text.secondary }}>
+              {report.recommendedPractice.map((p, i) => <li key={i}>{p}</li>)}
+            </ul>
+          )}
+        </div>
+      )}
+
+      {report.cefrEstimate && (
+        // Labelled an estimate in the copy itself — it is a model's impression of one
+        // short text, not a placement.
+        <p style={{ margin: '10px 2px 0', fontSize: 12, color: colors.text.quaternary }}>
+          {t('chapterDetail.cefrEstimate', { level: report.cefrEstimate })}
+        </p>
+      )}
     </div>
   );
 }

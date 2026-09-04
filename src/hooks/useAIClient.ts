@@ -12,9 +12,11 @@ import {
   buildStoryPrompt,
   buildSystemInstruction,
   buildThemedVocabularyPrompt,
+  buildWritingFeedbackPrompt,
   buildWordEnrichmentPrompt,
   buildWordSuggestionsPrompt,
 } from '../lib/ai/prompts';
+import { normalizeWritingFeedback } from '../lib/ai/writingFeedback';
 import type {
   AIDailyVocabularyEntry,
   AIDictionaryEntry,
@@ -69,6 +71,43 @@ export function useAIClient() {
         schemaName: aiSchemaNames.wordEnrichment,
         feature: 'dictionaryLookup',
       });
+    },
+    [requireClient],
+  );
+
+  /**
+   * Structured writing feedback. Replaces the free-text blob whose "shape" was four
+   * headings in a prompt and whose score nothing validated.
+   *
+   * Returns null when the model's answer cannot be salvaged into a report — the caller
+   * keeps its existing error path rather than rendering an empty one. A malformed
+   * individual issue is dropped, not fatal.
+   */
+  const checkWriting = useCallback(
+    async ({
+      level,
+      chapterTitle,
+      task,
+      minWords,
+      text,
+    }: {
+      level: string;
+      chapterTitle: string;
+      task: string;
+      minWords: number;
+      text: string;
+    }) => {
+      const activeClient = requireClient();
+
+      const raw = await activeClient.generateJSON<unknown>({
+        prompt: buildWritingFeedbackPrompt({ level, chapterTitle, task, minWords, text }),
+        systemInstruction: buildSystemInstruction('writingFeedback', level),
+        responseSchema: aiSchemas.writingFeedback,
+        schemaName: aiSchemaNames.writingFeedback,
+        feature: 'writingFeedback',
+      });
+
+      return normalizeWritingFeedback(raw);
     },
     [requireClient],
   );
@@ -259,6 +298,7 @@ export function useAIClient() {
 
   return {
     generateText,
+    checkWriting,
     enrichWord,
     generateStory,
     explainGrammar,
