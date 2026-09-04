@@ -338,9 +338,92 @@ stated as a floor rather than presented as the whole bill.
 deploy — it was deliberately not run by hand against production. Until then `ai:cost`
 exits with `column "input_tokens" does not exist`, which is the correct behaviour.
 
-### Benchmark spend, now that it can be priced
+### Benchmark spend, now that it can be priced (§9 continued)
 
 Applying the confirmed rates to the ~41k input / ~5.6k output tokens the benchmark runs
 consumed: roughly **$0.05 at peak rates**, split about $0.013 flash and $0.037 pro. Against
 a $12/month ceiling, the entire evidence base for every decision in this document cost
 well under a cent per conclusion.
+
+---
+
+## 10. Learner error memory — shipped 2026-09-02
+
+The §3 gap: nothing aggregated per-item mistakes up to a grammar concept. `srsItem`
+counted mistakes per **card**, `grammarProgress` kept a **best** quiz score, and the
+conversation processor stubbed a `grammar_progress` row with `onConflictDoNothing` — so
+it could record *that* a concept was once missed and could never record that it was
+missed again. Failing "mit dem/den" across twenty cards produced twenty unrelated facts
+and no insight.
+
+**Additive migration `0015`** — a new `topic_mastery` table. Nothing existing was
+touched: `grammarProgress` still means "have you completed the lesson", and this means
+"are you still getting it wrong, lately". Overwriting the former with the latter would
+have destroyed completion history the app already displays.
+
+### Three design decisions
+
+**1. Aggregate on a small stable taxonomy, not on the obvious keys.** Neither candidate
+works: the 230 content topic ids are too fine to accumulate signal (a learner failing
+`a1-dative-intro` and `a2-dative-verbs` is failing *one* thing), and `conceptTag` is
+free text a model invents per conversation turn. Both now map **into** a 21-concept
+taxonomy in `lib/topic-mastery.ts`. An unrecognised tag lands in `other` rather than
+being dropped — the learner still got something wrong, and a growing `other` bucket is
+how we learn the taxonomy needs extending.
+
+Ordering in that map is deliberate: `a1-prepositions-dative` and the model's
+`dativ_nach_praeposition` both resolve to **`prepositions`**, not `case-dative`, because
+"Dativ after prepositions" is the thing a learner actually drills. Splitting it across
+two buckets would scatter one weakness.
+
+**2. Decay, not a running total.** Scores halve every 21 days, so a mistake from March
+cannot outrank one from yesterday and the model always reflects the learner as they are
+now. A 180-day-old error decays to under 3% of its original weight.
+
+**3. Decay lazily, on write.** No scheduled job, no worker dependency, no cost. Readers
+decay to *now* before ranking, so a row untouched for months is stale in storage but
+correct on read.
+
+### The ranking formula, and the test that fixed it
+
+`practicePriority = errorScore × weakness` — how much wrongness there is, weighted by
+how wrong-prone the concept is, both inputs already decayed.
+
+The obvious formula, `errors / (1 + successes)`, is **wrong**, and a test caught it
+before it shipped: the success count cancels the error magnitude, so two errors on a
+never-practised concept (2 / 1 = 2) outranked twenty recent errors mixed with twelve
+successes (20 / 13 = 1.5). Multiplying keeps both signals — 20 errors at a 61% error
+rate scores 12.1 against the newcomer's 1.3, which is the right order to hand a learner.
+
+Because decay scales both factors, urgency fades quadratically: a 90-day-old error ranks
+~77× below the same error made yesterday.
+
+`weakness` is reported separately and deliberately does *not* track priority. They
+answer different questions — priority ranks what to do next, weakness says how shaky the
+concept is. Two errors and nothing else is very shaky but barely urgent.
+
+### Signals wired
+
+| source | signal | precision |
+|---|---|---|
+| grammar quiz submission | `correctCount` successes, `totalQuestions − correctCount` errors | exact topic id |
+| conversation correction | 1 error per correction | normalised `conceptTag` |
+
+Writes are best-effort and swallow their own errors: a learner finishing a quiz must
+never see a failure because an analytics table was busy. The read-modify-write takes a
+row lock, because decay is multiplicative and two concurrent reviews reading the same
+pre-decay score would lose one increment — the same guard `ai-gateway.ts` uses for
+credits.
+
+### Reading it
+
+`GET /api/grammar/practice-next?limit=5` returns ranked concepts with `priority`,
+`weakness`, lifetime counts, and a `topicId` to open the lesson that fixes it. Read-only:
+nothing is persisted by asking.
+
+**Not yet wired into the UI.** `WeakAreasCard` still ranks by `grammarProgress`, so the
+dashboard does not use this yet — that is the next slice, and it touches a PRESERVE-LIST
+screen, so it is deliberately separate from the data work.
+
+Like §9, the migration applies on the next Heroku deploy via the `release:` phase and
+was not run by hand against production.

@@ -10,6 +10,7 @@ import { and, eq, lt } from 'drizzle-orm';
 import { db }           from '../db/client.js';
 import { notification, userStreak, conversationTurn, srsItem, grammarProgress } from '../db/schema.js';
 import { logger }       from '../lib/logger.js';
+import { recordMasterySignal } from '../lib/topic-mastery-store.js';
 import type { NotificationJobData, StreakCleanupJobData, ConversationReviewJobData } from '../lib/queue.js';
 import type { CorrectionNote } from '../db/schema.js';
 
@@ -97,6 +98,18 @@ export async function processConversationReview(job: Job<ConversationReviewJobDa
         .values({ userId, topicId: note.conceptTag })
         .onConflictDoNothing();
       grammarStubs++;
+
+      // The stub above is idempotent, so it records THAT a concept was once missed and
+      // can never record that it was missed again. This counts every occurrence into
+      // the decayed memory, which is what turns "failed Dativ once" into "keeps failing
+      // Dativ". conceptTag is free text the model invented, so it is normalised rather
+      // than trusted as a key.
+      await recordMasterySignal({
+        userId,
+        rawTopic:  note.conceptTag,
+        errors:    1,
+        successes: 0,
+      });
     }
   }
 

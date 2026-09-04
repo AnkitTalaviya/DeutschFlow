@@ -139,10 +139,10 @@
     },
     {
       "name": "analytics",
-      "summary": "Learning session tracking, XP, streak, badges: backend session logging and anomaly detection.",
+      "summary": "Learning session tracking, XP, streak, badges, and the decayed per-concept error memory that answers what a learner should practise next.",
       "status": "shipping",
       "preserve": true,
-      "globs": ["src/hooks/useLearningSession.ts", "src/components/xp/**", "src/data/badges.ts", "backend/src/routes/sessions.ts", "backend/src/lib/xp.ts", "backend/src/lib/streak.ts"]
+      "globs": ["src/hooks/useLearningSession.ts", "src/components/xp/**", "src/data/badges.ts", "backend/src/routes/sessions.ts", "backend/src/lib/xp.ts", "backend/src/lib/streak.ts", "backend/src/lib/topic-mastery.ts", "backend/src/lib/topic-mastery-store.ts", "backend/src/lib/ai-pricing.ts", "backend/src/scripts/ai-cost.ts"]
     },
     {
       "name": "platform",

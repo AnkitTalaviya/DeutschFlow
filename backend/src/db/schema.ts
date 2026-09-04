@@ -190,6 +190,42 @@ export const grammarProgress = pgTable('grammar_progress', {
   uniqueIndex('grammar_progress_user_topic_idx').on(t.userId, t.topicId),
 ]);
 
+/**
+ * Decayed per-concept error memory — "what does this learner keep getting wrong?"
+ *
+ * grammarProgress already records a BEST quiz score, which never falls: score 90% once
+ * and the app believes you know Dativ forever. And nothing joined per-item mistakes up
+ * to a concept, so failing "mit dem/den" across twenty different vocabulary cards
+ * produced twenty unrelated facts and no insight.
+ *
+ * This is additive and separate on purpose. grammarProgress means "have you completed
+ * the lesson"; this means "are you still getting it wrong, lately". Overwriting the
+ * former with the latter would destroy completion history the app already shows.
+ *
+ * Keyed on `concept` — a small stable taxonomy (see lib/topic-mastery.ts) rather than
+ * one of the 230 content topic ids or the free text a model invents for conceptTag.
+ * Both of those map INTO this; neither is stable enough to be a key.
+ */
+export const topicMastery = pgTable('topic_mastery', {
+  id:           serial('id').primaryKey(),
+  userId:       text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  concept:      text('concept').notNull(),
+  /** Time-decayed. Frequency and recency in one number — see HALF_LIFE_DAYS. */
+  errorScore:   real('error_score').notNull().default(0),
+  successScore: real('success_score').notNull().default(0),
+  /** Lifetime totals, never decayed — for showing a learner their real history. */
+  errorCount:   integer('error_count').notNull().default(0),
+  successCount: integer('success_count').notNull().default(0),
+  /** Most recent concrete topic seen for this concept, so "practice next" can open a lesson. */
+  lastTopicId:  text('last_topic_id'),
+  lastErrorAt:  timestamp('last_error_at'),
+  /** When the scores were last decayed. Decay is applied lazily on write, never by a cron. */
+  decayedAt:    timestamp('decayed_at').notNull().defaultNow(),
+  updatedAt:    timestamp('updated_at').notNull().defaultNow(),
+}, (t) => [
+  uniqueIndex('topic_mastery_user_concept_idx').on(t.userId, t.concept),
+]);
+
 export const grammarQuizAttempt = pgTable('grammar_quiz_attempt', {
   id:              serial('id').primaryKey(),
   userId:          text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),

@@ -7,6 +7,7 @@ import { requireAuth } from '../middleware/auth.js';
 import { getGrammarTopicById } from '../content/grammar/index.js';
 import { logger } from '../lib/logger.js';
 import { logSecurityEvent } from '../lib/security-events.js';
+import { getPracticePriorities, recordMasterySignal } from '../lib/topic-mastery-store.js';
 
 const router = Router();
 
@@ -173,6 +174,18 @@ router.post('/quiz/attempt', requireAuth, async (req, res) => {
       });
     }
 
+    // Feed the decayed error memory. grammarProgress above keeps a BEST score, which
+    // never falls once earned; this records how the learner is doing LATELY, so a topic
+    // aced in March and fumbled all week stops looking mastered.
+    // Awaited before responding only because it is cheap; it swallows its own errors.
+    await recordMasterySignal({
+      userId:    req.userId,
+      rawTopic:  topicId,
+      errors:    totalQuestions - correctCount,
+      successes: correctCount,
+      topicId,
+    });
+
     res.json({ score, newBest });
     logger.info('grammar:quiz:attempt', {
       userId: req.userId, topicId, score, durationSeconds, cid: req.correlationId,
@@ -197,6 +210,37 @@ router.get('/quiz/history/:topicId', requireAuth, async (req, res) => {
   } catch (err) {
     console.error('[GET /grammar/quiz/history]', err);
     res.status(500).json({ error: 'Failed to load quiz history.' });
+  }
+});
+
+// ── GET /api/grammar/practice-next ────────────────────────────────────────────
+// What is this learner still getting wrong, lately?
+//
+// Ranked by decayed error memory, so it answers with what is true now rather than what
+// was ever true. Read-only: nothing is persisted by asking.
+
+router.get('/practice-next', requireAuth, async (req, res) => {
+  try {
+    const limit = Math.min(Math.max(Number(req.query['limit']) || 5, 1), 20);
+    const priorities = await getPracticePriorities(req.userId, limit);
+
+    res.json({
+      concepts: priorities.map((p) => ({
+        concept:      p.concept,
+        // Rounded: these are relative rankings, and full float precision would invite
+        // a client to render a false sense of exactness.
+        priority:     Number(p.priority.toFixed(3)),
+        weakness:     Number(p.weakness.toFixed(3)),
+        errorCount:   p.errorCount,
+        successCount: p.successCount,
+        // Where to send the learner to actually fix it.
+        topicId:      p.lastTopicId,
+        lastErrorAt:  p.lastErrorAt,
+      })),
+    });
+  } catch (err) {
+    logger.error('grammar:practice-next failed', { userId: req.userId, cid: req.correlationId }, err);
+    res.status(500).json({ error: 'Failed to load practice priorities.' });
   }
 });
 
