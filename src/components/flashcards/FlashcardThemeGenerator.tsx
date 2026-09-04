@@ -22,7 +22,8 @@ import { FlashcardThemePicker } from './FlashcardThemePicker';
 interface FlashcardThemeGeneratorProps {
   defaultLevel: CEFRLevel;
   existingItems: SRSItem[];
-  onSaveCards: (cards: FlashcardDraft[], studyNow: boolean) => Promise<void>;
+  /** Saves the previewed cards to the deck and opens them as a session. */
+  onSaveCards: (cards: FlashcardDraft[]) => Promise<void>;
 }
 
 const ANY_LEVEL = 'ANY' as const;
@@ -206,12 +207,15 @@ export function FlashcardThemeGenerator({
     }
   };
 
-  const handleSave = async (studyNow: boolean) => {
+  // One action, not two. "Save Deck" saved the cards and left the learner on a
+  // screen that had nothing studyable on it — new cards are never "due", so the
+  // deck's own CTA was dead. Saving is now what studying does on the way in.
+  const handleSave = async () => {
     if (!previewCards) return;
     setSaving(true);
     setError(null);
     try {
-      await onSaveCards(previewCards, studyNow);
+      await onSaveCards(previewCards);
       setPreviewCards(null);
       setMessage(t('srs.savedCards', { count: previewCards.length }));
     } catch (e) {
@@ -263,14 +267,7 @@ export function FlashcardThemeGenerator({
               <span className="hidden sm:inline">{t('srs.pdf.download')}</span>
             </button>
             <button
-              onClick={() => void handleSave(false)}
-              disabled={saving}
-              className="rounded-xl border border-df-line px-4 py-2 text-xs font-bold text-df-tx2 hover:bg-df-s3 disabled:opacity-50"
-            >
-              {saving ? t('srs.saving') : t('srs.saveDeck')}
-            </button>
-            <button
-              onClick={() => void handleSave(true)}
+              onClick={() => void handleSave()}
               disabled={saving}
               className="flex items-center gap-2 rounded-xl bg-df-coral px-4 py-2 text-xs font-bold text-white hover:bg-df-coral-dim disabled:bg-df-coral/10 dark:disabled:bg-df-coral/10"
             >

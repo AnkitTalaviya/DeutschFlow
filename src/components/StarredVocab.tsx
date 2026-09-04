@@ -8,6 +8,7 @@ import { SRSItem, AppView } from '../types';
 import { cn } from '../lib/utils';
 import { GenderChip } from './ui';
 import { resolveArticle } from '../lib/srs/defaults';
+import { isCardDue } from '../lib/srs/filters';
 import { SRS_PRESET_KEY } from '../lib/search/keys';
 import { dedupeVocab, vocabKey } from '../lib/srs/dedupe';
 
@@ -25,12 +26,19 @@ const FILTERS: { id: VocabFilter; key: string }[] = [
   { id: 'all',       key: 'starred.filterAll' },
 ];
 
-/** Practising from a filter drills that same set, not a generic deck. */
-const PRESET_FOR_FILTER: Record<VocabFilter, string> = {
-  starred: 'starred',
-  difficult: 'learn_again',
-  all: 'due',
-};
+/**
+ * Practising from a filter drills that same set, not a generic deck.
+ *
+ * "All" cannot simply mean "due": a deck of freshly saved words has nothing due
+ * — new cards are never due by design — so Wiederholen answered "no flashcards
+ * match this practice group yet" for the one set the learner could see. Fall
+ * back to the new cards, which is what there is to do.
+ */
+function presetForFilter(filter: VocabFilter, items: SRSItem[]): string {
+  if (filter === 'starred') return 'starred';
+  if (filter === 'difficult') return 'learn_again';
+  return items.some((item) => isCardDue(item)) ? 'due' : 'new';
+}
 
 export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => void; onBack?: () => void }) {
   const { t } = useTranslation();
@@ -167,7 +175,7 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
           <button
             onClick={() => {
               try {
-                window.sessionStorage.setItem(SRS_PRESET_KEY, PRESET_FOR_FILTER[filter]);
+                window.sessionStorage.setItem(SRS_PRESET_KEY, presetForFilter(filter, items));
               } catch { /* private mode — Wiederholen opens unfiltered */ }
               setView('srs');
             }}

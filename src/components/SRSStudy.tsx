@@ -23,7 +23,7 @@ import {
   sortDeckForStudy,
   type DeckFiltersState,
 } from '../lib/srs/filters';
-import { isFlashcardEditable } from '../lib/srs/defaults';
+import { buildDuplicateKey, isFlashcardEditable } from '../lib/srs/defaults';
 import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
 import { recordFlashcardStudyCompletion } from '../lib/progress/studyProgress';
 import {
@@ -322,6 +322,16 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     learningDeckIntentRef.current = null;
     beginSession(nextDeck, buildSessionTitle(nextFilters));
     return true;
+  };
+
+  // Nothing due and nothing new: the deck really is ahead of schedule. "Study
+  // ahead" has to drop the due-only filter, or the only button on the hero is a
+  // dead one — which is exactly what a freshly saved deck used to show.
+  const startStudyAhead = () => {
+    const nextFilters: DeckFiltersState = { ...DEFAULT_DECK_FILTERS, dueOnly: false };
+    setFilters(nextFilters);
+    resetQuickPracticePreset();
+    startStudyWithFilters(nextFilters);
   };
 
   const applyQuickPracticePreset = (preset: QuickPracticePreset) => {
@@ -749,22 +759,39 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     });
   };
 
-  const handleSaveGeneratedCards = async (drafts: FlashcardDraft[], studyNow: boolean) => {
+  const handleSaveGeneratedCards = async (drafts: FlashcardDraft[]) => {
     const preparedDrafts = drafts.map((draft) => ({
       ...draft,
       level: draft.level ?? profile?.level ?? GERMAN_LEVELS[0],
     }));
 
-    if (!studyNow) {
-      await bulkAddCards(preparedDrafts);
-      return;
-    }
-
     completionKeyRef.current = '';
     learningDeckIntentRef.current = null;
     const sessionTitle = `${drafts[0]?.theme ?? 'Generated Deck'} / ${drafts[0]?.level ?? profile?.level ?? 'A1'}`;
     const result = await bulkAddCards(preparedDrafts);
-    beginSession(result.items, sessionTitle);
+
+    // bulkAddCards returns only the cards it *created*. Re-opening a deck that is
+    // already saved creates nothing, so starting the session from that list left
+    // the learner back on this screen with a "saved!" message and no session.
+    // Resolve every previewed card against the deck instead — saved just now, or
+    // saved on an earlier visit.
+    const deckByKey = new Map(
+      [...itemsRef.current, ...result.items].map((item) => [
+        buildDuplicateKey({ word: item.word, article: item.article, level: item.level, theme: item.theme }),
+        item,
+      ]),
+    );
+    const deck = preparedDrafts
+      .map((draft) => deckByKey.get(
+        buildDuplicateKey({ word: draft.word, article: draft.article, level: draft.level, theme: draft.theme }),
+      ))
+      .filter((item): item is SRSItem => Boolean(item));
+
+    if (deck.length === 0) {
+      throw new Error(t('srs.studyNowEmpty'));
+    }
+
+    beginSession(deck, sessionTitle);
   };
 
   // Asked before a part-finished deck reopens: carry on, or start clean.
@@ -1060,8 +1087,13 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           </div>
         ) : (
           <div className="mb-4">
+            {/* "You are ahead" is a lie while new cards sit unlearned — and it was
+                the line a learner saw right after saving their first deck. */}
             <p className="text-3xl font-black tracking-tight">
-              {loading ? '—' : stats.due > 0 ? t('srs.dueCount', { count: stats.due }) : t('srs.noCardsDue')}
+              {loading ? '—'
+                : stats.due > 0 ? t('srs.dueCount', { count: stats.due })
+                : stats.newCards > 0 ? t('srs.newWaiting', { count: stats.newCards })
+                : t('srs.noCardsDue')}
             </p>
             <p className="mt-1 text-sm font-medium text-white/70">
               {t('srs.masteryStats', { mastery: masteryPercent, new: stats.newCards, revisit: stats.learnAgain })}
@@ -1090,14 +1122,25 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
               >
                 {t('srs.reviewDue', { count: stats.due })}
               </button>
+            ) : stats.newCards > 0 ? (
+              // New cards are deliberately not "due" (filters.ts), so the due-only
+              // deck is empty and this used to render a disabled "Study All".
+              // Learning them is the one thing there is to do here.
+              <button
+                type="button"
+                onClick={() => applyQuickPracticePreset('new')}
+                className="flex-1 rounded-2xl bg-df-s1 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] transition-colors hover:bg-[#FAF6EC] active:scale-[0.98]"
+              >
+                {t('srs.learnNew', { count: stats.newCards })}
+              </button>
             ) : (
               <button
                 type="button"
-                onClick={startStudy}
-                disabled={filteredDeck.length === 0}
-                className="flex-1 rounded-2xl bg-df-s1 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] disabled:opacity-50"
+                onClick={startStudyAhead}
+                disabled={items.length === 0}
+                className="flex-1 rounded-2xl bg-df-s1 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] transition-colors hover:bg-[#FAF6EC] active:scale-[0.98] disabled:opacity-50"
               >
-                {t('srs.studyAll', { count: items.length })}
+                {t('srs.studyAhead')}
               </button>
             )}
             {stats.due > 0 && items.length > stats.due && (
