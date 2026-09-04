@@ -1,6 +1,7 @@
 // Gemini is the BYOK provider: it is only ever reached with a key the user
 // supplied themselves. Credit-metered traffic goes to DeepSeek (see deepseek.ts).
 import { AIProviderError } from './ai-errors.js';
+import { NO_USAGE, type ProviderUsage } from './ai-pricing.js';
 
 const BASE_URL      = 'https://generativelanguage.googleapis.com/v1beta/models';
 const DEFAULT_MODEL = 'gemini-2.5-flash';
@@ -29,6 +30,15 @@ export interface GeminiRequest {
   apiKey:            string;
 }
 
+/**
+ * Text plus token usage. The learner's own key pays for this call, so the usage is
+ * recorded for visibility but always priced at zero cost to the application.
+ */
+export interface GeminiResult {
+  text:  string;
+  usage: ProviderUsage;
+}
+
 export class GeminiError extends AIProviderError {
   constructor(message: string, status = 500) {
     super(message, status);
@@ -36,7 +46,7 @@ export class GeminiError extends AIProviderError {
   }
 }
 
-export async function callGemini(req: GeminiRequest): Promise<string> {
+export async function callGemini(req: GeminiRequest): Promise<GeminiResult> {
   const apiKey = req.apiKey;
   if (!apiKey) throw new GeminiError('No Gemini API key configured.', 500);
 
@@ -80,6 +90,22 @@ export async function callGemini(req: GeminiRequest): Promise<string> {
     throw new GeminiError(`Gemini ${res.status}: ${await res.text()}`, res.status >= 500 ? 502 : 400);
   }
 
-  const data = await res.json() as { candidates?: Array<{ content: { parts: Array<{ text: string }> } }> };
-  return data.candidates?.[0]?.content?.parts?.[0]?.text ?? '';
+  const data = await res.json() as {
+    candidates?: Array<{ content: { parts: Array<{ text: string }> } }>;
+    usageMetadata?: {
+      promptTokenCount?:        number;
+      candidatesTokenCount?:    number;
+      cachedContentTokenCount?: number;
+    };
+  };
+
+  const usage: ProviderUsage = data.usageMetadata
+    ? {
+        inputTokens:       data.usageMetadata.promptTokenCount        ?? null,
+        outputTokens:      data.usageMetadata.candidatesTokenCount    ?? null,
+        cachedInputTokens: data.usageMetadata.cachedContentTokenCount ?? null,
+      }
+    : NO_USAGE;
+
+  return { text: data.candidates?.[0]?.content?.parts?.[0]?.text ?? '', usage };
 }

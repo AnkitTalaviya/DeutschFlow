@@ -419,10 +419,28 @@ export const aiUsageLog = pgTable('ai_usage_log', {
   success:         boolean('success').notNull(),
   errorCode:       text('error_code'),
   durationMs:      integer('duration_ms').notNull().default(0),
+  // ── Cost observability (additive; every column nullable) ────────────────────
+  // Nullable on purpose: NULL means "the provider did not report this", which is a
+  // different fact from zero. Rows written before this migration keep NULL rather
+  // than claiming a free call, and estimateCostMicroUsd() refuses to price them.
+  inputTokens:       integer('input_tokens'),
+  outputTokens:      integer('output_tokens'),
+  /** Portion of inputTokens served from the provider's prefix cache. */
+  cachedInputTokens: integer('cached_input_tokens'),
+  /**
+   * Cost to the APPLICATION in micro-USD (1e-6), derived from published list prices
+   * at peak rates — an upper bound, never an amount actually billed. BYOK rows are 0
+   * because the learner's own key paid. The name says `estimated` so no report can
+   * present it as invoiced spend.
+   */
+  estimatedCostMicroUsd: integer('estimated_cost_micro_usd'),
   createdAt:       timestamp('created_at').notNull().defaultNow(),
 }, (t) => [
   index('ai_usage_user_idx').on(t.userId),
   index('ai_usage_created_idx').on(t.userId, t.createdAt),
+  // Per-feature spend reports scan by feature over a date range; without this they
+  // are a full table scan on a table that grows with every AI call.
+  index('ai_usage_feature_idx').on(t.feature, t.createdAt),
 ]);
 
 // ── User streak (authoritative streak tracking, 1:1 with user) ───────────────

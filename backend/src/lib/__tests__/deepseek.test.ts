@@ -13,10 +13,13 @@ const BASE = {
 };
 
 /** Shapes a DeepSeek chat-completion response with the given content. */
-function reply(content: string, finish_reason = 'stop') {
+function reply(content: string, finish_reason = 'stop', usage?: Record<string, number>) {
   return {
     ok:   true,
-    json: async () => ({ choices: [{ message: { content }, finish_reason }] }),
+    json: async () => ({
+      choices: [{ message: { content }, finish_reason }],
+      ...(usage ? { usage } : {}),
+    }),
   } as unknown as Response;
 }
 
@@ -92,12 +95,12 @@ describe('callDeepSeek request shape', () => {
 describe('callDeepSeek response handling', () => {
   it('strips markdown fences the model was told not to add', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => reply('```json\n{"a":1}\n```')));
-    await expect(callDeepSeek({ ...BASE, json: true })).resolves.toBe('{"a":1}');
+    await expect(callDeepSeek({ ...BASE, json: true })).resolves.toMatchObject({ text: '{"a":1}' });
   });
 
   it('leaves plain-text replies untouched', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => reply('Der Zug faehrt um neun.')));
-    await expect(callDeepSeek({ ...BASE })).resolves.toBe('Der Zug faehrt um neun.');
+    await expect(callDeepSeek({ ...BASE })).resolves.toMatchObject({ text: 'Der Zug faehrt um neun.' });
   });
 
   it('reports truncation rather than handing back unparseable JSON', async () => {
@@ -109,6 +112,34 @@ describe('callDeepSeek response handling', () => {
     // This is what a reasoning model does when thinking eats the whole budget.
     vi.stubGlobal('fetch', vi.fn(async () => reply('')));
     await expect(callDeepSeek({ ...BASE })).rejects.toThrow(/empty response/);
+  });
+});
+
+describe('callDeepSeek usage reporting', () => {
+  it('reports the token counts the provider returned', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => reply('ok', 'stop', {
+      prompt_tokens: 120, completion_tokens: 8, prompt_cache_hit_tokens: 96,
+    })));
+
+    await expect(callDeepSeek({ ...BASE })).resolves.toMatchObject({
+      usage: { inputTokens: 120, outputTokens: 8, cachedInputTokens: 96 },
+    });
+  });
+
+  it('reports null, not zero, when the provider says nothing', async () => {
+    // Zero would be recorded as a free call. Null means unknown, and the cost
+    // estimator refuses to price it rather than inventing a number.
+    await expect(callDeepSeek({ ...BASE })).resolves.toMatchObject({
+      usage: { inputTokens: null, outputTokens: null, cachedInputTokens: null },
+    });
+  });
+
+  it('reports null for a field the provider omits from a usage block it did send', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => reply('ok', 'stop', { prompt_tokens: 50 })));
+
+    await expect(callDeepSeek({ ...BASE })).resolves.toMatchObject({
+      usage: { inputTokens: 50, outputTokens: null, cachedInputTokens: null },
+    });
   });
 });
 

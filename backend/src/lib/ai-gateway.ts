@@ -21,6 +21,7 @@ import { db } from '../db/client.js';
 import { credits, userApiKey, aiUsageLog } from '../db/schema.js';
 import { callGemini } from './gemini.js';
 import { callDeepSeek, DeepSeekError } from './deepseek.js';
+import { estimateCostMicroUsd } from './ai-pricing.js';
 import { resolveModel } from './model-router.js';
 import { AIProviderError } from './ai-errors.js';
 import { decrypt } from './crypto.js';
@@ -136,9 +137,12 @@ export async function deductCreditsOnly(opts: {
     }
   });
 
+  // No model was called, so there are no tokens and no provider cost — 0 rather than
+  // null, because this genuinely cost the application nothing to serve.
   db.insert(aiUsageLog).values({
     userId, provider: 'platform_key', feature, model: 'none',
     creditsDeducted: cost, success: true, durationMs: 0,
+    estimatedCostMicroUsd: 0,
   }).catch(() => {});
 
   logger.info('ai-gateway:deduct-only:platform', { userId, feature, cost, cid });
@@ -168,7 +172,7 @@ export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayRes
     if (decryptedKey) {
       const keyStartMs = Date.now();
       try {
-        const text = await callGemini({ ...opts, apiKey: decryptedKey });
+        const { text, usage } = await callGemini({ ...opts, apiKey: decryptedKey });
 
         // Non-blocking lastUsedAt update
         db.update(userApiKey)
@@ -184,6 +188,12 @@ export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayRes
           creditsDeducted: 0,
           success:         true,
           durationMs:      Date.now() - keyStartMs,
+          // Tokens are recorded for visibility; the cost is 0 because the learner's
+          // own key paid for it. What it cost THEM is not ours to record.
+          inputTokens:           usage.inputTokens,
+          outputTokens:          usage.outputTokens,
+          cachedInputTokens:     usage.cachedInputTokens,
+          estimatedCostMicroUsd: estimateCostMicroUsd('user_key', opts.model ?? 'default', usage),
         }).catch(() => {});
 
         logger.info('ai-gateway:user-key-success', { userId, feature, cid });
@@ -265,7 +275,7 @@ export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayRes
   const choice          = resolveModel(feature);
   const platformStartMs = Date.now();
   try {
-    const text = await callDeepSeek({
+    const { text, usage } = await callDeepSeek({
       prompt:            opts.prompt,
       systemInstruction: opts.systemInstruction,
       json:              opts.json,
@@ -273,6 +283,8 @@ export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayRes
       apiKey:            platformKey,
       ...choice,
     });
+
+    const estimatedCostMicroUsd = estimateCostMicroUsd('platform_key', choice.model, usage);
 
     db.insert(aiUsageLog).values({
       userId,
@@ -282,9 +294,17 @@ export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayRes
       creditsDeducted: cost,
       success:         true,
       durationMs:      Date.now() - platformStartMs,
+      inputTokens:       usage.inputTokens,
+      outputTokens:      usage.outputTokens,
+      cachedInputTokens: usage.cachedInputTokens,
+      estimatedCostMicroUsd,
     }).catch(() => {});
 
-    logger.info('ai-gateway:platform-key-success', { userId, feature, cost, model: choice.model, cid });
+    logger.info('ai-gateway:platform-key-success', {
+      userId, feature, cost, model: choice.model, cid,
+      inputTokens: usage.inputTokens, outputTokens: usage.outputTokens,
+      estimatedCostMicroUsd,
+    });
     return { text, provider: 'platform_key', creditsDeducted: cost };
   } catch (err) {
     // Refund credits — user should not be charged for our infrastructure errors

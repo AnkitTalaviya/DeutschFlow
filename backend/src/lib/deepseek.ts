@@ -17,6 +17,7 @@
  */
 
 import { AIProviderError } from './ai-errors.js';
+import { NO_USAGE, type ProviderUsage } from './ai-pricing.js';
 import type { ReasoningEffort } from './model-router.js';
 
 const BASE_URL          = 'https://api.deepseek.com/chat/completions';
@@ -29,6 +30,18 @@ export class DeepSeekError extends AIProviderError {
     super(message, status);
     this.name = 'DeepSeekError';
   }
+}
+
+/**
+ * Text plus what the call cost in tokens.
+ *
+ * The usage numbers used to be parsed and dropped, which left `ai_usage_log` unable to
+ * report spend at all. They are reported by the provider, so they are recorded rather
+ * than estimated.
+ */
+export interface DeepSeekResult {
+  text:  string;
+  usage: ProviderUsage;
 }
 
 export interface DeepSeekRequest {
@@ -86,7 +99,7 @@ function stripCodeFences(text: string): string {
     .trim();
 }
 
-export async function callDeepSeek(req: DeepSeekRequest): Promise<string> {
+export async function callDeepSeek(req: DeepSeekRequest): Promise<DeepSeekResult> {
   if (!req.apiKey) throw new DeepSeekError('No DeepSeek API key configured.', 500);
 
   if (req.prompt.length > MAX_PROMPT) {
@@ -149,6 +162,11 @@ export async function callDeepSeek(req: DeepSeekRequest): Promise<string> {
 
   const data = await res.json() as {
     choices?: Array<{ message?: { content?: string }; finish_reason?: string }>;
+    usage?: {
+      prompt_tokens?:           number;
+      completion_tokens?:       number;
+      prompt_cache_hit_tokens?: number;
+    };
   };
 
   const choice = data.choices?.[0];
@@ -168,5 +186,15 @@ export async function callDeepSeek(req: DeepSeekRequest): Promise<string> {
     throw new DeepSeekError('DeepSeek returned an empty response.', 502);
   }
 
-  return req.json ? stripCodeFences(content) : content;
+  // `?? null` rather than `?? 0`: a provider that reports nothing must not be recorded
+  // as a free call. Null means unknown, and the cost estimator refuses to price it.
+  const usage: ProviderUsage = data.usage
+    ? {
+        inputTokens:       data.usage.prompt_tokens           ?? null,
+        outputTokens:      data.usage.completion_tokens       ?? null,
+        cachedInputTokens: data.usage.prompt_cache_hit_tokens ?? null,
+      }
+    : NO_USAGE;
+
+  return { text: req.json ? stripCodeFences(content) : content, usage };
 }

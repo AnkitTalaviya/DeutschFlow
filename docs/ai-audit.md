@@ -269,10 +269,78 @@ Both are genuinely ungrammatical, so the dataset is sound. Both are also masculi
 where a learner errs too. n=2 is far too small to call this a pattern, but it is the
 shape of thing the next dataset expansion should probe deliberately.
 
-### What this run does not cover
+### What this run does not cover — see §9 for what shipped after it
 
 One error type only (article/gender disagreement). It says nothing about case errors,
 verb position, auxiliary choice, or the WRONG / LESS-NATURAL / ALTERNATIVE-STYLE
 distinction, which remains unbuilt. A 0% false-positive rate on blatant gender errors is
 genuinely good news; it is not yet evidence that the system leaves *stylistically
 unusual but valid* German alone, which is the harder half of the problem.
+
+---
+
+## 9. Cost observability — shipped 2026-09-02
+
+`ai_usage_log` recorded credits and duration but **never tokens or money**, so no
+per-feature spend report was possible and "is DeepSeek cheap?" could only be answered by
+assumption. It can now be answered with data.
+
+**Additive migration** `0014_outstanding_dragon_lord.sql` — four nullable columns and one
+index, no drops and no type changes:
+
+| column | meaning |
+|---|---|
+| `input_tokens` | prompt tokens, cached and uncached |
+| `output_tokens` | completion tokens |
+| `cached_input_tokens` | portion served from the provider's prefix cache |
+| `estimated_cost_micro_usd` | cost **to the application**, micro-USD |
+| `ai_usage_feature_idx` | `(feature, created_at)` — spend reports were a full table scan |
+
+Every column is nullable on purpose. **NULL means "the provider did not report this",
+which is a different fact from zero** — rows written before the migration keep NULL
+rather than claiming a free call, and the estimator refuses to price them.
+
+`backend/src/lib/{deepseek,gemini}.ts` now return `{ text, usage }` instead of a bare
+string; they were parsing the usage block and discarding it. The one runtime caller and
+the tests were updated. `backend/src/routes/api-keys.ts` ignores the return value, so it
+was unaffected.
+
+### Why there is no single "cost per call"
+
+`backend/src/lib/ai-pricing.ts` refuses to blend three things that genuinely differ:
+
+- **Who pays.** A BYOK call runs on the learner's own key and costs the application
+  **0**. What it costs *them* is not ours to record.
+- **Cache hits.** DeepSeek charges a prefix-cache hit ~30× less than a miss
+  ($0.014 vs $0.44 per 1M on flash). Conversation turns resend the character prompt
+  every turn, so this is the difference between a rounding error and a real bill.
+- **Time of day.** Off-peak is exactly half of peak.
+
+**Peak rates are used deliberately**, so every figure is an *upper bound* — an
+over-estimate is safe to budget against, an under-estimate is not. An unknown model or
+missing token count returns `null`, never a guess. Prices confirmed against DeepSeek's
+published list on 2026-09-02 and dated in code.
+
+### Reading it
+
+```bash
+npm run ai:cost              # last 30 days, per feature
+npm run ai:cost -- --days 7
+```
+
+Read-only and aggregate-only — counts and sums grouped by feature, never a user id, a
+prompt or a response. BYOK and platform are separate columns, never summed. Calls with
+no cost estimate are excluded from the total and reported separately, so the number is
+stated as a floor rather than presented as the whole bill.
+
+**The migration has not been applied yet.** `Procfile` runs
+`release: node backend/dist/db/migrate.js`, so it lands automatically on the next Heroku
+deploy — it was deliberately not run by hand against production. Until then `ai:cost`
+exits with `column "input_tokens" does not exist`, which is the correct behaviour.
+
+### Benchmark spend, now that it can be priced
+
+Applying the confirmed rates to the ~41k input / ~5.6k output tokens the benchmark runs
+consumed: roughly **$0.05 at peak rates**, split about $0.013 flash and $0.037 pro. Against
+a $12/month ceiling, the entire evidence base for every decision in this document cost
+well under a cent per conclusion.
