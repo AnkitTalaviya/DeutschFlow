@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "c5e6f06cf259c7f77f834c27033550c2",
+  "itemId": "exp-b1-passiv",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B1 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Das Vorgangspassiv im Präsens\" für Niveau B1.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: A2–B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 18 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B1 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Das Vorgangspassiv im Präsens\",\n  \"explanation\": \"Das Vorgangspassiv zeigt, was mit einer Person oder Sache passiert. Der Handelnde ist oft nicht wichtig. Man bildet es mit 'werden' und dem Partizip II. Im Präsens steht 'werden' in der Gegenwart. Beispiel: 'Das Haus wird gebaut.' Das Subjekt ist nicht der Handelnde, sondern das Objekt der Handlung.\",\n  \"rules\": [\n    \"Das Vorgangspassiv im Präsens bildet man mit 'werden' + Partizip II.\",\n    \"Das Subjekt im Passiv ist das Objekt aus dem Aktivsatz.\",\n    \"Der Handelnde steht oft mit 'von' + Dativ.\",\n    \"Wenn der Handelnde unwichtig ist, lässt man ihn weg.\",\n    \"Das Partizip II steht am Satzende.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Der Brief wird geschrieben.\",\n      \"english\": \"Der Brief wird geschrieben. (Jemand schreibt den Brief.)\"\n    },\n    {\n      \"german\": \"Die Tür wird geöffnet.\",\n      \"english\": \"Die Tür wird geöffnet. (Jemand öffnet die Tür.)\"\n    },\n    {\n      \"german\": \"Das Auto wird von dem Mann repariert.\",\n      \"english\": \"Das Auto wird von dem Mann repariert. (Der Mann repariert das Auto.)\"\n    },\n    {\n      \"german\": \"Hier wird Deutsch gesprochen.\",\n      \"english\": \"Hier wird Deutsch gesprochen. (Man spricht hier Deutsch.)\"\n    },\n    {\n      \"german\": \"Die Hausaufgaben werden gemacht.\",\n      \"english\": \"Die Hausaufgaben werden gemacht. (Die Schüler machen die Hausaufgaben.)\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Man verwechselt 'werden' mit 'sein'. 'Sein' + Partizip II ist das Zustandspassiv.\",\n    \"Man lässt das Partizip II nicht am Satzende stehen.\",\n    \"Man benutzt den Akkusativ statt des Dativs nach 'von'.\",\n    \"Man bildet das Passiv mit 'bekommen' statt mit 'werden'.\",\n    \"Man vergisst, dass das Subjekt im Passiv das Objekt aus dem Aktiv ist.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 472,
+    "outputTokens": 519
+  },
+  "durationMs": 309,
+  "createdAt": "2026-09-06T08:02:20.488Z",
+  "error": null
+}

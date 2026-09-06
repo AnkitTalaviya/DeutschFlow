@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "7f26a19363dc1df955cb0324a2bcc299",
+  "itemId": "exp-b2-partizip",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B2 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Partizip I und Partizip II als Adjektive\" für Niveau B2.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 22 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B2 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Partizip I und Partizip II als Adjektive\",\n  \"explanation\": \"Partizipien sind Formen des Verbs. Sie können wie Adjektive benutzt werden. Partizip I beschreibt etwas, das gerade passiert. Partizip II beschreibt etwas, das schon passiert ist. Man muss wissen, wann man welches benutzt.\",\n  \"rules\": [\n    \"Partizip I bildet man mit Infinitiv + d. Zum Beispiel: lachen -> lachend.\",\n    \"Partizip I zeigt eine aktive Handlung, die gleichzeitig passiert.\",\n    \"Partizip II ist die Form aus dem Perfekt. Zum Beispiel: gelacht, gegangen.\",\n    \"Partizip II zeigt oft eine passive Handlung oder ein Ergebnis.\",\n    \"Als Adjektiv bekommen beide eine Endung wie normal. Zum Beispiel: der lachende Mann.\",\n    \"Partizip II von trennbaren Verben hat -ge- in der Mitte. Zum Beispiel: angekommen.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Der lachende Mann sitzt am Tisch.\",\n      \"english\": \"Der Mann lacht gerade. Das Partizip I beschreibt ihn.\"\n    },\n    {\n      \"german\": \"Das gebrochene Fenster ist kalt.\",\n      \"english\": \"Das Fenster ist schon kaputt. Das Partizip II zeigt das Ergebnis.\"\n    },\n    {\n      \"german\": \"Die singende Frau ist meine Nachbarin.\",\n      \"english\": \"Die Frau singt jetzt. Partizip I zeigt die aktive Handlung.\"\n    },\n    {\n      \"german\": \"Der geschriebene Brief liegt auf dem Tisch.\",\n      \"english\": \"Der Brief ist fertig geschrieben. Partizip II zeigt den Zustand.\"\n    },\n    {\n      \"german\": \"Ein weinendes Kind steht vor der Tür.\",\n      \"english\": \"Das Kind weint gerade. Partizip I beschreibt das Kind.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Man verwechselt Partizip I und Partizip II. Partizip I ist aktiv und gleichzeitig, Partizip II ist passiv oder fertig.\",\n    \"Man vergisst die Adjektivendung. Zum Beispiel: 'ein lachend Mann' ist falsch, richtig ist 'ein lachender Mann'.\",\n    \"Bei trennbaren Verben lässt man das -ge- weg. Zum Beispiel: 'ankommende' statt 'angekommene'.\",\n    \"Man benutzt Partizip I für Vergangenes. Das ist falsch. Für Vergangenes nimmt man Partizip II.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 472,
+    "outputTokens": 589
+  },
+  "durationMs": 303,
+  "createdAt": "2026-09-06T08:02:49.882Z",
+  "error": null
+}

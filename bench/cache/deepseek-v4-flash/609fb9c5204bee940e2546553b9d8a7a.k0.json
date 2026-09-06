@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "609fb9c5204bee940e2546553b9d8a7a",
+  "itemId": "exp-b2-nomengruppe",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B2 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Erweiterte Nominalgruppen\" für Niveau B2.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 22 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B2 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Erweiterte Nominalgruppen\",\n  \"explanation\": \"Eine Nominalgruppe ist ein Nomen mit seinen Begleitern. Zum Beispiel: der Mann. Erweiterte Nominalgruppen haben mehr Informationen. Sie stehen oft vor dem Nomen. Diese Informationen sind Partizipien oder Adjektive. Sie beschreiben das Nomen genauer. Man bildet sie aus einem Relativsatz. Zum Beispiel: der Mann, der lacht – der lachende Mann. Die Erweiterung steht zwischen Artikel und Nomen. Sie muss die richtige Endung haben. Die Endung hängt vom Fall und Geschlecht ab.\",\n  \"rules\": [\n    \"Eine erweiterte Nominalgruppe besteht aus Artikel, Erweiterung und Nomen.\",\n    \"Die Erweiterung ist oft ein Partizip I oder II mit zusätzlichen Wörtern.\",\n    \"Man kann einen Relativsatz in eine erweiterte Nominalgruppe umformen.\",\n    \"Die Endung der Erweiterung folgt der Adjektivdeklination.\",\n    \"Die Erweiterung steht direkt vor dem Nomen.\",\n    \"Partizip I beschreibt eine aktive Handlung (der lesende Mann).\",\n    \"Partizip II beschreibt eine passive Handlung (das gelesene Buch).\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Der laut lachende Mann ist mein Nachbar.\",\n      \"english\": \"Das Partizip 'lachende' beschreibt den Mann aktiv.\"\n    },\n    {\n      \"german\": \"Das von mir gelesene Buch war spannend.\",\n      \"english\": \"Das Partizip 'gelesene' beschreibt das Buch passiv.\"\n    },\n    {\n      \"german\": \"Die schnell fahrende Bahn kommt pünktlich an.\",\n      \"english\": \"Die Erweiterung 'schnell fahrende' steht vor dem Nomen.\"\n    },\n    {\n      \"german\": \"Der seit Jahren renovierte Bahnhof ist jetzt modern.\",\n      \"english\": \"Das Partizip 'renovierte' hat eine passive Bedeutung.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Die Endung der Erweiterung wird oft falsch dekliniert.\",\n    \"Man vergisst, dass die Erweiterung vor dem Nomen steht.\",\n    \"Partizip I und Partizip II werden verwechselt.\",\n    \"Die Erweiterung wird zu lang und unübersichtlich.\",\n    \"Man benutzt den Relativsatz, obwohl die Erweiterung möglich ist.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 467,
+    "outputTokens": 572
+  },
+  "durationMs": 305,
+  "createdAt": "2026-09-06T08:02:56.402Z",
+  "error": null
+}

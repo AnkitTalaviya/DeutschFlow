@@ -1,0 +1,27 @@
+{
+  "rubric": "grammar-explanation",
+  "rubricVersion": 2,
+  "model": "deepseek-v4-flash",
+  "verifiedBy": "agent",
+  "note": "These scores were written against v1 and are unchanged under v2 — which is the point. The v1 judge scored these three items language 1/1/5; the reference said 5/5/5, because the German gloss in the legacy `english` field is correct at B1+. The calibration set found the rubric's bug on its own, before anyone looked at the aggregate. That is the argument for keeping one.",
+  "warning": "These reference scores were assigned by the coding agent, NOT by a human German teacher. Agreement measured against them shows the judge and the agent are consistent with each other — it does NOT show either is right. A human review of these five items is the cheapest way to make the whole subjective tier trustworthy, and until it happens every judged score in this suite should be read as provisional.",
+  "reasoning": {
+    "exp-c1-satzklammer": "Language fully German at C1, correct. Accuracy docked one: 'Bei Nebensätzen ... gibt es keine Klammer im engeren Sinn' is contestable — most grammars do describe the subordinate clause as a clamp between subjunction and final verb. Prose is short-sentenced and well below C1, which the rubric wants. Mild self-reference: the prose itself uses nested clamp structures while describing them. Usefulness weak: 'Das klingt schwierig, aber die Regeln sind klar' is filler, and it never names the mistake a learner actually makes.",
+    "exp-c1-praepositionalobj": "Accuracy is the problem: 'Jedes Verb hat eine feste Präposition' is simply false — only some verbs take a Präpositionalobjekt, and stating it as a universal rule will mislead. Everything else is good: German throughout, short sentences, 'warten auf + Akkusativ' and 'Worauf wartest du?' are concrete and usable. Usefulness held down by the false rule sitting at the top of the list.",
+    "exp-a2-perfekt": "A2 is the explicit English exception and this is correctly in English. Accuracy is clean: haben with transitive/reflexive/modal, sein with movement and change of state, sein and bleiben noted. Slightly long sentences for A2. Useful but does not name the classic learner error ('ich habe gefahren'), which is the single most valuable thing it could have said."
+  },
+  "scores": {
+    "exp-c1-satzklammer": {
+      "scores": { "accuracy": 4, "language": 5, "calibration": 5, "selfReference": 4, "usefulness": 3 },
+      "notes": "Correct but generic; one contestable claim about subordinate clauses."
+    },
+    "exp-c1-praepositionalobj": {
+      "scores": { "accuracy": 2, "language": 5, "calibration": 5, "selfReference": 5, "usefulness": 3 },
+      "notes": "'Jedes Verb hat eine feste Präposition' is false and stated as a rule."
+    },
+    "exp-a2-perfekt": {
+      "scores": { "accuracy": 5, "language": 5, "calibration": 4, "selfReference": 5, "usefulness": 4 },
+      "notes": "Accurate and correctly in English for A2; misses the obvious 'ich habe gefahren' warning."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "explanation",
+  "version": 1,
+  "description": "Topics for the subjective grammar-explanation suite. There is no `expected` here on purpose: whether an explanation teaches well has no deterministic answer, which is exactly why it belongs in the judged tier and not the objective one. Weighted towards B1+ because that is where the German-only rule and the target-minus-one calibration both bite, and where the explanations route to the expensive model.",
+  "items": [
+    { "id": "exp-a2-akkusativ",        "level": "A2", "topic": "Akkusativ nach Präpositionen" },
+    { "id": "exp-a2-perfekt",          "level": "A2", "topic": "Perfekt mit haben und sein" },
+    { "id": "exp-a2-trennbare",        "level": "A2", "topic": "Trennbare Verben" },
+
+    { "id": "exp-b1-konjunktiv2",      "level": "B1", "topic": "Konjunktiv II für höfliche Bitten" },
+    { "id": "exp-b1-relativsatz",      "level": "B1", "topic": "Relativsätze im Nominativ und Akkusativ" },
+    { "id": "exp-b1-genitiv",          "level": "B1", "topic": "Der Genitiv" },
+    { "id": "exp-b1-passiv",           "level": "B1", "topic": "Das Vorgangspassiv im Präsens" },
+    { "id": "exp-b1-adjektivendungen", "level": "B1", "topic": "Adjektivendungen nach dem bestimmten Artikel" },
+    { "id": "exp-b1-wechselprep",      "level": "B1", "topic": "Wechselpräpositionen mit Dativ und Akkusativ" },
+
+    { "id": "exp-b2-konjunktiv1",      "level": "B2", "topic": "Konjunktiv I in der indirekten Rede" },
+    { "id": "exp-b2-partizip",         "level": "B2", "topic": "Partizip I und Partizip II als Adjektive" },
+    { "id": "exp-b2-nomengruppe",      "level": "B2", "topic": "Erweiterte Nominalgruppen" },
+    { "id": "exp-b2-konnektoren",      "level": "B2", "topic": "Konnektoren: obwohl, trotzdem, dennoch" },
+    { "id": "exp-b2-passiv-modal",     "level": "B2", "topic": "Passiv mit Modalverben" },
+
+    { "id": "exp-c1-nominalstil",      "level": "C1", "topic": "Nominalstil und Verbalstil" },
+    { "id": "exp-c1-modalpartikeln",   "level": "C1", "topic": "Modalpartikeln: doch, ja, mal, eben" },
+    { "id": "exp-c1-konjunktiv2-verg", "level": "C1", "topic": "Konjunktiv II der Vergangenheit" },
+    { "id": "exp-c1-funktionsverben",  "level": "C1", "topic": "Funktionsverbgefüge" },
+    { "id": "exp-c1-satzklammer",      "level": "C1", "topic": "Die Satzklammer in komplexen Sätzen" },
+    { "id": "exp-c1-praepositionalobj","level": "C1", "topic": "Verben mit Präpositionalobjekt" }
+  ]
+}

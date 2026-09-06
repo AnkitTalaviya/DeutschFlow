@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "3d6fc82f4ded5f2599e66a7ad1012bec",
+  "itemId": "exp-c1-konjunktiv2-verg",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level C1 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Konjunktiv II der Vergangenheit\" für Niveau C1.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: B2-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 26 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau C1 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Konjunktiv II der Vergangenheit\",\n  \"explanation\": \"Der Konjunktiv II der Vergangenheit beschreibt irreale Situationen in der Vergangenheit. Du benutzt ihn, wenn etwas nicht passiert ist oder anders war. Er besteht aus zwei Teilen: dem Konjunktiv II von 'haben' oder 'sein' und dem Partizip II. Zum Beispiel: 'Ich hätte gearbeitet' oder 'Sie wäre gekommen'. Diese Form drückt Wünsche, Höflichkeit oder Kritik aus.\",\n  \"rules\": [\n    \"Bilde die Form mit 'hätte' oder 'wäre' plus Partizip II.\",\n    \"Benutze 'wäre' bei Verben der Bewegung und bei 'sein'.\",\n    \"Benutze 'hätte' bei den meisten anderen Verben.\",\n    \"Bei Modalverben steht der Infinitiv am Ende.\",\n    \"Die Form ist unveränderlich für alle Personen.\",\n    \"Im Nebensatz steht das konjugierte Verb am Ende.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Wenn ich mehr Zeit gehabt hätte, wäre ich nach Berlin gefahren.\",\n      \"english\": \"Das ist ein Wunsch über die Vergangenheit. Er hatte keine Zeit, also fuhr er nicht.\"\n    },\n    {\n      \"german\": \"Ich hätte das Buch gelesen, aber ich war zu müde.\",\n      \"english\": \"Er erklärt, warum er das Buch nicht las. Die Bedingung war nicht erfüllt.\"\n    },\n    {\n      \"german\": \"Sie wäre gestern gekommen, wenn sie die Einladung erhalten hätte.\",\n      \"english\": \"Sie kam nicht, weil sie keine Einladung bekam. Das ist eine irreale Bedingung.\"\n    },\n    {\n      \"german\": \"Wir hätten das Problem lösen können, aber wir hatten keine Informationen.\",\n      \"english\": \"Mit Modalverb 'können' steht der Infinitiv am Ende. Die Lösung war nicht möglich.\"\n    },\n    {\n      \"german\": \"Er hätte nicht so viel arbeiten sollen.\",\n      \"english\": \"Das ist eine Kritik an einer vergangenen Handlung. Er arbeitete zu viel.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Verwechsle 'hätte' und 'wäre' nicht. 'Wäre' benutzt du bei Bewegung und 'sein'.\",\n    \"Vergiss das Partizip II nicht. Es steht am Satzende.\",\n    \"Bei Modalverben steht der Infinitiv nach dem Partizip, nicht davor.\",\n    \"Im Nebensatz steht das Hilfsverb am Ende, nicht in der Mitte.\",\n    \"Benutze nicht den Konjunktiv I für Vergangenheit. Das ist für indirekte Rede.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 467,
+    "outputTokens": 619
+  },
+  "durationMs": 323,
+  "createdAt": "2026-09-06T08:03:32.832Z",
+  "error": null
+}

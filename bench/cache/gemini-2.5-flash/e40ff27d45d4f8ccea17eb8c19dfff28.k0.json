@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "e40ff27d45d4f8ccea17eb8c19dfff28",
+  "itemId": "exp-b2-passiv-modal",
+  "datasetName": "explanation",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B2 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Passiv mit Modalverben\" für Niveau B2.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 22 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B2 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "```json\n{\n  \"topic\": \"Passiv mit Modalverben\",\n  \"explanation\": \"Das Passiv mit Modalverben beschreibt, was getan werden muss, kann oder soll. Es zeigt, dass etwas nicht vom Subjekt selbst gemacht wird. Stattdessen wird es von jemand anderem gemacht oder es passiert einfach. Man kombiniert ein Modalverb mit dem Partizip II und 'werden'.\",\n  \"rules\": [\n    \"Man bildet das Passiv mit Modalverben so: Modalverb + Partizip II + werden.\",\n    \"Das Modalverb steht an zweiter Stelle im Hauptsatz.\",\n    \"Das Partizip II und 'werden' stehen am Satzende.\",\n    \"Das Subjekt im Passiv ist das Objekt aus dem Aktivsatz.\",\n    \"Der Täter (Agens) kann mit 'von' + Dativ genannt werden. Oft ist er aber unbekannt oder unwichtig.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Die Aufgabe muss heute erledigt werden.\",\n      \"english\": \"Jemand muss die Aufgabe heute erledigen.\"\n    },\n    {\n      \"german\": \"Das Problem konnte schnell gelöst werden.\",\n      \"english\": \"Jemand konnte das Problem schnell lösen.\"\n    },\n    {\n      \"german\": \"Der Bericht sollte bis morgen geschrieben werden.\",\n      \"english\": \"Jemand sollte den Bericht bis morgen schreiben.\"\n    },\n    {\n      \"german\": \"Diese Regeln müssen von allen beachtet werden.\",\n      \"english\": \"Alle müssen diese Regeln beachten.\"\n    },\n    {\n      \"german\": \"Das Fenster darf nicht geöffnet werden.\",\n      \"english\": \"Niemand darf das Fenster öffnen.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Verwechslung der Reihenfolge: Modalverb, dann Partizip II, dann 'werden'.\",\n    \"Falsche Form von 'werden': Es muss immer 'werden' im Infinitiv sein, nicht 'wird' oder 'wurde'.\",\n    \"Vergessen des Partizips II: Nur 'Modalverb + werden' ist falsch.\",\n    \"Falsche Kasuswahl bei 'von': Nach 'von' steht immer der Dativ.\"\n  ]\n}\n```",
+  "usage": {
+    "inputTokens": 440,
+    "outputTokens": 498
+  },
+  "durationMs": 2851,
+  "createdAt": "2026-09-06T08:09:00.593Z",
+  "error": null
+}

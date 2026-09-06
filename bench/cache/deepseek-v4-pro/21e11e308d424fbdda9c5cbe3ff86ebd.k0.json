@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "21e11e308d424fbdda9c5cbe3ff86ebd",
+  "itemId": "exp-b2-nomengruppe",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B2 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Erweiterte Nominalgruppen\" für Niveau B2.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 22 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B2 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Erweiterte Nominalgruppen\",\n  \"explanation\": \"Eine Nominalgruppe ist ein Nomen mit seinen Begleitern. Begleiter sind zum Beispiel Artikel oder Adjektive. Eine erweiterte Nominalgruppe hat mehr Teile. Sie kann vor dem Nomen stehen. Oder sie kann nach dem Nomen stehen. Vor dem Nomen stehen oft Partizipien. Diese Partizipien haben selbst Ergänzungen. Nach dem Nomen stehen oft Genitivattribute oder Präpositionalgruppen. So entsteht eine lange Gruppe. Diese Gruppe ist ein einziges Satzglied. Man muss die ganze Gruppe als Einheit sehen.\",\n  \"rules\": [\n    \"Eine erweiterte Nominalgruppe ist ein Nomen mit vielen Begleitern.\",\n    \"Vor dem Nomen können erweiterte Partizipien stehen.\",\n    \"Nach dem Nomen können Genitivattribute stehen.\",\n    \"Nach dem Nomen können auch Präpositionalgruppen stehen.\",\n    \"Die ganze Gruppe ist ein Satzglied.\",\n    \"Das Nomen bestimmt Genus, Numerus und Kasus der Gruppe.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Der seit Jahren in Berlin lebende Künstler eröffnet eine Ausstellung.\",\n      \"english\": \"Das Partizip 'lebende' steht vor dem Nomen. Es hat eine Zeitangabe und eine Ortsangabe.\"\n    },\n    {\n      \"german\": \"Die Ergebnisse der langen und intensiven Forschung wurden veröffentlicht.\",\n      \"english\": \"Das Genitivattribut steht nach dem Nomen. Es beschreibt die Ergebnisse genauer.\"\n    },\n    {\n      \"german\": \"Das Vertrauen der Bürger in die neue Regierung wächst langsam.\",\n      \"english\": \"Nach dem Nomen steht ein Genitivattribut. Danach folgt eine Präpositionalgruppe.\"\n    },\n    {\n      \"german\": \"Ein mit modernen Geräten ausgestattetes Labor bietet viele Möglichkeiten.\",\n      \"english\": \"Das erweiterte Partizip 'ausgestattetes' steht vor dem Nomen. Es hat eine Präpositionalgruppe bei sich.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Lernende vergessen die Endung des Partizips vor dem Nomen.\",\n    \"Lernende trennen die Nominalgruppe falsch vom Rest des Satzes.\",\n    \"Lernende setzen das finite Verb an die falsche Stelle.\",\n    \"Lernende verwechseln Genitivattribute mit Präpositionalgruppen.\",\n    \"Lernende übersehen, dass die ganze Gruppe ein Satzglied ist.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 467,
+    "outputTokens": 574
+  },
+  "durationMs": 367,
+  "createdAt": "2026-09-06T08:05:57.544Z",
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "f4fe429ddfc6ad50a10d4f252344ec91",
+  "itemId": "exp-b2-konnektoren",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B2 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Konnektoren: obwohl, trotzdem, dennoch\" für Niveau B2.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 22 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B2 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Konnektoren: obwohl, trotzdem, dennoch\",\n  \"explanation\": \"Diese Wörter verbinden zwei Sätze. Sie zeigen einen Gegensatz. 'Obwohl' leitet einen Nebensatz ein. 'Trotzdem' und 'dennoch' sind Adverbien. Sie stehen im Hauptsatz. Der Gegensatz ist oft überraschend.\",\n  \"rules\": [\n    \"Obwohl + Nebensatz: Das Verb steht am Ende.\",\n    \"Trotzdem und dennoch sind Adverbien. Sie stehen im Hauptsatz.\",\n    \"Nach trotzdem/dennoch steht das Verb auf Position 2.\",\n    \"Obwohl und trotzdem/dennoch haben ähnliche Bedeutung, aber andere Satzstruktur.\",\n    \"Man kann obwohl-Satz und Hauptsatz mit trotzdem kombinieren.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Obwohl es regnet, gehen wir spazieren.\",\n      \"english\": \"Das ist ein Nebensatz mit obwohl. Das Verb 'regnet' steht am Ende.\"\n    },\n    {\n      \"german\": \"Es regnet. Trotzdem gehen wir spazieren.\",\n      \"english\": \"Trotzdem steht im zweiten Satz. Das Verb 'gehen' ist auf Position 2.\"\n    },\n    {\n      \"german\": \"Er hat viel gelernt. Dennoch hat er die Prüfung nicht bestanden.\",\n      \"english\": \"Dennoch zeigt einen Gegensatz. Das Verb 'hat' steht nach denn noch auf Position 2.\"\n    },\n    {\n      \"german\": \"Obwohl sie müde war, dennoch arbeitete sie weiter.\",\n      \"english\": \"Achtung: Das ist falsch. Man sagt nicht obwohl und trotzdem im selben Satz.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Lernende setzen nach 'obwohl' das Verb auf Position 2. Das ist falsch. Es muss ans Ende.\",\n    \"Lernende verwenden 'trotzdem' wie eine Konjunktion mit Verb am Ende. Das ist falsch.\",\n    \"Lernende kombinieren 'obwohl' und 'trotzdem' im selben Satz. Das ist doppelt und falsch.\",\n    \"Lernende verwechseln 'trotzdem' mit 'trotz'. 'Trotz' braucht ein Nomen, nicht einen Satz.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 474,
+    "outputTokens": 548
+  },
+  "durationMs": 301,
+  "createdAt": "2026-09-06T08:03:02.934Z",
+  "error": null
+}

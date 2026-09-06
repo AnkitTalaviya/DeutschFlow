@@ -29,6 +29,7 @@
     "ai:cost": "tsx backend/src/scripts/ai-cost.ts",
     "bench:build": "tsx scripts/bench/build-dataset.ts && tsx scripts/bench/build-correction.ts",
     "bench:generate": "tsx scripts/bench/generate.ts",
+    "bench:judge": "tsx scripts/bench/judge.ts",
     "bench:score": "tsx scripts/bench/score.ts",
     "bench:report": "tsx scripts/bench/report.ts"
   },

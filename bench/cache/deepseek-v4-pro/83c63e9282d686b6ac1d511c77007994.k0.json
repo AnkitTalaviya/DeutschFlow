@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "83c63e9282d686b6ac1d511c77007994",
+  "itemId": "exp-b2-passiv-modal",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B2 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Passiv mit Modalverben\" für Niveau B2.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 22 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B2 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Passiv mit Modalverben\",\n  \"explanation\": \"Das Passiv beschreibt eine Handlung. Der Handelnde ist nicht wichtig. Modalverben zeigen eine Möglichkeit oder eine Pflicht. Im Passiv mit Modalverb steht das Modalverb an Position zwei. Das Vollverb steht am Ende. Das Vollverb ist ein Partizip II. Danach kommt das Wort „werden“. Das Modalverb wird konjugiert. Das Subjekt steht im Nominativ. Das Objekt aus dem Aktivsatz wird zum Subjekt im Passivsatz.\",\n  \"rules\": [\n    \"Das Modalverb steht an Position zwei im Hauptsatz.\",\n    \"Das Partizip II steht am Satzende.\",\n    \"Nach dem Partizip II steht das Wort „werden“.\",\n    \"Das Modalverb wird konjugiert, nicht das Vollverb.\",\n    \"Das Subjekt steht im Nominativ.\",\n    \"Im Nebensatz steht das Modalverb am Ende, nach „werden“.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Der Brief muss geschrieben werden.\",\n      \"english\": \"Jemand muss den Brief schreiben. Der Brief ist das Subjekt.\"\n    },\n    {\n      \"german\": \"Die Rechnung kann morgen bezahlt werden.\",\n      \"english\": \"Es ist möglich, die Rechnung morgen zu bezahlen.\"\n    },\n    {\n      \"german\": \"Das Auto soll repariert werden.\",\n      \"english\": \"Jemand hat den Auftrag, das Auto zu reparieren.\"\n    },\n    {\n      \"german\": \"Ich weiß, dass der Vertrag unterschrieben werden muss.\",\n      \"english\": \"Im Nebensatz steht „muss“ am Ende, nach „werden“.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Lernende vergessen das Wort „werden“ am Satzende.\",\n    \"Lernende konjugieren das Partizip II statt des Modalverbs.\",\n    \"Lernende setzen das Modalverb im Nebensatz an die falsche Position.\",\n    \"Lernende benutzen das Aktiv, wenn das Passiv nötig ist.\",\n    \"Lernende verwechseln „werden“ im Passiv mit dem Futur.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 465,
+    "outputTokens": 487
+  },
+  "durationMs": 303,
+  "createdAt": "2026-09-06T08:06:21.976Z",
+  "error": null
+}

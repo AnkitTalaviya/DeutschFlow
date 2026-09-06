@@ -1,0 +1,810 @@
+{
+  "rubric": "grammar-explanation",
+  "rubricVersion": 1,
+  "judgedAt": "2026-09-06T08:09:39.868Z",
+  "temperature": 0,
+  "items": 20,
+  "models": [
+    {
+      "model": "deepseek-v4-flash",
+      "judge": "gemini-2.5-flash",
+      "n": 20,
+      "judgements": [
+        {
+          "itemId": "exp-a2-akkusativ",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but includes a misleading statement about 'um' and 'durch' always being Akkusativ, which is not true for all their uses (e.g., 'um' in 'um zu' or 'durch' in 'durch das Fenster sehen')."
+          }
+        },
+        {
+          "itemId": "exp-a2-perfekt",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation of Partizip II formation for irregular verbs is too brief and could be misleading for an A2 learner."
+          }
+        },
+        {
+          "itemId": "exp-a2-trennbare",
+          "judgement": {
+            "scores": {
+              "accuracy": 1,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation contains a significant grammatical error in the formation of the perfect tense for separable verbs."
+          }
+        },
+        {
+          "itemId": "exp-b1-konjunktiv2",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation uses English in the example descriptions, which is not compliant for a B1 level."
+          }
+        },
+        {
+          "itemId": "exp-b1-relativsatz",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails the language policy by using English in the examples for a B1 topic."
+          }
+        },
+        {
+          "itemId": "exp-b1-genitiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation contains English in the examples, which is not compliant with the B1 language policy."
+          }
+        },
+        {
+          "itemId": "exp-b1-passiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails the language policy by including English translations for all examples at a B1 level."
+          }
+        },
+        {
+          "itemId": "exp-b1-adjektivendungen",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation contains English in the example annotations, which is not compliant for a B1 level."
+          }
+        },
+        {
+          "itemId": "exp-b1-wechselprep",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails the language policy by using English throughout the examples and pitfalls sections for a B1 topic."
+          }
+        },
+        {
+          "itemId": "exp-b2-konjunktiv1",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation struggles with language policy, using English in the examples for a B2 topic."
+          }
+        },
+        {
+          "itemId": "exp-b2-partizip",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails the language policy by using English in the examples, which is not permitted for a B2 topic."
+          }
+        },
+        {
+          "itemId": "exp-b2-nomengruppe",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails to adhere to the language policy for a B2 learner, using English in the examples."
+          }
+        },
+        {
+          "itemId": "exp-b2-konnektoren",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails to adhere to the language policy for a B2 learner, using English in the examples."
+          }
+        },
+        {
+          "itemId": "exp-b2-passiv-modal",
+          "judgement": {
+            "scores": {
+              "accuracy": 1,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation contains a fundamental error regarding the auxiliary verb in the Präteritum passive with modal verbs."
+          }
+        },
+        {
+          "itemId": "exp-c1-nominalstil",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation uses English in the examples, which is not compliant with the language policy for a C1 learner."
+          }
+        },
+        {
+          "itemId": "exp-c1-modalpartikeln",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails the language policy by using English in the examples for a C1 topic."
+          }
+        },
+        {
+          "itemId": "exp-c1-konjunktiv2-verg",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The language policy is not fully compliant, as the 'english' fields in the examples are in German."
+          }
+        },
+        {
+          "itemId": "exp-c1-funktionsverben",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 3,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation fails to be fully compliant with the language policy by including English in the example translations."
+          }
+        },
+        {
+          "itemId": "exp-c1-satzklammer",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails to comply with the language policy, using English for explanations at a C1 level."
+          }
+        },
+        {
+          "itemId": "exp-c1-praepositionalobj",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails to meet the language policy for a C1 learner, as it is entirely in German."
+          }
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "judge": "gemini-2.5-flash",
+      "n": 20,
+      "judgements": [
+        {
+          "itemId": "exp-a2-akkusativ",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong; the explanation is accurate, well-calibrated for A2, and highly useful for learners."
+          }
+        },
+        {
+          "itemId": "exp-a2-perfekt",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong, with no clear weakest point."
+          }
+        },
+        {
+          "itemId": "exp-a2-trennbare",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation is generally understandable but could be simplified further for an A2 learner, particularly in its use of grammatical terminology."
+          }
+        },
+        {
+          "itemId": "exp-b1-konjunktiv2",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong; no single weakest dimension stands out."
+          }
+        },
+        {
+          "itemId": "exp-b1-relativsatz",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation uses English in the 'examples' section, which is not compliant with the B1 language policy."
+          }
+        },
+        {
+          "itemId": "exp-b1-genitiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails to comply with the language policy for a B1 learner, using English in the examples."
+          }
+        },
+        {
+          "itemId": "exp-b1-passiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation fails the language policy by including English in the examples for a B1 topic."
+          }
+        },
+        {
+          "itemId": "exp-b1-adjektivendungen",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation contains English in the examples, which is not compliant for a B1 level."
+          }
+        },
+        {
+          "itemId": "exp-b1-wechselprep",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails the language policy by using English in the examples for a B1 topic."
+          }
+        },
+        {
+          "itemId": "exp-b2-konjunktiv1",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation uses English in the examples, which is not compliant with the B1+ language policy."
+          }
+        },
+        {
+          "itemId": "exp-b2-partizip",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation uses English in the examples, which is not compliant for a B2 topic."
+          }
+        },
+        {
+          "itemId": "exp-b2-nomengruppe",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation uses English in the example descriptions, which is not compliant for a B2 level."
+          }
+        },
+        {
+          "itemId": "exp-b2-konnektoren",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The language policy is not fully compliant, as the 'english' fields in the examples contain German explanations."
+          }
+        },
+        {
+          "itemId": "exp-b2-passiv-modal",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but contains one misleading statement about the position of 'werden' and the Partizip II."
+          }
+        },
+        {
+          "itemId": "exp-c1-nominalstil",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are met to a high standard."
+          }
+        },
+        {
+          "itemId": "exp-c1-modalpartikeln",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 3,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation's language policy is inconsistent, using English in example explanations for a C1 topic."
+          }
+        },
+        {
+          "itemId": "exp-c1-konjunktiv2-verg",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation is generally at the topic's own level, making it harder work than necessary for a C1 learner."
+          }
+        },
+        {
+          "itemId": "exp-c1-funktionsverben",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation is generally good, but the calibration could be slightly improved by using even simpler sentence structures for the explanation itself."
+          }
+        },
+        {
+          "itemId": "exp-c1-satzklammer",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails the language policy by using English in the examples, which is not permitted for a C1 topic."
+          }
+        },
+        {
+          "itemId": "exp-c1-praepositionalobj",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation fails the language policy by including English in the examples, which is not appropriate for a C1 level explanation."
+          }
+        }
+      ]
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "judge": "deepseek-v4-flash",
+      "n": 20,
+      "judgements": [
+        {
+          "itemId": "exp-a2-akkusativ",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The weakest dimension is calibration, as the explanation is at the topic's own level rather than one level below, with some sentences and examples that may be slightly demanding for A2 learners."
+          }
+        },
+        {
+          "itemId": "exp-a2-perfekt",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The weakest dimension is calibration, as the explanation is at the topic's own level rather than one level below, with some complex sentences and vocabulary."
+          }
+        },
+        {
+          "itemId": "exp-a2-trennbare",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The weakest dimension is accuracy, as the past participle example 'angekauft' is not a correct form for 'einkaufen' (should be 'eingekauft'), though the rule itself is stated correctly."
+          }
+        },
+        {
+          "itemId": "exp-b1-konjunktiv2",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 4,
+              "usefulness": 4
+            },
+            "notes": "The explanation is broadly correct but slightly overstates the rule that 'würde' + Infinitiv is used for most verbs, as it is not always the preferred form for modals and common verbs like 'haben' and 'sein'."
+          }
+        },
+        {
+          "itemId": "exp-b1-relativsatz",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is entirely in English, violating the language policy for B1."
+          }
+        },
+        {
+          "itemId": "exp-b1-genitiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation is accurate and fully in German, but the level is slightly above B1 target minus one, with some complex sentences and vocabulary."
+          }
+        },
+        {
+          "itemId": "exp-b1-passiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is in English, violating the language policy for B1, which requires entirely German."
+          }
+        },
+        {
+          "itemId": "exp-b1-adjektivendungen",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The rules are mostly correct but slightly redundant and one rule is stated too absolutely (e.g., 'Im Dativ und Genitiv Singular ist die Endung -en' ignores the feminine genitive singular -er)."
+          }
+        },
+        {
+          "itemId": "exp-b1-wechselprep",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 1,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is in English, which violates the language policy for a B1-level topic."
+          }
+        },
+        {
+          "itemId": "exp-b2-konjunktiv1",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The rule that Konjunktiv II is used whenever Konjunktiv I and Indikativ are identical is stated too absolutely, as it is only a common strategy, not a strict rule."
+          }
+        },
+        {
+          "itemId": "exp-b2-partizip",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but oversimplifies Partizip II as always passive/abgeschlossen, and the example 'das zu reparierende Fahrrad' introduces a form not covered by the rules."
+          }
+        },
+        {
+          "itemId": "exp-b2-nomengruppe",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is accurate and fully in German, but it is somewhat generic and does not provide enough concrete guidance on how to construct or avoid pitfalls in extended nominal groups."
+          }
+        },
+        {
+          "itemId": "exp-b2-konnektoren",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation is accurate and fully in German, but the rule that 'trotzdem' and 'dennoch' are adverbs is slightly misleading as they can also be conjunctions, and the explanation is at the topic's level rather than one level below."
+          }
+        },
+        {
+          "itemId": "exp-b2-passiv-modal",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "Accuracy is slightly weakened by the absolute statement that 'werden' must always be infinitive, which ignores the finite form in subordinate clauses."
+          }
+        },
+        {
+          "itemId": "exp-c1-nominalstil",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is accurate and well-calibrated, but it restates the rule without offering concrete, actionable strategies for choosing between styles."
+          }
+        },
+        {
+          "itemId": "exp-c1-modalpartikeln",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation is accurate and well-calibrated, but the rule that particles are 'oft austauschbar' is slightly misleading, as they are not freely interchangeable without nuance changes."
+          }
+        },
+        {
+          "itemId": "exp-c1-konjunktiv2-verg",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is accurate and fully in German, but it is somewhat generic and does not deeply address the specific pitfalls learners face at C1 level."
+          }
+        },
+        {
+          "itemId": "exp-c1-funktionsverben",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but oversimplifies by stating that Funktionsverbgefüge always replace a simple verb, which is not always true, and the example 'Die Konsequenzen ziehen' meaning 'konsequent handeln' is misleading."
+          }
+        },
+        {
+          "itemId": "exp-c1-satzklammer",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 4,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but the rule about 'zu' infinitives outside the main clause bracket is stated too absolutely, and the explanation is at the topic's own level rather than one level below."
+          }
+        },
+        {
+          "itemId": "exp-c1-praepositionalobj",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly accurate but states 'Die Präposition bestimmt den Kasus' too absolutely, as some prepositions can govern different cases depending on the verb."
+          }
+        }
+      ]
+    }
+  ]
+}

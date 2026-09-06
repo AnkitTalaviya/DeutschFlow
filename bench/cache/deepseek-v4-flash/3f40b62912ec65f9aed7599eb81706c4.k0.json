@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "3f40b62912ec65f9aed7599eb81706c4",
+  "itemId": "exp-c1-modalpartikeln",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level C1 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Modalpartikeln: doch, ja, mal, eben\" für Niveau C1.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: B2-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 26 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau C1 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Modalpartikeln: doch, ja, mal, eben\",\n  \"explanation\": \"Modalpartikeln sind kleine Wörter. Sie machen Sätze natürlicher. Sie zeigen Gefühle oder Erwartungen. Man benutzt sie oft im Sprechen. Im Schreiben sind sie selten. Sie stehen meist in der Mitte des Satzes. Sie sind nicht wichtig für die Bedeutung. Aber sie sind wichtig für den Ton.\",\n  \"rules\": [\n    \"Modalpartikeln stehen meist nach dem Verb oder am Satzanfang.\",\n    \"Sie betonen die Haltung des Sprechers.\",\n    \"Sie sind typisch für die gesprochene Sprache.\",\n    \"Man kann sie nicht wörtlich übersetzen.\",\n    \"Sie verändern den Satz nicht grammatisch.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Das ist doch klar!\",\n      \"english\": \"Das zeigt, dass der Sprecher überrascht ist oder Zustimmung erwartet.\"\n    },\n    {\n      \"german\": \"Komm ja nicht zu spät!\",\n      \"english\": \"Das ist eine starke Warnung oder Bitte.\"\n    },\n    {\n      \"german\": \"Kannst du mir mal helfen?\",\n      \"english\": \"Das macht die Bitte freundlicher und lockerer.\"\n    },\n    {\n      \"german\": \"Das ist eben so.\",\n      \"english\": \"Das drückt aus, dass man eine Tatsache akzeptiert.\"\n    },\n    {\n      \"german\": \"Das war doch klar, oder?\",\n      \"english\": \"Hier sucht der Sprecher Bestätigung.\"\n    },\n    {\n      \"german\": \"Ich habe ja gesagt, dass es schwierig wird.\",\n      \"english\": \"Das erinnert den Hörer an etwas Bekanntes.\"\n    },\n    {\n      \"german\": \"Schau mal, da ist ein Vogel.\",\n      \"english\": \"Das macht die Aufforderung freundlich und aufmerksam.\"\n    },\n    {\n      \"german\": \"Er ist eben ein Profi.\",\n      \"english\": \"Das erklärt eine Eigenschaft als unveränderlich.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Man benutzt sie zu oft im formellen Schreiben.\",\n    \"Man verwechselt 'ja' mit dem Wort für 'yes'.\",\n    \"Man setzt sie an die falsche Stelle im Satz.\",\n    \"Man benutzt 'mal' in sehr formellen Situationen.\",\n    \"Man versteht nicht, dass sie den Ton ändern, nicht die Bedeutung.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 471,
+    "outputTokens": 558
+  },
+  "durationMs": 302,
+  "createdAt": "2026-09-06T08:03:24.771Z",
+  "error": null
+}

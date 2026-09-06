@@ -697,3 +697,98 @@ Two guards came out of it:
 The general lesson, now four for four: every real finding of substance in this document
 came from making an actual call, and none of the four defects would have failed a type
 check or a test.
+
+---
+
+## 15. The subjective tier — judged grammar explanations, 2026-09-06
+
+The objective suites are saturated: all three models sit at ~100% and cannot rank each
+other. Whether an explanation *teaches* has no deterministic answer, so it needs a judge,
+a written rubric, and an honest account of how much the judge can be trusted.
+
+**Judge independence is enforced in code.** `pickJudge()` sends DeepSeek output to Gemini
+and Gemini output to DeepSeek, and throws rather than falling back — a model grading its
+own family flatters it, and a silent fallback still produces numbers.
+
+### Results — rubric v2, 20 topics, temperature 0, n=20 per model
+
+| Model | accuracy | language | calibration | selfRef | usefulness | **mean** |
+|---|---:|---:|---:|---:|---:|---:|
+| `deepseek-v4-flash` | 3.40 | 5.00 | 4.45 | 5.00 | 3.70 | 4.31 |
+| `deepseek-v4-pro` | **3.90** | 5.00 | 4.55 | 5.00 | **4.25** | **4.54** |
+| `gemini-2.5-flash` | 3.70 | 5.00 | 4.00 | 5.00 | 3.55 | 4.25 |
+
+**Only the two DeepSeek rows are comparable to each other** — they share a judge. Gemini
+was graded by a different judge and its column must not be read as a ranking against
+them.
+
+### What it suggests about `pro`, stated with its limits
+
+`deepseek-v4-pro` scores higher than flash on generative pedagogical prose, driven by
+**accuracy (+0.50)** and **usefulness (+0.55)**. That is the opposite of the correction
+suite, where flash beat pro — and together the two results actually *support*
+`model-router.ts`'s architecture: short structured work to flash, long-form pedagogy to
+pro.
+
+**But the gap is smaller than the judge's own error.** Judge agreement against the
+reference set is **0.67 mean absolute error**, and the flash→pro mean gap is **0.23**.
+Measuring a 0.23 difference with a ±0.67 instrument is not a result. Per-dimension gaps
+(0.50, 0.55) are closer but still inside it.
+
+**Verdict: directionally supportive of routing long-form work to pro, not conclusive.**
+Firming it up needs a human-verified calibration set and a larger n — not more models.
+
+### Judge agreement
+
+| | |
+|---|---:|
+| comparisons | 15 (3 items × 5 dimensions) |
+| exact agreement | 47% |
+| within 1 point | 87% |
+| mean absolute error | 0.67 points |
+| bias | −0.13 (judge slightly stricter than reference) |
+
+The reference scores were assigned by **the coding agent, not a human**. That figure
+therefore shows the judge and the agent are consistent; it does **not** show either is
+right. `bench:judge --calibrate` prints that warning on every run. **A human German
+teacher reviewing three explanations is the cheapest available way to make this entire
+tier trustworthy.**
+
+### The finding that matters more than the model ranking
+
+**Accuracy is the worst dimension for every model — 3.40 to 3.90 out of 5.** Language
+compliance, self-reference and calibration are all essentially solved; factual accuracy
+is not. Concretely, from the calibration reading:
+
+> `exp-c1-praepositionalobj` opens with **"Jedes Verb hat eine feste Präposition."** —
+> *"Every verb has a fixed preposition."* That is false; only some verbs take a
+> Präpositionalobjekt. It is stated as rule #1, in confident German, to a C1 learner.
+
+Valid JSON, correct grammar, fluent prose, and a false generalisation a learner would
+absorb as fact. No objective suite can catch that, and it is a stronger argument for
+grounding explanations in the app's own curated grammar content than for switching model.
+
+### A rubric bug, caught before it was reported
+
+The v1 run scored `deepseek-v4-flash` at **2.40 on language** — which reads as "the
+German-only fix is broken", in work shipped hours earlier. It was the rubric.
+
+`examples[].english` is a legacy field name that carries a **German** gloss at B1+, per
+§3 of the German-only plan. The v1 `language` dimension said "B1+ must be entirely
+German" and never mentioned the convention, so the judge saw a key called `english`,
+reasonably called it a violation, and scored compliant explanations 1/5. Under v2, which
+states the convention, every model scores **5.00**.
+
+Two things worked:
+
+- **Versioning.** v1 scores still mean what they meant; v2 is a separate standard.
+  Editing v1 in place would have silently rewritten the meaning of every earlier score.
+- **The calibration set caught it independently.** The reference had scored those items
+  `language: 5`; the v1 judge said `1`. A 4-point disagreement on a 5-point scale is
+  exactly the signal a calibration set exists to raise, and it surfaced before anyone
+  looked at the aggregate.
+
+That is now the third headline figure this session that turned out to be an artifact —
+after flash's 9.1% instruction-following and Gemini's 35.2%. All three were caught the
+same way. **Working rule: an aggregate that would change a decision gets its underlying
+cases read before it gets reported.**

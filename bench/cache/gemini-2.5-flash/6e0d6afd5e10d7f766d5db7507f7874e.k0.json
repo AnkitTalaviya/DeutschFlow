@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "6e0d6afd5e10d7f766d5db7507f7874e",
+  "itemId": "exp-b2-konnektoren",
+  "datasetName": "explanation",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B2 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Konnektoren: obwohl, trotzdem, dennoch\" für Niveau B2.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 22 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B2 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "```json\n{\n  \"topic\": \"Konnektoren: obwohl, trotzdem, dennoch\",\n  \"explanation\": \"Diese Konnektoren verbinden Sätze. Sie zeigen einen Gegensatz oder eine unerwartete Folge. Man benutzt sie, wenn etwas passiert, obwohl man etwas anderes erwartet hat. Sie helfen, komplexere Gedanken auszudrücken.\",\n  \"rules\": [\n    \"„Obwohl“ leitet einen Nebensatz ein. Das Verb steht am Ende des Nebensatzes. Der Nebensatz drückt einen Grund aus, der eigentlich ein Hindernis sein sollte.\",\n    \"„Trotzdem“ und „dennoch“ sind Adverbien. Sie stehen im Hauptsatz. Sie leiten eine Folge ein, die unerwartet ist. Nach „trotzdem“ oder „dennoch“ steht das Verb direkt an zweiter Position im Satz.\",\n    \"Man kann „trotzdem“ und „dennoch“ oft austauschen. Sie haben eine ähnliche Bedeutung.\",\n    \"Nach einem Nebensatz mit „obwohl“ beginnt der Hauptsatz direkt mit dem Verb.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Obwohl es regnete, gingen wir spazieren.\",\n      \"english\": \"Der Regen war ein Hindernis, aber wir sind trotzdem gegangen.\"\n    },\n    {\n      \"german\": \"Es regnete. Trotzdem gingen wir spazieren.\",\n      \"english\": \"Es regnete, aber wir sind trotzdem gegangen.\"\n    },\n    {\n      \"german\": \"Er war krank, dennoch kam er zur Arbeit.\",\n      \"english\": \"Er war krank, aber er kam trotzdem zur Arbeit.\"\n    },\n    {\n      \"german\": \"Obwohl sie müde war, lernte sie weiter für die Prüfung.\",\n      \"english\": \"Sie war müde, aber sie hat weiter gelernt.\"\n    },\n    {\n      \"german\": \"Sie hatte wenig Zeit. Dennoch half sie ihrem Freund.\",\n      \"english\": \"Sie hatte wenig Zeit, aber sie hat trotzdem geholfen.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Verwechslung der Satzstellung: Nach „obwohl“ steht das Verb am Ende. Nach „trotzdem“ und „dennoch“ steht das Verb an zweiter Position.\",\n    \"„Obwohl“ ist eine Konjunktion, „trotzdem“ und „dennoch“ sind Adverbien. Sie haben unterschiedliche grammatische Funktionen.\",\n    \"Manchmal wird „obwohl“ fälschlicherweise mit einem Hauptsatz verbunden. „Obwohl“ braucht immer einen Nebensatz.\"\n  ]\n}\n```",
+  "usage": {
+    "inputTokens": 444,
+    "outputTokens": 571
+  },
+  "durationMs": 3306,
+  "createdAt": "2026-09-06T08:08:55.483Z",
+  "error": null
+}

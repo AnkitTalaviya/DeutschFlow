@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "524ebb6791d8bd2b809ec028a3b7362c",
+  "itemId": "exp-b1-passiv",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B1 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Das Vorgangspassiv im Präsens\" für Niveau B1.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: A2–B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 18 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B1 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Das Vorgangspassiv im Präsens\",\n  \"explanation\": \"Das Vorgangspassiv beschreibt eine Handlung. Die Person ist nicht wichtig. Wichtig ist die Handlung selbst. Man bildet das Vorgangspassiv mit 'werden' und dem Partizip II. Das Verb 'werden' steht im Präsens. Das Partizip II steht am Ende vom Satz. Beispiel: Der Kuchen wird gebacken. Das Aktiv ist: Jemand backt den Kuchen. Im Passiv sagt man nicht, wer backt. Man sagt nur: Der Kuchen wird gebacken.\",\n  \"rules\": [\n    \"Das Vorgangspassiv im Präsens bildet man mit 'werden' und dem Partizip II.\",\n    \"Das Verb 'werden' steht an der Position vom konjugierten Verb.\",\n    \"Das Partizip II steht am Ende vom Satz.\",\n    \"Das Subjekt im Passiv ist die Sache oder die Person, mit der etwas passiert.\",\n    \"Die handelnde Person kann man mit 'von' + Dativ nennen, aber das ist oft nicht nötig.\",\n    \"Das Vorgangspassiv beschreibt einen Prozess oder eine Handlung im Moment.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Der Brief wird geschrieben.\",\n      \"english\": \"Jemand schreibt den Brief jetzt. Die Person ist nicht wichtig.\"\n    },\n    {\n      \"german\": \"Die Fenster werden geputzt.\",\n      \"english\": \"Jemand putzt die Fenster. Man sieht nur die Handlung.\"\n    },\n    {\n      \"german\": \"Das Essen wird gekocht.\",\n      \"english\": \"Jemand kocht das Essen gerade. Das Essen ist das Subjekt.\"\n    },\n    {\n      \"german\": \"Die Hausaufgaben werden gemacht.\",\n      \"english\": \"Jemand macht die Hausaufgaben. Man sagt nicht, wer.\"\n    },\n    {\n      \"german\": \"Der Kaffee wird von Maria gekocht.\",\n      \"english\": \"Hier nennt man die Person. Maria kocht den Kaffee.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Lernende vergessen das Partizip II am Ende vom Satz.\",\n    \"Lernende benutzen 'sein' statt 'werden'. 'Sein' ist für das Zustandspassiv.\",\n    \"Lernende konjugieren das Partizip II. Das Partizip II bleibt immer gleich.\",\n    \"Lernende setzen das Subjekt an die falsche Position. Das Subjekt steht oft nach 'werden'.\",\n    \"Lernende verwechseln Aktiv und Passiv. Im Passiv ist die Sache das Subjekt.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 472,
+    "outputTokens": 600
+  },
+  "durationMs": 297,
+  "createdAt": "2026-09-06T08:04:56.628Z",
+  "error": null
+}

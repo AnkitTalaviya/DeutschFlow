@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "cc9e217dfdaa9051d9ca037052b4ef60",
+  "itemId": "exp-a2-akkusativ",
+  "datasetName": "explanation",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level A2 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Explain the German grammar topic \"Akkusativ nach Präpositionen\" for a A2 learner.\n\nLANGUAGE: Write the explanation, the rules and the pitfalls in ENGLISH. A1 and A2 are\ntaught in English — a deliberate exception to this app's German-only rule, not an\noversight. German belongs only in the example sentences and in grammar terms\n(Akkusativ, Nebensatz).\n\nUse standard Goethe-style pedagogy.\nReturn JSON with:\n- topic\n- explanation\n- rules: list of key rules\n- examples: list of objects with german (the German sentence) and english (its English translation)\n- common_pitfalls: list of common mistakes learners make\nReturn valid JSON only.",
+  "text": "```json\n{\n  \"topic\": \"Akkusativ nach Präpositionen\",\n  \"explanation\": \"In German, prepositions often dictate the case of the noun or pronoun that follows them. Some prepositions *always* take the Akkusativ case. This means that any noun or pronoun directly after these prepositions must be in the Akkusativ form. Understanding these prepositions is crucial for forming correct sentences.\",\n  \"rules\": [\n    \"Certain prepositions *always* trigger the Akkusativ case.\",\n    \"When a noun follows one of these prepositions, its article (der, die, das) changes according to the Akkusativ case.\",\n    \"Masculine nouns change from 'der' to 'den' in Akkusativ. Feminine ('die'), neuter ('das'), and plural ('die') articles do not change in Akkusativ.\",\n    \"Pronouns (e.g., ich, du, er) also change to their Akkusativ forms (mich, dich, ihn, sie, es, uns, euch, sie/Sie) when following these prepositions.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Ich gehe durch den Park.\",\n      \"english\": \"I go through the park.\"\n    },\n    {\n      \"german\": \"Wir fahren für eine Woche nach Berlin.\",\n      \"english\": \"We are going to Berlin for one week.\"\n    },\n    {\n      \"german\": \"Er schreibt einen Brief an seinen Freund.\",\n      \"english\": \"He writes a letter to his friend.\"\n    },\n    {\n      \"german\": \"Sie kauft Blumen für ihre Mutter.\",\n      \"english\": \"She buys flowers for her mother.\"\n    },\n    {\n      \"german\": \"Ohne dich ist alles doof.\",\n      \"english\": \"Without you, everything is stupid.\"\n    },\n    {\n      \"german\": \"Der Zug fährt um acht Uhr ab.\",\n      \"english\": \"The train departs at eight o'clock.\"\n    },\n    {\n      \"german\": \"Wir gehen gegen den Wind.\",\n      \"english\": \"We walk against the wind.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Forgetting to change the masculine article 'der' to 'den' (or 'ein' to 'einen') after an Akkusativ preposition.\",\n    \"Confusing Akkusativ prepositions with Dativ prepositions or two-way prepositions (Wechselpräpositionen) that can take either Dativ or Akkusativ depending on context.\",\n    \"Using the nominative form of a pronoun instead of the Akkusativ form (e.g., 'für ich' instead of 'für mich').\",\n    \"Not recognizing that 'um' (around, at a specific time) and 'gegen' (against, approximately) are also Akkusativ prepositions.\"\n  ]\n}\n```",
+  "usage": {
+    "inputTokens": 297,
+    "outputTokens": 637
+  },
+  "durationMs": 4250,
+  "createdAt": "2026-09-06T08:01:17.742Z",
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "712f10eb15d2ea634c15b329df20ac80",
+  "itemId": "exp-b1-konjunktiv2",
+  "datasetName": "explanation",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "temperature": 0,
+  "maxTokens": 1400,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German learning assistant for Sprako AI.\nHelp users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.\n- Match the requested CEFR level precisely.\n- Prefer concise, accurate explanations over generic filler.\n- Keep German examples natural and useful.\n- Return structured JSON exactly when requested.\n- Never wrap JSON responses in markdown fences.\nUse concise, learner-friendly German pedagogy.\nReturn plain text or JSON exactly as requested.\nNever wrap JSON in markdown code fences.\nYou are a German grammar teacher explaining one topic clearly.\nMatch CEFR level B1 precisely.\nPrefer natural, modern standard German.",
+  "prompt": "Erkläre das deutsche Grammatikthema \"Konjunktiv II für höfliche Bitten\" für Niveau B1.\n\nSPRACHE: Alles auf Deutsch. Kein Englisch — nirgends, in keinem Feld.\n\nREGISTER DER ERKLÄRUNG: A2–B1-Deutsch. Die Erklärung muss LEICHTER sein als\ndie Grammatik, die sie erklärt. Kurze Sätze (höchstens 18 Wörter), ein\nGedanke pro Satz, häufige Wörter.\n\nErkläre eine Struktur NIE mit derselben Struktur — Konjunktiv II erklärst du im Indikativ.\nGrammatikbegriffe (Akkusativ, Nebensatz, Partizip, Konjunktiv II) bleiben und werden\nkonsequent benutzt; sie sind auf diesem Niveau die richtigen Fachwörter.\n\nDie Beispielsätze bleiben auf Niveau B1 — sie sind das Ziel, nicht die Erklärung.\n\nAntworte mit JSON:\n- topic\n- explanation: die Erklärung\n- rules: Liste der wichtigsten Regeln\n- examples: Liste von Objekten mit \"german\" und \"english\".\n  ACHTUNG: Das Feld heißt \"english\", enthält aber eine KURZE, EINFACHE DEUTSCHE\n  Erklärung des Beispiels — kein Englisch. Der Feldname bleibt nur, damit die App\n  ihn weiter lesen kann.\n- common_pitfalls: typische Fehler von Lernenden\nNur gültiges JSON.",
+  "text": "{\n  \"topic\": \"Konjunktiv II für höfliche Bitten\",\n  \"explanation\": \"Mit dem Konjunktiv II kannst du höflich fragen. Er klingt freundlich und nicht zu direkt. Zum Beispiel: 'Könntest du mir helfen?' Das ist netter als 'Kannst du mir helfen?'. Du benutzt oft die Verben 'können', 'würden' und 'haben'.\",\n  \"rules\": [\n    \"Für höfliche Bitten nimmst du oft 'könnte' oder 'würde'.\",\n    \"Das konjugierte Verb steht an Position 2 im Satz.\",\n    \"Bei 'würde' + Infinitiv steht der Infinitiv am Ende.\",\n    \"Für 'haben' und 'sein' benutzt du die eigene Konjunktiv-II-Form: 'hätte', 'wäre'.\",\n    \"Die Bitte ist eine Frage, also kommt ein Fragezeichen am Ende.\"\n  ],\n  \"examples\": [\n    {\n      \"german\": \"Könntest du mir bitte das Salz geben?\",\n      \"english\": \"Das ist eine höfliche Bitte. Du fragst, ob die Person dir das Salz geben kann.\"\n    },\n    {\n      \"german\": \"Würden Sie mir bitte helfen?\",\n      \"english\": \"Das ist eine sehr höfliche Bitte mit 'Sie'. Du fragst, ob die Person helfen möchte.\"\n    },\n    {\n      \"german\": \"Hätten Sie vielleicht einen Moment Zeit?\",\n      \"english\": \"Das ist eine höfliche Frage. Du fragst, ob die Person Zeit hat.\"\n    },\n    {\n      \"german\": \"Wäre es möglich, das Fenster zu öffnen?\",\n      \"english\": \"Das ist eine formelle Bitte. Du fragst, ob es möglich ist, das Fenster zu öffnen.\"\n    },\n    {\n      \"german\": \"Könntest du mir bitte dein Buch leihen?\",\n      \"english\": \"Das ist eine freundliche Bitte. Du fragst, ob die Person dir ihr Buch gibt.\"\n    }\n  ],\n  \"common_pitfalls\": [\n    \"Du benutzt den Indikativ 'kannst' statt 'könntest'. Das klingt weniger höflich.\",\n    \"Du vergisst das Wort 'bitte'. Es macht die Bitte noch freundlicher.\",\n    \"Du stellst das Verb nicht an Position 2. Zum Beispiel: 'Du könntest mir helfen?' ist falsch.\",\n    \"Du benutzt 'würde' mit einem Modalverb wie 'können'. Das ist doppelt. Richtig ist: 'Könntest du ...?'\",\n    \"Du vergisst das Fragezeichen am Ende der Bitte.\"\n  ]\n}",
+  "usage": {
+    "inputTokens": 472,
+    "outputTokens": 612
+  },
+  "durationMs": 304,
+  "createdAt": "2026-09-06T08:01:57.126Z",
+  "error": null
+}

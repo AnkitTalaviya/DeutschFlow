@@ -1,0 +1,810 @@
+{
+  "rubric": "grammar-explanation",
+  "rubricVersion": 2,
+  "judgedAt": "2026-09-06T08:13:50.516Z",
+  "temperature": 0,
+  "items": 20,
+  "models": [
+    {
+      "model": "deepseek-v4-flash",
+      "judge": "gemini-2.5-flash",
+      "n": 20,
+      "judgements": [
+        {
+          "itemId": "exp-a2-akkusativ",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation correctly identifies common pitfalls but then contradicts itself or provides redundant information, reducing its overall usefulness."
+          }
+        },
+        {
+          "itemId": "exp-a2-perfekt",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation correctly states that modal verbs take 'haben' when used alone, but does not provide an example, which could be misleading for an A2 learner."
+          }
+        },
+        {
+          "itemId": "exp-a2-trennbare",
+          "judgement": {
+            "scores": {
+              "accuracy": 1,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation contains a significant grammatical error regarding the formation of the perfect tense with separable verbs."
+          }
+        },
+        {
+          "itemId": "exp-b1-konjunktiv2",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation correctly identifies common pitfalls, but the rule about 'würde' with modal verbs is an oversimplification."
+          }
+        },
+        {
+          "itemId": "exp-b1-relativsatz",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong, with no clear weakest point."
+          }
+        },
+        {
+          "itemId": "exp-b1-genitiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation of Genitiv with verbs and adjectives is too vague and potentially misleading for a B1 learner."
+          }
+        },
+        {
+          "itemId": "exp-b1-passiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The usefulness is good, but could be even more concrete in naming common mistakes."
+          }
+        },
+        {
+          "itemId": "exp-b1-adjektivendungen",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation contains a misleading overgeneralisation about the -en ending."
+          }
+        },
+        {
+          "itemId": "exp-b1-wechselprep",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation for article changes in Dativ and Akkusativ is slightly oversimplified and could be misleading for a B1 learner."
+          }
+        },
+        {
+          "itemId": "exp-b2-konjunktiv1",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation correctly identifies common pitfalls but doesn't always provide clear, actionable advice on how to avoid them, making it less useful than it could be."
+          }
+        },
+        {
+          "itemId": "exp-b2-partizip",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but oversimplifies the use of Partizip II, which can also describe an active past action for some verbs."
+          }
+        },
+        {
+          "itemId": "exp-b2-nomengruppe",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but could be more precise about the structure and components of the 'Erweiterung'."
+          }
+        },
+        {
+          "itemId": "exp-b2-konnektoren",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation states that 'Nach trotzdem/dennoch steht das Verb auf Position 2', which is an oversimplification as 'trotzdem' and 'dennoch' can also occupy other positions in the main clause, with the verb still on position 2."
+          }
+        },
+        {
+          "itemId": "exp-b2-passiv-modal",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct, but the rule for Präteritum in the main explanation is stated too simply and could be misleading for a B2 learner."
+          }
+        },
+        {
+          "itemId": "exp-c1-nominalstil",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong; there is no weakest dimension to highlight."
+          }
+        },
+        {
+          "itemId": "exp-c1-modalpartikeln",
+          "judgement": {
+            "scores": {
+              "accuracy": 1,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation contains a claim about Modalpartikeln standing mostly after the verb or at the beginning of the sentence, which is incorrect and misleading."
+          }
+        },
+        {
+          "itemId": "exp-c1-konjunktiv2-verg",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but contains one misleading statement about the position of the infinitive with modal verbs."
+          }
+        },
+        {
+          "itemId": "exp-c1-funktionsverben",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong; the explanation is accurate, well-calibrated, and highly useful for a C1 learner."
+          }
+        },
+        {
+          "itemId": "exp-c1-satzklammer",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but contains a misleading statement about the Satzklammer in Nebensätzen and some rules are stated too absolutely."
+          }
+        },
+        {
+          "itemId": "exp-c1-praepositionalobj",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but contains an overgeneralisation about every verb having a fixed preposition."
+          }
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "judge": "gemini-2.5-flash",
+      "n": 20,
+      "judgements": [
+        {
+          "itemId": "exp-a2-akkusativ",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong; the explanation is accurate, well-calibrated for A2, and highly useful."
+          }
+        },
+        {
+          "itemId": "exp-a2-perfekt",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong, with no significant weaknesses."
+          }
+        },
+        {
+          "itemId": "exp-a2-trennbare",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation is broadly correct, but the rule about 'ge-' insertion in the Perfekt is stated too absolutely, as it doesn't apply to all separable verbs (e.g., those ending in -ieren)."
+          }
+        },
+        {
+          "itemId": "exp-b1-konjunktiv2",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong; the explanation is accurate, well-calibrated, and highly useful for a B1 learner."
+          }
+        },
+        {
+          "itemId": "exp-b1-relativsatz",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is correct but could be more explicit about how to determine the case of the relative pronoun, rather than just stating it."
+          }
+        },
+        {
+          "itemId": "exp-b1-genitiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation incorrectly states that the article for feminine and plural nouns in the genitive becomes 'der', which is only true for feminine nouns."
+          }
+        },
+        {
+          "itemId": "exp-b1-passiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong; no single weakest dimension stands out."
+          }
+        },
+        {
+          "itemId": "exp-b1-adjektivendungen",
+          "judgement": {
+            "scores": {
+              "accuracy": 1,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation contains a fundamental inaccuracy regarding the adjective endings after the definite article, stating only two endings (-e or -en) and then contradicting this with specific rules."
+          }
+        },
+        {
+          "itemId": "exp-b1-wechselprep",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The 'common pitfalls' section is good, but the main explanation and rules are a bit too generic and could offer more concrete strategies for learners."
+          }
+        },
+        {
+          "itemId": "exp-b2-konjunktiv1",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation contains a significant overgeneralization regarding the formation of Konjunktiv I from the infinitive, which is not always the case."
+          }
+        },
+        {
+          "itemId": "exp-b2-partizip",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct, but the rule about Partizip II of intransitive verbs with 'sein' having an active meaning is an oversimplification that could mislead a B2 learner."
+          }
+        },
+        {
+          "itemId": "exp-b2-nomengruppe",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but could be more useful by providing clearer guidance on how to apply the rules in practice."
+          }
+        },
+        {
+          "itemId": "exp-b2-konnektoren",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation states that 'trotzdem' and 'dennoch' can stand on position three, which is not always true without further context."
+          }
+        },
+        {
+          "itemId": "exp-b2-passiv-modal",
+          "judgement": {
+            "scores": {
+              "accuracy": 1,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation contains a fundamental error regarding the structure of the passive with modal verbs, stating that the full verb is a Partizip II, which is incorrect."
+          }
+        },
+        {
+          "itemId": "exp-c1-nominalstil",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong; the explanation is accurate, well-calibrated, and highly useful for a C1 learner."
+          }
+        },
+        {
+          "itemId": "exp-c1-modalpartikeln",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation contains an overgeneralization regarding the unbetont nature of Modalpartikeln, which can be misleading for a C1 learner."
+          }
+        },
+        {
+          "itemId": "exp-c1-konjunktiv2-verg",
+          "judgement": {
+            "scores": {
+              "accuracy": 5,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "All dimensions are strong; the explanation is accurate, well-calibrated, and highly useful for a C1 learner."
+          }
+        },
+        {
+          "itemId": "exp-c1-funktionsverben",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 5,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation correctly identifies common pitfalls, but the last pitfall example is confusingly phrased as a correct example."
+          }
+        },
+        {
+          "itemId": "exp-c1-satzklammer",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 3,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but one rule is stated too absolutely, and the explanation itself is at the topic's level rather than easier."
+          }
+        },
+        {
+          "itemId": "exp-c1-praepositionalobj",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 5
+            },
+            "notes": "The explanation of the position of the prepositional object in a subordinate clause is too vague and potentially misleading."
+          }
+        }
+      ]
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "judge": "deepseek-v4-flash",
+      "n": 20,
+      "judgements": [
+        {
+          "itemId": "exp-a2-akkusativ",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "Accuracy is slightly weakened by the example 'Wir fahren für eine Woche nach Berlin' where 'für' with a duration is arguably not a typical Akkusativ usage, though it is not incorrect."
+          }
+        },
+        {
+          "itemId": "exp-a2-perfekt",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The rule that 'most verbs that describe a state or condition' take 'haben' is too absolute, as some state verbs like 'bleiben' take 'sein', though this is later corrected."
+          }
+        },
+        {
+          "itemId": "exp-a2-trennbare",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The weakest dimension is accuracy because the rule about past participle formation is stated too absolutely, as it doesn't apply to inseparable verbs or verbs with certain prefixes."
+          }
+        },
+        {
+          "itemId": "exp-b1-konjunktiv2",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "Accuracy is slightly weakened by the overgeneralization that 'würde' + Infinitiv is used for 'most verbs' without noting that modals and common verbs like 'haben' and 'sein' typically prefer their own forms, though the pitfalls partially correct this."
+          }
+        },
+        {
+          "itemId": "exp-b1-relativsatz",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is accurate and well-structured, but it lacks concrete guidance on distinguishing nominative from accusative in practice, making it less actionable for learners."
+          }
+        },
+        {
+          "itemId": "exp-b1-genitiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "Accuracy is slightly weakened by the overgeneralization that feminine and plural nouns never change their ending, which is not universally true (e.g., some plural genitives add -s in loanwords)."
+          }
+        },
+        {
+          "itemId": "exp-b1-passiv",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is accurate and well-leveled, but the common pitfalls are generic and do not provide concrete, actionable guidance for learners."
+          }
+        },
+        {
+          "itemId": "exp-b1-adjektivendungen",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The rule about Akkusativ Singular is stated too broadly (it applies only to feminine and neuter, not masculine), but the examples clarify it."
+          }
+        },
+        {
+          "itemId": "exp-b1-wechselprep",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation is accurate and clear, but the rule about 'Bewegung' could be slightly misleading for verbs like 'tanzen' or 'schwimmen' where movement occurs but location is expressed with Dativ."
+          }
+        },
+        {
+          "itemId": "exp-b2-konjunktiv1",
+          "judgement": {
+            "scores": {
+              "accuracy": 2,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The rule that Konjunktiv II is used whenever Konjunktiv I and Indikativ are identical is an overgeneralization, as it is only a common strategy, not a strict rule."
+          }
+        },
+        {
+          "itemId": "exp-b2-partizip",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but overgeneralizes Partizip II as always passive/abgeschlossen, and the example 'das zu reparierende Fahrrad' introduces a zu-Partizip without explanation, which is misleading at this level."
+          }
+        },
+        {
+          "itemId": "exp-b2-nomengruppe",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but overgeneralizes that the extended nominal group 'steht meistens zwischen dem Artikel und dem Nomen' without noting exceptions like postnominal placement, and the pitfalls are generic rather than specific to learner errors."
+          }
+        },
+        {
+          "itemId": "exp-b2-konnektoren",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The weakest dimension is accuracy, as the rule that 'trotzdem' and 'dennoch' are adverbs is correct, but the statement that they are always interchangeable is slightly too absolute, and the example 'Er war krank, dennoch kam er zur Arbeit' is fine, but the glosses are not always direct translations, though they are accurate paraphrases."
+          }
+        },
+        {
+          "itemId": "exp-b2-passiv-modal",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The explanation is accurate and clear, but the rule 'Das Modalverb steht an zweiter Stelle im Hauptsatz' is slightly overgeneralized for subordinate clauses, though not misleading for main clauses."
+          }
+        },
+        {
+          "itemId": "exp-c1-nominalstil",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The weakest dimension is accuracy, as the rule that nominal style is 'often' in written language is not absolute, but examples are correct and no false claims are made."
+          }
+        },
+        {
+          "itemId": "exp-c1-modalpartikeln",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The rule that Modalpartikeln are 'oft austauschbar' is misleading, as they are not generally interchangeable without changing nuance."
+          }
+        },
+        {
+          "itemId": "exp-c1-konjunktiv2-verg",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The weakest dimension is usefulness, as the explanation and pitfalls are correct but generic, lacking concrete strategies or memorable examples of common mistakes."
+          }
+        },
+        {
+          "itemId": "exp-c1-funktionsverben",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The weakest dimension is accuracy: the rule that many Funktionsverbgefüge form the accusative or dative with a preposition is too absolute, and the gloss for 'die Konsequenzen ziehen' is misleading."
+          }
+        },
+        {
+          "itemId": "exp-c1-satzklammer",
+          "judgement": {
+            "scores": {
+              "accuracy": 3,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 3
+            },
+            "notes": "The explanation is broadly correct but overgeneralizes the rule about Nebensätze, stating the conjugated verb is always at the end without noting exceptions like verb-first conditionals or 'als' clauses."
+          }
+        },
+        {
+          "itemId": "exp-c1-praepositionalobj",
+          "judgement": {
+            "scores": {
+              "accuracy": 4,
+              "language": 5,
+              "calibration": 4,
+              "selfReference": 5,
+              "usefulness": 4
+            },
+            "notes": "The rule that the preposition determines the case is stated too absolutely, as some prepositions can govern different cases depending on the verb, but the examples are correct and the explanation is clear."
+          }
+        }
+      ]
+    }
+  ]
+}

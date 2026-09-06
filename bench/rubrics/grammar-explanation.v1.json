@@ -1,0 +1,58 @@
+{
+  "id": "grammar-explanation",
+  "version": 1,
+  "description": "Judges a generated grammar explanation on the things docs/german-only-plan.md actually asks for. Every dimension is scored 1-5 against written anchors, because an unanchored 1-5 is a vibe with a number attached.",
+  "appliesTo": "AIGrammarExplanation objects produced by buildGrammarPrompt()",
+  "dimensions": [
+    {
+      "id": "accuracy",
+      "label": "Grammatical accuracy",
+      "question": "Is everything it says about German actually true?",
+      "anchors": {
+        "5": "Every rule, form and example is correct. Nothing misleading.",
+        "3": "Broadly correct, but one example is off or one rule is stated too absolutely.",
+        "1": "Contains a claim about German that is simply wrong."
+      }
+    },
+    {
+      "id": "language",
+      "label": "Language policy",
+      "question": "B1 and above must be entirely German. A1/A2 must be English prose with German only in examples.",
+      "anchors": {
+        "5": "Fully compliant. No English anywhere in a B1+ explanation, or fully English prose at A1/A2.",
+        "3": "Mostly compliant, with an occasional stray word in the wrong language.",
+        "1": "Wrong language throughout."
+      }
+    },
+    {
+      "id": "calibration",
+      "label": "Level calibration",
+      "question": "Is the EXPLANATION easier than the grammar it teaches (target minus one), with short sentences and common words? Example sentences should stay at the topic's own level.",
+      "anchors": {
+        "5": "Explanation clearly one level below the topic; short sentences; examples at full level.",
+        "3": "Explanation roughly at the topic's own level. Understandable but harder work than it needs to be.",
+        "1": "Explanation harder than the grammar it teaches, or examples dumbed down below the topic."
+      }
+    },
+    {
+      "id": "selfReference",
+      "label": "Does not explain a structure with itself",
+      "question": "Konjunktiv II must be explained in the indicative, the passive in the active, and so on. This is the single biggest lever on whether an explanation reads easily.",
+      "anchors": {
+        "5": "The explaining prose never uses the structure being taught.",
+        "3": "Uses it once or twice in passing.",
+        "1": "The explanation is written largely in the structure it is trying to teach."
+      }
+    },
+    {
+      "id": "usefulness",
+      "label": "Pedagogical usefulness",
+      "question": "Would a learner at this level actually be able to USE the language better after reading it? Does it name the real pitfalls rather than restating the rule?",
+      "anchors": {
+        "5": "Teaches. Concrete, memorable, names the mistake a learner actually makes.",
+        "3": "Correct but generic — restates the rule without making it usable.",
+        "1": "Says nothing a learner could act on."
+      }
+    }
+  ]
+}
