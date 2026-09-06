@@ -82,7 +82,7 @@ Extend these. Do not replace them.
 | # | Finding | Status |
 |---|---|---|
 | 1 | Every AI call was prefixed "You are a master German storyteller and linguist", including dictionary lookups and grammar quizzes; writing feedback then contradicted it in its own prompt with "You are a German language teacher" | **fixed** — per-feature roles, §5 below |
-| 2 | `pronunciationFeedback` sends a Web Speech *text transcript* and asks for "notes on fluency and delivery". The transcript is normalised text: timing, hesitation and phonemes are already gone | **open — needs a product decision** |
+| 2 | `pronunciationFeedback` sends a Web Speech *text transcript* and asks for "notes on fluency and delivery". The transcript is normalised text: timing, hesitation and phonemes are already gone | **fixed** — §13 below |
 | 3 | Writing feedback quoted 8 credits in the toggle panel while the gateway charged 5 | **fixed** — price derived, §5 below |
 | 4 | ~~Stale "Sprako AI" brand name~~ | **withdrawn — not a defect.** Sprako is the product's real name throughout (locales, legal pages, sidebar, splash, `sprako-tokens.json`); Deutschflow is only the repo name |
 | 5 | Both feedback prompts ask for `Score: [X/100]` and render it unvalidated | open — belongs with the prompt slice |
@@ -551,6 +551,69 @@ German, to match B1+ grammar explanations? That is a product decision, not mine.
 
 ### Still not covered
 
-`pronunciationFeedback` remains a free-text blob and still analyses a Web Speech
-transcript, which contains no pronunciation. It is untouched here and its naming decision
-is still open (§3, finding 2).
+Speaking feedback — addressed separately in §13.
+
+---
+
+## 13. Speaking Stage 2 — measure what is measurable, claim nothing else
+
+`pronunciationFeedback` fed a Web Speech **transcript** into a prompt asking for
+"Fluency: [notes on fluency and delivery]". A transcript is normalised text: it has no
+timing, no hesitation and no sound in it. The feature was asking a model to report on
+things it could not possibly know, under a name promising a fourth thing it could know
+even less about.
+
+### The split: code measures, the model interprets
+
+`src/lib/speech/fluency.ts` computes, in the browser, from the recognition session:
+
+| measured | reliability |
+|---|---|
+| duration, word count, **words per minute** | arithmetic — exact |
+| pause count and longest pause | approximate, inferred from gaps between recognition events |
+| hesitation sounds (`äh`, `ähm`, `hm`…) | a **floor** — recognisers drop most of them |
+| immediate word repetitions | possible, not certain |
+
+These go into the prompt as **facts the model must use and may not contradict**, along
+with their own limits. Asking a language model to estimate a speaking rate from a
+transcript would be asking it to invent a number; dividing words by seconds is not its
+job. Words-per-minute is withheld entirely below a 5-second sample, because the
+arithmetic stops meaning anything.
+
+`also`, `halt`, `irgendwie` and `quasi` are deliberately **not** counted as hesitation.
+They are real German words doing real work, and flagging them would mark correct speech
+as a defect — the same false-positive discipline as the writing suite.
+
+### Pronunciation is stated as not assessed
+
+Not omitted, not implied — printed on the card: *"Pronunciation was not assessed — this
+looks at your words, not your sounds."* The type has no pronunciation field, so there is
+nowhere for a model to put a guess, and the prompt forbids commenting on pronunciation,
+accent or intonation on the grounds that it never heard the learner.
+
+Real-call verification, hesitant B1 speaker:
+
+```
+MEASURED : 42s · 14 words · 20 wpm · 4 pauses · longest 9s · 1 hesitation
+fluency  : "spoke for 42 seconds with only 14 words … about 20 words per minute.
+            There were 4 noticeable pauses, the longest being 9 seconds"
+ERRORS   : "und dann ich habe" → "und dann habe ich"
+PRONUNCIATION CLAIMS: none
+```
+
+It used the measured numbers verbatim, caught the real V2 error after *dann*, and said
+nothing about how the learner sounded.
+
+### A defect found on the way
+
+`onResult` **assigned** the transcript rather than appending, and the recogniser ran
+non-continuous — so a "speak for 60 seconds" task ended at the learner's first pause and
+every later sentence was discarded. Recording is now continuous with interim results
+(which is also what makes pause timing measurable), results accumulate, and the record
+button doubles as stop, because a continuous session does not end by itself.
+
+### Still out of scope
+
+Real phoneme-level scoring needs forced alignment, which the Web Speech API does not
+provide. It remains **OUT OF SCOPE** under the web-only architecture and the budget —
+unchanged, and now said plainly to the learner rather than left to be assumed.

@@ -8,7 +8,9 @@
  * unsalvageable is dropped rather than shown broken.
  */
 
-import type { AIWritingFeedback, AIWritingIssue, AIWritingIssueKind } from './types';
+import type {
+  AISpeakingFeedback, AIWritingFeedback, AIWritingIssue, AIWritingIssueKind,
+} from './types';
 
 /**
  * Below this, an 'error' is presented as uncertain rather than as a fault.
@@ -98,6 +100,39 @@ export function normalizeWritingFeedback(raw: unknown): AIWritingFeedback | null
   };
 }
 
+/**
+ * Same defensive treatment for spoken feedback.
+ *
+ * Shares normalizeIssue with writing on purpose: an issue is an issue, and the
+ * three-way classification and confidence gate must behave identically whether the
+ * learner typed the German or said it. Two copies would drift.
+ */
+export function normalizeSpeakingFeedback(raw: unknown): AISpeakingFeedback | null {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const r = raw as Record<string, unknown>;
+
+  const issues = Array.isArray(r['issues'])
+    ? r['issues'].map(normalizeIssue).filter((i): i is AIWritingIssue => i !== null)
+    : [];
+
+  const fluencyComment = str(r['fluencyComment']);
+  const correctedText  = str(r['correctedText']);
+
+  // Nothing to say about the grammar, the words, or the delivery — an empty card would
+  // read as "that was perfect", which is not what happened.
+  if (!correctedText && issues.length === 0 && !fluencyComment) return null;
+
+  return {
+    correctedText,
+    issues,
+    fluencyComment,
+    vocabularyComment: str(r['vocabularyComment']),
+    strengths:         strList(r['strengths']),
+    drill:             str(r['drill']),
+    cefrEstimate:      str(r['cefrEstimate']),
+  };
+}
+
 export interface PartitionedIssues {
   /** Confident grammatical errors. The only group presented as things done wrong. */
   errors:      AIWritingIssue[];
@@ -114,7 +149,8 @@ export interface PartitionedIssues {
  * under one heading is what makes a tutor untrustworthy, and it is exactly what the old
  * free-text "Mistakes:" list did.
  */
-export function partitionIssues(feedback: AIWritingFeedback): PartitionedIssues {
+/** Takes anything carrying issues, so spoken and written feedback group identically. */
+export function partitionIssues(feedback: { issues: AIWritingIssue[] }): PartitionedIssues {
   const errors: AIWritingIssue[] = [];
   const suggestions: AIWritingIssue[] = [];
   const uncertain: AIWritingIssue[] = [];

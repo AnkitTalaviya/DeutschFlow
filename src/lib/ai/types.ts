@@ -348,6 +348,29 @@ export interface AIWritingFeedback {
   recommendedPractice: string[];
 }
 
+/**
+ * Spoken-practice feedback, with the four things kept apart that the old free-text
+ * version ran together.
+ *
+ * `pronunciation` is absent by design, not by omission. The Web Speech API returns
+ * words, never phonemes, so nothing in this pipeline can judge whether an "ö" was
+ * right — and a field for it would invite the model to invent one. The UI states that
+ * it was not assessed instead of implying it was.
+ */
+export interface AISpeakingFeedback {
+  /** The transcript with grammatical errors fixed. Errors only. */
+  correctedText: string;
+  /** Grammar and vocabulary problems, reusing the writing-feedback classification. */
+  issues: AIWritingIssue[];
+  /** Interpretation of the MEASURED fluency numbers — never a new estimate of them. */
+  fluencyComment: string;
+  vocabularyComment: string;
+  strengths: string[];
+  /** One thing to practise next, spoken. */
+  drill: string;
+  cefrEstimate: string;
+}
+
 export interface AIProviderActionResult {
   ok: boolean;
   message: string;

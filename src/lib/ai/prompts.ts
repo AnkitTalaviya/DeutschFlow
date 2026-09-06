@@ -1,4 +1,5 @@
 import { AI_SYSTEM_PROMPT } from '../../constants';
+import type { FluencySignals } from '../speech/fluency';
 import type {
   AIDailyVocabularyEntry,
   AIDictionaryEntry,
@@ -19,6 +20,34 @@ Return plain text or JSON exactly as requested.
 Never wrap JSON in markdown code fences.`;
 
 export const aiSchemas = {
+  speakingFeedback: {
+    type: 'object',
+    properties: {
+      correctedText: { type: 'string' },
+      issues: {
+        type: 'array',
+        items: {
+          type: 'object',
+          properties: {
+            original:    { type: 'string' },
+            corrected:   { type: 'string' },
+            kind:        { type: 'string', enum: ['error', 'unnatural', 'alternative'] },
+            category:    { type: 'string' },
+            explanation: { type: 'string' },
+            severity:    { type: 'string', enum: ['high', 'medium', 'low'] },
+            confidence:  { type: 'number' },
+          },
+          required: ['original', 'corrected', 'kind', 'category', 'explanation', 'severity', 'confidence'],
+        },
+      },
+      fluencyComment:    { type: 'string' },
+      vocabularyComment: { type: 'string' },
+      strengths:         { type: 'array', items: { type: 'string' } },
+      drill:             { type: 'string' },
+      cefrEstimate:      { type: 'string' },
+    },
+    required: ['correctedText', 'issues', 'fluencyComment', 'vocabularyComment', 'strengths', 'drill', 'cefrEstimate'],
+  } satisfies JSONSchema,
   writingFeedback: {
     type: 'object',
     properties: {
@@ -656,6 +685,73 @@ rough impression, not a placement test.
 Return valid JSON only.`;
 }
 
+/**
+ * Spoken-practice feedback.
+ *
+ * The fluency numbers are MEASURED (src/lib/speech/fluency.ts) and handed to the model
+ * as facts. It interprets them; it does not estimate them. The old version asked for
+ * "notes on fluency and delivery" given nothing but a normalised transcript, which is
+ * an invitation to invent — a transcript has no timing, no hesitation and no sound in
+ * it at all.
+ */
+export function buildSpeakingFeedbackPrompt({
+  level,
+  goal,
+  transcript,
+  fluency,
+}: {
+  level: string;
+  goal: string;
+  transcript: string;
+  fluency: FluencySignals;
+}) {
+  const rate = fluency.wordsPerMinute === null
+    ? 'not measurable (recording too short)'
+    : `${fluency.wordsPerMinute} words per minute`;
+
+  return `A learner spoke German for a CEFR ${level} practice task. Assess what they said.
+
+Speaking goal: ${goal}
+
+MEASURED from the recording — these are facts, not estimates. Use them; do not invent
+your own numbers and do not contradict them:
+- spoke for ${fluency.durationSeconds} seconds
+- ${fluency.wordCount} words, ${rate}
+- ${fluency.pauseCount} noticeable pauses, longest ${fluency.longestPauseSeconds}s
+- hesitation sounds transcribed: ${fluency.hesitationMarkers.length}
+- immediate word repetitions: ${fluency.possibleRepetitions.length}
+
+Limits of this measurement, which you must respect:
+${fluency.caveats.map((c) => `- ${c}`).join('\n')}
+
+Transcript (speech recognition output — punctuation and capitalisation are the
+recogniser's, not the learner's, so never treat them as mistakes):
+"""
+${transcript}
+"""
+
+DO NOT COMMENT ON PRONUNCIATION, ACCENT OR INTONATION. You did not hear the learner;
+you are reading a transcript. Saying anything about how they sounded would be a guess
+presented as feedback.
+
+Judge only what is actually visible:
+- GRAMMAR and VOCABULARY, from the words in the transcript
+- FLUENCY, from the measured numbers above and from incomplete or abandoned sentences
+
+Classify each issue the same way as written feedback:
+- "error"       — grammatically wrong
+- "unnatural"   — valid German, but rarely said this way
+- "alternative" — valid German, simply a different choice. Not a fault.
+
+Report every genuine grammatical error confidently, and leave valid German alone.
+Spoken German is not written German: incomplete sentences, "und dann", and simple
+connectors are normal in speech and are NOT errors.
+
+Write in ENGLISH. German belongs in the quoted examples and corrections.
+
+Return valid JSON only.`;
+}
+
 export function createSchemaName(base: string) {
   return `sprako_${base}`;
 }
@@ -696,6 +792,7 @@ Nur gültiges JSON.`;
 }
 
 export const aiSchemaNames = {
+  speakingFeedback: createSchemaName('speaking_feedback'),
   writingFeedback: createSchemaName('writing_feedback'),
   wordEnrichment: createSchemaName('word_enrichment'),
   storyResult: createSchemaName('story_result'),

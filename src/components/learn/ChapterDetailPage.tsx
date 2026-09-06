@@ -19,7 +19,8 @@ import {
   Square,
   Volume2,
 } from 'lucide-react';
-import { createRecognizer } from '../../lib/speech/recognition';
+import { createRecognizer, type Recognizer } from '../../lib/speech/recognition';
+import { analyzeFluency, createFluencyTracker, type FluencySignals } from '../../lib/speech/fluency';
 
 import type { GrammarTopicDefinition } from '../../data/grammarTopics';
 import type { LearningChapter, LearningChapterProgress } from '../../data/learn';
@@ -38,7 +39,7 @@ import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
 import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import type { AppView } from '../../types';
-import type { AIWritingFeedback, AIWritingIssue } from '../../lib/ai/types';
+import type { AISpeakingFeedback, AIWritingFeedback, AIWritingIssue } from '../../lib/ai/types';
 import { partitionIssues } from '../../lib/ai/writingFeedback';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
 import { colors, fonts, radius } from '../../lib/theme/tokens';
@@ -101,7 +102,9 @@ export function ChapterDetailPage({
 }: ChapterDetailPageProps) {
   const { t } = useTranslation();
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
-  const { generateText, checkWriting } = useAIClient();
+  // generateText is gone from this screen: both practice exercises return structured,
+  // validated feedback now, so nothing here consumes a free-text completion.
+  const { checkWriting, checkSpeaking } = useAIClient();
   const { speak, stop, error: speechError, mobileTip } = useSpeechSynthesis();
   const [listeningRate, setListeningRate] = useState(1.0);
   const [activePanel, setActivePanel] = useState<ActivePanel>(null);
@@ -114,6 +117,10 @@ export function ChapterDetailPage({
   const [writingChecking, setWritingChecking] = useState(false);
   const [speakingTranscript, setSpeakingTranscript] = useState('');
   const [speakingFeedback, setSpeakingFeedback] = useState<string | null>(null);
+  const [speakingReport, setSpeakingReport] = useState<AISpeakingFeedback | null>(null);
+  const [speakingFluency, setSpeakingFluency] = useState<FluencySignals | null>(null);
+  // Held so the learner can stop a continuous session; it no longer ends on its own.
+  const recognizerRef = useRef<Recognizer | null>(null);
   const [speakingChecking, setSpeakingChecking] = useState(false);
   const [speakingListening, setSpeakingListening] = useState(false);
   const [speakingError, setSpeakingError] = useState<string | null>(null);
@@ -406,12 +413,24 @@ export function ChapterDetailPage({
     }
   };
 
+  const stopSpeakingRecording = () => {
+    recognizerRef.current?.stop();
+  };
+
   const startSpeakingRecording = () => {
     setSpeakingError(null);
     setSpeakingFeedback(null);
+    setSpeakingReport(null);
     setSpeakingTranscript('');
+    setSpeakingFluency(null);
 
-    const recognizer = createRecognizer({ lang: 'de-DE', maxAlternatives: 3 });
+    // Continuous, with interim results. Without `continuous` the session ended at the
+    // learner's first pause, so a "speak for 60 seconds" task captured one sentence and
+    // every later one was discarded. Interim results are what make pause timing
+    // measurable at all.
+    const recognizer = createRecognizer({
+      lang: 'de-DE', maxAlternatives: 3, continuous: true, interimResults: true,
+    });
     if (!recognizer) {
       setSpeakingError(
         'Speech recognition is not available in this browser. Chrome, Edge or Safari support this exercise.',
@@ -419,10 +438,28 @@ export function ChapterDetailPage({
       return;
     }
 
+    recognizerRef.current = recognizer;
+    const tracker = createFluencyTracker();
+    const finals: string[] = [];
+
+    // Every recognition event is a moment speech was heard; the gaps between them are
+    // what the pause metric is built from.
+    recognizer.onPartial = () => tracker.mark();
+
     recognizer.onResult = (alternatives) => {
-      setSpeakingTranscript(alternatives[0]?.transcript ?? '');
-      setSpeakingListening(false);
+      tracker.mark();
+      const best = alternatives[0]?.transcript ?? '';
+      if (best) finals.push(best);
+      // Accumulate. The old code assigned, so each utterance erased the last.
+      setSpeakingTranscript(finals.join(' '));
     };
+
+    recognizer.onEnd = () => {
+      setSpeakingListening(false);
+      recognizerRef.current = null;
+      setSpeakingFluency(analyzeFluency(finals.join(' '), tracker.finish()));
+    };
+
     recognizer.onError = (kind) => {
       setSpeakingError(
         kind === 'blocked'
@@ -432,8 +469,8 @@ export function ChapterDetailPage({
             : 'Speech recognition could not start. Check your microphone and try again.',
       );
       setSpeakingListening(false);
+      recognizerRef.current = null;
     };
-    recognizer.onEnd = () => setSpeakingListening(false);
 
     setSpeakingListening(true);
     recognizer.start();
@@ -451,27 +488,28 @@ export function ChapterDetailPage({
 
     setSpeakingChecking(true);
     setSpeakingFeedback(null);
+    setSpeakingReport(null);
     try {
-      const feedback = await generateText({
-        level: chapter.level,
-        feature: 'pronunciationFeedback',
-        prompt: [
-          // Role comes from the system instruction (feature 'pronunciationFeedback').
-          `Rate this transcript of spoken German for CEFR ${chapter.level}.`,
-          `Chapter: ${chapter.title}`,
-          `Speaking goal: ${chapter.realLifeGoal}`,
-          `Transcript:\n${speakingTranscript}`,
-          '',
-          'Give your feedback as plain readable text (no JSON, no code blocks). Use this structure:',
-          'Score: [X/100]',
-          'Fluency: [notes on fluency and delivery]',
-          'Errors: [list grammar and vocabulary errors]',
-          'Corrected version: [rewrite the transcript correctly]',
-          'Drill: [one speaking exercise to improve]',
-        ].join('\n'),
+      // The fluency numbers were measured while recording; the model interprets them.
+      // Asking it to judge "delivery" from a transcript alone, as this used to, is
+      // asking it to invent — a transcript carries no timing and no sound.
+      const report = await checkSpeaking({
+        level:      chapter.level,
+        goal:       chapter.realLifeGoal,
+        transcript: speakingTranscript,
+        fluency:    speakingFluency ?? analyzeFluency(speakingTranscript, {
+          // No timeline: the learner typed or the session ended oddly. analyzeFluency
+          // then reports pause data as unavailable rather than guessing at it.
+          startedAt: 0, endedAt: 0, activityAt: [],
+        }),
       });
-      setSpeakingFeedback(feedback.trim());
-      markActivity(`${chapter.id}-${ACTIVITY_ANCHOR.speaking}`);
+
+      if (report) {
+        setSpeakingReport(report);
+        markActivity(`${chapter.id}-${ACTIVITY_ANCHOR.speaking}`);
+      } else {
+        setSpeakingFeedback(t('chapterDetail.feedbackUnavailable'));
+      }
     } catch (error) {
       setSpeakingFeedback(formatProviderError(error));
     } finally {
@@ -1093,20 +1131,22 @@ export function ChapterDetailPage({
                 <div style={{ marginTop: 16, display: 'flex', flexWrap: 'wrap', gap: 8 }}>
                   <button
                     type="button"
-                    onClick={() => void startSpeakingRecording()}
-                    disabled={speakingListening}
+                    // Recording is continuous now, so it does not stop by itself at the
+                    // first pause. The same button has to end it, or the learner has no
+                    // way to finish.
+                    onClick={() => speakingListening ? stopSpeakingRecording() : startSpeakingRecording()}
                     style={{
                       display: 'inline-flex', alignItems: 'center', gap: 8,
                       borderRadius: radius['2xl'], padding: '9px 16px',
                       fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
                       letterSpacing: '0.08em', textTransform: 'uppercase', border: 'none',
-                      background: speakingListening ? colors.surface.s3 : colors.brand.coral,
-                      color: speakingListening ? colors.text.quaternary : 'white',
-                      cursor: speakingListening ? 'not-allowed' : 'pointer',
+                      background: speakingListening ? colors.semantic.error : colors.brand.coral,
+                      color: 'white',
+                      cursor: 'pointer',
                     }}
                   >
                     {speakingListening ? <MicOff size={14} /> : <Mic size={14} />}
-                    {speakingListening ? t('chapterDetail.listening') : t('chapterDetail.record')}
+                    {speakingListening ? t('chapterDetail.stopRecording') : t('chapterDetail.record')}
                   </button>
                   <button
                     type="button"
@@ -1152,6 +1192,9 @@ export function ChapterDetailPage({
                   }}>
                     {speakingError}
                   </p>
+                )}
+                {speakingReport && (
+                  <SpeakingReportView report={speakingReport} fluency={speakingFluency} />
                 )}
                 {speakingFeedback && (
                   <div style={{
@@ -1298,6 +1341,106 @@ function WritingReportView({ report }: { report: AIWritingFeedback }) {
           {t('chapterDetail.cefrEstimate', { level: report.cefrEstimate })}
         </p>
       )}
+    </div>
+  );
+}
+
+/**
+ * Spoken-practice feedback.
+ *
+ * The four things §23 requires to stay apart are kept apart here: measured fluency,
+ * grammar, vocabulary — and pronunciation, which is stated as NOT assessed rather than
+ * quietly implied. The old card printed "Fluency: …" straight from a model that had
+ * only ever seen a transcript.
+ */
+function SpeakingReportView({
+  report,
+  fluency,
+}: {
+  report: AISpeakingFeedback;
+  fluency: FluencySignals | null;
+}) {
+  const { t } = useTranslation();
+  const { errors, suggestions, uncertain } = partitionIssues(report);
+
+  const block: CSSProperties = {
+    marginTop: 12, borderRadius: radius['2xl'], padding: 14,
+    fontFamily: fonts.body, fontSize: 14, lineHeight: 1.6,
+  };
+  const heading: CSSProperties = {
+    margin: '0 0 8px', fontSize: 11, fontWeight: 800,
+    letterSpacing: '0.16em', textTransform: 'uppercase',
+  };
+
+  const renderIssues = (items: AIWritingIssue[], label: string, accent: string, tint: string) =>
+    items.length > 0 && (
+      <div style={{ ...block, border: `${accent}40 1px solid`, background: tint }}>
+        <p style={{ ...heading, color: accent }}>{label}</p>
+        <div style={{ display: 'grid', gap: 10 }}>
+          {items.map((issue, index) => (
+            <div key={`${issue.original}-${index}`}>
+              <p style={{ margin: 0, color: colors.text.primary }}>
+                <span style={{ textDecoration: 'line-through', opacity: 0.7 }}>{issue.original}</span>
+                {issue.corrected && <>{' → '}<strong style={{ color: accent }}>{issue.corrected}</strong></>}
+              </p>
+              <p style={{ margin: '2px 0 0', fontSize: 13, color: colors.text.tertiary }}>
+                {issue.category}: {issue.explanation}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+
+  return (
+    <div style={{ marginTop: 16 }}>
+      {fluency && (
+        <div style={{ ...block, marginTop: 0, border: 'rgba(123,140,255,0.25) 1px solid', background: 'rgba(123,140,255,0.06)' }}>
+          <p style={{ ...heading, color: colors.semantic.ai }}>{t('chapterDetail.fluency')}</p>
+          {/* Measured in the browser, not estimated by the model. */}
+          <p style={{ margin: 0, fontFamily: fonts.mono, fontSize: 12, color: colors.text.secondary }}>
+            {t('chapterDetail.spokeFor', { seconds: fluency.durationSeconds, words: fluency.wordCount })}
+            {fluency.wordsPerMinute !== null && ` · ${t('chapterDetail.wpm', { rate: fluency.wordsPerMinute })}`}
+            {fluency.pauseCount > 0 && ` · ${t('chapterDetail.pauses', { count: fluency.pauseCount })}`}
+          </p>
+          {report.fluencyComment && (
+            <p style={{ margin: '8px 0 0', color: colors.text.secondary }}>{report.fluencyComment}</p>
+          )}
+        </div>
+      )}
+
+      {report.correctedText && (
+        <div style={{ ...block, border: `${colors.semantic.success}40 1px solid`, background: 'rgba(107,226,181,0.06)' }}>
+          <p style={{ ...heading, color: colors.semantic.success }}>{t('chapterDetail.correctedVersion')}</p>
+          <p style={{ margin: 0, whiteSpace: 'pre-wrap', color: colors.text.primary }}>{report.correctedText}</p>
+        </div>
+      )}
+
+      {renderIssues(errors, t('chapterDetail.mistakes'), colors.semantic.error, 'rgba(255,122,138,0.06)')}
+      {renderIssues(suggestions, t('chapterDetail.moreNatural'), colors.semantic.attention, 'rgba(255,178,62,0.06)')}
+      {renderIssues(uncertain, t('chapterDetail.worthChecking'), colors.text.tertiary, 'rgba(153,153,163,0.06)')}
+
+      {(report.vocabularyComment || report.strengths.length > 0 || report.drill) && (
+        <div style={{ ...block, border: 'rgba(123,140,255,0.25) 1px solid', background: 'rgba(123,140,255,0.06)' }}>
+          {report.vocabularyComment && <p style={{ margin: 0, color: colors.text.secondary }}>{report.vocabularyComment}</p>}
+          {report.strengths.length > 0 && (
+            <ul style={{ margin: '8px 0 0', paddingLeft: 18, color: colors.text.secondary }}>
+              {report.strengths.map((s, i) => <li key={i}>{s}</li>)}
+            </ul>
+          )}
+          {report.drill && (
+            <p style={{ margin: '8px 0 0', color: colors.text.primary }}>
+              <strong>{t('chapterDetail.drill')}:</strong> {report.drill}
+            </p>
+          )}
+        </div>
+      )}
+
+      {/* Said plainly. The learner should not be left to assume their accent passed. */}
+      <p style={{ margin: '10px 2px 0', fontSize: 12, color: colors.text.quaternary }}>
+        {t('chapterDetail.pronunciationNotAssessed')}
+        {report.cefrEstimate && ` · ${t('chapterDetail.cefrEstimate', { level: report.cefrEstimate })}`}
+      </p>
     </div>
   );
 }

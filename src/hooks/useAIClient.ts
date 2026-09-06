@@ -9,6 +9,7 @@ import {
   buildFlashcardEnrichmentPrompt,
   buildGrammarPrompt,
   buildGrammarQuizQuestionPrompt,
+  buildSpeakingFeedbackPrompt,
   buildStoryPrompt,
   buildSystemInstruction,
   buildThemedVocabularyPrompt,
@@ -16,7 +17,8 @@ import {
   buildWordEnrichmentPrompt,
   buildWordSuggestionsPrompt,
 } from '../lib/ai/prompts';
-import { normalizeWritingFeedback } from '../lib/ai/writingFeedback';
+import { normalizeSpeakingFeedback, normalizeWritingFeedback } from '../lib/ai/writingFeedback';
+import type { FluencySignals } from '../lib/speech/fluency';
 import type {
   AIDailyVocabularyEntry,
   AIDictionaryEntry,
@@ -108,6 +110,37 @@ export function useAIClient() {
       });
 
       return normalizeWritingFeedback(raw);
+    },
+    [requireClient],
+  );
+
+  /**
+   * Spoken-practice feedback. The fluency numbers are measured before this is called
+   * and passed in as facts — the model interprets them, it does not estimate them.
+   */
+  const checkSpeaking = useCallback(
+    async ({
+      level,
+      goal,
+      transcript,
+      fluency,
+    }: {
+      level: string;
+      goal: string;
+      transcript: string;
+      fluency: FluencySignals;
+    }) => {
+      const activeClient = requireClient();
+
+      const raw = await activeClient.generateJSON<unknown>({
+        prompt: buildSpeakingFeedbackPrompt({ level, goal, transcript, fluency }),
+        systemInstruction: buildSystemInstruction('pronunciationFeedback', level),
+        responseSchema: aiSchemas.speakingFeedback,
+        schemaName: aiSchemaNames.speakingFeedback,
+        feature: 'pronunciationFeedback',
+      });
+
+      return normalizeSpeakingFeedback(raw);
     },
     [requireClient],
   );
@@ -299,6 +332,7 @@ export function useAIClient() {
   return {
     generateText,
     checkWriting,
+    checkSpeaking,
     enrichWord,
     generateStory,
     explainGrammar,
