@@ -5,14 +5,15 @@
   "level": "A2",
   "category": "topics",
   "icon": "🍽️",
-  "description": "A whole restaurant visit end to end, from every side of the table: booking a table and taking the booking, arriving and seating, reading the menu and explaining it, today’s specials, deciding what to have, the cutlery and everything else on the table, ordering and taking the order, drinks and courses, small talk while you wait, complaints and the apologies that answer them, the bill, splitting it and tipping, then leaving and reviewing. Plus the staff side — shifts, the till, the order slip — and the owner side: suppliers, costing, licences and hygiene. A1–C1, each card with the phrase in a real sentence.",
+  "description": "A whole restaurant visit end to end, from every side of the table: booking a table and taking the booking, arriving and seating, reading the menu and explaining it, today’s specials, deciding what to have, the cutlery and everything else on the table, ordering and taking the order, drinks and courses, small talk while you wait, complaints and the apologies that answer them, the bill, splitting it and tipping, then leaving and reviewing. Plus the staff side — shifts, the till, the order slip — and the owner side: suppliers, costing, licences and hygiene. Then the whole café side of the counter: arriving for your shift and tying the apron on, opening prep, the espresso machine part by part, grinding, tamping and steaming, serving at the counter, cleaning as you go, and cashing up and locking the door — with the B2–C1 barista jargon a German colleague will actually use at you. A1–C1, each card with the phrase in a real sentence.",
   "usageNotes": [
-    "Nineteen blocks follow the visit in order — Reservierung, Ankommen, Karte, Tagesangebot, Auswählen, Empfehlen, Bestellen, Getränke, Gänge, Besteck, Am Tisch, Smalltalk, Reklamation, Bezahlen, Abschied, Personal, Betrieb, Lieferung.",
-    "Every card carries a role tag: gast (what you say), kellner (what the staff say), inhaber (the business side), beide (either). Learn the kellner cards too — you cannot follow a conversation where you only know your own half.",
+    "Twenty-six blocks. The first nineteen follow the guest’s visit in order — Reservierung, Ankommen, Karte, Tagesangebot, Auswählen, Empfehlen, Bestellen, Aufnehmen, Getränke, Gänge, Besteck, Am Tisch, Smalltalk, Reklamation, Bezahlen, Abschied, Personal, Betrieb, Lieferung. The last seven run a café shift from behind the counter — Schichtbeginn, Vorbereitung, Kaffeemaschine, Zubereiten, Ausgabe, Sauberkeit, Schichtende.",
+    "Every card carries a role tag: gast (what you say), kellner (what the staff say and do — in the seven café-shift blocks that is you, behind the counter), inhaber (the business side), beide (either). Learn the kellner cards too — you cannot follow a conversation where you only know your own half, and you cannot follow a shift where you only know the guest’s.",
     "The Auswählen and Smalltalk blocks are what you say to the person opposite, not to the waiter — deciding together, offering a bite, and getting through the wait. That half of the evening is usually missing from vocabulary lists.",
     "„das Menü\" is a set menu, not the menu. The menu is „die Speisekarte\" — this trips up almost every English speaker.",
     "Tipping in German is spoken, not written: you say „Stimmt so\" or name the rounded-up total („Machen Sie 25\") as you hand the money over. You do not fill in a line on the slip.",
     "The Besteck nouns also appear in the Food & Drink deck. Here every example is a restaurant move — asking for one, one missing, one not clean — because that is the only form in which you ever need the word out loud.",
+    "The last seven blocks are a job, not a meal: clocking in, opening prep, the espresso machine part by part, grinding and steaming, the counter, cleaning as you go, locking up. The machine vocabulary is real B2–C1 barista jargon — Siebträger, Brühgruppe, Mahlgrad, Extraktionszeit, rückspülen — the words a German colleague actually says to you on your first shift. Deliberately no drink names: this half of the deck teaches the work, not the menu.",
     "Verb cards show Präsens / Präteritum / Perfekt. Almost everything spoken in a restaurant wants the Perfekt."
   ],
   "flashcards": [
@@ -6379,6 +6380,3398 @@
         "lieferung",
         "beide",
         "noun"
+      ]
+    },
+    {
+      "id": "rest-270",
+      "german": "die Frühschicht",
+      "english": "the early shift",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FRUE-shikht",
+      "examples": [
+        {
+          "german": "Diese Woche habe ich Frühschicht.",
+          "english": "I'm on early shift this week."
+        }
+      ],
+      "gender": "die",
+      "plural": "Frühschichten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "noun",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-271",
+      "german": "die Spätschicht",
+      "english": "the late shift",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPAYT-shikht",
+      "examples": [
+        {
+          "german": "Die Spätschicht geht bis Mitternacht.",
+          "english": "The late shift runs until midnight."
+        }
+      ],
+      "gender": "die",
+      "plural": "Spätschichten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "noun",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-272",
+      "german": "die Schicht übernehmen",
+      "english": "to take over the shift",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ue-ber-NAY-men",
+      "examples": [
+        {
+          "german": "Ich übernehme die Schicht um vier.",
+          "english": "I take over the shift at four."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "verb",
+        "arbeit"
+      ],
+      "forms": {
+        "present": "übernimmt",
+        "preterite": "übernahm",
+        "perfect": "hat übernommen"
+      }
+    },
+    {
+      "id": "rest-273",
+      "german": "die Übergabe",
+      "english": "the handover",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "UE-ber-gah-be",
+      "examples": [
+        {
+          "german": "Bei der Übergabe sagst du, was noch fehlt.",
+          "english": "At the handover you say what's still missing."
+        }
+      ],
+      "gender": "die",
+      "plural": "Übergaben",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "noun",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-274",
+      "german": "Was steht heute an?",
+      "english": "What's on today?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vas shtayt HOY-te an",
+      "examples": [
+        {
+          "german": "Guten Morgen — was steht heute an?",
+          "english": "Morning — what is on today?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-275",
+      "german": "der Umkleideraum",
+      "english": "the changing room",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "UM-kly-de-rowm",
+      "examples": [
+        {
+          "german": "Deine Sachen kannst du im Umkleideraum lassen.",
+          "english": "You can leave your things in the changing room."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umkleideräume",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-276",
+      "german": "der Spind",
+      "english": "the locker",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "shpint",
+      "examples": [
+        {
+          "german": "Jeder bekommt einen Spind mit Schlüssel.",
+          "english": "Everyone gets a locker with a key."
+        }
+      ],
+      "gender": "der",
+      "plural": "Spinde",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-277",
+      "german": "sich umziehen",
+      "english": "to get changed",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "UM-tsee-en",
+      "examples": [
+        {
+          "german": "Ich ziehe mich schnell um.",
+          "english": "I'll get changed quickly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "zieht sich um",
+        "preterite": "zog sich um",
+        "perfect": "hat sich umgezogen"
+      }
+    },
+    {
+      "id": "rest-278",
+      "german": "die Schürze",
+      "english": "the apron",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHUER-tse",
+      "examples": [
+        {
+          "german": "Meine Schürze ist schon wieder schmutzig.",
+          "english": "My apron is dirty again already."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schürzen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-279",
+      "german": "die Schürze umbinden",
+      "english": "to put the apron on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "UM-bin-den",
+      "examples": [
+        {
+          "german": "Binde dir bitte eine saubere Schürze um.",
+          "english": "Please put a clean apron on."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "bindet um",
+        "preterite": "band um",
+        "perfect": "hat umgebunden"
+      }
+    },
+    {
+      "id": "rest-280",
+      "german": "rutschfest",
+      "english": "non-slip",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "RUTSH-fest",
+      "examples": [
+        {
+          "german": "Hinter der Theke brauchst du rutschfeste Schuhe.",
+          "english": "Behind the counter you need non-slip shoes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-281",
+      "german": "die Haare zusammenbinden",
+      "english": "to tie your hair back",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsu-ZAM-men-bin-den",
+      "examples": [
+        {
+          "german": "Hinter der Theke musst du die Haare zusammenbinden.",
+          "english": "Behind the counter you have to tie your hair back."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "bindet zusammen",
+        "preterite": "band zusammen",
+        "perfect": "hat zusammengebunden"
+      }
+    },
+    {
+      "id": "rest-282",
+      "german": "sich die Hände waschen",
+      "english": "to wash your hands",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HEN-de VA-shen",
+      "examples": [
+        {
+          "german": "Wasch dir bitte vor der Schicht die Hände.",
+          "english": "Please wash your hands before the shift."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "verb",
+        "dativ"
+      ],
+      "forms": {
+        "present": "wäscht sich",
+        "preterite": "wusch sich",
+        "perfect": "hat sich gewaschen"
+      }
+    },
+    {
+      "id": "rest-283",
+      "german": "die Einweghandschuhe",
+      "english": "the disposable gloves",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYN-vayk-hant-shoo-e",
+      "examples": [
+        {
+          "german": "Für den Salat nimmst du Einweghandschuhe.",
+          "english": "You use disposable gloves for the salad."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einweghandschuhe",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "rest-284",
+      "german": "einstempeln",
+      "english": "to clock in",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AYN-shtem-peln",
+      "examples": [
+        {
+          "german": "Vergiss nicht einzustempeln.",
+          "english": "Don't forget to clock in."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "verb",
+        "separable",
+        "arbeit"
+      ],
+      "forms": {
+        "present": "stempelt ein",
+        "preterite": "stempelte ein",
+        "perfect": "hat eingestempelt"
+      }
+    },
+    {
+      "id": "rest-285",
+      "german": "die Stechuhr",
+      "english": "the time clock",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTEKH-oor",
+      "examples": [
+        {
+          "german": "Die Stechuhr hängt neben dem Spind.",
+          "english": "The time clock is next to the locker."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stechuhren",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtbeginn",
+        "kellner",
+        "noun",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-286",
+      "german": "aufschließen",
+      "english": "to unlock",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-shlee-sen",
+      "examples": [
+        {
+          "german": "Ich schließe um halb sieben auf.",
+          "english": "I unlock at half past six."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schließt auf",
+        "preterite": "schloss auf",
+        "perfect": "hat aufgeschlossen"
+      }
+    },
+    {
+      "id": "rest-287",
+      "german": "die Maschine einschalten",
+      "english": "to switch the machine on",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AYN-shal-ten",
+      "examples": [
+        {
+          "german": "Schalte als Erstes die Maschine ein.",
+          "english": "Switch the machine on first."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schaltet ein",
+        "preterite": "schaltete ein",
+        "perfect": "hat eingeschaltet"
+      }
+    },
+    {
+      "id": "rest-288",
+      "german": "aufheizen",
+      "english": "to heat up",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-hy-tsen",
+      "examples": [
+        {
+          "german": "Die Maschine heizt zwanzig Minuten auf.",
+          "english": "The machine heats up for twenty minutes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "verb",
+        "separable",
+        "barista"
+      ],
+      "forms": {
+        "present": "heizt auf",
+        "preterite": "heizte auf",
+        "perfect": "hat aufgeheizt"
+      }
+    },
+    {
+      "id": "rest-289",
+      "german": "die Aufheizzeit",
+      "english": "the warm-up time",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-hyts-tsyt",
+      "examples": [
+        {
+          "german": "Rechne mit einer Aufheizzeit von einer halben Stunde.",
+          "english": "Allow half an hour of warm-up time."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufheizzeiten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-290",
+      "german": "die Bohnen nachfüllen",
+      "english": "to top up the beans",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAHKH-fue-len",
+      "examples": [
+        {
+          "german": "Füll bitte die Bohnen nach, der Behälter ist leer.",
+          "english": "Please top up the beans, the container is empty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "verb",
+        "separable",
+        "barista"
+      ],
+      "forms": {
+        "present": "füllt nach",
+        "preterite": "füllte nach",
+        "perfect": "hat nachgefüllt"
+      }
+    },
+    {
+      "id": "rest-291",
+      "german": "der Kühlschrank",
+      "english": "the fridge",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KUEL-shrank",
+      "examples": [
+        {
+          "german": "Die Milch steht im Kühlschrank unter der Theke.",
+          "english": "The milk is in the fridge under the counter."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kühlschränke",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-292",
+      "german": "die Kühlkette",
+      "english": "the cold chain",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KUEL-ket-te",
+      "examples": [
+        {
+          "german": "Die Kühlkette darf nie unterbrochen werden.",
+          "english": "The cold chain must never be broken."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kühlketten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "inhaber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "rest-293",
+      "german": "das Mindesthaltbarkeitsdatum",
+      "english": "the best-before date",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIN-dest-halt-bar-kyts-dah-tum",
+      "examples": [
+        {
+          "german": "Kontrolliere jeden Morgen das Mindesthaltbarkeitsdatum.",
+          "english": "Check the best-before date every morning."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mindesthaltbarkeitsdaten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-294",
+      "german": "das Lager",
+      "english": "the stockroom",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAH-ger",
+      "examples": [
+        {
+          "german": "Der Kaffee steht hinten im Lager.",
+          "english": "The coffee is in the stockroom at the back."
+        }
+      ],
+      "gender": "das",
+      "plural": "Lager",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-295",
+      "german": "die Lieferung annehmen",
+      "english": "to take in the delivery",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-nay-men",
+      "examples": [
+        {
+          "german": "Kannst du kurz die Lieferung annehmen?",
+          "english": "Can you take the delivery in for a moment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "nimmt an",
+        "preterite": "nahm an",
+        "perfect": "hat angenommen"
+      }
+    },
+    {
+      "id": "rest-296",
+      "german": "die Vitrine bestücken",
+      "english": "to stock the display case",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTUE-ken",
+      "examples": [
+        {
+          "german": "Ich bestücke morgens als Erstes die Vitrine.",
+          "english": "Stocking the display case is the first thing I do."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "verb"
+      ],
+      "forms": {
+        "present": "bestückt",
+        "preterite": "bestückte",
+        "perfect": "hat bestückt"
+      }
+    },
+    {
+      "id": "rest-297",
+      "german": "der Zuckerspender",
+      "english": "the sugar dispenser",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSU-ker-shpen-der",
+      "examples": [
+        {
+          "german": "Der Zuckerspender ist fast leer.",
+          "english": "The sugar dispenser is nearly empty."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zuckerspender",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-298",
+      "german": "das Zuckertütchen",
+      "english": "the sugar sachet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSU-ker-tuet-khen",
+      "examples": [
+        {
+          "german": "Leg zwei Zuckertütchen auf die Untertasse.",
+          "english": "Put two sugar sachets on the saucer."
+        }
+      ],
+      "gender": "das",
+      "plural": "Zuckertütchen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-299",
+      "german": "die Kasse hochfahren",
+      "english": "to boot up the till",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "HOHKH-fah-ren",
+      "examples": [
+        {
+          "german": "Fahr bitte die Kasse hoch, gleich kommen die ersten Gäste.",
+          "english": "Please boot up the till, the first guests are coming."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "fährt hoch",
+        "preterite": "fuhr hoch",
+        "perfect": "hat hochgefahren"
+      }
+    },
+    {
+      "id": "rest-300",
+      "german": "die Kreidetafel",
+      "english": "the chalkboard",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KRY-de-tah-fel",
+      "examples": [
+        {
+          "german": "Schreib das Tagesangebot auf die Kreidetafel.",
+          "english": "Write today's special on the chalkboard."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kreidetafeln",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-301",
+      "german": "die Sonnenschirme aufstellen",
+      "english": "to put up the parasols",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-shtel-len",
+      "examples": [
+        {
+          "german": "Bei gutem Wetter stellen wir die Sonnenschirme auf.",
+          "english": "In good weather we put the parasols up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stellt auf",
+        "preterite": "stellte auf",
+        "perfect": "hat aufgestellt"
+      }
+    },
+    {
+      "id": "rest-302",
+      "german": "Wir haben ab sieben geöffnet.",
+      "english": "We're open from seven.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ap ZEE-ben ge-OEF-net",
+      "examples": [
+        {
+          "german": "Wir haben ab sieben geöffnet, sonntags ab neun.",
+          "english": "We're open from seven, from nine on Sundays."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "vorbereitung",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-303",
+      "german": "die Kaffeemaschine",
+      "english": "the coffee machine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KAF-fay-ma-shee-ne",
+      "examples": [
+        {
+          "german": "Die Kaffeemaschine läuft den ganzen Tag.",
+          "english": "The coffee machine runs all day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kaffeemaschinen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-304",
+      "german": "die Siebträgermaschine",
+      "english": "the espresso machine",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZEEP-tray-ger-ma-shee-ne",
+      "examples": [
+        {
+          "german": "An der Siebträgermaschine arbeitest du im Stehen.",
+          "english": "You work standing at the espresso machine."
+        }
+      ],
+      "gender": "die",
+      "plural": "Siebträgermaschinen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-305",
+      "german": "der Siebträger",
+      "english": "the portafilter",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZEEP-tray-ger",
+      "examples": [
+        {
+          "german": "Der Siebträger ist noch heiß.",
+          "english": "The portafilter is still hot."
+        }
+      ],
+      "gender": "der",
+      "plural": "Siebträger",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-306",
+      "german": "das Sieb",
+      "english": "the filter basket",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "zeep",
+      "examples": [
+        {
+          "german": "Klopf das Sieb aus, bevor du neu mahlst.",
+          "english": "Knock the basket out before you grind again."
+        }
+      ],
+      "gender": "das",
+      "plural": "Siebe",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-307",
+      "german": "der Tamper",
+      "english": "the tamper",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TEM-per",
+      "examples": [
+        {
+          "german": "Der Tamper liegt links neben der Mühle.",
+          "english": "The tamper is to the left of the grinder."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tamper",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-308",
+      "german": "die Brühgruppe",
+      "english": "the brew group",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "BRUE-grup-pe",
+      "examples": [
+        {
+          "german": "Die Brühgruppe wird jeden Abend gereinigt.",
+          "english": "The brew group is cleaned every evening."
+        }
+      ],
+      "gender": "die",
+      "plural": "Brühgruppen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-309",
+      "german": "der Brühdruck",
+      "english": "the brew pressure",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "BRUE-druk",
+      "examples": [
+        {
+          "german": "Neun Bar Brühdruck sind normal.",
+          "english": "Nine bar of brew pressure is normal."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-310",
+      "german": "das Manometer",
+      "english": "the pressure gauge",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ma-no-MAY-ter",
+      "examples": [
+        {
+          "german": "Schau aufs Manometer, wenn der Espresso läuft.",
+          "english": "Look at the gauge while the espresso runs."
+        }
+      ],
+      "gender": "das",
+      "plural": "Manometer",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-311",
+      "german": "die Dampflanze",
+      "english": "the steam wand",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DAMPF-lan-tse",
+      "examples": [
+        {
+          "german": "Wisch die Dampflanze nach jeder Milch ab.",
+          "english": "Wipe the steam wand after every milk."
+        }
+      ],
+      "gender": "die",
+      "plural": "Dampflanzen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-312",
+      "german": "der Abschlagbehälter",
+      "english": "the knock box",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-shlahk-be-hel-ter",
+      "examples": [
+        {
+          "german": "Der Abschlagbehälter muss abends geleert werden.",
+          "english": "The knock box has to be emptied in the evening."
+        }
+      ],
+      "gender": "der",
+      "plural": "Abschlagbehälter",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-313",
+      "german": "der Kaffeesatz",
+      "english": "the coffee grounds",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KAF-fay-zats",
+      "examples": [
+        {
+          "german": "Der Kaffeesatz kommt nicht in den Ausguss.",
+          "english": "Coffee grounds don't go down the sink."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-314",
+      "german": "die Kaffeemühle",
+      "english": "the grinder",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KAF-fay-mue-le",
+      "examples": [
+        {
+          "german": "Die Kaffeemühle steht direkt neben der Maschine.",
+          "english": "The grinder stands right next to the machine."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kaffeemühlen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-315",
+      "german": "das Mahlwerk",
+      "english": "the grinding burrs",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAHL-verk",
+      "examples": [
+        {
+          "german": "Das Mahlwerk muss einmal im Jahr getauscht werden.",
+          "english": "The burrs have to be replaced once a year."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mahlwerke",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-316",
+      "german": "der Mahlgrad",
+      "english": "the grind size",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAHL-graht",
+      "examples": [
+        {
+          "german": "Stell den Mahlgrad etwas feiner.",
+          "english": "Set the grind a little finer."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mahlgrade",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-317",
+      "german": "der Bohnenbehälter",
+      "english": "the bean hopper",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOH-nen-be-hel-ter",
+      "examples": [
+        {
+          "german": "Im Bohnenbehälter sind nur noch Reste.",
+          "english": "There are only dregs left in the hopper."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bohnenbehälter",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-318",
+      "german": "die Extraktionszeit",
+      "english": "the extraction time",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ex-trak-tsee-OHNS-tsyt",
+      "examples": [
+        {
+          "german": "Die Extraktionszeit liegt bei etwa fünfundzwanzig Sekunden.",
+          "english": "The extraction time is around twenty-five seconds."
+        }
+      ],
+      "gender": "die",
+      "plural": "Extraktionszeiten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-319",
+      "german": "der Bezug",
+      "english": "the shot, the extraction",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TSOOK",
+      "examples": [
+        {
+          "german": "Der Bezug lief zu lang, der Espresso schmeckt bitter.",
+          "english": "The shot ran too long, the espresso tastes bitter."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bezüge",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-320",
+      "german": "die Crema",
+      "english": "the crema",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAY-ma",
+      "examples": [
+        {
+          "german": "Ohne Crema ist der Espresso nichts.",
+          "english": "Without crema an espresso is nothing."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-321",
+      "german": "der Tassenwärmer",
+      "english": "the cup warmer",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAS-sen-ver-mer",
+      "examples": [
+        {
+          "german": "Die Tassen stehen auf dem Tassenwärmer.",
+          "english": "The cups are on the cup warmer."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tassenwärmer",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-322",
+      "german": "das Milchkännchen",
+      "english": "the milk jug",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MILKH-ken-khen",
+      "examples": [
+        {
+          "german": "Spül das Milchkännchen sofort aus.",
+          "english": "Rinse the milk jug out straight away."
+        }
+      ],
+      "gender": "das",
+      "plural": "Milchkännchen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-323",
+      "german": "die Sahnemaschine",
+      "english": "the whipped-cream machine",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAH-ne-ma-shee-ne",
+      "examples": [
+        {
+          "german": "Die Sahnemaschine wird jeden Abend zerlegt.",
+          "english": "The cream machine is taken apart every evening."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sahnemaschinen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-324",
+      "german": "die Sprühsahne",
+      "english": "the squirty cream",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPRUE-zah-ne",
+      "examples": [
+        {
+          "german": "Die Sprühsahne gehört zurück in den Kühlschrank.",
+          "english": "The squirty cream goes back in the fridge."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-325",
+      "german": "die Filterkaffeemaschine",
+      "english": "the filter coffee machine",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FIL-ter-kaf-fay-ma-shee-ne",
+      "examples": [
+        {
+          "german": "Die Filterkaffeemaschine läuft morgens durch.",
+          "english": "The filter machine brews in the morning."
+        }
+      ],
+      "gender": "die",
+      "plural": "Filterkaffeemaschinen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "kaffeemaschine",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-326",
+      "german": "mahlen",
+      "english": "to grind",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "MAH-len",
+      "examples": [
+        {
+          "german": "Wir mahlen den Kaffee immer frisch.",
+          "english": "We always grind the coffee fresh."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "barista"
+      ],
+      "forms": {
+        "present": "mahlt",
+        "preterite": "mahlte",
+        "perfect": "hat gemahlen"
+      }
+    },
+    {
+      "id": "rest-327",
+      "german": "abwiegen",
+      "english": "to weigh out",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-vee-gen",
+      "examples": [
+        {
+          "german": "Wieg achtzehn Gramm Kaffee ab.",
+          "english": "Weigh out eighteen grams of coffee."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "separable",
+        "barista"
+      ],
+      "forms": {
+        "present": "wiegt ab",
+        "preterite": "wog ab",
+        "perfect": "hat abgewogen"
+      }
+    },
+    {
+      "id": "rest-328",
+      "german": "dosieren",
+      "english": "to dose",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "do-ZEE-ren",
+      "examples": [
+        {
+          "german": "Die Mühle dosiert automatisch.",
+          "english": "The grinder doses automatically."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "barista"
+      ],
+      "forms": {
+        "present": "dosiert",
+        "preterite": "dosierte",
+        "perfect": "hat dosiert"
+      }
+    },
+    {
+      "id": "rest-329",
+      "german": "tampern",
+      "english": "to tamp",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "TEM-pern",
+      "examples": [
+        {
+          "german": "Tampere gerade, sonst läuft der Espresso schief.",
+          "english": "Tamp level or the espresso runs unevenly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "barista"
+      ],
+      "forms": {
+        "present": "tampert",
+        "preterite": "tamperte",
+        "perfect": "hat getampert"
+      }
+    },
+    {
+      "id": "rest-330",
+      "german": "den Siebträger einspannen",
+      "english": "to lock in the portafilter",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AYN-shpan-nen",
+      "examples": [
+        {
+          "german": "Spann den Siebträger fest ein.",
+          "english": "Lock the portafilter in tight."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "separable",
+        "barista"
+      ],
+      "forms": {
+        "present": "spannt ein",
+        "preterite": "spannte ein",
+        "perfect": "hat eingespannt"
+      }
+    },
+    {
+      "id": "rest-331",
+      "german": "brühen",
+      "english": "to brew",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "BRUE-en",
+      "examples": [
+        {
+          "german": "Der Kaffee wird bei zweiundneunzig Grad gebrüht.",
+          "english": "The coffee is brewed at ninety-two degrees."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "barista"
+      ],
+      "forms": {
+        "present": "brüht",
+        "preterite": "brühte",
+        "perfect": "hat gebrüht"
+      }
+    },
+    {
+      "id": "rest-332",
+      "german": "Der Kaffee läuft zu schnell durch.",
+      "english": "The coffee is running through too fast.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "loyft tsoo shnel DURKH",
+      "examples": [
+        {
+          "german": "Der Kaffee läuft zu schnell durch — mahl feiner.",
+          "english": "The coffee's running through too fast — grind finer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "barista",
+        "separable"
+      ]
+    },
+    {
+      "id": "rest-333",
+      "german": "nachjustieren",
+      "english": "to readjust",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAHKH-yus-tee-ren",
+      "examples": [
+        {
+          "german": "Bei neuen Bohnen musst du den Mahlgrad nachjustieren.",
+          "english": "With new beans you have to readjust the grind."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "separable",
+        "barista"
+      ],
+      "forms": {
+        "present": "justiert nach",
+        "preterite": "justierte nach",
+        "perfect": "hat nachjustiert"
+      }
+    },
+    {
+      "id": "rest-334",
+      "german": "überextrahiert",
+      "english": "over-extracted",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "UE-ber-ex-tra-heert",
+      "examples": [
+        {
+          "german": "Der Espresso ist überextrahiert und schmeckt bitter.",
+          "english": "The espresso is over-extracted and tastes bitter."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "adjektiv",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-335",
+      "german": "unterextrahiert",
+      "english": "under-extracted",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "UN-ter-ex-tra-heert",
+      "examples": [
+        {
+          "german": "Unterextrahierter Kaffee schmeckt sauer.",
+          "english": "Under-extracted coffee tastes sour."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "adjektiv",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-336",
+      "german": "bitter",
+      "english": "bitter",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "BIT-ter",
+      "examples": [
+        {
+          "german": "Der Kaffee ist bitter — die Maschine läuft zu heiß.",
+          "english": "The coffee is bitter — the machine is running too hot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-337",
+      "german": "sauer",
+      "english": "sour, acidic",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZOW-er",
+      "examples": [
+        {
+          "german": "Sauer heißt hier: zu kurz gelaufen.",
+          "english": "Sour here means the shot ran too short."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "adjektiv",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-338",
+      "german": "die Milch aufschäumen",
+      "english": "to steam the milk",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-shoy-men",
+      "examples": [
+        {
+          "german": "Schäum die Milch bitte nicht zu heiß auf.",
+          "english": "Please don't steam the milk too hot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "separable",
+        "barista"
+      ],
+      "forms": {
+        "present": "schäumt auf",
+        "preterite": "schäumte auf",
+        "perfect": "hat aufgeschäumt"
+      }
+    },
+    {
+      "id": "rest-339",
+      "german": "der Milchschaum",
+      "english": "the milk foam",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MILKH-showm",
+      "examples": [
+        {
+          "german": "Der Milchschaum soll fein und glänzend sein.",
+          "english": "The foam should be fine and glossy."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-340",
+      "german": "cremig",
+      "english": "creamy",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "KRAY-mikh",
+      "examples": [
+        {
+          "german": "Der Schaum ist schön cremig geworden.",
+          "english": "The foam has come out nicely creamy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-341",
+      "german": "die Sahne aufschlagen",
+      "english": "to whip the cream",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-shlah-gen",
+      "examples": [
+        {
+          "german": "Die Sahne wird jeden Morgen frisch aufgeschlagen.",
+          "english": "The cream is whipped fresh every morning."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schlägt auf",
+        "preterite": "schlug auf",
+        "perfect": "hat aufgeschlagen"
+      }
+    },
+    {
+      "id": "rest-342",
+      "german": "die Dampflanze ausblasen",
+      "english": "to purge the steam wand",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-blah-zen",
+      "examples": [
+        {
+          "german": "Blas die Dampflanze vor und nach jeder Milch aus.",
+          "english": "Purge the wand before and after every milk."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "separable",
+        "barista"
+      ],
+      "forms": {
+        "present": "bläst aus",
+        "preterite": "blies aus",
+        "perfect": "hat ausgeblasen"
+      }
+    },
+    {
+      "id": "rest-343",
+      "german": "einschenken",
+      "english": "to pour",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AYN-shen-ken",
+      "examples": [
+        {
+          "german": "Schenk bitte langsam ein, sonst schäumt es über.",
+          "english": "Pour slowly or it will foam over."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schenkt ein",
+        "preterite": "schenkte ein",
+        "perfect": "hat eingeschenkt"
+      }
+    },
+    {
+      "id": "rest-344",
+      "german": "umrühren",
+      "english": "to stir",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "UM-rue-ren",
+      "examples": [
+        {
+          "german": "Rühr den Sirup gut um.",
+          "english": "Stir the syrup in well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "rührt um",
+        "preterite": "rührte um",
+        "perfect": "hat umgerührt"
+      }
+    },
+    {
+      "id": "rest-345",
+      "german": "der Eiswürfel",
+      "english": "the ice cube",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AYS-vuer-fel",
+      "examples": [
+        {
+          "german": "Tu drei Eiswürfel ins Glas.",
+          "english": "Put three ice cubes in the glass."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eiswürfel",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-346",
+      "german": "der Sirup",
+      "english": "the syrup",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZEE-rup",
+      "examples": [
+        {
+          "german": "Der Sirup steht in der Pumpflasche neben der Mühle.",
+          "english": "The syrup is in the pump bottle next to the grinder."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sirupe",
+      "tags": [
+        "topic",
+        "restaurant",
+        "zubereiten",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-347",
+      "german": "der Tresen",
+      "english": "the counter",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TRAY-zen",
+      "examples": [
+        {
+          "german": "Im Café steht man hinter dem Tresen, in der Kneipe hinter der Theke.",
+          "english": "In a café you stand behind the Tresen, in a pub behind the Theke."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tresen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-348",
+      "german": "die Ausgabe",
+      "english": "the hand-out point",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-gah-be",
+      "examples": [
+        {
+          "german": "Fertige Getränke stellst du an die Ausgabe.",
+          "english": "You put finished drinks on the hand-out point."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ausgaben",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-349",
+      "german": "die Warteschlange",
+      "english": "the queue",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAR-te-shlan-ge",
+      "examples": [
+        {
+          "german": "Die Warteschlange geht bis zur Tür.",
+          "english": "The queue goes right to the door."
+        }
+      ],
+      "gender": "die",
+      "plural": "Warteschlangen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-350",
+      "german": "Der Nächste bitte!",
+      "english": "Next, please!",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "der NAYKH-ste BIT-te",
+      "examples": [
+        {
+          "german": "Der Nächste bitte — was darf ich Ihnen bringen?",
+          "english": "Next please — what can I get you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-351",
+      "german": "den Becher beschriften",
+      "english": "to write on the cup",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHRIF-ten",
+      "examples": [
+        {
+          "german": "Beschrifte den Becher mit dem Vornamen.",
+          "english": "Write the first name on the cup."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "verb"
+      ],
+      "forms": {
+        "present": "beschriftet",
+        "preterite": "beschriftete",
+        "perfect": "hat beschriftet"
+      }
+    },
+    {
+      "id": "rest-352",
+      "german": "den Namen aufrufen",
+      "english": "to call out the name",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-roo-fen",
+      "examples": [
+        {
+          "german": "Ich rufe den Namen auf, wenn das Getränk fertig ist.",
+          "english": "I call the name out when the drink is ready."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "ruft auf",
+        "preterite": "rief auf",
+        "perfect": "hat aufgerufen"
+      }
+    },
+    {
+      "id": "rest-353",
+      "german": "der Becher",
+      "english": "the cup",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BE-kher",
+      "examples": [
+        {
+          "german": "Klein, mittel oder groß — welchen Becher möchten Sie?",
+          "english": "Small, medium or large — which cup would you like?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Becher",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-354",
+      "german": "der Deckel",
+      "english": "the lid",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "DE-kel",
+      "examples": [
+        {
+          "german": "Soll ich einen Deckel draufmachen?",
+          "english": "Shall I put a lid on?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Deckel",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-355",
+      "german": "die Banderole",
+      "english": "the cup sleeve",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ban-de-ROH-le",
+      "examples": [
+        {
+          "german": "Bei heißen Getränken kommt eine Banderole drum.",
+          "english": "Hot drinks get a sleeve around them."
+        }
+      ],
+      "gender": "die",
+      "plural": "Banderolen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-356",
+      "german": "das Tablett",
+      "english": "the tray",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ta-BLET",
+      "examples": [
+        {
+          "german": "Stell die Tassen aufs Tablett.",
+          "english": "Put the cups on the tray."
+        }
+      ],
+      "gender": "das",
+      "plural": "Tabletts",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-357",
+      "german": "das Tablett zurückbringen",
+      "english": "to bring the tray back",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsu-RUEK-brin-gen",
+      "examples": [
+        {
+          "german": "Bitte bringen Sie das Tablett selbst zurück.",
+          "english": "Please bring your tray back yourself."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "bringt zurück",
+        "preterite": "brachte zurück",
+        "perfect": "hat zurückgebracht"
+      }
+    },
+    {
+      "id": "rest-358",
+      "german": "die Selbstbedienung",
+      "english": "self-service",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZELPST-be-dee-nung",
+      "examples": [
+        {
+          "german": "Hier ist Selbstbedienung.",
+          "english": "It's self-service here."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-359",
+      "german": "der Eigenbecher",
+      "english": "your own reusable cup",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AY-gen-be-kher",
+      "examples": [
+        {
+          "german": "Mit Eigenbecher zahlen Sie dreißig Cent weniger.",
+          "english": "With your own cup you pay thirty cents less."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eigenbecher",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-360",
+      "german": "Haben Sie einen eigenen Becher?",
+      "english": "Do you have your own cup?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AY-ge-nen BE-kher",
+      "examples": [
+        {
+          "german": "Haben Sie einen eigenen Becher dabei?",
+          "english": "Have you got your own cup with you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-361",
+      "german": "die Stempelkarte",
+      "english": "the loyalty card",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTEM-pel-kar-te",
+      "examples": [
+        {
+          "german": "Bei zehn Stempeln gibt es einen Kaffee gratis.",
+          "english": "Ten stamps get you a free coffee."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stempelkarten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-362",
+      "german": "die Trinkgeldkasse",
+      "english": "the tip jar",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TRINK-gelt-kas-se",
+      "examples": [
+        {
+          "german": "Das Wechselgeld kommt in die Trinkgeldkasse.",
+          "english": "The change goes in the tip jar."
+        }
+      ],
+      "gender": "die",
+      "plural": "Trinkgeldkassen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "noun",
+        "trinkgeld"
+      ]
+    },
+    {
+      "id": "rest-363",
+      "german": "das Kartenlesegerät",
+      "english": "the card reader",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KAR-ten-lay-ze-ge-rayt",
+      "examples": [
+        {
+          "german": "Halten Sie die Karte ans Kartenlesegerät.",
+          "english": "Hold your card to the reader."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kartenlesegeräte",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ausgabe",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-364",
+      "german": "putzen",
+      "english": "to clean",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "PUT-sen",
+      "examples": [
+        {
+          "german": "Wer putzt heute die Toiletten?",
+          "english": "Who's cleaning the toilets today?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "verb"
+      ],
+      "forms": {
+        "present": "putzt",
+        "preterite": "putzte",
+        "perfect": "hat geputzt"
+      }
+    },
+    {
+      "id": "rest-365",
+      "german": "abwischen",
+      "english": "to wipe",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-vi-shen",
+      "examples": [
+        {
+          "german": "Wisch die Tische ab, sobald die Gäste weg sind.",
+          "english": "Wipe the tables as soon as the guests have gone."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "wischt ab",
+        "preterite": "wischte ab",
+        "perfect": "hat abgewischt"
+      }
+    },
+    {
+      "id": "rest-366",
+      "german": "der Lappen",
+      "english": "the cloth",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAP-pen",
+      "examples": [
+        {
+          "german": "Der Lappen für die Theke ist blau.",
+          "english": "The cloth for the counter is the blue one."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lappen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-367",
+      "german": "das Mikrofasertuch",
+      "english": "the microfibre cloth",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-kro-fah-zer-tookh",
+      "examples": [
+        {
+          "german": "Gläser poliert man mit dem Mikrofasertuch.",
+          "english": "You polish glasses with the microfibre cloth."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mikrofasertücher",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-368",
+      "german": "das Milchtuch",
+      "english": "the milk cloth",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MILKH-tookh",
+      "examples": [
+        {
+          "german": "Das Milchtuch ist nur für die Dampflanze da.",
+          "english": "The milk cloth is only for the steam wand."
+        }
+      ],
+      "gender": "das",
+      "plural": "Milchtücher",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-369",
+      "german": "der Wischmopp",
+      "english": "the mop",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VISH-mop",
+      "examples": [
+        {
+          "german": "Der Wischmopp steht in der Kammer.",
+          "english": "The mop is in the cupboard."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wischmopps",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-370",
+      "german": "der Eimer",
+      "english": "the bucket",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AY-mer",
+      "examples": [
+        {
+          "german": "Füll den Eimer mit warmem Wasser.",
+          "english": "Fill the bucket with warm water."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eimer",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-371",
+      "german": "das Spülmittel",
+      "english": "the washing-up liquid",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPUEL-mit-tel",
+      "examples": [
+        {
+          "german": "Das Spülmittel ist alle.",
+          "english": "We're out of washing-up liquid."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-372",
+      "german": "das Desinfektionsmittel",
+      "english": "the disinfectant",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "des-in-fek-tsee-OHNS-mit-tel",
+      "examples": [
+        {
+          "german": "Nach dem Wischen kommt Desinfektionsmittel drauf.",
+          "english": "After wiping, disinfectant goes on."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-373",
+      "german": "desinfizieren",
+      "english": "to disinfect",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "des-in-fi-TSEE-ren",
+      "examples": [
+        {
+          "german": "Die Arbeitsfläche wird stündlich desinfiziert.",
+          "english": "The work surface is disinfected every hour."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "verb"
+      ],
+      "forms": {
+        "present": "desinfiziert",
+        "preterite": "desinfizierte",
+        "perfect": "hat desinfiziert"
+      }
+    },
+    {
+      "id": "rest-374",
+      "german": "die Spülmaschine",
+      "english": "the dishwasher",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPUEL-ma-shee-ne",
+      "examples": [
+        {
+          "german": "Die Spülmaschine braucht acht Minuten.",
+          "english": "The dishwasher takes eight minutes."
+        }
+      ],
+      "gender": "die",
+      "plural": "Spülmaschinen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-375",
+      "german": "die Spülmaschine einräumen",
+      "english": "to load the dishwasher",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AYN-roy-men",
+      "examples": [
+        {
+          "german": "Räum bitte die Spülmaschine ein.",
+          "english": "Please load the dishwasher."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "räumt ein",
+        "preterite": "räumte ein",
+        "perfect": "hat eingeräumt"
+      }
+    },
+    {
+      "id": "rest-376",
+      "german": "abtrocknen",
+      "english": "to dry",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-trok-nen",
+      "examples": [
+        {
+          "german": "Die Gläser werden von Hand abgetrocknet.",
+          "english": "The glasses are dried by hand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "trocknet ab",
+        "preterite": "trocknete ab",
+        "perfect": "hat abgetrocknet"
+      }
+    },
+    {
+      "id": "rest-377",
+      "german": "polieren",
+      "english": "to polish",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "po-LEE-ren",
+      "examples": [
+        {
+          "german": "Poliere die Gläser, bevor du sie wegstellst.",
+          "english": "Polish the glasses before you put them away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "verb"
+      ],
+      "forms": {
+        "present": "poliert",
+        "preterite": "polierte",
+        "perfect": "hat poliert"
+      }
+    },
+    {
+      "id": "rest-378",
+      "german": "der Mülleimer",
+      "english": "the bin",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MUEL-ay-mer",
+      "examples": [
+        {
+          "german": "Der Mülleimer hinter der Theke ist voll.",
+          "english": "The bin behind the counter is full."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mülleimer",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-379",
+      "german": "den Müll rausbringen",
+      "english": "to take the rubbish out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ROWS-brin-gen",
+      "examples": [
+        {
+          "german": "Bring bitte noch schnell den Müll raus.",
+          "english": "Please take the rubbish out quickly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "verb",
+        "separable",
+        "umgangssprache"
+      ],
+      "forms": {
+        "present": "bringt raus",
+        "preterite": "brachte raus",
+        "perfect": "hat rausgebracht"
+      }
+    },
+    {
+      "id": "rest-380",
+      "german": "den Kaffeesatz entsorgen",
+      "english": "to dispose of the coffee grounds",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-ZOR-gen",
+      "examples": [
+        {
+          "german": "Den Kaffeesatz entsorgen wir im Biomüll.",
+          "english": "We put the coffee grounds in the compost bin."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "verb",
+        "barista"
+      ],
+      "forms": {
+        "present": "entsorgt",
+        "preterite": "entsorgte",
+        "perfect": "hat entsorgt"
+      }
+    },
+    {
+      "id": "rest-381",
+      "german": "Vorsicht, frisch gewischt!",
+      "english": "Careful, just mopped!",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FOR-zikht, frish ge-VISHT",
+      "examples": [
+        {
+          "german": "Vorsicht, frisch gewischt — der Boden ist noch nass.",
+          "english": "Careful, just mopped — the floor is still wet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-382",
+      "german": "der Reinigungsplan",
+      "english": "the cleaning rota",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RY-ni-gungs-plahn",
+      "examples": [
+        {
+          "german": "Der Reinigungsplan hängt in der Küche.",
+          "english": "The cleaning rota is up in the kitchen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Reinigungspläne",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "inhaber",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-383",
+      "german": "das Reinigungsprotokoll",
+      "english": "the cleaning log",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "RY-ni-gungs-pro-to-kol",
+      "examples": [
+        {
+          "german": "Ohne Reinigungsprotokoll gibt es Ärger bei der Kontrolle.",
+          "english": "Without a cleaning log there's trouble at the inspection."
+        }
+      ],
+      "gender": "das",
+      "plural": "Reinigungsprotokolle",
+      "tags": [
+        "topic",
+        "restaurant",
+        "sauberkeit",
+        "inhaber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "rest-384",
+      "german": "die Maschine abschalten",
+      "english": "to switch the machine off",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-shal-ten",
+      "examples": [
+        {
+          "german": "Die Maschine wird erst nach der Reinigung abgeschaltet.",
+          "english": "The machine is only switched off after cleaning."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schaltet ab",
+        "preterite": "schaltete ab",
+        "perfect": "hat abgeschaltet"
+      }
+    },
+    {
+      "id": "rest-385",
+      "german": "rückspülen",
+      "english": "to backflush",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "RUEK-shpue-len",
+      "examples": [
+        {
+          "german": "Ich habe die Maschine schon rückgespült.",
+          "english": "I've already backflushed the machine."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "verb",
+        "separable",
+        "barista"
+      ],
+      "forms": {
+        "present": "spült rück",
+        "preterite": "spülte rück",
+        "perfect": "hat rückgespült"
+      }
+    },
+    {
+      "id": "rest-386",
+      "german": "das Blindsieb",
+      "english": "the blind filter",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "BLINT-zeep",
+      "examples": [
+        {
+          "german": "Zum Rückspülen brauchst du das Blindsieb.",
+          "english": "You need the blind filter to backflush."
+        }
+      ],
+      "gender": "das",
+      "plural": "Blindsiebe",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-387",
+      "german": "das Reinigungspulver",
+      "english": "the cleaning powder",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RY-ni-gungs-pul-ver",
+      "examples": [
+        {
+          "german": "Ein Löffel Reinigungspulver reicht.",
+          "english": "One spoon of cleaning powder is enough."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "noun",
+        "barista"
+      ]
+    },
+    {
+      "id": "rest-388",
+      "german": "entkalken",
+      "english": "to descale",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-KAL-ken",
+      "examples": [
+        {
+          "german": "Die Maschine wird alle drei Monate entkalkt.",
+          "english": "The machine is descaled every three months."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "verb",
+        "barista"
+      ],
+      "forms": {
+        "present": "entkalkt",
+        "preterite": "entkalkte",
+        "perfect": "hat entkalkt"
+      }
+    },
+    {
+      "id": "rest-389",
+      "german": "die Milch wegräumen",
+      "english": "to put the milk away",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-roy-men",
+      "examples": [
+        {
+          "german": "Räum die Milch weg, bevor du gehst.",
+          "english": "Put the milk away before you leave."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "räumt weg",
+        "preterite": "räumte weg",
+        "perfect": "hat weggeräumt"
+      }
+    },
+    {
+      "id": "rest-390",
+      "german": "die Kasse abrechnen",
+      "english": "to cash up",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-rekh-nen",
+      "examples": [
+        {
+          "german": "Um zehn rechnen wir die Kasse ab.",
+          "english": "We cash up at ten."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "rechnet ab",
+        "preterite": "rechnete ab",
+        "perfect": "hat abgerechnet"
+      }
+    },
+    {
+      "id": "rest-391",
+      "german": "der Kassensturz",
+      "english": "the cash count",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KAS-sen-shturts",
+      "examples": [
+        {
+          "german": "Beim Kassensturz fehlten zwei Euro.",
+          "english": "Two euros were missing at the cash count."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kassenstürze",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "inhaber",
+        "noun",
+        "kalkulation"
+      ]
+    },
+    {
+      "id": "rest-392",
+      "german": "die Tageseinnahmen",
+      "english": "the day's takings",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAH-ges-ayn-nah-men",
+      "examples": [
+        {
+          "german": "Die Tageseinnahmen kommen in den Safe.",
+          "english": "The day's takings go in the safe."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tageseinnahmen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "inhaber",
+        "noun",
+        "plural-only",
+        "kalkulation"
+      ]
+    },
+    {
+      "id": "rest-393",
+      "german": "das Trinkgeld auszahlen",
+      "english": "to pay out the tips",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-tsah-len",
+      "examples": [
+        {
+          "german": "Das Trinkgeld wird am Ende der Schicht ausgezahlt.",
+          "english": "The tips are paid out at the end of the shift."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "verb",
+        "separable",
+        "trinkgeld"
+      ],
+      "forms": {
+        "present": "zahlt aus",
+        "preterite": "zahlte aus",
+        "perfect": "hat ausgezahlt"
+      }
+    },
+    {
+      "id": "rest-394",
+      "german": "die Stühle hochstellen",
+      "english": "to put the chairs up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "HOHKH-shtel-len",
+      "examples": [
+        {
+          "german": "Stell bitte die Stühle hoch, dann wird gewischt.",
+          "english": "Put the chairs up, then we mop."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stellt hoch",
+        "preterite": "stellte hoch",
+        "perfect": "hat hochgestellt"
+      }
+    },
+    {
+      "id": "rest-395",
+      "german": "die Alarmanlage scharf schalten",
+      "english": "to arm the alarm",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "a-LARM-an-lah-ge sharf",
+      "examples": [
+        {
+          "german": "Wer zuletzt geht, schaltet die Alarmanlage scharf.",
+          "english": "Whoever leaves last arms the alarm."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "inhaber",
+        "verb"
+      ],
+      "forms": {
+        "present": "schaltet scharf",
+        "preterite": "schaltete scharf",
+        "perfect": "hat scharf geschaltet"
+      }
+    },
+    {
+      "id": "rest-396",
+      "german": "abschließen",
+      "english": "to lock up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-shlee-sen",
+      "examples": [
+        {
+          "german": "Vergiss nicht, hinten abzuschließen.",
+          "english": "Don't forget to lock up at the back."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schließt ab",
+        "preterite": "schloss ab",
+        "perfect": "hat abgeschlossen"
+      }
+    },
+    {
+      "id": "rest-397",
+      "german": "der Schlüssel",
+      "english": "the key",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLUES-sel",
+      "examples": [
+        {
+          "german": "Den Schlüssel gibst du an der Bar ab.",
+          "english": "You hand the key in at the bar."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schlüssel",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-398",
+      "german": "ausstempeln",
+      "english": "to clock out",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-shtem-peln",
+      "examples": [
+        {
+          "german": "Ich stemple aus und mache Feierabend.",
+          "english": "I clock out and finish for the day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "verb",
+        "separable",
+        "arbeit"
+      ],
+      "forms": {
+        "present": "stempelt aus",
+        "preterite": "stempelte aus",
+        "perfect": "hat ausgestempelt"
+      }
+    },
+    {
+      "id": "rest-399",
+      "german": "die Überstunden",
+      "english": "the overtime",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "UE-ber-shtun-den",
+      "examples": [
+        {
+          "german": "Die Überstunden werden aufgeschrieben.",
+          "english": "Overtime gets written down."
+        }
+      ],
+      "gender": "die",
+      "plural": "Überstunden",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "noun",
+        "plural-only",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-400",
+      "german": "Ich mache Feierabend.",
+      "english": "I'm finishing for the day.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FY-er-ah-bent",
+      "examples": [
+        {
+          "german": "Ich mache Feierabend, bis morgen!",
+          "english": "I'm done for the day — see you tomorrow!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "redemittel",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-401",
+      "german": "Wir haben schon zu.",
+      "english": "We're already closed.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vir HAH-ben shohn tsoo",
+      "examples": [
+        {
+          "german": "Tut mir leid, wir haben schon zu.",
+          "english": "Sorry, we're already closed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "kellner",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "rest-402",
+      "german": "die Sperrstunde",
+      "english": "the legal closing time",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPER-shtun-de",
+      "examples": [
+        {
+          "german": "Um zwei Uhr ist Sperrstunde.",
+          "english": "Closing time is at two."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sperrstunden",
+      "tags": [
+        "topic",
+        "restaurant",
+        "schichtende",
+        "inhaber",
+        "noun",
+        "amtsdeutsch"
       ]
     }
   ]
