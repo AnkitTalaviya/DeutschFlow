@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "55d9775976c6c1041385dad672e1f7ed",
+  "itemId": "gen-arzt",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Which definite article does the German noun \"Arzt\" take? Answer with one word: der, die or das.",
+  "text": "der",
+  "usage": {
+    "inputTokens": 49,
+    "outputTokens": 1
+  },
+  "durationMs": 506,
+  "createdAt": "2026-09-06T07:51:35.700Z",
+  "error": null
+}

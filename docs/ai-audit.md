@@ -163,9 +163,11 @@ tokens. USD is UNKNOWN because pricing is unconfirmed.
 
 | Model | Task | Objective accuracy | n | Temp / k | Judge | Latency | Cost | Recommendation |
 |---|---|---:|---:|---:|---|---|---|---|
-| `deepseek-v4-flash` | objective grammar | **100.0%** | 151 | 0 / 1 | N/A | not measured | UNKNOWN | keep |
-| `deepseek-v4-pro` | objective grammar | **100.0%** | 151 | 0 / 1 | N/A | not measured | UNKNOWN | not needed here |
-| `gemini-2.5-flash` | objective grammar | NOT RUN | — | — | — | — | — | needs `GEMINI_API_KEY` |
+| `deepseek-v4-flash` | objective grammar | **100.0%** | 151 | 0 / 1 | N/A | not measured | platform | keep |
+| `deepseek-v4-pro` | objective grammar | **100.0%** | 151 | 0 / 1 | N/A | not measured | platform, ~3× flash | not needed here |
+| `gemini-2.5-flash` | objective grammar | **98.7%** | 151 | 0 / 1 | N/A | not measured | **$0 — BYOK** | keep; see §14 |
+
+*(Gemini row filled in 2026-09-06 once a BYOK key was available — see §14.)*
 
 Per category, both models scored 100%: gender (47), declension-akkusativ (26),
 declension-dativ (29), plural (40), plus the four small hand-authored categories.
@@ -617,3 +619,81 @@ button doubles as stop, because a continuous session does not end by itself.
 Real phoneme-level scoring needs forced alignment, which the Web Speech API does not
 provide. It remains **OUT OF SCOPE** under the web-only architecture and the budget —
 unchanged, and now said plainly to the learner rather than left to be assumed.
+
+---
+
+## 14. Three-model comparison — 2026-09-06
+
+A BYOK Gemini key made the third column possible. Both suites, held-out splits,
+temperature 0, k=1, all runs valid with **zero provider errors**.
+
+### Objective grammar (n=151)
+
+| Model | Accuracy | Misses | Cost to the app |
+|---|---:|---|---|
+| `deepseek-v4-flash` | **100.0%** | — | platform |
+| `deepseek-v4-pro` | **100.0%** | — | platform, ~3× flash |
+| `gemini-2.5-flash` | **99.3%** | `das Schaschlik → Schaschliks` (loanword plural) | **$0 — BYOK** |
+
+All three are **100% on every grammar category**: declension, case-in-sentence, Perfekt
+auxiliary, verb position. Gemini's single miss is lexical, not grammatical.
+
+### Error correction (n=108, matched pairs)
+
+| Model | **False positives** | Detection | Overall | Cost |
+|---|---:|---:|---:|---|
+| `deepseek-v4-flash` | **0.0%** | 98.1% | 99.1% | platform |
+| `deepseek-v4-pro` | **0.0%** | 96.3% | 98.1% | platform, ~3× |
+| `gemini-2.5-flash` | 1.9% | **100.0%** | 99.1% | **$0 — BYOK** |
+
+A real sensitivity/specificity trade-off rather than a tie. Gemini catches every injected
+error but flagged `"Der Warenkorb misst die Inflation."` — grammatically correct; it
+appears to have objected to the semantics when asked about grammar. DeepSeek flash never
+flags correct German but missed one error.
+
+### What this changes
+
+**BYOK is not the inferior path.** A learner on their own Gemini key gets essentially
+equivalent quality — 99.3% vs 100% on grammar, identical overall on correction — at
+**zero cost to the application**. That is an argument for promoting BYOK rather than
+treating it as the fallback.
+
+**`deepseek-v4-pro` is now measured as worse than flash on correction, twice**, at ~3×
+the price. `model-router.ts`'s header claims "feedback that a learner reads as
+authoritative goes to pro", citing 8 informal grammar corrections. At n=108 that claim
+does not hold. It is **not yet grounds to re-route** `writingFeedback` or
+`grammarExplanation`, because both are long-form generative tasks and this suite tests a
+boolean verdict — but the documented justification for pro is no longer supported by the
+only real evidence available, and the generative case needs the subjective tier to settle.
+
+### The near-miss worth recording
+
+The first correction run scored Gemini at **35.2%** against DeepSeek's 99.1% — a
+decisive-looking result that would have argued for keeping the paid model. It was
+entirely the harness.
+
+Gemini 2.5 Flash reasons by default and bills that reasoning against `maxOutputTokens`.
+At 250 tokens it spent the budget thinking and returned nothing: **70 of 108 calls came
+back `truncated at maxOutputTokens`, and every one scored as a wrong answer.** The
+benchmark passed `reasoning_effort: 'none'` to DeepSeek and silently dropped the
+equivalent for Gemini, so the two were never compared on the same footing — the exact
+trap `backend/src/lib/deepseek.ts` already documents for DeepSeek.
+
+Fixed by mapping `reasoningEffort: 'none'` → `thinkingConfig.thinkingBudget: 0`, which
+travels in the request hash so the condition is recorded with the result. All 259
+contaminated Gemini entries were deleted and regenerated; DeepSeek's were untouched
+because its configuration did not change. Corrected: **35.2% → 99.1%**.
+
+Two guards came out of it:
+
+- **A run with >10% provider errors is marked invalid and reports no accuracy at all.**
+  Not a number with a footnote — a figure printed beside its own disclaimer gets quoted
+  without it, and this one nearly was. `--compare` refuses to diff against an invalid
+  run rather than manufacturing a delta out of an outage.
+- **Transport failures are never cached.** A 429 or timeout retries with backoff, and if
+  it still fails the gap is left open so coverage reports it honestly, instead of
+  freezing an outage into the dataset as a wrong answer.
+
+The general lesson, now four for four: every real finding of substance in this document
+came from making an actual call, and none of the four defects would have failed a type
+check or a test.

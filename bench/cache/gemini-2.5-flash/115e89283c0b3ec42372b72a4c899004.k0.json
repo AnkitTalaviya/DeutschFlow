@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "115e89283c0b3ec42372b72a4c899004",
+  "itemId": "plu-bachelorarbeit",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"die Bachelorarbeit\"? Answer with the plural noun only, without an article.",
+  "text": "Bachelorarbeiten",
+  "usage": {
+    "inputTokens": 49,
+    "outputTokens": 2
+  },
+  "durationMs": 420,
+  "createdAt": "2026-09-06T07:52:59.625Z",
+  "error": null
+}

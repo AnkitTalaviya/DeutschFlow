@@ -25,6 +25,20 @@ export interface ProviderResult {
   usage: TokenUsage;
   durationMs: number;
   error: string | null;
+  /**
+   * True when the failure was the transport rather than the model — a rate limit, an
+   * overloaded endpoint, a timeout.
+   *
+   * This distinction is a measurement concern, not a convenience. A 429 cached as a
+   * response would be scored as a wrong answer, and a free-tier run would report the
+   * model as less accurate than it is. Retryable failures must never reach the cache.
+   */
+  retryable: boolean;
+}
+
+/** 429 = rate limited, 5xx = their side. Neither says anything about German grammar. */
+export function isRetryableStatus(status: number): boolean {
+  return status === 429 || status >= 500;
 }
 
 export class MissingKeyError extends Error {}
@@ -76,7 +90,8 @@ async function callDeepSeek(req: BenchRequest, apiKey: string): Promise<Provider
 
   if (!res.ok) {
     return { text: '', usage: { inputTokens: null, outputTokens: null }, durationMs,
-             error: `deepseek ${res.status}: ${(await res.text()).slice(0, 300)}` };
+             error: `deepseek ${res.status}: ${(await res.text()).slice(0, 300)}`,
+             retryable: isRetryableStatus(res.status) };
   }
 
   const data = await res.json() as {
@@ -98,6 +113,7 @@ async function callDeepSeek(req: BenchRequest, apiKey: string): Promise<Provider
     // this max_tokens and the scorer should see the partial answer.
     error: choice?.finish_reason === 'length' ? 'truncated at max_tokens'
          : text.trim() ? null : 'empty response',
+    retryable: false,
   };
 }
 
@@ -111,7 +127,19 @@ async function callGemini(req: BenchRequest, apiKey: string): Promise<ProviderRe
       ...(req.systemInstruction
         ? { systemInstruction: { parts: [{ text: req.systemInstruction }] } }
         : {}),
-      generationConfig: { temperature: req.temperature, maxOutputTokens: req.maxTokens },
+      generationConfig: {
+        temperature:     req.temperature,
+        maxOutputTokens: req.maxTokens,
+        // Gemini 2.5 Flash reasons by default and bills that reasoning against
+        // maxOutputTokens — exactly the trap deepseek.ts documents. Left alone, 70 of
+        // 108 correction calls burned the whole budget thinking and returned nothing,
+        // which scored as 70 wrong answers and made the model look far worse than it is.
+        //
+        // Mapped from reasoningEffort so it travels in the request hash: DeepSeek gets
+        // reasoning_effort:'none', so Gemini gets thinkingBudget:0 and the two are
+        // actually being compared on the same footing.
+        ...(req.reasoningEffort === 'none' ? { thinkingConfig: { thinkingBudget: 0 } } : {}),
+      },
     },
     { 'x-goog-api-key': apiKey },
   );
@@ -120,7 +148,8 @@ async function callGemini(req: BenchRequest, apiKey: string): Promise<ProviderRe
 
   if (!res.ok) {
     return { text: '', usage: { inputTokens: null, outputTokens: null }, durationMs,
-             error: `gemini ${res.status}: ${(await res.text()).slice(0, 300)}` };
+             error: `gemini ${res.status}: ${(await res.text()).slice(0, 300)}`,
+             retryable: isRetryableStatus(res.status) };
   }
 
   const data = await res.json() as {
@@ -140,6 +169,7 @@ async function callGemini(req: BenchRequest, apiKey: string): Promise<ProviderRe
     durationMs,
     error: candidate?.finishReason === 'MAX_TOKENS' ? 'truncated at maxOutputTokens'
          : text.trim() ? null : `empty response (finishReason: ${candidate?.finishReason ?? 'none'})`,
+    retryable: false,
   };
 }
 
@@ -157,6 +187,8 @@ export async function callProvider(req: BenchRequest): Promise<ProviderResult> {
       error: err instanceof Error && err.name === 'AbortError'
         ? `timed out after ${TIMEOUT_MS}ms`
         : `request failed: ${message}`,
+      // A dropped connection or a timeout is the network, not the model.
+      retryable: true,
     };
   }
 }

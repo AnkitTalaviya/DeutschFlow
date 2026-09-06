@@ -11,6 +11,7 @@ import { describe, expect, it } from 'vitest';
 import { requestHash } from '../lib/cache.ts';
 import { categoriesOf, loadDataset, selectItems, syntheticCount } from '../lib/dataset.ts';
 import { hasAmbiguousGender } from '../lib/german.ts';
+import { isRetryableStatus } from '../lib/providers.ts';
 import { acceptedAnswers, mean, normalize, scoreResponse, stdDev } from '../lib/scoring.ts';
 import type { BenchItem, BenchRequest } from '../lib/types.ts';
 
@@ -117,6 +118,23 @@ describe('requestHash', () => {
     ]) {
       expect(requestHash({ ...base, ...variant })).not.toBe(requestHash(base));
     }
+  });
+});
+
+describe('isRetryableStatus', () => {
+  it('treats a rate limit and a server fault as transport, not as a wrong answer', () => {
+    // Caching a 429 as a response would score it as a wrong answer, and a free-tier
+    // run would then report the model as less accurate than it actually is.
+    expect(isRetryableStatus(429)).toBe(true);
+    expect(isRetryableStatus(500)).toBe(true);
+    expect(isRetryableStatus(503)).toBe(true);
+  });
+
+  it('treats a bad request as a real failure worth recording', () => {
+    // A 400 means we sent something wrong. Retrying hides a bug in the harness.
+    expect(isRetryableStatus(400)).toBe(false);
+    expect(isRetryableStatus(401)).toBe(false);
+    expect(isRetryableStatus(404)).toBe(false);
   });
 });
 

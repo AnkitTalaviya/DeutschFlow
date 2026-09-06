@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "4fef8a77c7c1aff8555d49ef6d7f1a5c",
+  "itemId": "corr-err-30824c751c",
+  "datasetName": "correction",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Die Versuch im Labor war interessant.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": true, \"corrected\": \"Der Versuch im Labor war interessant.\"}",
+  "usage": {
+    "inputTokens": 103,
+    "outputTokens": 18
+  },
+  "durationMs": 628,
+  "createdAt": "2026-09-06T07:51:07.811Z",
+  "error": null
+}

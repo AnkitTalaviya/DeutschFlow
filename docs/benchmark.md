@@ -53,6 +53,25 @@ npm run bench:report -- --run grammar-test-baseline
 npm run bench:report -- --misses      # wrong answers, for dataset-bug hunting
 ```
 
+### Two traps this harness now handles for you
+
+**Reasoning eats the output budget.** Both DeepSeek and Gemini 2.5 Flash reason by
+default and bill it against the output limit. Left alone, a small `--maxTokens` is spent
+thinking and the model returns nothing — 70 of 108 Gemini calls once came back
+`truncated at maxOutputTokens` and scored as 70 wrong answers, reporting 35.2% for a
+model that actually scores 99.1%. `reasoningEffort: 'none'` now maps to DeepSeek's
+`reasoning_effort` **and** Gemini's `thinkingConfig.thinkingBudget: 0`, and it travels in
+the request hash so the condition is recorded with the result.
+
+**Rate limits are not wrong answers.** A 429 or a timeout retries with backoff, and if it
+still fails it is deliberately **not cached** — freezing an outage into the dataset would
+score it as a wrong answer forever. A 400 is not retried: that means the harness sent
+something wrong, and hiding it would mask a bug. Use `--delay <ms>` to pace a free tier.
+
+**A run with more than 10% provider errors is marked invalid and reports no accuracy at
+all** — not a number with a footnote, because a figure printed next to its disclaimer
+gets quoted without it. `--compare` refuses to diff against an invalid run.
+
 **Objective work runs at `--temperature 0`.** Where a task is inherently generative,
 raise `--k` to 5 or more so the report shows mean ± sd instead of pretending one sample
 is a measurement. Every result records its temperature, k and seed; a number without

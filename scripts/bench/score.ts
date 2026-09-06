@@ -112,6 +112,14 @@ for (const model of models) {
     .filter((marks) => marks.length > 0)
     .map((marks) => mean(marks));
 
+  // Above this share of failed calls the accuracy describes the harness, not the model.
+  const FAILURE_LIMIT = 0.1;
+  const failureRate = found > 0 ? failed / found : 0;
+  const invalidReason = failureRate > FAILURE_LIMIT
+    ? `${failed} of ${found} responses (${(failureRate * 100).toFixed(0)}%) recorded a provider error — `
+      + `this accuracy measures the harness, not the model. Fix the cause and regenerate.`
+    : null;
+
   modelRuns.push({
     model: model.id,
     provider: model.provider,
@@ -121,6 +129,7 @@ for (const model of models) {
     categories,
     overall: { category: 'ALL', n: items.length, accuracy: mean(overallRuns), sd: stdDev(overallRuns) },
     coverage: { expected: items.length * k, found, failed },
+    invalidReason,
     cost: {
       responsesScored: found,
       inputTokens:  tokensKnown ? inputTokens  : null,
@@ -154,6 +163,10 @@ fs.writeFileSync(outFile, `${JSON.stringify(result, null, 2)}\n`, 'utf8');
 
 console.log(`\nbench:score  ${dataset.name} v${dataset.version} · split ${split} · temp ${temperature} · k ${k}`);
 for (const run of modelRuns) {
+  if (run.invalidReason) {
+    console.log(`  ${run.model.padEnd(20)} INVALID — ${run.invalidReason}`);
+    continue;
+  }
   const pct = (run.overall.accuracy * 100).toFixed(1);
   const sd  = (run.overall.sd * 100).toFixed(1);
   const gap = run.coverage.expected - run.coverage.found;

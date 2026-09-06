@@ -49,6 +49,8 @@ const { values } = parseArgs({
     maxTokens:   { type: 'string',  default: '120' },
     limit:       { type: 'string' },
     online:      { type: 'boolean', default: false },
+    /** Milliseconds to wait between calls. Free tiers meter by requests per minute. */
+    delay:       { type: 'string', default: '0' },
   },
 });
 
@@ -132,8 +134,33 @@ if (!values.online) {
 
 console.log(`\n  running ${planned.length} calls...\n`);
 
+const delayMs = Number(values.delay) || 0;
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * Retries transport failures, never model failures.
+ *
+ * A 429 or a dropped connection says nothing about the model's German, and caching one
+ * as a response would score it as a wrong answer — a free-tier run would then report the
+ * model as less accurate than it is. Backoff is exponential and capped; a request that
+ * keeps failing is recorded honestly rather than retried forever.
+ */
+async function callWithRetry(req: BenchRequest, attempts = 4) {
+  let result = await callProvider(req);
+
+  for (let attempt = 1; attempt < attempts && result.retryable; attempt += 1) {
+    const backoff = 1_000 * 2 ** (attempt - 1);
+    process.stdout.write(`  rate limited, waiting ${backoff / 1000}s...\r`);
+    await sleep(backoff);
+    result = await callProvider(req);
+  }
+
+  return result;
+}
+
 let done = 0;
 let failed = 0;
+let retried = 0;
 let inputTokens = 0;
 let outputTokens = 0;
 let tokensUnknown = false;
@@ -141,13 +168,23 @@ let tokensUnknown = false;
 for (const { req, itemId, sampleIndex, hash } of planned) {
   let result;
   try {
-    result = await callProvider(req);
+    result = await callWithRetry(req);
   } catch (err) {
     if (err instanceof MissingKeyError) {
       console.error(`\n✖ ${err.message}\n`);
       process.exit(1);
     }
     throw err;
+  }
+
+  // A transport failure that survived every retry is NOT written to the cache: a cached
+  // 429 would be scored as a wrong answer forever, and re-running would skip it as
+  // already done. Leaving the gap means coverage reports it as missing, which is true.
+  if (result.retryable && result.error) {
+    retried += 1;
+    failed += 1;
+    if (delayMs > 0) await sleep(delayMs);
+    continue;
   }
 
   const entry: CachedResponse = {
@@ -181,10 +218,15 @@ for (const { req, itemId, sampleIndex, hash } of planned) {
   }
 
   if (done % 10 === 0 || done === planned.length) {
-    process.stdout.write(`  ${done}/${planned.length} (${failed} failed)\r`);
+    process.stdout.write(`  ${done}/${planned.length} (${failed} failed)          \r`);
   }
+
+  if (delayMs > 0) await sleep(delayMs);
 }
 
 console.log(`\n\n✓ ${done} responses written, ${failed} recorded a provider error.`);
+if (retried > 0) {
+  console.log(`  ${retried} calls gave up after retrying and were NOT cached — re-run to fill the gaps.`);
+}
 console.log(`  tokens       ${tokensUnknown ? 'partly UNKNOWN — provider did not report all of them' : `${inputTokens} in / ${outputTokens} out`}`);
 console.log(`\n  Score it:    npm run bench:score -- --dataset ${dataset.name} --split ${split} --k ${k}\n`);

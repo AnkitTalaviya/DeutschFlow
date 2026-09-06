@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "2d7a30ee5f27429558b9f6c7a707bd61",
+  "itemId": "corr-ok-6e59f45a9e",
+  "datasetName": "correction",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Das Parteiprogramm setzt auf soziale Gerechtigkeit.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Das Parteiprogramm setzt auf soziale Gerechtigkeit.\"}",
+  "usage": {
+    "inputTokens": 108,
+    "outputTokens": 23
+  },
+  "durationMs": 611,
+  "createdAt": "2026-09-06T07:49:24.419Z",
+  "error": null
+}

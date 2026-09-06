@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "53006608cf0d08b44d54d64364c354dc",
+  "itemId": "plu-belohnung",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"die Belohnung\"? Answer with the plural noun only, without an article.",
+  "text": "Belohnungen",
+  "usage": {
+    "inputTokens": 50,
+    "outputTokens": 3
+  },
+  "durationMs": 439,
+  "createdAt": "2026-09-06T07:53:16.320Z",
+  "error": null
+}

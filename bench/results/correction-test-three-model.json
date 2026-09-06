@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "runId": "correction-test-three-model",
+  "dataset": "correction",
+  "datasetVersion": 1,
+  "split": "test",
+  "scoredAt": "2026-09-06T07:51:42.825Z",
+  "conditions": {
+    "temperature": 0,
+    "k": 1,
+    "seed": null
+  },
+  "models": [
+    {
+      "model": "deepseek-v4-flash",
+      "provider": "deepseek",
+      "billedTo": "platform",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "correction-error-gender",
+          "n": 54,
+          "accuracy": 0.9814814814814815,
+          "sd": 0
+        },
+        {
+          "category": "correction-valid",
+          "n": 54,
+          "accuracy": 1,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 108,
+        "accuracy": 0.9907407407407407,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 108,
+        "found": 108,
+        "failed": 0
+      },
+      "cost": {
+        "responsesScored": 108,
+        "inputTokens": 11856,
+        "outputTokens": 2463,
+        "usd": null
+      }
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "provider": "deepseek",
+      "billedTo": "platform",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "correction-error-gender",
+          "n": 54,
+          "accuracy": 0.9629629629629629,
+          "sd": 0
+        },
+        {
+          "category": "correction-valid",
+          "n": 54,
+          "accuracy": 1,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 108,
+        "accuracy": 0.9814814814814815,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 108,
+        "found": 108,
+        "failed": 0
+      },
+      "cost": {
+        "responsesScored": 108,
+        "inputTokens": 11856,
+        "outputTokens": 2515,
+        "usd": null
+      }
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "provider": "gemini",
+      "billedTo": "byok",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "correction-error-gender",
+          "n": 54,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "correction-valid",
+          "n": 54,
+          "accuracy": 0.9814814814814815,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 108,
+        "accuracy": 0.9907407407407407,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 108,
+        "found": 108,
+        "failed": 0
+      },
+      "cost": {
+        "responsesScored": 108,
+        "inputTokens": 11358,
+        "outputTokens": 2403,
+        "usd": null
+      }
+    }
+  ],
+  "misses": [
+    {
+      "itemId": "corr-err-13592c4ef0",
+      "category": "correction-error-gender",
+      "sampleIndex": 0,
+      "expected": "true",
+      "error": null,
+      "correct": false,
+      "extracted": "false"
+    },
+    {
+      "itemId": "corr-err-826c1e72da",
+      "category": "correction-error-gender",
+      "sampleIndex": 0,
+      "expected": "true",
+      "error": null,
+      "correct": false,
+      "extracted": "false"
+    },
+    {
+      "itemId": "corr-err-13592c4ef0",
+      "category": "correction-error-gender",
+      "sampleIndex": 0,
+      "expected": "true",
+      "error": null,
+      "correct": false,
+      "extracted": "false"
+    },
+    {
+      "itemId": "corr-ok-2e76a76a73",
+      "category": "correction-valid",
+      "sampleIndex": 0,
+      "expected": "false",
+      "error": null,
+      "correct": false,
+      "extracted": "true"
+    }
+  ]
+}

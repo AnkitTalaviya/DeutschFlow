@@ -100,6 +100,15 @@ function renderRun(result: RunResult): void {
 
   for (const run of result.models) {
     console.log(`\n  ${run.model}  (${run.provider}, ${run.billedTo})`);
+
+    if (run.invalidReason) {
+      // No table, no headline number. A figure printed next to its own disclaimer gets
+      // quoted without it, and this one already nearly was.
+      console.log(`    ✖ INVALID RUN — no accuracy reported.`);
+      console.log(`      ${run.invalidReason}`);
+      continue;
+    }
+
     console.log(`    ${'category'.padEnd(22)} ${'n'.padStart(4)} ${'accuracy'.padStart(9)} ${'sd'.padStart(7)}`);
     for (const c of run.categories) {
       console.log(`    ${c.category.padEnd(22)} ${String(c.n).padStart(4)} ${pct(c.accuracy).padStart(9)} ${pct(c.sd).padStart(7)}`);
@@ -162,6 +171,16 @@ function compare(beforeId: string, afterId: string): void {
     const beforeRun = before.models.find((m) => m.model === afterRun.model);
     if (!beforeRun) {
       console.log(`\n  ${afterRun.model}: not present in the before run, skipped.`);
+      continue;
+    }
+
+    // Comparing against a run that mostly failed would manufacture a delta out of an
+    // outage. Refuse rather than produce a number someone might act on.
+    const broken = afterRun.invalidReason ?? beforeRun.invalidReason;
+    if (broken) {
+      console.log(`\n  ${afterRun.model}: ✖ cannot compare — one side is an invalid run.`);
+      console.log(`    ${broken}`);
+      process.exitCode = 1;
       continue;
     }
 

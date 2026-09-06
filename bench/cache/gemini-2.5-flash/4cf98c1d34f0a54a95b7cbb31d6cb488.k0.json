@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "4cf98c1d34f0a54a95b7cbb31d6cb488",
+  "itemId": "corr-ok-826c1e72da",
+  "datasetName": "correction",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der Praktikant hilft im Büro.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Der Praktikant hilft im Büro.\"}",
+  "usage": {
+    "inputTokens": 104,
+    "outputTokens": 19
+  },
+  "durationMs": 624,
+  "createdAt": "2026-09-06T07:49:39.195Z",
+  "error": null
+}

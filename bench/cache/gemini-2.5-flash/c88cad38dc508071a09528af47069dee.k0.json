@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "c88cad38dc508071a09528af47069dee",
+  "itemId": "plu-bitte",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"die Bitte\"? Answer with the plural noun only, without an article.",
+  "text": "Bitten",
+  "usage": {
+    "inputTokens": 48,
+    "outputTokens": 2
+  },
+  "durationMs": 561,
+  "createdAt": "2026-09-06T07:53:08.036Z",
+  "error": null
+}

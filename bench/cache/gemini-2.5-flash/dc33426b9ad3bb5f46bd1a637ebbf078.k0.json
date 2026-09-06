@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "dc33426b9ad3bb5f46bd1a637ebbf078",
+  "itemId": "corr-ok-62d4ba614c",
+  "datasetName": "correction",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Das Amt hat leider heute geschlossen.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Das Amt hat leider heute geschlossen.\"}",
+  "usage": {
+    "inputTokens": 103,
+    "outputTokens": 18
+  },
+  "durationMs": 814,
+  "createdAt": "2026-09-06T07:49:20.316Z",
+  "error": null
+}

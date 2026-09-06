@@ -185,6 +185,18 @@ export interface ModelRun {
     /** Responses that were cached but recorded a provider error. */
     failed: number;
   };
+  /**
+   * Set when too many calls failed for the accuracy to mean anything.
+   *
+   * This exists because it already happened: 70 of 108 Gemini calls came back
+   * `truncated at maxOutputTokens` — the model was thinking inside its own output
+   * budget — and every one scored as a wrong answer. The run reported 35.2% and looked
+   * like a decisive finding about the model. It was a finding about the harness.
+   *
+   * A number derived mostly from failed calls is not a measurement, so it is refused
+   * rather than footnoted.
+   */
+  invalidReason: string | null;
   cost: {
     responsesScored: number;
     inputTokens: number | null;

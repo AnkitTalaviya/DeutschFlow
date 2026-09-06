@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "f5383df7bf0ae8925030a6eab8dc4e1b",
+  "itemId": "plu-job",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "What is the plural of the German noun \"der Job\"? Answer with the plural noun only, without an article.",
+  "text": "Jobs",
+  "usage": {
+    "inputTokens": 48,
+    "outputTokens": 1
+  },
+  "durationMs": 482,
+  "createdAt": "2026-09-06T07:53:34.286Z",
+  "error": null
+}

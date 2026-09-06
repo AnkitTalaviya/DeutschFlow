@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "74c76b3e50f6b14d2e429b530d43e0dc",
+  "itemId": "akk-hund",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nIch sehe ___ Hund.",
+  "text": "den",
+  "usage": {
+    "inputTokens": 46,
+    "outputTokens": 1
+  },
+  "durationMs": 513,
+  "createdAt": "2026-09-06T07:51:19.488Z",
+  "error": null
+}

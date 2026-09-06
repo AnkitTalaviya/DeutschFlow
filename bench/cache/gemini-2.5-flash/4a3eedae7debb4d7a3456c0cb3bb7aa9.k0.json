@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "4a3eedae7debb4d7a3456c0cb3bb7aa9",
+  "itemId": "dat-helfen-mann",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nIch helfe ___ Mann.",
+  "text": "dem",
+  "usage": {
+    "inputTokens": 47,
+    "outputTokens": 1
+  },
+  "durationMs": 625,
+  "createdAt": "2026-09-06T07:51:21.433Z",
+  "error": null
+}

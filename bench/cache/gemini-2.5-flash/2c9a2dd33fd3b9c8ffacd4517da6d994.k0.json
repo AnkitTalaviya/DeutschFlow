@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "2c9a2dd33fd3b9c8ffacd4517da6d994",
+  "itemId": "corr-err-5a1a41c24d",
+  "datasetName": "correction",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Die Umweltschaden ist kaum wiedergutzumachen.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\n  \"hasError\": true,\n  \"corrected\": \"Der Umweltschaden ist kaum wiedergutzumachen.\"\n}",
+  "usage": {
+    "inputTokens": 109,
+    "outputTokens": 30
+  },
+  "durationMs": 635,
+  "createdAt": "2026-09-06T07:50:51.046Z",
+  "error": null
+}

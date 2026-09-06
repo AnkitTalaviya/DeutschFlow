@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "fbf2f1420a12a6d7e983e4c66bc4003c",
+  "itemId": "gen-ypsilon",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Which definite article does the German noun \"Ypsilon\" take? Answer with one word: der, die or das.",
+  "text": "das",
+  "usage": {
+    "inputTokens": 49,
+    "outputTokens": 1
+  },
+  "durationMs": 415,
+  "createdAt": "2026-09-06T07:52:01.080Z",
+  "error": null
+}

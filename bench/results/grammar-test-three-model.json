@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "runId": "grammar-test-three-model",
+  "dataset": "grammar",
+  "datasetVersion": 2,
+  "split": "test",
+  "scoredAt": "2026-09-06T07:54:00.699Z",
+  "conditions": {
+    "temperature": 0,
+    "k": 1,
+    "seed": null
+  },
+  "models": [
+    {
+      "model": "deepseek-v4-flash",
+      "provider": "deepseek",
+      "billedTo": "platform",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "akkusativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "dativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "declension-akkusativ",
+          "n": 26,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "declension-dativ",
+          "n": 29,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "gender",
+          "n": 48,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "perfekt-auxiliary",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "plural",
+          "n": 40,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "verb-form",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 151,
+        "accuracy": 1,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 151,
+        "found": 151,
+        "failed": 0
+      },
+      "invalidReason": null,
+      "cost": {
+        "responsesScored": 151,
+        "inputTokens": 8017,
+        "outputTokens": 369,
+        "usd": null
+      }
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "provider": "deepseek",
+      "billedTo": "platform",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "akkusativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "dativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "declension-akkusativ",
+          "n": 26,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "declension-dativ",
+          "n": 29,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "gender",
+          "n": 48,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "perfekt-auxiliary",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "plural",
+          "n": 40,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "verb-form",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 151,
+        "accuracy": 1,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 151,
+        "found": 151,
+        "failed": 0
+      },
+      "invalidReason": null,
+      "cost": {
+        "responsesScored": 151,
+        "inputTokens": 8017,
+        "outputTokens": 235,
+        "usd": null
+      }
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "provider": "gemini",
+      "billedTo": "byok",
+      "temperature": 0,
+      "k": 1,
+      "categories": [
+        {
+          "category": "akkusativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "dativ",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "declension-akkusativ",
+          "n": 26,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "declension-dativ",
+          "n": 29,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "gender",
+          "n": 48,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "perfekt-auxiliary",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        },
+        {
+          "category": "plural",
+          "n": 40,
+          "accuracy": 0.975,
+          "sd": 0
+        },
+        {
+          "category": "verb-form",
+          "n": 2,
+          "accuracy": 1,
+          "sd": 0
+        }
+      ],
+      "overall": {
+        "category": "ALL",
+        "n": 151,
+        "accuracy": 0.9933774834437086,
+        "sd": 0
+      },
+      "coverage": {
+        "expected": 151,
+        "found": 151,
+        "failed": 0
+      },
+      "invalidReason": null,
+      "cost": {
+        "responsesScored": 151,
+        "inputTokens": 7493,
+        "outputTokens": 213,
+        "usd": null
+      }
+    }
+  ],
+  "misses": [
+    {
+      "itemId": "plu-schaschlik",
+      "category": "plural",
+      "sampleIndex": 0,
+      "expected": "Schaschliks",
+      "error": null,
+      "correct": false,
+      "extracted": "schaschlik"
+    }
+  ]
+}

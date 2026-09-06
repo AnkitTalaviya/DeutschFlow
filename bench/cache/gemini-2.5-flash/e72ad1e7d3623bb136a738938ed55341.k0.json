@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "e72ad1e7d3623bb136a738938ed55341",
+  "itemId": "corr-ok-bcb23a05d7",
+  "datasetName": "correction",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 250,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German grammar expert. Reply with valid JSON only, never wrapped in markdown fences.",
+  "prompt": "Is this German sentence grammatically correct?\n\nSatz: \"Der Skandal zwang den Minister zum Rücktritt.\"\n\nReply with JSON only, no markdown fences:\n{\"hasError\": true or false, \"corrected\": \"the corrected sentence\"}\n\nSet hasError to true only if there is a real grammatical error.\nIf the sentence is already correct, set hasError to false and repeat it unchanged in \"corrected\".",
+  "text": "{\"hasError\": false, \"corrected\": \"Der Skandal zwang den Minister zum Rücktritt.\"}",
+  "usage": {
+    "inputTokens": 108,
+    "outputTokens": 23
+  },
+  "durationMs": 809,
+  "createdAt": "2026-09-06T07:50:26.506Z",
+  "error": null
+}

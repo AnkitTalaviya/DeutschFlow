@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "7bb57fbc0d0c1967be8af0fe387566cf",
+  "itemId": "dat-mit-bus",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Fill the gap with the correct definite article. Answer with one word only.\n\nSie fährt mit ___ Bus.",
+  "text": "dem",
+  "usage": {
+    "inputTokens": 47,
+    "outputTokens": 1
+  },
+  "durationMs": 507,
+  "createdAt": "2026-09-06T07:51:22.358Z",
+  "error": null
+}

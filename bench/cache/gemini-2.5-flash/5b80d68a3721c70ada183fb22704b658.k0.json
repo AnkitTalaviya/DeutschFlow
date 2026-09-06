@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "requestHash": "5b80d68a3721c70ada183fb22704b658",
+  "itemId": "gen-intensivkurs",
+  "datasetName": "grammar",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "temperature": 0,
+  "maxTokens": 120,
+  "sampleIndex": 0,
+  "seed": null,
+  "systemInstruction": "You are a German language expert. Answer exactly what is asked, with no explanation and no punctuation beyond the answer itself.",
+  "prompt": "Which definite article does the German noun \"Intensivkurs\" take? Answer with one word: der, die or das.",
+  "text": "der",
+  "usage": {
+    "inputTokens": 51,
+    "outputTokens": 1
+  },
+  "durationMs": 549,
+  "createdAt": "2026-09-06T07:51:39.369Z",
+  "error": null
+}
