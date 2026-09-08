@@ -6,6 +6,7 @@ import { b2DepthStyle } from '../b2/b2DepthStyle';
 import { b2GrammarPart4 } from '../b2/b2GrammarPart4';
 import { b2GrammarPart5 } from '../b2/b2GrammarPart5';
 import { b2GrammarPart6 } from '../b2/b2GrammarPart6';
+import { b2GrammarPart9 } from '../b2/b2GrammarPart9';
 import { loadB2GrammarTopics } from '../b2/index';
 
 /**
@@ -137,7 +138,12 @@ function proseOfTopic(t: GrammarTopic): string[] {
 }
 
 /** Topics authored under R3. Parts 1–3 predate the rule and are out of scope. */
-const GERMAN_ONLY_TOPICS = [...b2GrammarPart4, ...b2GrammarPart5, ...b2GrammarPart6];
+const GERMAN_ONLY_TOPICS = [
+  ...b2GrammarPart4,
+  ...b2GrammarPart5,
+  ...b2GrammarPart6,
+  ...b2GrammarPart9,
+];
 const GERMAN_ONLY_IDS = new Set(GERMAN_ONLY_TOPICS.map((t) => t.id));
 
 describe('German-only rule (R3) for the B2 depth prose', () => {
