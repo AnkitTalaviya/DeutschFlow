@@ -23,6 +23,7 @@ export interface SearchEntry {
 
 export const SEARCH_INDEX: SearchEntry[] = [
   {"kind":"deck","id":"Idiomatic Expressions","title":"Idiomatic Expressions","subtitle":"Common German idioms for natural, fluent speech (B2).","level":"B2","group":"39 Karten","keywords":"idiomatic expressions"},
+  {"kind":"deck","id":"Fixed Expressions (Feste Wendungen)","title":"Fixed Expressions (Feste Wendungen)","subtitle":"The adverbial expressions that make German sound German — mit Absicht vs. aus Versehen, durch Zufall, durch und durch, im Allgemeinen, im Grunde, zunächst … letztendlich. Grouped into ten families, each opening with its rule card (A2–C1).","level":"A2, B1, B2, C1","group":"141 Karten","keywords":"fixed expressions"},
   {"kind":"deck","id":"Separable Verbs","title":"Separable Verbs","subtitle":"Complex separable-prefix verbs for work and academia (B2).","level":"B2","group":"47 Karten","keywords":"separable verbs"},
   {"kind":"deck","id":"Verb Prefixes (Vorsilben)","title":"Verb Prefixes (Vorsilben)","subtitle":"Learn prefix verbs as families and opposites — aufmachen/zumachen, anmachen/ausmachen — plus what each prefix means (A1–B2).","level":"A1, A2, B1, B2, C1","group":"144 Karten","keywords":"verb prefixes"},
   {"kind":"deck","id":"Confusable Words (Verwechslungsgefahr)","title":"Confusable Words (Verwechslungsgefahr)","subtitle":"Word pairs that look or sound almost identical — schon/schön, Staat/Stadt, lösen/löschen, der See/die See (A1–C1).","level":"A1, A2, B1, B2, C1","group":"100 Karten","keywords":"confusable words"},

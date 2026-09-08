@@ -317,6 +317,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_environment_society.json'),
   },
   {
+    file: "topic_feste_wendungen.json",
+    theme: "Fixed Expressions (Feste Wendungen)",
+    levels: ["A2","B1","B2","C1"],
+    count: 141,
+    load: () => import('./topic_feste_wendungen.json'),
+  },
+  {
     file: "topic_finding_a_job.json",
     theme: "Finding a Job — Ad to Contract",
     levels: ["A1","A2","B1","B2","C1"],

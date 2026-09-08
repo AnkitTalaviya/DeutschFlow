@@ -31,6 +31,11 @@ export const THEME_CATEGORIES: ThemeCategoryMeta[] = [
 export const FLASHCARD_THEMES: ThemeOption[] = [
   // ── Core & grammar ──
   { id: 'idiomatic-expressions', label: 'Idiomatic Expressions', description: 'Common German idioms for natural, fluent speech (B2).', category: 'core', curated: true },
+  // Sibling of the idioms deck, and deliberately separate from it. An idiom is
+  // a picture you cannot take literally (jemandem die Daumen drücken); these are
+  // adverbs and bare preposition+noun groups that carry no picture at all — you
+  // simply cannot derive that "by accident" is aus Versehen and never mit.
+  { id: 'fixed-expressions', label: 'Fixed Expressions (Feste Wendungen)', description: 'The adverbial expressions that make German sound German — mit Absicht vs. aus Versehen, durch Zufall, durch und durch, im Allgemeinen, im Grunde, zunächst … letztendlich. Grouped into ten families, each opening with its rule card (A2–C1).', category: 'core', curated: true },
   { id: 'separable-verbs', label: 'Separable Verbs', description: 'Complex separable-prefix verbs for work and academia (B2).', category: 'core', curated: true },
   { id: 'verb-prefixes', label: 'Verb Prefixes (Vorsilben)', description: 'Learn prefix verbs as families and opposites — aufmachen/zumachen, anmachen/ausmachen — plus what each prefix means (A1–B2).', category: 'core', curated: true },
   { id: 'confusable-words', label: 'Confusable Words (Verwechslungsgefahr)', description: 'Word pairs that look or sound almost identical — schon/schön, Staat/Stadt, lösen/löschen, der See/die See (A1–C1).', category: 'core', curated: true },

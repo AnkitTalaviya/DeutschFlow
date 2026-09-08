@@ -1,0 +1,3168 @@
+{
+  "topicId": "feste-wendungen",
+  "topicTitle": "Fixed Expressions (Feste Wendungen)",
+  "theme": "Fixed Expressions (Feste Wendungen)",
+  "level": "B1",
+  "category": "core",
+  "icon": "🧩",
+  "description": "The adverbial expressions that make German sound like German: mit Absicht and aus Versehen, durch Zufall, durch und durch, im Allgemeinen, im Grunde, zunächst and letztendlich. Ten blocks, each opening with a rule card that says what holds the family together, then the expressions themselves — intention against accident, chance, degree and totality, generalising, getting to the essence, ordering a sequence from first to last, the twin formulas (nach und nach, Schritt für Schritt, Hals über Kopf), the bare preposition-plus-noun group that most of these belong to, certainty and conjecture, and frequency. A2–C1, every card in a real sentence.",
+  "usageNotes": [
+    "Ten blocks. Each opens with a rule card (tagged regelkarte) that names the pattern, then lists the expressions that follow it. The rule cards ride along with every level filter, so a block never loses the rule that explains it.",
+    "Every card carries a type tag, the same distinction the expressions themselves make: praepositionalgruppe (preposition + bare noun: aus Versehen, im Voraus), zwillingsformel (two words fused by und or oder: durch und durch, nach und nach), feste-wendung (a fixed phrase of another shape: im Großen und Ganzen), and adverb (a single word: absichtlich, vermutlich).",
+    "The prepositions are not deducible. It is aus Versehen and mit Absicht, never the other way round, and no rule explains why. Learn each preposition together with its noun, as one word.",
+    "The twin formulas have a fixed order that can never be reversed: nach und nach, Schritt für Schritt, klipp und klar. Reversing one does not sound odd, it makes no sense at all.",
+    "Watch anscheinend against scheinbar in the Sicherheit block. Anscheinend means it really does seem to be so; scheinbar means it looks that way but is not. Even native speakers blur this in speech, but an examiner will not."
+  ],
+  "flashcards": [
+    {
+      "id": "wend-001",
+      "german": "mit Absicht ↔ aus Versehen",
+      "english": "The two poles of this deck's first block: did you mean to, or not? Both are preposition + bare noun with no article, and the preposition never changes. Learn each as one word.",
+      "level": "B1",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Hast du das mit Absicht gemacht?",
+          "english": "Did you do that on purpose?"
+        },
+        {
+          "german": "Nein, das war aus Versehen.",
+          "english": "No, that was by accident."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-002",
+      "german": "mit Absicht",
+      "english": "on purpose, deliberately",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "mit AB-zicht",
+      "examples": [
+        {
+          "german": "Das hat er mit Absicht gemacht, da bin ich mir sicher.",
+          "english": "He did that on purpose, I'm sure of it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-003",
+      "german": "absichtlich",
+      "english": "deliberately, intentionally",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "AB-zicht-lich",
+      "examples": [
+        {
+          "german": "Sie hat mich absichtlich nicht eingeladen.",
+          "english": "She deliberately didn't invite me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-004",
+      "german": "bewusst",
+      "english": "consciously, deliberately",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "be-VUST",
+      "examples": [
+        {
+          "german": "Wir haben uns bewusst für die kleinere Wohnung entschieden.",
+          "english": "We deliberately chose the smaller flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-005",
+      "german": "gezielt",
+      "english": "in a targeted way, deliberately",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-TSEELT",
+      "examples": [
+        {
+          "german": "Er hat gezielt nach dieser einen Information gesucht.",
+          "english": "He searched for that one piece of information deliberately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-006",
+      "german": "extra",
+      "english": "on purpose (colloquial)",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "EX-tra",
+      "examples": [
+        {
+          "german": "Ich bin extra früher gekommen, um dir zu helfen.",
+          "english": "I came early on purpose to help you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-007",
+      "german": "mutwillig",
+      "english": "wantonly, maliciously",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "MOOT-vil-lich",
+      "examples": [
+        {
+          "german": "Die Scheibe wurde mutwillig zerstört.",
+          "english": "The window was smashed wantonly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-008",
+      "german": "aus Versehen",
+      "english": "by accident, by mistake",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "aus fer-ZAY-en",
+      "examples": [
+        {
+          "german": "Ich habe aus Versehen deine Tasse genommen.",
+          "english": "I took your cup by mistake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-009",
+      "german": "versehentlich",
+      "english": "accidentally, inadvertently",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "fer-ZAY-ent-lich",
+      "examples": [
+        {
+          "german": "Die Mail wurde versehentlich an alle geschickt.",
+          "english": "The email was sent to everyone by mistake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-010",
+      "german": "unabsichtlich",
+      "english": "unintentionally",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "UN-ab-zicht-lich",
+      "examples": [
+        {
+          "german": "Das war unabsichtlich, es tut mir wirklich leid.",
+          "english": "That was unintentional, I'm really sorry."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-011",
+      "german": "ungewollt",
+      "english": "unintended, unintentionally",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "UN-ge-volt",
+      "examples": [
+        {
+          "german": "Sein Kommentar war ungewollt komisch.",
+          "english": "His comment was unintentionally funny."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-012",
+      "german": "aus Unachtsamkeit",
+      "english": "through carelessness",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "aus UN-acht-zam-kait",
+      "examples": [
+        {
+          "german": "Der Unfall geschah aus reiner Unachtsamkeit.",
+          "english": "The accident happened through sheer carelessness."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "absicht",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-013",
+      "german": "durch Zufall ↔ zufällig",
+      "english": "Same meaning, two shapes: durch Zufall is a prepositional phrase, zufällig is a plain adverb. Both are neutral — German does not need a special word for 'by accident' here, that is aus Versehen in the previous block.",
+      "level": "B1",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich habe ihn durch Zufall getroffen.",
+          "english": "I met him by chance."
+        },
+        {
+          "german": "Ich habe ihn zufällig getroffen.",
+          "english": "I ran into him by chance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zufall",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-014",
+      "german": "durch Zufall",
+      "english": "by chance, by coincidence",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "durch TSOO-fal",
+      "examples": [
+        {
+          "german": "Wir haben uns durch Zufall am Bahnhof getroffen.",
+          "english": "We met by chance at the station."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zufall",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-015",
+      "german": "zufällig",
+      "english": "by chance, coincidentally",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "TSOO-fe-lich",
+      "examples": [
+        {
+          "german": "Weißt du zufällig, wann der Kurs anfängt?",
+          "english": "Do you happen to know when the course starts?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zufall",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-016",
+      "german": "rein zufällig",
+      "english": "purely by chance",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "rain TSOO-fe-lich",
+      "examples": [
+        {
+          "german": "Das war rein zufällig, das kannst du mir glauben.",
+          "english": "That was purely by chance, believe me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zufall",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-017",
+      "german": "per Zufall",
+      "english": "by chance (common spoken variant)",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "per TSOO-fal",
+      "examples": [
+        {
+          "german": "Ich bin per Zufall auf diese Stelle gestoßen.",
+          "english": "I came across this job by chance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zufall",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-018",
+      "german": "wie es der Zufall will",
+      "english": "as chance would have it",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee es der TSOO-fal vil",
+      "examples": [
+        {
+          "german": "Und wie es der Zufall will, saß sie genau neben mir.",
+          "english": "And as chance would have it, she was sitting right next to me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zufall",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-019",
+      "german": "durch einen glücklichen Zufall",
+      "english": "by a happy coincidence",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Durch einen glücklichen Zufall war noch ein Platz frei.",
+          "english": "By a happy coincidence there was still a seat free."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zufall",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-020",
+      "german": "unverhofft",
+      "english": "unexpectedly, out of the blue",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "UN-fer-hoft",
+      "examples": [
+        {
+          "german": "Die Zusage kam völlig unverhofft.",
+          "english": "The acceptance came completely out of the blue."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zufall",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-021",
+      "german": "durch und durch — die Steigerung von „ganz“",
+      "english": "A family for 'completely'. durch und durch and ganz und gar are twin formulas and describe a quality someone has all the way through; völlig, komplett and vollkommen are plain intensifiers. The word order in the twin formulas is fixed and can never be reversed.",
+      "level": "B2",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Er ist durch und durch Musiker.",
+          "english": "He is a musician through and through."
+        },
+        {
+          "german": "Ich bin damit ganz und gar nicht einverstanden.",
+          "english": "I do not agree with that at all."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-022",
+      "german": "durch und durch",
+      "english": "through and through, completely",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "durch unt DURCH",
+      "examples": [
+        {
+          "german": "Sie ist durch und durch ehrlich.",
+          "english": "She is honest through and through."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-023",
+      "german": "ganz und gar",
+      "english": "completely, utterly",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "gants unt GAR",
+      "examples": [
+        {
+          "german": "Das ist ganz und gar meine Schuld.",
+          "english": "That is entirely my fault."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-024",
+      "german": "ganz und gar nicht",
+      "english": "not at all",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "gants unt gar NICHT",
+      "examples": [
+        {
+          "german": "Das gefällt mir ganz und gar nicht.",
+          "english": "I do not like that one bit."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-025",
+      "german": "voll und ganz",
+      "english": "fully, entirely",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fol unt GANTS",
+      "examples": [
+        {
+          "german": "Ich stimme dir voll und ganz zu.",
+          "english": "I agree with you completely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-026",
+      "german": "völlig",
+      "english": "completely, totally",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "FÖL-lich",
+      "examples": [
+        {
+          "german": "Du hast völlig recht.",
+          "english": "You are completely right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-027",
+      "german": "vollkommen",
+      "english": "completely, perfectly",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "fol-KO-men",
+      "examples": [
+        {
+          "german": "Das ist vollkommen normal.",
+          "english": "That is perfectly normal."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-028",
+      "german": "komplett",
+      "english": "completely",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "kom-PLET",
+      "examples": [
+        {
+          "german": "Ich habe den Termin komplett vergessen.",
+          "english": "I completely forgot the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-029",
+      "german": "absolut",
+      "english": "absolutely",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ap-zo-LOOT",
+      "examples": [
+        {
+          "german": "Da hast du absolut recht.",
+          "english": "You are absolutely right there."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-030",
+      "german": "restlos",
+      "english": "completely, without any left over",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "REST-lohs",
+      "examples": [
+        {
+          "german": "Die Karten waren restlos ausverkauft.",
+          "english": "The tickets were completely sold out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-031",
+      "german": "gänzlich",
+      "english": "entirely (formal)",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "GENTS-lich",
+      "examples": [
+        {
+          "german": "Der Vorwurf ist gänzlich unbegründet.",
+          "english": "The accusation is entirely unfounded."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-032",
+      "german": "durchweg",
+      "english": "throughout, consistently",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "DURCH-vek",
+      "examples": [
+        {
+          "german": "Die Kritiken waren durchweg positiv.",
+          "english": "The reviews were consistently positive."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-033",
+      "german": "bis ins letzte Detail",
+      "english": "down to the last detail",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Der Plan war bis ins letzte Detail durchdacht.",
+          "english": "The plan was thought through down to the last detail."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-034",
+      "german": "in vollem Umfang",
+      "english": "to the full extent",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Kosten werden in vollem Umfang erstattet.",
+          "english": "The costs will be reimbursed in full."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-035",
+      "german": "überhaupt nicht",
+      "english": "not at all",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ü-ber-HAUPT nicht",
+      "examples": [
+        {
+          "german": "Das stört mich überhaupt nicht.",
+          "english": "That does not bother me at all."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-036",
+      "german": "keineswegs",
+      "english": "by no means, not in the least",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "KAI-nes-veks",
+      "examples": [
+        {
+          "german": "Das ist keineswegs selbstverständlich.",
+          "english": "That is by no means a given."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-037",
+      "german": "nicht im Geringsten",
+      "english": "not in the slightest",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Es hat ihn nicht im Geringsten interessiert.",
+          "english": "It did not interest him in the slightest."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grad",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-038",
+      "german": "im Allgemeinen — wenn es meistens stimmt",
+      "english": "How to say a thing is true as a rule without claiming it is always true. Useful in any exam answer: it lets you make a general statement and then add the exception.",
+      "level": "B1",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Allgemeinen bin ich mit dem Kurs zufrieden.",
+          "english": "In general I am happy with the course."
+        },
+        {
+          "german": "In der Regel dauert das zwei Wochen.",
+          "english": "As a rule that takes two weeks."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-039",
+      "german": "im Allgemeinen",
+      "english": "in general, generally",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im AL-ge-mai-nen",
+      "examples": [
+        {
+          "german": "Im Allgemeinen sind die Preise hier niedriger.",
+          "english": "In general the prices are lower here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-040",
+      "german": "generell",
+      "english": "generally, as a general rule",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-ne-REL",
+      "examples": [
+        {
+          "german": "Generell finde ich die Idee gut.",
+          "english": "Generally I think the idea is good."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-041",
+      "german": "grundsätzlich",
+      "english": "fundamentally, in principle, as a rule",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "GRUNT-zets-lich",
+      "examples": [
+        {
+          "german": "Grundsätzlich bin ich einverstanden, aber nicht zu diesem Preis.",
+          "english": "In principle I agree, but not at that price."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-042",
+      "german": "in der Regel",
+      "english": "as a rule, usually",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "in der RAY-gel",
+      "examples": [
+        {
+          "german": "In der Regel antworten wir innerhalb von zwei Tagen.",
+          "english": "As a rule we reply within two days."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-043",
+      "german": "für gewöhnlich",
+      "english": "usually",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "für ge-VÖN-lich",
+      "examples": [
+        {
+          "german": "Für gewöhnlich stehe ich um sechs auf.",
+          "english": "I usually get up at six."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-044",
+      "german": "meistens",
+      "english": "mostly, most of the time",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "MAIS-tens",
+      "examples": [
+        {
+          "german": "Meistens esse ich zu Hause.",
+          "english": "I mostly eat at home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-045",
+      "german": "größtenteils",
+      "english": "for the most part",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "GRÖS-ten-tails",
+      "examples": [
+        {
+          "german": "Die Arbeit ist größtenteils erledigt.",
+          "english": "The work is mostly done."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-046",
+      "german": "überwiegend",
+      "english": "predominantly",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ü-ber-VEE-gent",
+      "examples": [
+        {
+          "german": "Die Teilnehmer waren überwiegend Studierende.",
+          "english": "The participants were predominantly students."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-047",
+      "german": "im Großen und Ganzen",
+      "english": "by and large, on the whole",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Großen und Ganzen lief das Projekt gut.",
+          "english": "By and large the project went well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-048",
+      "german": "alles in allem",
+      "english": "all in all",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "A-les in A-lem",
+      "examples": [
+        {
+          "german": "Alles in allem war es ein guter Tag.",
+          "english": "All in all it was a good day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-049",
+      "german": "in den meisten Fällen",
+      "english": "in most cases",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "In den meisten Fällen reicht eine E-Mail.",
+          "english": "In most cases an email is enough."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "allgemein",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-050",
+      "german": "im Grunde — wenn man genau hinsieht",
+      "english": "This block strips a thing back to what it really is. im Grunde and im Prinzip say 'when you look past the surface'; genau genommen and streng genommen introduce a technicality that most people ignore.",
+      "level": "B2",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Grunde hast du recht.",
+          "english": "Basically you are right."
+        },
+        {
+          "german": "Genau genommen ist das nicht erlaubt.",
+          "english": "Strictly speaking that is not allowed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-051",
+      "german": "im Grunde",
+      "english": "basically, fundamentally",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "im GRUN-de",
+      "examples": [
+        {
+          "german": "Im Grunde wollen wir doch alle dasselbe.",
+          "english": "Basically we all want the same thing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-052",
+      "german": "im Grunde genommen",
+      "english": "basically, when it comes down to it",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Im Grunde genommen ist es ganz einfach.",
+          "english": "When it comes down to it, it is quite simple."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-053",
+      "german": "genau genommen",
+      "english": "strictly speaking",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-NAU ge-NO-men",
+      "examples": [
+        {
+          "german": "Genau genommen ist die Frist schon abgelaufen.",
+          "english": "Strictly speaking the deadline has already passed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-054",
+      "german": "streng genommen",
+      "english": "strictly speaking (more formal)",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Streng genommen ist das kein Vertrag, sondern eine Absichtserklärung.",
+          "english": "Strictly speaking that is not a contract but a letter of intent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-055",
+      "german": "im Prinzip",
+      "english": "in principle",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im prin-TSEEP",
+      "examples": [
+        {
+          "german": "Im Prinzip geht das, aber es dauert länger.",
+          "english": "In principle that works, but it takes longer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-056",
+      "german": "prinzipiell",
+      "english": "in principle, on principle",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "prin-tsi-pi-EL",
+      "examples": [
+        {
+          "german": "Prinzipiell habe ich nichts dagegen.",
+          "english": "In principle I have nothing against it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-057",
+      "german": "eigentlich",
+      "english": "actually, really",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "AI-gent-lich",
+      "examples": [
+        {
+          "german": "Eigentlich wollte ich heute früher gehen.",
+          "english": "Actually I wanted to leave earlier today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-058",
+      "german": "an sich",
+      "english": "in itself, as such",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "an ZICH",
+      "examples": [
+        {
+          "german": "Die Idee an sich ist gut, die Umsetzung nicht.",
+          "english": "The idea in itself is good, the execution is not."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-059",
+      "german": "im Kern",
+      "english": "at its core",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im KERN",
+      "examples": [
+        {
+          "german": "Im Kern geht es um Vertrauen.",
+          "english": "At its core it is about trust."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-060",
+      "german": "letzten Endes",
+      "english": "ultimately, when all is said and done",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LETS-ten EN-des",
+      "examples": [
+        {
+          "german": "Letzten Endes musst du selbst entscheiden.",
+          "english": "Ultimately you have to decide for yourself."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "grunde",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-061",
+      "german": "zunächst → anschließend → letztendlich",
+      "english": "The spine of any description of a process. Pick one word from the start group, one from the middle group and one from the end group, and a rambling answer turns into a structured one.",
+      "level": "B1",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Zunächst habe ich mich informiert, anschließend habe ich mich beworben.",
+          "english": "First I gathered information, then I applied."
+        },
+        {
+          "german": "Letztendlich hat es doch geklappt.",
+          "english": "In the end it worked out after all."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-062",
+      "german": "zunächst",
+      "english": "at first, initially",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "tsoo-NEXT",
+      "examples": [
+        {
+          "german": "Zunächst sah alles gut aus.",
+          "english": "At first everything looked fine."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-063",
+      "german": "zuerst",
+      "english": "first, first of all",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "tsoo-AIRST",
+      "examples": [
+        {
+          "german": "Zuerst müssen wir die Anmeldung ausfüllen.",
+          "english": "First we have to fill in the registration."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-064",
+      "german": "als Erstes",
+      "english": "first of all",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "als AIRS-tes",
+      "examples": [
+        {
+          "german": "Als Erstes rufe ich die Versicherung an.",
+          "english": "First of all I will call the insurance company."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-065",
+      "german": "anfangs",
+      "english": "at first, in the beginning",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "AN-fangs",
+      "examples": [
+        {
+          "german": "Anfangs war es schwer, jetzt geht es.",
+          "english": "At first it was hard, now it is fine."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-066",
+      "german": "am Anfang",
+      "english": "at the beginning",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "am AN-fang",
+      "examples": [
+        {
+          "german": "Am Anfang habe ich fast nichts verstanden.",
+          "english": "At the beginning I understood almost nothing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-067",
+      "german": "zu Beginn",
+      "english": "at the start (more formal)",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo be-GIN",
+      "examples": [
+        {
+          "german": "Zu Beginn möchte ich mich kurz vorstellen.",
+          "english": "At the start I would like to introduce myself briefly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-068",
+      "german": "erst einmal",
+      "english": "first of all, for now",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "airst AIN-mal",
+      "examples": [
+        {
+          "german": "Lass uns erst einmal in Ruhe essen.",
+          "english": "Let's have a quiet meal first."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-069",
+      "german": "danach",
+      "english": "after that",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "da-NACH",
+      "examples": [
+        {
+          "german": "Wir gehen einkaufen und danach ins Kino.",
+          "english": "We are going shopping and then to the cinema."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-070",
+      "german": "anschließend",
+      "english": "afterwards, subsequently",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "AN-shlee-sent",
+      "examples": [
+        {
+          "german": "Es gibt einen Vortrag und anschließend eine Diskussion.",
+          "english": "There is a talk and afterwards a discussion."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-071",
+      "german": "im Anschluss",
+      "english": "following that, afterwards",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im AN-shlus",
+      "examples": [
+        {
+          "german": "Im Anschluss an die Sitzung gibt es einen Imbiss.",
+          "english": "Following the meeting there will be refreshments."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-072",
+      "german": "daraufhin",
+      "english": "thereupon, as a result of that",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "da-rauf-HIN",
+      "examples": [
+        {
+          "german": "Er hat sich beschwert, daraufhin wurde der Preis gesenkt.",
+          "english": "He complained, and as a result the price was lowered."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-073",
+      "german": "schließlich",
+      "english": "finally, in the end",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "SHLEES-lich",
+      "examples": [
+        {
+          "german": "Schließlich haben wir uns doch geeinigt.",
+          "english": "In the end we did reach an agreement."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-074",
+      "german": "letztendlich",
+      "english": "ultimately, in the end",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "lets-ENT-lich",
+      "examples": [
+        {
+          "german": "Letztendlich war die Entscheidung richtig.",
+          "english": "Ultimately the decision was right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-075",
+      "german": "am Ende",
+      "english": "in the end",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "am EN-de",
+      "examples": [
+        {
+          "german": "Am Ende hat doch alles geklappt.",
+          "english": "In the end everything worked out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-076",
+      "german": "zum Schluss",
+      "english": "at the end, finally",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsum SHLUS",
+      "examples": [
+        {
+          "german": "Zum Schluss möchte ich mich bei allen bedanken.",
+          "english": "Finally I would like to thank everyone."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-077",
+      "german": "zu guter Letzt",
+      "english": "last but not least",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo GOO-ter LETST",
+      "examples": [
+        {
+          "german": "Und zu guter Letzt danke ich meiner Familie.",
+          "english": "And last but not least I thank my family."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "reihenfolge",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-078",
+      "german": "Zwillingsformeln — zwei Wörter, eine feste Einheit",
+      "english": "Two words joined by und or oder that have hardened into one expression. The order is fixed: nach und nach is German, 'und nach nach' is nothing. Learn them whole, the way you learned durch und durch.",
+      "level": "B1",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Nach und nach wurde es besser.",
+          "english": "Little by little it got better."
+        },
+        {
+          "german": "Früher oder später musst du es ihm sagen.",
+          "english": "Sooner or later you have to tell him."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-079",
+      "german": "nach und nach",
+      "english": "little by little, gradually",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nach unt NACH",
+      "examples": [
+        {
+          "german": "Nach und nach habe ich alle kennengelernt.",
+          "english": "Little by little I got to know everyone."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-080",
+      "german": "Schritt für Schritt",
+      "english": "step by step",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHRIT für SHRIT",
+      "examples": [
+        {
+          "german": "Wir gehen das Schritt für Schritt durch.",
+          "english": "We will go through it step by step."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-081",
+      "german": "Stück für Stück",
+      "english": "bit by bit",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTÜK für SHTÜK",
+      "examples": [
+        {
+          "german": "Stück für Stück wurde die Wohnung fertig.",
+          "english": "Bit by bit the flat got finished."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-082",
+      "german": "Tag für Tag",
+      "english": "day after day",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TAHK für TAHK",
+      "examples": [
+        {
+          "german": "Tag für Tag dieselbe Diskussion.",
+          "english": "Day after day the same discussion."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-083",
+      "german": "mehr und mehr",
+      "english": "more and more",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "mair unt MAIR",
+      "examples": [
+        {
+          "german": "Mehr und mehr Leute arbeiten von zu Hause.",
+          "english": "More and more people work from home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-084",
+      "german": "immer mehr",
+      "english": "more and more",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "I-mer MAIR",
+      "examples": [
+        {
+          "german": "Immer mehr Studierende wohnen bei den Eltern.",
+          "english": "More and more students live with their parents."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-085",
+      "german": "hin und wieder",
+      "english": "now and then",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "hin unt VEE-der",
+      "examples": [
+        {
+          "german": "Hin und wieder gehe ich noch joggen.",
+          "english": "Now and then I still go jogging."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-086",
+      "german": "ab und zu",
+      "english": "now and then, occasionally",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ap unt TSOO",
+      "examples": [
+        {
+          "german": "Ab und zu treffen wir uns auf einen Kaffee.",
+          "english": "Now and then we meet for a coffee."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-087",
+      "german": "früher oder später",
+      "english": "sooner or later",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRÜ-er oh-der SHPAY-ter",
+      "examples": [
+        {
+          "german": "Früher oder später fällt es auf.",
+          "english": "Sooner or later it will be noticed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-088",
+      "german": "über kurz oder lang",
+      "english": "sooner or later (more literary)",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Über kurz oder lang wird sich das ändern müssen.",
+          "english": "Sooner or later that will have to change."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-089",
+      "german": "klipp und klar",
+      "english": "plainly, in no uncertain terms",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "klip unt KLAR",
+      "examples": [
+        {
+          "german": "Er hat klipp und klar Nein gesagt.",
+          "english": "He said no in no uncertain terms."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-090",
+      "german": "kurz und gut",
+      "english": "in short, to cut a long story short",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kurts unt GOOT",
+      "examples": [
+        {
+          "german": "Kurz und gut, wir müssen umplanen.",
+          "english": "In short, we have to change our plans."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-091",
+      "german": "Hals über Kopf",
+      "english": "headlong, in a great rush",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HALS ü-ber KOPF",
+      "examples": [
+        {
+          "german": "Sie sind Hals über Kopf ausgezogen.",
+          "english": "They moved out in a great rush."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-092",
+      "german": "mit Ach und Krach",
+      "english": "by the skin of one's teeth",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "mit ACH unt KRACH",
+      "examples": [
+        {
+          "german": "Er hat die Prüfung mit Ach und Krach bestanden.",
+          "english": "He passed the exam by the skin of his teeth."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-093",
+      "german": "auf Biegen und Brechen",
+      "english": "by hook or by crook, at any cost",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Sie wollte das auf Biegen und Brechen durchsetzen.",
+          "english": "She wanted to push it through at any cost."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-094",
+      "german": "samt und sonders",
+      "english": "each and every one, without exception",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Die Vorschläge wurden samt und sonders abgelehnt.",
+          "english": "The proposals were rejected without exception."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-095",
+      "german": "nach wie vor",
+      "english": "still, as before",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "nach vee FOR",
+      "examples": [
+        {
+          "german": "Das Problem besteht nach wie vor.",
+          "english": "The problem still exists."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "zwillingsformel",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-096",
+      "german": "Präposition + Nomen ohne Artikel",
+      "english": "The type the whole deck is built on: a preposition and a bare noun, no article, hardened into an adverb. You cannot reason out which preposition goes with which noun — it is aus Versehen, never 'mit Versehen'. Learn the pair as one word.",
+      "level": "B2",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich sage das nur aus Erfahrung.",
+          "english": "I only say that from experience."
+        },
+        {
+          "german": "Bitte melden Sie sich im Voraus an.",
+          "english": "Please register in advance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-097",
+      "german": "ohne Weiteres",
+      "english": "without any trouble, easily",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "OH-ne VAI-te-res",
+      "examples": [
+        {
+          "german": "Das können wir ohne Weiteres bis Freitag schaffen.",
+          "english": "We can easily manage that by Friday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-098",
+      "german": "mit Sicherheit",
+      "english": "definitely, with certainty",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "mit ZI-cher-hait",
+      "examples": [
+        {
+          "german": "Er kommt mit Sicherheit zu spät.",
+          "english": "He will definitely be late."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-099",
+      "german": "in Eile",
+      "english": "in a hurry",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "in AI-le",
+      "examples": [
+        {
+          "german": "Entschuldigung, ich bin gerade in Eile.",
+          "english": "Sorry, I am in a hurry right now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-100",
+      "german": "in Ruhe",
+      "english": "in peace, calmly, at leisure",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "in ROO-e",
+      "examples": [
+        {
+          "german": "Lies dir den Vertrag in Ruhe durch.",
+          "english": "Read the contract through calmly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-101",
+      "german": "in aller Ruhe",
+      "english": "at one's leisure, completely calmly",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Wir können das in aller Ruhe besprechen.",
+          "english": "We can discuss that at our leisure."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-102",
+      "german": "unter Druck",
+      "english": "under pressure",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "UN-ter DRUK",
+      "examples": [
+        {
+          "german": "Unter Druck arbeite ich nicht gut.",
+          "english": "I do not work well under pressure."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-103",
+      "german": "auf Anhieb",
+      "english": "right away, at the first attempt",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf AN-heep",
+      "examples": [
+        {
+          "german": "Ich habe die Adresse auf Anhieb gefunden.",
+          "english": "I found the address right away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-104",
+      "german": "im Voraus",
+      "english": "in advance",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im for-AUS",
+      "examples": [
+        {
+          "german": "Vielen Dank im Voraus für Ihre Mühe.",
+          "english": "Many thanks in advance for your trouble."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-105",
+      "german": "im Nachhinein",
+      "english": "in hindsight, afterwards",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "im NACH-hi-nain",
+      "examples": [
+        {
+          "german": "Im Nachhinein war es die richtige Entscheidung.",
+          "english": "In hindsight it was the right decision."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-106",
+      "german": "bei Bedarf",
+      "english": "if needed, on demand",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "bai be-DARF",
+      "examples": [
+        {
+          "german": "Bei Bedarf schicken wir Ihnen die Unterlagen zu.",
+          "english": "If needed we will send you the documents."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-107",
+      "german": "aus Erfahrung",
+      "english": "from experience",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "aus er-FAH-rung",
+      "examples": [
+        {
+          "german": "Aus Erfahrung weiß ich, dass das länger dauert.",
+          "english": "From experience I know that takes longer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-108",
+      "german": "aus Prinzip",
+      "english": "on principle",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "aus prin-TSEEP",
+      "examples": [
+        {
+          "german": "Er zahlt aus Prinzip nicht mit Karte.",
+          "english": "He does not pay by card on principle."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-109",
+      "german": "in der Tat",
+      "english": "indeed, in fact",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "in der TAHT",
+      "examples": [
+        {
+          "german": "Das ist in der Tat ein gutes Argument.",
+          "english": "That is indeed a good argument."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-110",
+      "german": "im Ernst",
+      "english": "seriously, in earnest",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im ERNST",
+      "examples": [
+        {
+          "german": "Meinst du das im Ernst?",
+          "english": "Do you mean that seriously?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-111",
+      "german": "auf einmal",
+      "english": "all of a sudden; all at once",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf AIN-mal",
+      "examples": [
+        {
+          "german": "Auf einmal ging das Licht aus.",
+          "english": "All of a sudden the light went out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-112",
+      "german": "ohne Zweifel",
+      "english": "without doubt",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "OH-ne TSVAI-fel",
+      "examples": [
+        {
+          "german": "Sie ist ohne Zweifel die beste Kandidatin.",
+          "english": "She is without doubt the best candidate."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-113",
+      "german": "unter vier Augen",
+      "english": "in private, one to one",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "UN-ter feer AU-gen",
+      "examples": [
+        {
+          "german": "Können wir das unter vier Augen besprechen?",
+          "english": "Can we discuss that in private?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "praepositionalgruppe",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-114",
+      "german": "auf jeden Fall → vermutlich → auf keinen Fall",
+      "english": "A scale from certain yes to certain no. The trap in this block is anscheinend and scheinbar: they look like a pair but mean opposite things, and even native speakers mix them up in speech.",
+      "level": "B2",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Ich komme auf jeden Fall.",
+          "english": "I am definitely coming."
+        },
+        {
+          "german": "Das mache ich auf keinen Fall.",
+          "english": "I will definitely not do that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-115",
+      "german": "auf jeden Fall",
+      "english": "definitely, in any case",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf YAY-den FAL",
+      "examples": [
+        {
+          "german": "Ruf mich auf jeden Fall an, wenn etwas ist.",
+          "english": "Definitely call me if anything comes up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-116",
+      "german": "auf keinen Fall",
+      "english": "definitely not, under no circumstances",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf KAI-nen FAL",
+      "examples": [
+        {
+          "german": "Das darfst du auf keinen Fall vergessen.",
+          "english": "You must not forget that under any circumstances."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-117",
+      "german": "bestimmt",
+      "english": "certainly, surely, bound to",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "be-SHTIMT",
+      "examples": [
+        {
+          "german": "Sie hat bestimmt schon angerufen.",
+          "english": "She has surely already called."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-118",
+      "german": "sicherlich",
+      "english": "surely, certainly",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ZI-cher-lich",
+      "examples": [
+        {
+          "german": "Das ist sicherlich kein Zufall.",
+          "english": "That is surely no coincidence."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-119",
+      "german": "wahrscheinlich",
+      "english": "probably",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "vahr-SHAIN-lich",
+      "examples": [
+        {
+          "german": "Wahrscheinlich schaffe ich es nicht bis sechs.",
+          "english": "I probably will not make it by six."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-120",
+      "german": "vermutlich",
+      "english": "presumably, most likely",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "fer-MOOT-lich",
+      "examples": [
+        {
+          "german": "Der Zug hat vermutlich Verspätung.",
+          "english": "The train is most likely delayed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-121",
+      "german": "möglicherweise",
+      "english": "possibly",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "MÖK-li-cher-vai-ze",
+      "examples": [
+        {
+          "german": "Möglicherweise müssen wir den Termin verschieben.",
+          "english": "We may possibly have to postpone the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-122",
+      "german": "unter Umständen",
+      "english": "possibly, under certain circumstances",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "UN-ter UM-shten-den",
+      "examples": [
+        {
+          "german": "Unter Umständen dauert die Bearbeitung länger.",
+          "english": "Processing may possibly take longer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "praepositionalgruppe"
+      ]
+    },
+    {
+      "id": "wend-123",
+      "german": "anscheinend",
+      "english": "apparently (and it really is so)",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "AN-shai-nent",
+      "examples": [
+        {
+          "german": "Anscheinend ist er krank — er hat sich abgemeldet.",
+          "english": "Apparently he is ill — he called in sick."
+        },
+        {
+          "german": "Anscheinend hat niemand die Mail gelesen.",
+          "english": "Apparently nobody read the email."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-124",
+      "german": "scheinbar",
+      "english": "seemingly (but in fact it is not so)",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "SHAIN-bar",
+      "examples": [
+        {
+          "german": "Er hörte scheinbar zu, dachte aber an etwas anderes.",
+          "english": "He seemingly listened, but was thinking about something else."
+        },
+        {
+          "german": "Der Widerspruch ist nur scheinbar.",
+          "english": "The contradiction is only apparent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-125",
+      "german": "offenbar",
+      "english": "evidently, apparently",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "O-fen-bar",
+      "examples": [
+        {
+          "german": "Offenbar gab es ein Missverständnis.",
+          "english": "Evidently there was a misunderstanding."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-126",
+      "german": "womöglich",
+      "english": "possibly, quite possibly",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "vo-MÖK-lich",
+      "examples": [
+        {
+          "german": "Womöglich hat sie den Termin vergessen.",
+          "english": "She may quite possibly have forgotten the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-127",
+      "german": "keinesfalls",
+      "english": "under no circumstances",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "KAI-nes-fals",
+      "examples": [
+        {
+          "german": "Die Frist darf keinesfalls überschritten werden.",
+          "english": "The deadline must under no circumstances be exceeded."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-128",
+      "german": "auf gut Glück",
+      "english": "on the off chance, at random",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf goot GLÜK",
+      "examples": [
+        {
+          "german": "Ich bin auf gut Glück hingefahren.",
+          "english": "I went there on the off chance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "vermutung",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-129",
+      "german": "Wie oft? Von ständig bis so gut wie nie",
+      "english": "Frequency words placed on a scale. Most sit in the middle field of the sentence, but any of them can open the sentence for emphasis — and then the verb comes straight after.",
+      "level": "B1",
+      "partOfSpeech": "rule",
+      "phonetics": "",
+      "examples": [
+        {
+          "german": "Gelegentlich arbeite ich am Wochenende.",
+          "english": "Occasionally I work at the weekend."
+        },
+        {
+          "german": "So gut wie nie gehe ich vor Mitternacht ins Bett.",
+          "english": "I almost never go to bed before midnight."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "regelkarte"
+      ]
+    },
+    {
+      "id": "wend-130",
+      "german": "ständig",
+      "english": "constantly, all the time",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "SHTEN-dich",
+      "examples": [
+        {
+          "german": "Er unterbricht mich ständig.",
+          "english": "He interrupts me constantly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-131",
+      "german": "immer wieder",
+      "english": "again and again, time after time",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "I-mer VEE-der",
+      "examples": [
+        {
+          "german": "Dieser Fehler passiert immer wieder.",
+          "english": "This mistake happens again and again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-132",
+      "german": "häufig",
+      "english": "frequently, often",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "HOY-fich",
+      "examples": [
+        {
+          "german": "Solche Fälle kommen häufig vor.",
+          "english": "Such cases occur frequently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-133",
+      "german": "von Zeit zu Zeit",
+      "english": "from time to time",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fon TSAIT tsoo TSAIT",
+      "examples": [
+        {
+          "german": "Von Zeit zu Zeit sollte man das prüfen.",
+          "english": "From time to time one should check that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "zwillingsformel"
+      ]
+    },
+    {
+      "id": "wend-134",
+      "german": "gelegentlich",
+      "english": "occasionally",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-LAY-gent-lich",
+      "examples": [
+        {
+          "german": "Gelegentlich hilft er im Laden aus.",
+          "english": "Occasionally he helps out in the shop."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-135",
+      "german": "je nachdem",
+      "english": "depending, it depends",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "yay nach-DAYM",
+      "examples": [
+        {
+          "german": "Je nachdem, wie das Wetter wird, fahren wir raus.",
+          "english": "Depending on the weather, we will drive out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "feste-wendung"
+      ]
+    },
+    {
+      "id": "wend-136",
+      "german": "meist",
+      "english": "mostly (shorter, more written)",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "MAIST",
+      "examples": [
+        {
+          "german": "Die Sitzungen dauern meist eine Stunde.",
+          "english": "The meetings mostly last an hour."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-137",
+      "german": "stets",
+      "english": "always (formal, written)",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "SHTAYTS",
+      "examples": [
+        {
+          "german": "Wir sind stets um eine schnelle Antwort bemüht.",
+          "english": "We always endeavour to reply quickly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-138",
+      "german": "jederzeit",
+      "english": "at any time",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "YAY-der-tsait",
+      "examples": [
+        {
+          "german": "Sie können mich jederzeit anrufen.",
+          "english": "You can call me at any time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-139",
+      "german": "selten",
+      "english": "rarely, seldom",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ZEL-ten",
+      "examples": [
+        {
+          "german": "Ich gehe nur selten ins Kino.",
+          "english": "I rarely go to the cinema."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-140",
+      "german": "kaum",
+      "english": "hardly, barely",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "KAUM",
+      "examples": [
+        {
+          "german": "Ich habe kaum geschlafen.",
+          "english": "I hardly slept."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "adverb"
+      ]
+    },
+    {
+      "id": "wend-141",
+      "german": "so gut wie nie",
+      "english": "almost never",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zo goot vee NEE",
+      "examples": [
+        {
+          "german": "Wir sehen uns so gut wie nie.",
+          "english": "We almost never see each other."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "wendungen",
+        "haeufigkeit",
+        "feste-wendung"
+      ]
+    }
+  ]
+}
