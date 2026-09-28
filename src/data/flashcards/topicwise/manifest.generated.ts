@@ -387,6 +387,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_notfall.json'),
   },
   {
+    file: "topic_praefix_ab.json",
+    theme: "The Prefix ab- (away · off · down)",
+    levels: ["A1","A2","B1","B2","C1","C2"],
+    count: 411,
+    load: () => import('./topic_praefix_ab.json'),
+  },
+  {
     file: "topic_praesentation_meinung.json",
     theme: "Präsentation & Meinung — Redemittel",
     levels: ["A2","B1","B2","C1"],

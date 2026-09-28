@@ -38,6 +38,9 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'fixed-expressions', label: 'Fixed Expressions (Feste Wendungen)', description: 'The adverbial expressions that make German sound German — mit Absicht vs. aus Versehen, durch Zufall, durch und durch, im Allgemeinen, im Grunde, zunächst … letztendlich. Grouped into ten families, each opening with its rule card (A2–C1).', category: 'core', curated: true },
   { id: 'separable-verbs', label: 'Separable Verbs', description: 'Complex separable-prefix verbs for work and academia (B2).', category: 'core', curated: true },
   { id: 'verb-prefixes', label: 'Verb Prefixes (Vorsilben)', description: 'Learn prefix verbs as families and opposites — aufmachen/zumachen, anmachen/ausmachen — plus what each prefix means (A1–B2).', category: 'core', curated: true },
+  // One prefix in depth, where verb-prefixes covers many in breadth. Every card
+  // shows how away/off/down turns into the meaning, so the prefix does the work.
+  { id: 'prefix-ab', label: 'The Prefix ab- (away · off · down)', description: 'Every ab- word hides one picture: something comes off, goes away or goes down. Each card splits the word (ab + root) and shows how that turns into the meaning — abbestellen, abschreiben, abnehmen (A1–C2).', category: 'core', curated: true },
   { id: 'confusable-words', label: 'Confusable Words (Verwechslungsgefahr)', description: 'Word pairs that look or sound almost identical — schon/schön, Staat/Stadt, lösen/löschen, der See/die See (A1–C1).', category: 'core', curated: true },
   // Reference deck, not a drill: choosing ihn or ihm is a decision, and a card
   // cannot test a decision. The practice lives in the B1 grammar topic

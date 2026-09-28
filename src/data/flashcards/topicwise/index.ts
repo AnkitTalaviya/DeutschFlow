@@ -71,6 +71,7 @@ import topicEndungenAusnahmen from './topic_endungen_ausnahmen.json';
 import topicWortfamilien from './topic_wortfamilien.json';
 import topicWortbausteine from './topic_wortbausteine.json';
 import topicFesteWendungen from './topic_feste_wendungen.json';
+import topicPraefixAb from './topic_praefix_ab.json';
 import b21Ch1Begegnungen from './b21_ch1_begegnungen.json';
 import b21Ch2Arbeit from './b21_ch2_arbeit.json';
 import b21Ch3Wandel from './b21_ch3_wandel.json';
@@ -172,6 +173,7 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicWortfamilien as unknown as TopicwiseDeck,
   topicWortbausteine as unknown as TopicwiseDeck,
   topicFesteWendungen as unknown as TopicwiseDeck,
+  topicPraefixAb as unknown as TopicwiseDeck,
   b21Ch1Begegnungen as unknown as TopicwiseDeck,
   b21Ch2Arbeit as unknown as TopicwiseDeck,
   b21Ch3Wandel as unknown as TopicwiseDeck,
