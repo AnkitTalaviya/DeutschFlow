@@ -17,6 +17,7 @@ import {
   Mic,
   Puzzle,
   Search,
+  Sparkles,
   Star,
   Target,
   User,
@@ -42,6 +43,7 @@ export const VIEW_ICON: Partial<Record<AppView, LucideIcon>> = {
   phrasebook: LibraryBig,
   training: Target,
   'exam-plan': CalendarDays,
+  tutor: Sparkles,
 
   sprechen: MessageCircle,
   quiz: Mic,

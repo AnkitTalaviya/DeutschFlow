@@ -14,9 +14,10 @@ import { CREDIT_COSTS } from '../../billing/creditTypes';
  * Features whose prompts live on the server and never pass through
  * buildSystemInstruction: conversation turns and scenario generation are assembled in
  * backend/src/routes/conversations.ts from backend/src/data/characters.ts, and
- * conversationStart buys a session without ever calling a model.
+ * conversationStart buys a session without ever calling a model. The tutor's prompt is
+ * in backend/src/lib/tutor/prompt.ts, next to the tools it describes.
  */
-const SERVER_OWNED = ['conversationStart', 'conversation_turn', 'scenarioGeneration'];
+const SERVER_OWNED = ['conversationStart', 'conversation_turn', 'scenarioGeneration', 'tutorMessage'];
 
 describe('buildSystemInstruction', () => {
   it('gives every client-side billable feature its own role', () => {

@@ -45,6 +45,7 @@ export const CREDIT_COSTS: Record<string, number> = {
   conversationStart:    15,  // flat charge per conversation session
   conversation_turn:     0,  // turns are pre-paid at session start
   scenarioGeneration:    0,  // free — folded into the /start fee; regenerate UX is cost-free
+  tutorMessage:          3,  // one question, however many model calls the agent needs
   default:               5,
 };
 
@@ -147,6 +148,67 @@ export async function deductCreditsOnly(opts: {
 
   logger.info('ai-gateway:deduct-only:platform', { userId, feature, cost, cid });
   return { creditsDeducted: cost, provider: 'platform_key' };
+}
+
+/** Proof that credits were taken, and everything refundCharge() needs to give them back. */
+export interface CreditCharge {
+  userId:  string;
+  feature: string;
+  cost:    number;
+}
+
+/**
+ * Take a feature's price up front, for callers that run the model themselves.
+ *
+ * executeAIRequest() charges, calls and refunds in one step because it makes exactly one
+ * provider call. An agent makes several, streams while it works, and only knows at the
+ * end whether the learner got an answer — so it needs the charge and the refund as two
+ * separate moves. Same row lock as above, so two tabs cannot spend one balance twice.
+ *
+ * Unlike deductCreditsOnly() this writes no usage row: the caller knows the real tokens
+ * and logs one row for the whole run.
+ */
+export async function chargeCredits(opts: {
+  userId: string; feature: string; ip?: string; cid?: string;
+}): Promise<CreditCharge> {
+  const { userId, feature, ip, cid } = opts;
+  const cost = CREDIT_COSTS[feature] ?? CREDIT_COSTS.default;
+  const now  = new Date();
+
+  await db.transaction(async (tx) => {
+    const [row] = await tx.select()
+      .from(credits)
+      .where(eq(credits.userId, userId))
+      .for('update')
+      .limit(1);
+
+    const balance = row?.balance ?? FREE_STARTER;
+
+    if (balance < cost) {
+      logSecurityEvent({ type: 'credit_insufficient', userId, ip, cid, details: { feature, cost, balance } });
+      throw new InsufficientCreditsError(balance, cost);
+    }
+
+    if (row) {
+      await tx.update(credits)
+        .set({ balance: balance - cost, updatedAt: now })
+        .where(eq(credits.id, row.id));
+    } else {
+      await tx.insert(credits).values({ userId, balance: FREE_STARTER - cost, totalPurchased: 0, updatedAt: now });
+    }
+  });
+
+  return { userId, feature, cost };
+}
+
+/** Never throws: a failed refund is logged loudly, and must not hide the original error. */
+export async function refundCharge(charge: CreditCharge): Promise<void> {
+  await db.update(credits)
+    .set({ balance: sql`${credits.balance} + ${charge.cost}`, updatedAt: new Date() })
+    .where(eq(credits.userId, charge.userId))
+    .catch((err) => {
+      logger.error('ai-gateway:refund-failed', { userId: charge.userId, feature: charge.feature, cost: charge.cost }, err);
+    });
 }
 
 export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayResult> {

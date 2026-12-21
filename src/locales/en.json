@@ -38,7 +38,8 @@
       "starred": "Wortschatz",
       "story": "Geschichten",
       "terms-of-service": "Nutzungsbedingungen",
-      "training": "Zertifikatstraining"
+      "training": "Zertifikatstraining",
+      "tutor": "Tutor"
     },
     "sub": {
       "billing": "Balance, packs and AI settings",
@@ -66,7 +67,8 @@
       "starred": "Every word you have saved",
       "story": "AI stories at your level",
       "terms-of-service": "The rules for using Sprako",
-      "training": "Real exam formats, A1 to C2"
+      "training": "Real exam formats, A1 to C2",
+      "tutor": "Ask anything about German — it knows what you find hard"
     }
   },
   "common": {
@@ -1477,6 +1479,7 @@
     "featurePronunciation": "Pronunciation",
     "featureFlashcardAi": "Flashcard AI",
     "featureDictionaryAi": "Dictionary AI",
+    "featureTutor": "Question to the tutor",
     "creditUsageSettings": "Credit Usage Settings",
     "creditUsageDesc": "Choose which AI features are allowed to spend your credits. Automatic features (marked below) run in the background — turn them off to stop silent credit use.",
     "autoFeaturesLabel": "Automatic — run in background",
@@ -1821,5 +1824,65 @@
   },
   "story": {
     "saveFailed": "Your browser storage is full, so this story could not be saved. Remove a few saved stories and try again."
+  },
+  "tutor": {
+    "new": "New conversation",
+    "history": "Conversations",
+    "historyEmpty": "No conversations yet.",
+    "delete": "Delete",
+    "keep": "Keep",
+    "deleteThread": "Delete conversation: {{title}}",
+    "deleteFailed": "Could not delete this. Try again.",
+    "placeholder": "Ask about German…",
+    "send": "Send",
+    "you": "You",
+    "intro": "The tutor knows which grammar you get wrong and which words you have saved. It checks the lessons in the app before it answers.",
+    "privacy": "Your questions, and the mistakes and words the tutor looks up, go through our server to DeepSeek. Conversations stay in your account until you delete them.",
+    "deviceKey": "The Gemini key saved on this device is not used here.",
+    "cost_one": "{{count}} credit per question",
+    "cost_other": "{{count}} credits per question",
+    "free": "Free with your own Gemini key",
+    "starter": {
+      "weak": "Explain {{concept}} and test me on it",
+      "today": "What should I practise today?",
+      "words": "Test me on the words I keep forgetting",
+      "example": "When do I use “weil” and when “denn”?",
+      "correct": "Check a sentence I wrote",
+      "correctText": "Is this sentence correct? "
+    },
+    "step": {
+      "thinking": "Thinking",
+      "writing": "Writing",
+      "weak_topics": "Looking at your mistakes",
+      "find_lessons": "Searching the lessons",
+      "read_lesson": "Reading the lesson",
+      "search_vocabulary": "Looking through your words",
+      "give_exercise": "Preparing an exercise",
+      "suggest_flashcards": "Choosing words"
+    },
+    "reconnecting": "Still working on your answer",
+    "exercise": {
+      "label": "Exercise",
+      "correct": "Correct.",
+      "wrong": "Not quite.",
+      "rightAnswer": "Right answer",
+      "yourAnswer": "Your answer",
+      "failed": "Could not check your answer. Try again."
+    },
+    "cards": {
+      "label": "Words to save",
+      "save": "Save {{word}}",
+      "savedWord": "{{word}} is in your deck",
+      "saveAll": "Save all",
+      "failed": "Could not save this word. Try again.",
+      "listen": "Listen to {{word}}"
+    },
+    "lessons": "Lessons used",
+    "error": {
+      "network": "Could not reach the tutor. Check your connection and try again.",
+      "busy": "That was a lot of questions at once. Wait a minute and try again.",
+      "failed": "The tutor could not answer, so this question cost nothing. Try again.",
+      "load": "Could not open this conversation. Try again from the list."
+    }
   }
 }

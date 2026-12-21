@@ -258,6 +258,19 @@ export const VIEWS: Record<AppView, ViewMeta> = {
     restorable: true,
     chromeBack: false,
   },
+  tutor: {
+    // The LangChain agent. Under Lernen rather than Sprechen: it explains and tests,
+    // in writing, while Sprechen is where you practise talking to somebody.
+    section: 'lernen',
+    path: '/tutor',
+    parent: 'learn',
+    navLabelKey: 'nav.view.tutor',
+    subtitleKey: 'nav.sub.tutor',
+    rail: true,
+    railOrder: 10,
+    restorable: true,
+    chromeBack: true,
+  },
   search: {
     // The finder over the whole app. It is the field in the top bar, not a
     // rail destination — listing it would make it compete with the Dictionary.

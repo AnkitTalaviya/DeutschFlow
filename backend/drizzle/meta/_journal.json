@@ -113,6 +113,13 @@
       "when": 1788518494874,
       "tag": "0015_absurd_wrecking_crew",
       "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1797840813186,
+      "tag": "0016_rare_secret_warriors",
+      "breakpoints": true
     }
   ]
 }

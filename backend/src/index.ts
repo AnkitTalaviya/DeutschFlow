@@ -26,6 +26,7 @@ import tipsRouter          from './routes/tips.js';
 import deleteAccountRouter from './routes/deleteAccount.js';
 import apiKeysRouter          from './routes/api-keys.js';
 import conversationsRouter     from './routes/conversations.js';
+import tutorRouter             from './routes/tutor.js';
 import { tatoebaRouter, openThesaurusRouter } from './routes/dictionaryProxy.js';
 import { validateEncryptionSecret } from './lib/crypto.js';
 import { requireTosAccepted } from './middleware/requireTosAccepted.js';
@@ -197,6 +198,18 @@ const aiLimiter = rateLimit({
 });
 app.use('/api/ai/generate', aiLimiter);
 
+// Tutor questions — one request can be several model calls, so it gets its own budget
+// rather than sharing the one above and starving it.
+const tutorLimiter = rateLimit({
+  windowMs:        60 * 1000,
+  max:             10,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:tutor:'),
+  message:         { error: 'Too many questions at once. Please wait a moment.' },
+});
+app.use('/api/tutor/messages', tutorLimiter);
+
 // Auth endpoints — brute-force protection
 // 100/15min = ~6/min; enough for normal OAuth retries and multi-device logins
 // while still blocking automated credential stuffing.
@@ -295,7 +308,7 @@ app.all('/api/auth/*', (req, _res, next) => {
 //         /api/content, /api/tips, /delete-account
 app.use(
   ['/api/srs', '/api/sessions', '/api/ai', '/api/grammar',
-   '/api/games', '/api/social', '/api/conversations', '/api/user/api-keys'],
+   '/api/games', '/api/social', '/api/conversations', '/api/tutor', '/api/user/api-keys'],
   requireTosAccepted,
 );
 
@@ -316,6 +329,7 @@ app.use('/api/social',     socialRouter);
 app.use('/api/content',       contentRouter);
 app.use('/api/tips',          tipsRouter);
 app.use('/api/conversations', conversationsRouter);
+app.use('/api/tutor',         tutorRouter);
 app.use('/delete-account',    deleteAccountRouter);
 
 // ── Dictionary upstreams (public, read-only, CORS-less) ───────────────────────

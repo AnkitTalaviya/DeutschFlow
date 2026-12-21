@@ -80,6 +80,13 @@
       "globs": ["src/components/sprechen/**", "src/hooks/useConversation.ts", "src/data/characters.ts", "backend/src/routes/conversations.ts", "backend/src/data/characters.ts"]
     },
     {
+      "name": "tutor",
+      "summary": "Chat tutor: a LangChain agent that looks up lessons, weak spots and saved words, and hands over graded exercises and flashcards. The only LangChain user (docs/tutor.md).",
+      "status": "build",
+      "preserve": false,
+      "globs": ["src/components/tutor/**", "src/hooks/useTutor.ts", "src/lib/api/tutor.ts", "src/lib/tutor/**", "backend/src/routes/tutor.ts", "backend/src/lib/tutor/**", "backend/src/content/tutor/**", "scripts/content/build-tutor-lessons.ts"]
+    },
+    {
       "name": "games",
       "summary": "SpellingBee, WordDuel, WordScramble and multiplayer challenges. Navy #0E2547 is deliberate here.",
       "status": "shipping",

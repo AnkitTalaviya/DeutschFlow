@@ -135,6 +135,7 @@ const TOOLS: Entry[] = [
   { kind: 'tool', id: 'games', title: 'Spiele', subtitle: 'Spelling Bee, Word Duel, Word Scramble', keywords: 'games spiele spelling bee word duel scramble multiplayer challenge' },
   { kind: 'tool', id: 'story', title: 'KI-Geschichten', subtitle: 'AI story generator', keywords: 'story stories ai ki geschichte generator lesen' },
   { kind: 'tool', id: 'quiz', title: 'Aussprache', subtitle: 'Pronunciation practice with speech feedback', keywords: 'pronunciation aussprache speaking sprechen accent phonetics' },
+  { kind: 'tool', id: 'tutor', title: 'Tutor', subtitle: 'Ask anything about German and get tested on it', keywords: 'tutor ai ki chat frage fragen erklaren explain question ask help hilfe lehrer teacher correct korrigieren' },
   { kind: 'tool', id: 'sprechen', title: 'Sprechen', subtitle: 'Conversation practice', keywords: 'speaking sprechen conversation gesprach unterhaltung' },
   { kind: 'tool', id: 'daily-tips', title: 'Tipp des Tages', subtitle: 'Daily tips', keywords: 'tips tipp daily taglich hinweis' },
   { kind: 'tool', id: 'profile', title: 'Profil & Fortschritt', subtitle: 'Streak, XP, level and stats', keywords: 'profile profil streak xp level stats fortschritt progress settings einstellungen' },

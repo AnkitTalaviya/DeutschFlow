@@ -12,6 +12,7 @@ import {
   uniqueIndex,
   varchar,
 } from 'drizzle-orm/pg-core';
+import type { StoredPart } from '../lib/tutor/types.js';
 
 // ── better-auth required tables ───────────────────────────────────────────────
 
@@ -540,6 +541,35 @@ export const conversationTurn = pgTable('conversation_turn', {
   createdAt:      timestamp('created_at').notNull().defaultNow(),
 }, (t) => [
   index('conv_turn_session_idx').on(t.sessionId, t.createdAt),
+]);
+
+// ── AI tutor (text chat, LangChain agent) ────────────────────────────────────
+// Kept apart from conversation_session on purpose: a Sprechen session is a role-play
+// with a character, a scenario and a turn limit, and none of those exist here.
+
+export const tutorThread = pgTable('tutor_thread', {
+  id:        text('id').primaryKey(),   // UUID
+  userId:    text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  title:     text('title').notNull(),
+  createdAt: timestamp('created_at').notNull().defaultNow(),
+  updatedAt: timestamp('updated_at').notNull().defaultNow(),
+}, (t) => [
+  index('tutor_thread_user_idx').on(t.userId, t.updatedAt),
+]);
+
+export const tutorMessage = pgTable('tutor_message', {
+  id:        text('id').primaryKey(),   // UUID
+  threadId:  text('thread_id').notNull().references(() => tutorThread.id, { onDelete: 'cascade' }),
+  role:      text('role').notNull(),    // 'user' | 'assistant'
+  text:      text('text').notNull(),
+  /**
+   * Lessons, exercises and flashcards shown with the message. Exercises carry their
+   * answer here, so rows must pass through toPublicPart() before leaving the server.
+   */
+  parts:     json('parts').$type<StoredPart[]>().notNull().default([]),
+  createdAt: timestamp('created_at').notNull().defaultNow(),
+}, (t) => [
+  index('tutor_message_thread_idx').on(t.threadId, t.createdAt),
 ]);
 
 // ── Audit log (server-side XP/action trail) ───────────────────────────────────

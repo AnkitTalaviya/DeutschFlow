@@ -39,7 +39,7 @@ describe('search index', () => {
     const views = new Set([
       'dictionary', 'srs', 'quizzes', 'training', 'grammar-browser', 'phrasebook',
       'starred', 'games', 'story', 'quiz', 'sprechen', 'daily-tips', 'profile',
-      'credits', 'billing',
+      'credits', 'billing', 'tutor',
     ]);
     for (const entry of SEARCH_INDEX.filter((e) => e.kind === 'tool')) {
       expect(views).toContain(entry.id);

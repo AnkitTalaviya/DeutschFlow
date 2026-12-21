@@ -46,12 +46,16 @@ function handleSessionExpired(): void {
   window.location.reload();
 }
 
-async function request<T>(
+/**
+ * Sends a request and handles the failures every caller shares. Resolves to undefined
+ * only when the page is about to reload, so there is nothing left to return.
+ */
+async function send(
   method: string,
   path: string,
   body?: unknown,
   options?: RequestInit,
-): Promise<T> {
+): Promise<Response | undefined> {
   const isFormData = body instanceof FormData;
   const res = await fetch(`${BASE}${path}`, {
     method,
@@ -77,7 +81,7 @@ async function request<T>(
     // Policy updated since user last accepted — reload so the consent gate re-renders
     if (res.status === 403 && errorBody?.code === 'TOS_REQUIRED') {
       window.location.reload();
-      return undefined as T;
+      return undefined;
     }
 
     // The session is gone — expired, or revoked from another device. Callers all
@@ -88,7 +92,7 @@ async function request<T>(
     // this learner's data to whoever signs in next.
     if (res.status === 401) {
       handleSessionExpired();
-      return undefined as T;
+      return undefined;
     }
 
     throw new ApiError(message, res.status, errorBody);
@@ -99,7 +103,17 @@ async function request<T>(
   // stop and the app would sit there failing quietly again.
   try { sessionStorage.removeItem(RELOAD_GUARD_KEY); } catch { /* ignore */ }
 
-  if (res.status === 204) return undefined as T;
+  return res;
+}
+
+async function request<T>(
+  method: string,
+  path: string,
+  body?: unknown,
+  options?: RequestInit,
+): Promise<T> {
+  const res = await send(method, path, body, options);
+  if (!res || res.status === 204) return undefined as T;
   return res.json() as Promise<T>;
 }
 
@@ -109,4 +123,6 @@ export const api = {
   put:    <T>(path: string, body?: unknown)    => request<T>('PUT',    path, body),
   patch:  <T>(path: string, body?: unknown)    => request<T>('PATCH',  path, body),
   delete: <T>(path: string)                    => request<T>('DELETE', path),
+  /** For responses read piece by piece. The caller consumes `response.body`. */
+  stream: (path: string, body: unknown, signal?: AbortSignal) => send('POST', path, body, { signal }),
 };

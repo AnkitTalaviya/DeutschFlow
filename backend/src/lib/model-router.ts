@@ -54,6 +54,9 @@ const ROUTES: Record<string, ModelChoice> = {
   pronunciationFeedback: { model: DEEPSEEK_MODELS.flash, reasoningEffort: 'none', maxTokens:  800, temperature: 0.3 },
   conversation_turn:     { model: DEEPSEEK_MODELS.flash, reasoningEffort: 'none', maxTokens:  900, temperature: 1.0 },
   scenarioGeneration:    { model: DEEPSEEK_MODELS.flash, reasoningEffort: 'none', maxTokens:  800, temperature: 1.0 },
+  // Flash, because one question is several calls (choose a tool, read, answer) and each
+  // is grounded in a lesson it has just been handed. Cooler than conversation: it teaches.
+  tutorMessage:          { model: DEEPSEEK_MODELS.flash, reasoningEffort: 'none', maxTokens: 1400, temperature: 0.5 },
 
   // ── pro: long-form prose and pedagogy ─────────────────────────────────────
   grammarExplanation:    { model: DEEPSEEK_MODELS.pro,   reasoningEffort: 'none', maxTokens: 2500, temperature: 0.6 },

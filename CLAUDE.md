@@ -69,7 +69,7 @@ use the content database (`npm run content:query`, `docs/content-database.md`).
 | Auth | **better-auth** — Google OAuth2, HTTP-only session cookies |
 | Jobs | BullMQ + ioredis |
 | Payments | **Stripe** (+ Razorpay modal) — do NOT change provider |
-| AI | **Google Gemini** (@google/genai), BYOK + server proxy |
+| AI | Two providers behind `backend/src/lib/ai-gateway.ts`: **DeepSeek** for credit-paid calls, **Google Gemini** (@google/genai) for a learner's own key. `model-router.ts` picks the model per feature. **LangChain** runs the Tutor agent and nothing else (`docs/tutor.md`). |
 | Dictionary | PONS API (proxied) + OpenThesaurus + Kaikki |
 | Tests | Vitest (mostly SRS algorithm coverage) |
 
@@ -91,6 +91,8 @@ use the content database (`npm run content:query`, `docs/content-database.md`).
 - **Games** = **card on the Heute dashboard** (keep one tap from home — do NOT bury in overflow).
 - **Sprechen** = new voice-conversation tab (Phase 4).
 - **Profile → Du**.
+
+**LangChain is for the Tutor only.** It was approved for that feature because the tutor needs an agent loop with tools. Every other AI feature makes a single model call and stays on `ai-gateway.ts`; do not move them over. Keep it lazily imported, because it adds roughly 90 MB to the server once loaded.
 
 **Leaderboard:** Keep it, but **friends-only and opt-in.** Remove only the global/public ranking. Do not delete.
 
@@ -132,6 +134,7 @@ Migration: Navy `#0E2547` / Gold `#C9A24E` → coral token system. **Exception: 
 | Capability framing ("you can now…") | ❌ build | replaces raw XP-only progress |
 | German-first grammar (gender colors, case tables, separable verbs, Sie/du) | 🟡 extend | data exists; render gender colors + word-detail declension tables |
 | Phoneme-level pronunciation (ch/ö/ü/r) | 🟡 extend | currently word-level pass/fail |
+| AI tutor chat (**Tutor**, under Lernen) | ✅ built | LangChain agent over lessons, weak topics and saved words; server-graded exercises, tap-to-save flashcards. Read `docs/tutor.md` before changing it |
 | Custom AI lessons (situation → lesson + role-play) | 🟡 extend | build on AI Story Generator |
 | FSRS spaced repetition | 🟡 upgrade | SM2 + v2 fields → FSRS math, backward-compatible |
 | Weekly mistake reports | ❌ build | backend aggregation job over reviewHistory |

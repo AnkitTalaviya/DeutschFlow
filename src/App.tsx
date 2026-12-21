@@ -62,6 +62,7 @@ const QRScannerPage = lazy(() => import('./components/social/QRScannerPage').the
 const LearningPath = lazy(() => import('./components/LearningPath').then((m) => ({ default: m.LearningPath })));
 const LernenTab = lazy(() => import('./components/learn/LernenTab').then((m) => ({ default: m.LernenTab })));
 const LearnPathPage = lazy(() => import('./components/learn/LearnPathPage').then((m) => ({ default: m.LearnPathPage })));
+const TutorPage = lazy(() => import('./components/tutor/TutorPage').then((m) => ({ default: m.TutorPage })));
 const SprechenPage = lazy(() => import('./components/sprechen/SprechenPage').then((m) => ({ default: m.SprechenPage })));
 const GrammarTopicPage = lazy(() => import('./components/grammar/GrammarTopicPage').then((m) => ({ default: m.GrammarTopicPage })));
 const GrammarQuizPage = lazy(() => import('./components/grammar/GrammarQuizPage').then((m) => ({ default: m.GrammarQuizPage })));
@@ -309,6 +310,7 @@ function AuthenticatedApp() {
       case 'starred':     return <StarredVocab setView={setView} onBack={() => goBack()} />;
       case 'story':       return <AIStoryGenerator />;
       case 'sprechen':    return <SprechenPage />;
+      case 'tutor':       return <TutorPage setView={setView} />;
       case 'learn':       return <LernenTab setView={setView} />;
       case 'learn-path':  return <LearnPathPage setView={setView} onShowGrammarBrowser={() => setView('grammar-browser')} />;
       case 'grammar-browser': return <LearningPath setView={setView} onBack={() => goBack()} />;
@@ -437,7 +439,8 @@ function AuthenticatedApp() {
       </div>
 
       <Navigation currentView={view} setView={setView} />
-      <DailyTipBubble setView={setView} />
+      {/* On the tutor it would sit on top of the send button. */}
+      {view !== 'tutor' && <DailyTipBubble setView={setView} />}
       <AIProviderSetup />
       {/* Every AI call funnels through billingService, so one listener here
           covers all eight call sites that used to show a generic error. */}

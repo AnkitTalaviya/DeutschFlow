@@ -84,13 +84,15 @@ export function OutOfCreditsSheet({ onBuyCredits, onAddKey }: OutOfCreditsSheetP
                 <Zap size={15} fill="currentColor" />
                 {t('billing.buyCredits')}
               </button>
-              <button
-                onClick={() => { setDetail(null); onAddKey(); }}
-                className="flex items-center justify-center gap-2 rounded-2xl border border-df-line bg-df-s2 px-5 py-3.5 text-sm font-bold text-df-tx2 transition-colors hover:text-df-tx"
-              >
-                <KeyRound size={15} />
-                {t('billing.useOwnKeyInstead')}
-              </button>
+              {detail.deviceKeyHelps !== false && (
+                <button
+                  onClick={() => { setDetail(null); onAddKey(); }}
+                  className="flex items-center justify-center gap-2 rounded-2xl border border-df-line bg-df-s2 px-5 py-3.5 text-sm font-bold text-df-tx2 transition-colors hover:text-df-tx"
+                >
+                  <KeyRound size={15} />
+                  {t('billing.useOwnKeyInstead')}
+                </button>
+              )}
             </div>
           </motion.div>
         </motion.div>

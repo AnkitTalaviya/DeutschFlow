@@ -174,6 +174,7 @@ export type AppView =
   | 'grammar-quiz'
   | 'quizzes'
   | 'training'
+  | 'tutor'
   | 'srs'
   | 'sprechen'
   | 'profile'

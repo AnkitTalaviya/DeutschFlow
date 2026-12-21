@@ -45,6 +45,7 @@ export const CREDIT_COSTS = {
   conversationStart: 15,
   conversation_turn: 0,   // turns are pre-paid at session start
   scenarioGeneration: 0,  // folded into the /start fee
+  tutorMessage: 3,        // per question, however many steps the tutor takes
   default: 5,
 } as const;
 

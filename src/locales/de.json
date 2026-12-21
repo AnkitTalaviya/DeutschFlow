@@ -38,7 +38,8 @@
       "starred": "Wortschatz",
       "story": "Geschichten",
       "terms-of-service": "Nutzungsbedingungen",
-      "training": "Zertifikatstraining"
+      "training": "Zertifikatstraining",
+      "tutor": "Tutor"
     },
     "sub": {
       "billing": "Guthaben, Pakete und KI-Einstellungen",
@@ -66,7 +67,8 @@
       "starred": "Alle Wörter, die du gespeichert hast",
       "story": "KI-Geschichten auf deinem Niveau",
       "terms-of-service": "Die Regeln für die Nutzung von Sprako",
-      "training": "Echte Prüfungsformate, A1 bis C2"
+      "training": "Echte Prüfungsformate, A1 bis C2",
+      "tutor": "Frag alles zu Deutsch – er weiß, was dir schwerfällt"
     }
   },
   "common": {
@@ -1477,6 +1479,7 @@
     "featurePronunciation": "Aussprache",
     "featureFlashcardAi": "Karteikarten-KI",
     "featureDictionaryAi": "Wörterbuch-KI",
+    "featureTutor": "Frage an den Tutor",
     "creditUsageSettings": "Credit-Nutzungseinstellungen",
     "creditUsageDesc": "Wähle, welche KI-Funktionen deine Credits verbrauchen dürfen. Automatische Funktionen (unten markiert) laufen im Hintergrund — schalte sie aus, um stillen Credit-Verbrauch zu stoppen.",
     "autoFeaturesLabel": "Automatisch — laufen im Hintergrund",
@@ -1821,5 +1824,65 @@
   },
   "story": {
     "saveFailed": "Der Speicher deines Browsers ist voll, deshalb konnte diese Geschichte nicht gespeichert werden. Lösche ein paar gespeicherte Geschichten und versuch es noch einmal."
+  },
+  "tutor": {
+    "new": "Neues Gespräch",
+    "history": "Gespräche",
+    "historyEmpty": "Noch keine Gespräche.",
+    "delete": "Löschen",
+    "keep": "Behalten",
+    "deleteThread": "Gespräch löschen: {{title}}",
+    "deleteFailed": "Löschen hat nicht geklappt. Versuch es noch einmal.",
+    "placeholder": "Frag etwas zu Deutsch…",
+    "send": "Senden",
+    "you": "Du",
+    "intro": "Der Tutor weiß, welche Grammatik dir schwerfällt und welche Wörter du gespeichert hast. Bevor er antwortet, schaut er in den Lektionen der App nach.",
+    "privacy": "Deine Fragen sowie die Fehler und Wörter, die der Tutor nachschlägt, gehen über unseren Server an DeepSeek. Gespräche bleiben in deinem Konto, bis du sie löschst.",
+    "deviceKey": "Der Gemini-Schlüssel auf diesem Gerät wird hier nicht verwendet.",
+    "cost_one": "{{count}} Credit pro Frage",
+    "cost_other": "{{count}} Credits pro Frage",
+    "free": "Kostenlos mit deinem eigenen Gemini-Schlüssel",
+    "starter": {
+      "weak": "Erklär mir {{concept}} und teste mich dazu",
+      "today": "Was sollte ich heute üben?",
+      "words": "Teste mich zu den Wörtern, die ich immer wieder vergesse",
+      "example": "Wann benutze ich „weil“ und wann „denn“?",
+      "correct": "Einen Satz von mir prüfen",
+      "correctText": "Ist dieser Satz richtig? "
+    },
+    "step": {
+      "thinking": "Denkt nach",
+      "writing": "Schreibt",
+      "weak_topics": "Sieht sich deine Fehler an",
+      "find_lessons": "Durchsucht die Lektionen",
+      "read_lesson": "Liest die Lektion",
+      "search_vocabulary": "Sieht deine Wörter durch",
+      "give_exercise": "Bereitet eine Übung vor",
+      "suggest_flashcards": "Wählt Wörter aus"
+    },
+    "reconnecting": "Arbeitet noch an deiner Antwort",
+    "exercise": {
+      "label": "Übung",
+      "correct": "Richtig.",
+      "wrong": "Nicht ganz.",
+      "rightAnswer": "Richtige Antwort",
+      "yourAnswer": "Deine Antwort",
+      "failed": "Deine Antwort konnte nicht geprüft werden. Versuch es noch einmal."
+    },
+    "cards": {
+      "label": "Wörter zum Speichern",
+      "save": "{{word}} speichern",
+      "savedWord": "{{word}} ist in deinem Stapel",
+      "saveAll": "Alle speichern",
+      "failed": "Das Wort konnte nicht gespeichert werden. Versuch es noch einmal.",
+      "listen": "{{word}} anhören"
+    },
+    "lessons": "Verwendete Lektionen",
+    "error": {
+      "network": "Der Tutor ist nicht erreichbar. Prüf deine Verbindung und versuch es noch einmal.",
+      "busy": "Das waren viele Fragen auf einmal. Warte eine Minute und versuch es dann noch einmal.",
+      "failed": "Der Tutor konnte nicht antworten, deshalb hat diese Frage nichts gekostet. Versuch es noch einmal.",
+      "load": "Dieses Gespräch ließ sich nicht öffnen. Versuch es über die Liste noch einmal."
+    }
   }
 }

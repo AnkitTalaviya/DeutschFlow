@@ -242,6 +242,7 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
     { label: t('billing.featurePronunciation'),    cost: CREDIT_COSTS.pronunciationFeedback },
     { label: t('billing.featureFlashcardAi'),      cost: CREDIT_COSTS.flashcardGeneration   },
     { label: t('billing.featureDictionaryAi'),     cost: CREDIT_COSTS.dictionaryLookup      },
+    { label: t('billing.featureTutor'),            cost: CREDIT_COSTS.tutorMessage          },
   ];
 
   return (

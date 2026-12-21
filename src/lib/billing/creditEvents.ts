@@ -20,6 +20,8 @@ export interface CreditsExhaustedDetail {
   feature: string;
   /** The backend's own explanation — it already names the cost and balance. */
   message: string;
+  /** False for a feature that runs on the server, where a key saved on this device is no help. */
+  deviceKeyHelps?: boolean;
 }
 
 /** Thrown in place of the raw ApiError so callers can recognise the case. */
